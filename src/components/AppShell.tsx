@@ -51,6 +51,36 @@ export function AppShell({
   const [query, setQuery] = useState("");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [headerHidden, setHeaderHidden] = useState(false);
+
+  useEffect(() => {
+    let lastY = window.scrollY;
+    const onScroll = () => {
+      const y = window.scrollY;
+      if (y <= 40) {
+        setHeaderHidden(false);
+      } else if (y > 90 && y > lastY + 8) {
+        setHeaderHidden(true);
+        setSettingsOpen(false);
+      }
+      lastY = y;
+    };
+    const onReadingScroll = (ev: Event) => {
+      const detail = (ev as CustomEvent<{ reading?: boolean }>).detail;
+      if (detail?.reading) {
+        setHeaderHidden(true);
+        setSettingsOpen(false);
+      } else {
+        setHeaderHidden(false);
+      }
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("mphil-reading-scroll", onReadingScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("mphil-reading-scroll", onReadingScroll);
+    };
+  }, []);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -87,8 +117,34 @@ export function AppShell({
 
   return (
     <div className="min-h-screen flex flex-col pb-20 md:pb-8">
-      {/* Top Sticky Two-Tier Header */}
-      <header className="no-print sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/90 dark:bg-slate-950/90 backdrop-blur-md">
+      {/* One-Click Floating Pill to Bring Back Hidden Header */}
+      {headerHidden && (
+        <div className="no-print fixed top-2.5 left-3 z-50">
+          <button
+            type="button"
+            onClick={() => {
+              setHeaderHidden(false);
+              window.dispatchEvent(new CustomEvent("mphil-reading-scroll", { detail: { reading: false } }));
+            }}
+            className="px-3 py-1.5 rounded-full bg-slate-900/90 dark:bg-white/95 text-white dark:text-slate-950 text-xs font-extrabold shadow-lg border border-white/20 dark:border-slate-300 backdrop-blur-md inline-flex items-center gap-1.5 hover:scale-[1.03] active:scale-95 transition-all"
+            aria-label={isEn ? "Show navigation header" : "माथिको मेनु देखाउनुहोस्"}
+          >
+            <span className="w-4 h-4 rounded-md bg-gradient-to-br from-amber-500 to-rose-600 text-white text-[10px] font-bold inline-flex items-center justify-center">
+              ॐ
+            </span>
+            <span>{isEn ? "Show Menu" : "मेनु देखाउनुहोस्"}</span>
+          </button>
+        </div>
+      )}
+
+      {/* Top Sticky Two-Tier Header (auto-hides smoothly while scrolling reading; 1 click to bring back) */}
+      <header
+        className={`no-print sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/90 dark:bg-slate-950/90 backdrop-blur-md transition-all duration-200 ${
+          headerHidden
+            ? "max-h-0 overflow-hidden opacity-0 pointer-events-none border-b-0"
+            : "max-h-40 opacity-100"
+        }`}
+      >
         {/* ROW 1: Brand + Centered Search + Minimalist Utility Bar */}
         <div className="max-w-7xl mx-auto px-3 sm:px-6 h-14 flex items-center justify-between gap-3">
           {/* Brand */}

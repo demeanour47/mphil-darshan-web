@@ -185,21 +185,48 @@ export function CourseReader({
   const [syncUnitFilter, setSyncUnitFilter] = useState(true);
   const [dualScrollLock, setDualScrollLock] = useState(true);
   const [showInfographics, setShowInfographics] = useState(true);
-  const [mobileScrolledPast, setMobileScrolledPast] = useState(false);
-  const [mobileRibbonOpen, setMobileRibbonOpen] = useState(false);
+  const [readingFocusMode, setReadingFocusMode] = useState(false);
+  const [toolbarPopupOpen, setToolbarPopupOpen] = useState(false);
 
   useEffect(() => {
+    let lastY = window.scrollY;
     const onScroll = () => {
-      const past = window.scrollY > 240;
-      setMobileScrolledPast(past);
-      if (!past) {
-        setMobileRibbonOpen(false);
+      const y = window.scrollY;
+      if (y <= 50) {
+        setReadingFocusMode(false);
+        setToolbarPopupOpen(false);
+      } else if (y > 140 && y > lastY + 8) {
+        setReadingFocusMode(true);
+        setToolbarPopupOpen(false);
+      }
+      lastY = y;
+    };
+    const onHeaderToggle = (ev: Event) => {
+      const detail = (ev as CustomEvent<{ reading?: boolean }>).detail;
+      if (detail?.reading === false) {
+        setReadingFocusMode(false);
+        setToolbarPopupOpen(false);
       }
     };
     window.addEventListener("scroll", onScroll, { passive: true });
-    onScroll();
-    return () => window.removeEventListener("scroll", onScroll);
+    window.addEventListener("mphil-reading-scroll", onHeaderToggle);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("mphil-reading-scroll", onHeaderToggle);
+    };
   }, []);
+
+  const handlePaneScroll = (e: React.UIEvent<HTMLDivElement>) => {
+    const top = e.currentTarget.scrollTop;
+    if (top > 60 && !readingFocusMode) {
+      setReadingFocusMode(true);
+      setToolbarPopupOpen(false);
+      window.dispatchEvent(new CustomEvent("mphil-reading-scroll", { detail: { reading: true } }));
+    } else if (top <= 10 && window.scrollY <= 40 && readingFocusMode) {
+      setReadingFocusMode(false);
+      window.dispatchEvent(new CustomEvent("mphil-reading-scroll", { detail: { reading: false } }));
+    }
+  };
 
   const [sectionFilter, setSectionFilter] = useState<string>("all");
   const [kindFilter, setKindFilter] = useState<"all" | TopicKind>("all");
@@ -567,13 +594,14 @@ export function CourseReader({
   );
 
   return (
-    <div className="max-w-[1440px] mx-auto px-3 sm:px-6 py-4 sm:py-6">
-      {/* Course Banner */}
-      <div
-        className={`rounded-2xl bg-gradient-to-r ${
-          COURSE_BANNER[course.id] || COURSE_BANNER.ep705
-        } text-white p-5 sm:p-6 shadow-md mb-4`}
-      >
+    <div className={`max-w-[1440px] mx-auto px-3 sm:px-6 ${readingFocusMode ? "py-2" : "py-4 sm:py-6"} transition-all`}>
+      {/* Course Banner (auto-collapses cleanly when scrolling reading; 1 click brings it back) */}
+      {!readingFocusMode && (
+        <div
+          className={`rounded-2xl bg-gradient-to-r ${
+            COURSE_BANNER[course.id] || COURSE_BANNER.ep705
+          } text-white p-5 sm:p-6 shadow-md mb-4`}
+        >
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div className="space-y-1.5 max-w-4xl">
             <div className="flex flex-wrap items-center gap-2 text-xs font-bold">
@@ -624,22 +652,23 @@ export function CourseReader({
             </div>
           </div>
         </div>
-      </div>
+        </div>
+      )}
 
-      {/* Mobile Floating One-Click Reveal Pill (appears automatically after scrolling past top ribbon) */}
-      {mobileScrolledPast && (
-        <div className="no-print lg:hidden fixed top-[3.75rem] right-3 z-40 flex items-center gap-1.5">
+      {/* One-Click Floating Reveal Pill (works on BOTH Laptop & Mobile whenever reading focus auto-hides the top chrome) */}
+      {readingFocusMode && (
+        <div className="no-print fixed top-2.5 right-3 z-50 flex items-center gap-1.5">
           <button
             type="button"
-            onClick={() => setMobileRibbonOpen((v) => !v)}
+            onClick={() => setToolbarPopupOpen((v) => !v)}
             className={`px-3 py-1.5 rounded-full text-xs font-extrabold shadow-lg border backdrop-blur-md inline-flex items-center gap-1.5 transition-all ${
-              mobileRibbonOpen
+              toolbarPopupOpen
                 ? "bg-slate-900 text-white border-slate-700 dark:bg-white dark:text-slate-950"
                 : "bg-indigo-600/95 text-white border-indigo-400/50 hover:bg-indigo-700"
             }`}
             aria-label={showEnChrome ? "Toggle tabs and filters" : "ट्याब र फिल्टर खोल्नुहोस्"}
           >
-            {mobileRibbonOpen ? (
+            {toolbarPopupOpen ? (
               <>
                 <X className="w-3.5 h-3.5" />
                 <span>{showEnChrome ? "Close" : "बन्द"}</span>
@@ -654,11 +683,12 @@ export function CourseReader({
         </div>
       )}
 
-      {/* Primary 4-Mode Workspace Switcher + Toolbar (Static on mobile so it auto-hides while reading; sticky on desktop; pops open at 1 tap on mobile) */}
+      {/* Primary 4-Mode Workspace Switcher + Toolbar (Auto-hides while reading; pops open in 1 click on both laptop & mobile) */}
+      {(!readingFocusMode || toolbarPopupOpen) && (
       <div
-        className={`no-print bg-white/95 dark:bg-slate-950/95 backdrop-blur-md rounded-2xl border border-slate-200 dark:border-slate-800 p-3 sm:p-4 shadow-sm mb-5 space-y-3 lg:sticky lg:top-[6.35rem] lg:z-30 ${
-          mobileScrolledPast && mobileRibbonOpen
-            ? "fixed top-[6.25rem] inset-x-3 z-40 max-h-[74vh] overflow-y-auto shadow-2xl ring-2 ring-indigo-500/30 lg:inset-x-auto lg:max-h-none lg:overflow-visible lg:ring-0"
+        className={`no-print bg-white/95 dark:bg-slate-950/95 backdrop-blur-md rounded-2xl border border-slate-200 dark:border-slate-800 p-3 sm:p-4 shadow-sm mb-5 space-y-3 ${
+          readingFocusMode && toolbarPopupOpen
+            ? "fixed top-12 inset-x-3 lg:inset-x-6 max-w-[1440px] mx-auto z-50 max-h-[78vh] overflow-y-auto shadow-2xl ring-2 ring-indigo-500/30"
             : ""
         }`}
       >
@@ -706,7 +736,7 @@ export function CourseReader({
                 type="button"
                 onClick={() => {
                   setViewMode(m.id);
-                  setMobileRibbonOpen(false);
+                  setToolbarPopupOpen(false);
                 }}
                 className={`px-3 py-1.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1.5 transition ${
                   viewMode === m.id
@@ -914,6 +944,7 @@ export function CourseReader({
           </div>
         )}
       </div>
+      )}
 
       {/* BODY BY ACTIVE MODE */}
       {viewMode === "cheat" && (
@@ -943,9 +974,12 @@ export function CourseReader({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
             {/* LEFT PANE: Official Syllabus Main Notes */}
             <div
-              className={`lg:col-span-6 min-w-0 ${
+              onScroll={handlePaneScroll}
+              className={`lg:col-span-6 min-w-0 transition-all ${
                 dualScrollLock
-                  ? "lg:max-h-[78vh] lg:overflow-y-auto lg:pr-1.5 thin-scroll"
+                  ? readingFocusMode
+                    ? "lg:max-h-[calc(100vh-2.25rem)] lg:overflow-y-auto lg:pr-1.5 thin-scroll"
+                    : "lg:max-h-[78vh] lg:overflow-y-auto lg:pr-1.5 thin-scroll"
                   : ""
               }`}
             >
@@ -962,9 +996,12 @@ export function CourseReader({
             {/* RIGHT PANE: Exam Last-Hour Reading */}
             <div
               id="exam-last-hour-pane"
-              className={`lg:col-span-6 min-w-0 scroll-mt-44 ${
+              onScroll={handlePaneScroll}
+              className={`lg:col-span-6 min-w-0 scroll-mt-44 transition-all ${
                 dualScrollLock
-                  ? "lg:max-h-[78vh] lg:overflow-y-auto lg:pr-1.5 thin-scroll"
+                  ? readingFocusMode
+                    ? "lg:max-h-[calc(100vh-2.25rem)] lg:overflow-y-auto lg:pr-1.5 thin-scroll"
+                    : "lg:max-h-[78vh] lg:overflow-y-auto lg:pr-1.5 thin-scroll"
                   : ""
               }`}
             >
