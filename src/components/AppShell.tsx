@@ -338,67 +338,77 @@ export function AppShell({
       </header>
 
       {/* Main Content */}
-      <main className="flex-1">{children}</main>
+      <main className="flex-1 pb-[calc(5.5rem+env(safe-area-inset-bottom))] md:pb-0">{children}</main>
 
       {/* Global Grounded AI Assistant */}
       <DarshanChatbot />
 
       {/* Mobile Bottom Dock Navigation */}
-      <nav className="no-print md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md px-0.5 pt-1.5 safe-pb-dock grid grid-cols-6 gap-0.5 text-[9.5px] font-semibold">
+      <nav
+        aria-label="Mobile Navigation"
+        className="no-print md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md px-1 pt-1 safe-pb-dock grid grid-cols-6 gap-0.5 text-[10px] font-bold shadow-[0_-4px_16px_rgba(0,0,0,0.06)]"
+      >
         <Link
           href="/"
-          className={`flex flex-col items-center justify-center py-1 rounded-lg ${
-            pathname === "/" ? "text-amber-600 dark:text-amber-400" : "text-slate-500 dark:text-slate-400"
+          onClick={() => setMobileMenuOpen(false)}
+          className={`flex flex-col items-center justify-center min-h-[46px] py-1.5 rounded-xl touch-manipulation select-none active:scale-95 active:bg-slate-100 dark:active:bg-slate-800 transition ${
+            pathname === "/" ? "text-amber-600 dark:text-amber-400" : "text-slate-600 dark:text-slate-300"
           }`}
         >
           <Home className="w-4 h-4 mb-0.5" />
-          {isEn ? "Home" : "गृह"}
+          <span>{isEn ? "Home" : "गृह"}</span>
         </Link>
         <Link
           href="/visuals"
-          className={`flex flex-col items-center justify-center py-1 rounded-lg ${
-            isActive("/visuals") ? "text-indigo-600 dark:text-indigo-400" : "text-slate-500 dark:text-slate-400"
+          onClick={() => setMobileMenuOpen(false)}
+          className={`flex flex-col items-center justify-center min-h-[46px] py-1.5 rounded-xl touch-manipulation select-none active:scale-95 active:bg-slate-100 dark:active:bg-slate-800 transition ${
+            isActive("/visuals") ? "text-indigo-600 dark:text-indigo-400" : "text-slate-600 dark:text-slate-300"
           }`}
         >
           <Compass className="w-4 h-4 mb-0.5" />
-          {isEn ? "Visuals" : "कला"}
+          <span>{isEn ? "Visuals" : "कला"}</span>
         </Link>
         <button
           type="button"
           onClick={() => setMobileMenuOpen((v) => !v)}
-          className={`flex flex-col items-center justify-center py-1 rounded-lg ${
-            isActive("/courses") ? "text-rose-600 dark:text-rose-400" : "text-slate-500 dark:text-slate-400"
+          className={`flex flex-col items-center justify-center min-h-[46px] py-1.5 rounded-xl touch-manipulation select-none active:scale-95 active:bg-slate-100 dark:active:bg-slate-800 transition ${
+            mobileMenuOpen || isActive("/courses")
+              ? "text-rose-600 dark:text-rose-400"
+              : "text-slate-600 dark:text-slate-300"
           }`}
         >
           <BookOpen className="w-4 h-4 mb-0.5" />
-          {isEn ? "5 Courses" : "५ विषय"}
+          <span>{isEn ? "Courses" : "५ विषय"}</span>
         </button>
         <Link
           href="/cheating-codes"
-          className={`flex flex-col items-center justify-center py-1 rounded-lg ${
-            isActive("/cheating-codes") ? "text-orange-600 dark:text-orange-400" : "text-slate-500 dark:text-slate-400"
+          onClick={() => setMobileMenuOpen(false)}
+          className={`flex flex-col items-center justify-center min-h-[46px] py-1.5 rounded-xl touch-manipulation select-none active:scale-95 active:bg-slate-100 dark:active:bg-slate-800 transition ${
+            isActive("/cheating-codes") ? "text-orange-600 dark:text-orange-400" : "text-slate-600 dark:text-slate-300"
           }`}
         >
           <Zap className="w-4 h-4 mb-0.5" />
-          {isEn ? "Cheats" : "कोड"}
+          <span>{isEn ? "Cheats" : "कोड"}</span>
         </Link>
         <Link
           href="/shlokas"
-          className={`flex flex-col items-center justify-center py-1 rounded-lg ${
-            isActive("/shlokas") ? "text-amber-600 dark:text-amber-400" : "text-slate-500 dark:text-slate-400"
+          onClick={() => setMobileMenuOpen(false)}
+          className={`flex flex-col items-center justify-center min-h-[46px] py-1.5 rounded-xl touch-manipulation select-none active:scale-95 active:bg-slate-100 dark:active:bg-slate-800 transition ${
+            isActive("/shlokas") ? "text-amber-600 dark:text-amber-400" : "text-slate-600 dark:text-slate-300"
           }`}
         >
           <Flame className="w-4 h-4 mb-0.5" />
-          {isEn ? "Shlokas" : "श्लोक"}
+          <span>{isEn ? "Shlokas" : "श्लोक"}</span>
         </Link>
         <Link
           href="/practice"
-          className={`flex flex-col items-center justify-center py-1 rounded-lg ${
-            isActive("/practice") ? "text-emerald-600 dark:text-emerald-400" : "text-slate-500 dark:text-slate-400"
+          onClick={() => setMobileMenuOpen(false)}
+          className={`flex flex-col items-center justify-center min-h-[46px] py-1.5 rounded-xl touch-manipulation select-none active:scale-95 active:bg-slate-100 dark:active:bg-slate-800 transition ${
+            isActive("/practice") ? "text-emerald-600 dark:text-emerald-400" : "text-slate-600 dark:text-slate-300"
           }`}
         >
           <GraduationCap className="w-4 h-4 mb-0.5" />
-          {isEn ? "Practice" : "अभ्यास"}
+          <span>{isEn ? "Practice" : "अभ्यास"}</span>
         </Link>
       </nav>
 

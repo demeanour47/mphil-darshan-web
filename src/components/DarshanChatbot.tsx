@@ -267,23 +267,23 @@ export function DarshanChatbot() {
 
   return (
     <div className="no-print">
-      {/* Floating Trigger Button */}
+      {/* Floating Trigger Button — safely clears mobile bottom dock + iPhone 11 home indicator */}
       {!open && (
         <button
           type="button"
           onClick={() => setOpen(true)}
-          className="fixed bottom-16 md:bottom-5 right-3 sm:right-5 z-40 px-4 py-2.5 rounded-full bg-gradient-to-r from-indigo-600 via-purple-600 to-rose-600 text-white font-extrabold text-xs sm:text-sm shadow-xl hover:scale-[1.03] active:scale-[0.99] transition-all flex items-center gap-2 border border-white/25"
+          className="fixed bottom-[calc(4.75rem+env(safe-area-inset-bottom))] md:bottom-5 right-3 sm:right-5 z-50 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-full bg-gradient-to-r from-indigo-600 via-purple-600 to-rose-600 text-white font-extrabold text-xs sm:text-sm shadow-xl hover:scale-[1.03] active:scale-95 touch-manipulation transition-all flex items-center gap-1.5 sm:gap-2 border border-white/25"
           aria-label="Open Darshan AI Assistant"
         >
-          <Sparkles className="w-4 h-4 text-amber-300" />
-          <span>{isEn ? "Darshan AI Tutor" : "दर्शन AI सहायक"}</span>
+          <Sparkles className="w-4 h-4 text-amber-300 shrink-0" />
+          <span>{isEn ? "AI Tutor" : "AI सहायक"}</span>
         </button>
       )}
 
       {/* Slide-Up Responsive Chat Panel */}
       {open && (
         <div
-          className="fixed bottom-16 md:bottom-5 right-2 left-2 sm:left-auto sm:right-5 sm:w-[440px] z-50 rounded-3xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 shadow-2xl flex flex-col overflow-hidden max-h-[78vh] sm:max-h-[82vh]"
+          className="fixed bottom-[calc(4.75rem+env(safe-area-inset-bottom))] md:bottom-5 right-2 left-2 sm:left-auto sm:right-5 sm:w-[440px] z-50 rounded-3xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 shadow-2xl flex flex-col overflow-hidden max-h-[72vh] sm:max-h-[82vh]"
           role="dialog"
           aria-label="Darshan AI Tutor Chatbot"
         >
