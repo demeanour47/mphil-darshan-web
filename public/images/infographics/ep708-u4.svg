@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="bg84" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#311042"/>
+      <stop offset="100%" stop-color="#0c2d48"/>
+    </linearGradient>
+    <radialGradient id="glowShiva" cx="50%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#818cf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rainbowBon" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="25%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="75%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="kundalini" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg84)"/>
+  <circle cx="360" cy="340" r="290" fill="url(#glowShiva)"/>
+  <!-- Himalayan silhouette -->
+  <path d="M0 640 L180 490 L330 560 L540 430 L740 530 L960 410 L1140 510 L1280 460 L1280 720 L0 720 Z" fill="#0b1224" opacity="0.9"/>
+  <path d="M540 430 L615 480 L555 470 L500 490 Z" fill="#e2e8f0" opacity="0.25"/>
+  <path d="M960 410 L1035 460 L975 450 L910 470 Z" fill="#e2e8f0" opacity="0.3"/>
+  <!-- Left: Kashmiri Shaiva 36-Tattva Concentric Mandala -->
+  <g transform="translate(290,320)">
+    <circle r="190" stroke="#60a5fa" stroke-width="2" stroke-dasharray="8 6" opacity="0.5"/>
+    <circle r="145" stroke="#a78bfa" stroke-width="2.5" opacity="0.75"/>
+    <circle r="98" stroke="#f472b6" stroke-width="2.5" opacity="0.85"/>
+    <circle r="52" stroke="#fde047" stroke-width="3"/>
+    <polygon points="0,-135 117,67 -117,67" stroke="#fbbf24" stroke-width="2" fill="#f59e0b" fill-opacity="0.08"/>
+    <polygon points="0,135 117,-67 -117,-67" stroke="#38bdf8" stroke-width="2" fill="#38bdf8" fill-opacity="0.08"/>
+    <circle r="18" fill="#fde047"/>
+  </g>
+  <!-- Center: Shakta Kundalini 6-Chakra Spiral -->
+  <g transform="translate(640,350)">
+    <line x1="0" y1="190" x2="0" y2="-190" stroke="url(#kundalini)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-40 165 C60 120 -60 75 40 30 C-60 -15 60 -60 -40 -105 C60 -150 -40 -175 0 -195" stroke="#fbbf24" stroke-width="4" fill="none"/>
+    <path d="M40 165 C-60 120 60 75 -40 30 C60 -15 -60 -60 40 -105 C-60 -150 40 -175 0 -195" stroke="#f43f5e" stroke-width="4" fill="none"/>
+    <circle cx="0" cy="160" r="14" fill="#ef4444" stroke="#fff" stroke-width="2"/>
+    <circle cx="0" cy="95" r="14" fill="#f97316" stroke="#fff" stroke-width="2"/>
+    <circle cx="0" cy="30" r="14" fill="#eab308" stroke="#fff" stroke-width="2"/>
+    <circle cx="0" cy="-35" r="14" fill="#22c55e" stroke="#fff" stroke-width="2"/>
+    <circle cx="0" cy="-100" r="14" fill="#38bdf8" stroke="#fff" stroke-width="2"/>
+    <circle cx="0" cy="-165" r="18" fill="#c084fc" stroke="#fde047" stroke-width="3"/>
+  </g>
+  <!-- Right: Bon Dzogchen Rainbow Body Aura -->
+  <g transform="translate(990,320)">
+    <circle r="175" stroke="url(#rainbowBon)" stroke-width="14" opacity="0.45"/>
+    <circle r="130" stroke="url(#rainbowBon)" stroke-width="10" opacity="0.7"/>
+    <circle r="85" stroke="url(#rainbowBon)" stroke-width="6" opacity="0.9"/>
+    <circle r="38" fill="#ffffff" opacity="0.92"/>
+    <circle r="54" stroke="#fde047" stroke-width="2" stroke-dasharray="4 6"/>
+  </g>
+</svg>

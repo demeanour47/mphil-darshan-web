@@ -4,6 +4,8 @@ import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
+  AArrowDown,
+  AArrowUp,
   BookOpen,
   Compass,
   Flame,
@@ -18,7 +20,7 @@ import {
   Zap,
 } from "lucide-react";
 import type { SearchHit } from "@/lib/data";
-import { useSiteLanguage, useStudyProgress, useThemeMode } from "@/lib/storage";
+import { useFontScale, useSiteLanguage, useStudyProgress, useThemeMode } from "@/lib/storage";
 import { DarshanChatbot } from "@/components/DarshanChatbot";
 
 const COURSE_PILLS = [
@@ -40,6 +42,7 @@ export function AppShell({
   const { dark, toggleTheme } = useThemeMode();
   const { progress } = useStudyProgress();
   const { lang, isEn, setLang } = useSiteLanguage();
+  const { fontScale, canIncrease, canDecrease, increaseFont, decreaseFont, resetFont } = useFontScale();
 
   const [searchOpen, setSearchOpen] = useState(false);
   const [query, setQuery] = useState("");
@@ -208,6 +211,44 @@ export function AppShell({
                 title="Simple English Version"
               >
                 EN
+              </button>
+            </div>
+
+            {/* Global Font Size Control (A- / A+) */}
+            <div
+              className="flex items-center rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 p-0.5 shrink-0"
+              role="group"
+              aria-label={isEn ? "Adjust font size" : "फन्ट साइज बढाउनुहोस् वा घटाउनुहोस्"}
+            >
+              <button
+                type="button"
+                onClick={decreaseFont}
+                disabled={!canDecrease}
+                className="p-1.5 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-800 disabled:opacity-35 disabled:cursor-not-allowed transition-colors"
+                aria-label={isEn ? "Decrease font size" : "फन्ट सानो बनाउनुहोस्"}
+                title={isEn ? `Decrease font size (${fontScale}%)` : `फन्ट सानो बनाउनुहोस् (${fontScale}%)`}
+              >
+                <AArrowDown className="w-4 h-4" />
+              </button>
+              {fontScale !== 100 && (
+                <button
+                  type="button"
+                  onClick={resetFont}
+                  className="hidden sm:inline-block px-1 text-[10px] font-extrabold text-amber-700 dark:text-amber-300 hover:underline"
+                  title={isEn ? "Reset font size to 100%" : "फन्ट सामान्य (100%) बनाउनुहोस्"}
+                >
+                  {Math.round(fontScale)}%
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={increaseFont}
+                disabled={!canIncrease}
+                className="p-1.5 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-800 disabled:opacity-35 disabled:cursor-not-allowed transition-colors"
+                aria-label={isEn ? "Increase font size" : "फन्ट ठूलो बनाउनुहोस्"}
+                title={isEn ? `Increase font size (${fontScale}%)` : `फन्ट ठूलो बनाउनुहोस् (${fontScale}%)`}
+              >
+                <AArrowUp className="w-4 h-4" />
               </button>
             </div>
 

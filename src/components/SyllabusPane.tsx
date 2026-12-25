@@ -14,6 +14,8 @@ import {
 import type { CourseSyllabusData, SyllabusCalloutBlock } from "@/types/mphil";
 import { RichTextInline } from "@/components/RichTextInline";
 import { useSiteLanguage } from "@/lib/storage";
+import { getUnitInfographic } from "@/data/syllabus_infographics";
+import { UnitInfographicCard } from "@/components/visuals/SyllabusInfographicStudio";
 
 type Ep709Lang = "en" | "dual" | "ne";
 
@@ -230,6 +232,19 @@ export function SyllabusPane({
                   </ul>
                 </div>
               </div>
+
+              {/* AI-Illustrated Interactive Unit Infographic */}
+              {(() => {
+                const info = getUnitInfographic(syllabus.courseId, unit.unitNumber);
+                if (!info) return null;
+                return (
+                  <UnitInfographicCard
+                    item={info}
+                    compact
+                    forceLang={showEnChrome ? "en" : "ne"}
+                  />
+                );
+              })()}
 
               {/* Chapters inside Unit */}
               {unit.chapters.map((chap, cIdx) => {

@@ -19,8 +19,14 @@ import { Ep706ExtendedStudio } from "@/components/visuals/Ep706ExtendedStudio";
 import { Ep707ExtendedStudio } from "@/components/visuals/Ep707ExtendedStudio";
 import { Ep708ExtendedStudio } from "@/components/visuals/Ep708ExtendedStudio";
 import { Ep709ExtendedStudio } from "@/components/visuals/Ep709ExtendedStudio";
+import {
+  SyllabusInfographicGallery,
+  UnitInfographicCard,
+} from "@/components/visuals/SyllabusInfographicStudio";
+import { getInfographicsByCourse } from "@/data/syllabus_infographics";
 
 const TABS = [
+  { id: "infographics", labelNe: "🎨 AI इन्फोग्राफिक (सबै १६ एकाइ)", labelEn: "🎨 AI Infographics (All 16 Units)" },
   { id: "ep705", labelNe: "EP 705 : साङ्ख्य-योग स्टुडियो", labelEn: "EP 705: Sankhya-Yoga Studio" },
   { id: "ep706", labelNe: "EP 706 : न्याय-वैशेषिक स्टुडियो", labelEn: "EP 706: Nyaya-Vaisheshika Studio" },
   { id: "ep707", labelNe: "EP 707 : मीमांसा-वेदान्त स्टुडियो", labelEn: "EP 707: Mimamsa-Vedanta Studio" },
@@ -35,9 +41,9 @@ type TabId = (typeof TABS)[number]["id"];
 const VALID_TABS = new Set<string>(TABS.map((t) => t.id));
 
 function getHashTab(): TabId {
-  if (typeof window === "undefined") return "ep705";
+  if (typeof window === "undefined") return "infographics";
   const h = window.location.hash.replace("#", "");
-  return VALID_TABS.has(h) ? (h as TabId) : "ep705";
+  return VALID_TABS.has(h) ? (h as TabId) : "infographics";
 }
 
 function subscribeVisualHash(cb: () => void): () => void {
@@ -55,7 +61,7 @@ export default function VisualsStudioPage() {
   const tab = useSyncExternalStore(
     subscribeVisualHash,
     getHashTab,
-    () => "ep705" as TabId
+    () => "infographics" as TabId
   );
 
   const setTab = (next: TabId) => {
@@ -99,6 +105,8 @@ export default function VisualsStudioPage() {
           ))}
         </div>
       </div>
+
+      {(tab === "infographics" || tab === "all") && <SyllabusInfographicGallery />}
 
       {(tab === "master" || tab === "all") && <MasterComparisonCharts />}
 
@@ -148,6 +156,11 @@ export default function VisualsStudioPage() {
             <Ep705SmartArts />
           </div>
           <Ep705ExtendedStudio />
+          <div className="space-y-4">
+            {getInfographicsByCourse("ep705").map((item) => (
+              <UnitInfographicCard key={item.id} item={item} />
+            ))}
+          </div>
         </section>
       )}
 
@@ -197,6 +210,11 @@ export default function VisualsStudioPage() {
             <Ep706SmartArts />
           </div>
           <Ep706ExtendedStudio />
+          <div className="space-y-4">
+            {getInfographicsByCourse("ep706").map((item) => (
+              <UnitInfographicCard key={item.id} item={item} />
+            ))}
+          </div>
         </section>
       )}
 
@@ -246,6 +264,11 @@ export default function VisualsStudioPage() {
             <Ep707SmartArts />
           </div>
           <Ep707ExtendedStudio />
+          <div className="space-y-4">
+            {getInfographicsByCourse("ep707").map((item) => (
+              <UnitInfographicCard key={item.id} item={item} />
+            ))}
+          </div>
         </section>
       )}
 
@@ -300,6 +323,11 @@ export default function VisualsStudioPage() {
             <Ep708SmartArts />
           </div>
           <Ep708ExtendedStudio />
+          <div className="space-y-4">
+            {getInfographicsByCourse("ep708").map((item) => (
+              <UnitInfographicCard key={item.id} item={item} />
+            ))}
+          </div>
         </section>
       )}
 
@@ -342,6 +370,11 @@ export default function VisualsStudioPage() {
             <Ep709SmartArts />
           </div>
           <Ep709ExtendedStudio />
+          <div className="space-y-4">
+            {getInfographicsByCourse("ep709").map((item) => (
+              <UnitInfographicCard key={item.id} item={item} />
+            ))}
+          </div>
         </section>
       )}
     </div>

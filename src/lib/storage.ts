@@ -11,6 +11,10 @@ export interface StudyProgressState {
 const PROGRESS_KEY = "mphil_darshan_progress_v1";
 const THEME_KEY = "mphil_darshan_theme_v1";
 const LANG_KEY = "mphil_darshan_lang_v1";
+const FONT_SCALE_KEY = "mphil_darshan_font_scale_v1";
+
+export const FONT_SCALE_STEPS = [87.5, 100, 112.5, 125, 137.5] as const;
+export type FontScalePct = (typeof FONT_SCALE_STEPS)[number];
 
 export type SiteLang = "ne" | "en";
 
@@ -225,4 +229,70 @@ export function useSiteLanguage() {
   }, [setLang]);
 
   return { lang, isEn: lang === "en", setLang, toggleLang };
+}
+
+function getFontScaleSnapshot(): FontScalePct {
+  if (typeof window === "undefined") return 100;
+  const raw = Number(window.localStorage.getItem(FONT_SCALE_KEY));
+  if ((FONT_SCALE_STEPS as readonly number[]).includes(raw)) {
+    return raw as FontScalePct;
+  }
+  return 100;
+}
+
+function subscribeFontScale(onStoreChange: () => void): () => void {
+  if (typeof window === "undefined") return () => {};
+  window.addEventListener("mphil-font-sync", onStoreChange);
+  window.addEventListener("storage", onStoreChange);
+  return () => {
+    window.removeEventListener("mphil-font-sync", onStoreChange);
+    window.removeEventListener("storage", onStoreChange);
+  };
+}
+
+export function useFontScale() {
+  const fontScale = useSyncExternalStore(
+    subscribeFontScale,
+    getFontScaleSnapshot,
+    () => 100 as FontScalePct
+  );
+
+  useEffect(() => {
+    document.documentElement.style.fontSize = `${fontScale}%`;
+  }, [fontScale]);
+
+  const setFontScale = useCallback((next: FontScalePct) => {
+    if (typeof window === "undefined") return;
+    window.localStorage.setItem(FONT_SCALE_KEY, String(next));
+    window.dispatchEvent(new Event("mphil-font-sync"));
+  }, []);
+
+  const increaseFont = useCallback(() => {
+    const cur = getFontScaleSnapshot();
+    const idx = FONT_SCALE_STEPS.indexOf(cur);
+    if (idx < FONT_SCALE_STEPS.length - 1) {
+      setFontScale(FONT_SCALE_STEPS[idx + 1]);
+    }
+  }, [setFontScale]);
+
+  const decreaseFont = useCallback(() => {
+    const cur = getFontScaleSnapshot();
+    const idx = FONT_SCALE_STEPS.indexOf(cur);
+    if (idx > 0) {
+      setFontScale(FONT_SCALE_STEPS[idx - 1]);
+    }
+  }, [setFontScale]);
+
+  const resetFont = useCallback(() => {
+    setFontScale(100);
+  }, [setFontScale]);
+
+  return {
+    fontScale,
+    canIncrease: fontScale < FONT_SCALE_STEPS[FONT_SCALE_STEPS.length - 1],
+    canDecrease: fontScale > FONT_SCALE_STEPS[0],
+    increaseFont,
+    decreaseFont,
+    resetFont,
+  };
 }
