@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-12-25T02:15:31.172294+00:00",
+  "totalTopics": 221,
+  "totalShlokas": 123,
+  "total2082Questions": 67,
+  "courses": {
+    "ep705": {
+      "topicsCount": 55,
+      "shlokasCount": 41,
+      "sectionsCount": 4,
+      "qb2082Count": 15,
+      "tablesCount": 0,
+      "boxesCount": 55
+    },
+    "ep706": {
+      "topicsCount": 30,
+      "shlokasCount": 8,
+      "sectionsCount": 3,
+      "qb2082Count": 13,
+      "tablesCount": 0,
+      "boxesCount": 30
+    },
+    "ep707": {
+      "topicsCount": 46,
+      "shlokasCount": 38,
+      "sectionsCount": 3,
+      "qb2082Count": 13,
+      "tablesCount": 0,
+      "boxesCount": 46
+    },
+    "ep708": {
+      "topicsCount": 46,
+      "shlokasCount": 36,
+      "sectionsCount": 5,
+      "qb2082Count": 13,
+      "tablesCount": 0,
+      "boxesCount": 46
+    },
+    "ep709": {
+      "topicsCount": 44,
+      "shlokasCount": 0,
+      "sectionsCount": 4,
+      "qb2082Count": 13,
+      "tablesCount": 10,
+      "boxesCount": 44
+    }
+  }
+}

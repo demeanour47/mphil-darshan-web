@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-page: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-muted: #f1f5f9;
+  --text-main: #0f172a;
+  --text-soft: #475569;
+  --border-subtle: #e2e8f0;
+}
+
+.dark {
+  --bg-page: #090d16;
+  --bg-card: #111827;
+  --bg-muted: #1e293b;
+  --text-main: #f1f5f9;
+  --text-soft: #94a3b8;
+  --border-subtle: #1f2937;
+}
+
+@theme inline {
+  --font-sans: var(--font-mukta), var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), var(--font-mukta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif-shloka: var(--font-noto-serif-deva), Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+.shloka-text {
+  font-family: var(--font-serif-shloka);
+  line-height: 1.85;
+}
+
+/* Custom crisp scrollbars for horizontal diagrams & tables on mobile */
+.thin-scroll::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.35);
+  border-radius: 9999px;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
