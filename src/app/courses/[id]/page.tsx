@@ -1,6 +1,11 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { ALL_COURSES, getCourseById } from "@/lib/data";
+import {
+  ALL_COURSES,
+  getCheatingCodeById,
+  getCourseById,
+  getSyllabusByCourseId,
+} from "@/lib/data";
 import { CourseReader } from "@/components/CourseReader";
 
 export function generateStaticParams() {
@@ -30,8 +35,16 @@ export default async function CoursePage({
 }) {
   const { id } = await params;
   const course = getCourseById(id);
-  if (!course) {
+  const syllabus = getSyllabusByCourseId(id);
+  const cheatingCode = getCheatingCodeById(id);
+  if (!course || !syllabus || !cheatingCode) {
     notFound();
   }
-  return <CourseReader course={course} />;
+  return (
+    <CourseReader
+      course={course}
+      syllabus={syllabus}
+      cheatingCode={cheatingCode}
+    />
+  );
 }

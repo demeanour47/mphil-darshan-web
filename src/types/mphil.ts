@@ -114,3 +114,120 @@ export interface DatasetManifest {
     }
   >;
 }
+
+export interface SyllabusSutraBlock {
+  verse: string;
+  ref?: string;
+  meaning?: string;
+}
+
+export interface SyllabusCalloutBlock {
+  kind: "mnemonic" | "debate" | "concept" | "citation";
+  title: string;
+  body: string;
+}
+
+export interface SyllabusTopicEntry {
+  id: string;
+  order: number;
+  title: string;
+  neTitle?: string;
+  paragraphs: string[];
+  neParagraphs?: string[];
+  bullets: string[];
+  neBullets?: string[];
+  sutras: SyllabusSutraBlock[];
+  callouts: SyllabusCalloutBlock[];
+  tables: TableData[];
+}
+
+export interface SyllabusChapter {
+  id: string;
+  title: string;
+  neTitle?: string;
+  topics: SyllabusTopicEntry[];
+}
+
+export interface SyllabusUnit {
+  id: string;
+  unitNumber: number;
+  title: string;
+  neTitle?: string;
+  hoursLabel: string;
+  neHoursLabel?: string;
+  officialSyllabusBullets: string[];
+  neOfficialSyllabusBullets?: string[];
+  chapters: SyllabusChapter[];
+}
+
+export interface CourseSyllabusData {
+  courseId: CourseId;
+  sourceSummary: string;
+  neSourceSummary?: string;
+  units: SyllabusUnit[];
+  totalChapters: number;
+  totalTopics: number;
+  totalTables: number;
+}
+
+export interface CheatAcronym {
+  code: string;
+  title: string;
+  expansion: string;
+  neTitle?: string;
+  neExpansion?: string;
+}
+
+export interface CheatNumberRow {
+  number: string;
+  category: string;
+  breakdown: string;
+  neCategory?: string;
+  neBreakdown?: string;
+}
+
+export interface CheatTwinTrap {
+  pairTitle: string;
+  leftSchool: string;
+  rightSchool: string;
+  confusionTrap: string;
+  memoryRule: string;
+  nePairTitle?: string;
+  neConfusionTrap?: string;
+  neMemoryRule?: string;
+}
+
+export interface CheatPowerQuote {
+  trigger: string;
+  quote: string;
+  source: string;
+  impactLine: string;
+  neTrigger?: string;
+  neImpactLine?: string;
+}
+
+export interface CheatBlueprintBlock {
+  marks: "12 Marks" | "8 Marks (Core)" | "8 Marks (Applied)" | "2 Marks (Short)";
+  timeBudget: string;
+  steps: string[];
+  diagramTip: string;
+  neSteps?: string[];
+  neDiagramTip?: string;
+}
+
+export interface CourseCheatingCode {
+  courseId: CourseId;
+  headline: string;
+  subheadline: string;
+  neHeadline?: string;
+  neSubheadline?: string;
+  examStrategyNote: string;
+  neExamStrategyNote?: string;
+  acronyms: CheatAcronym[];
+  numberMatrix: CheatNumberRow[];
+  twinTraps: CheatTwinTrap[];
+  powerQuotes: CheatPowerQuote[];
+  blueprints: CheatBlueprintBlock[];
+  buzzwords: string[];
+  neBuzzwords?: string[];
+}

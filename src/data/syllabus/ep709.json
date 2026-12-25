@@ -1,0 +1,1079 @@
+{
+  "courseId": "ep709",
+  "sourceSummary": "Aligned verbatim to 'Contents for External Examination' (Modules I–III: Organizing a Seminar, Academic Writing & Publication)",
+  "neSourceSummary": "बाह्य परीक्षा पाठ्यक्रम (Contents for External Examination) अनुसार मोड्युल १–३ का सम्पूर्ण प्राज्ञिक पठन एकाइहरू",
+  "units": [
+    {
+      "id": "ep709-unit-1",
+      "unitNumber": 1,
+      "title": "Unit I: Organizing a Seminar (Presentation, Topic/Theme & Discussion)",
+      "neTitle": "एकाइ १ : गोष्ठी (Seminar) आयोजना, विषय-वस्तु प्रस्तुति र विमर्श",
+      "hoursLabel": "Module I (~16 Hours)",
+      "neHoursLabel": "मोड्युल १ (करिब १६ घण्टा)",
+      "officialSyllabusBullets": [
+        "Seminar — meaning, concepts and types; Merits & limitations",
+        "Difference between seminar, symposium and conference",
+        "Purpose of organizing a seminar — recognizing the problem & formulation of objectives",
+        "Topic and subtopics / theme and subthemes of seminar",
+        "Planning of seminar — requirements, target audience, reader community & physical/online participants",
+        "Paper presentation — presenter and critique; Organizing committee, convener & technical committee",
+        "Writing a proposal for a grant to organize a seminar & Seminar brochure format"
+      ],
+      "neOfficialSyllabusBullets": [
+        "सेमिनार (गोष्ठी) को अर्थ, अवधारणा, प्रकार, गुण र सीमाहरू",
+        "सेमिनार, सिम्पोजियम र सम्मेलन (Conference) बीचको भिन्नता",
+        "गोष्ठी आयोजनाको उद्देश्य — समस्या पहिचान र उद्देश्य निर्धारण",
+        "शीर्षक, उपशीर्षक, मूल विषय (Theme) र उपविषय चयन",
+        "गोष्ठी योजना, आवश्यकता, लक्षित दर्शक/पाठक समुदाय र भौतिक/अनलाइन सहभागिता",
+        "कार्यपत्र प्रस्तुति (प्रस्तोता र समालोचक), आयोजक समिति, संयोजक र प्राविधिक समिति",
+        "गोष्ठी अनुदान प्रस्ताव लेखन (Grant Proposal) र सेमिनार ब्रोसरको ढाँचा"
+      ],
+      "chapters": [
+        {
+          "id": "ep709-ch-1",
+          "title": "Unit I: Organizing a Seminar (Presentation, Topic/Theme & Discussion)",
+          "neTitle": "एकाइ १ : गोष्ठी (Seminar) आयोजना, विषय-वस्तु प्रस्तुति र विमर्श",
+          "topics": [
+            {
+              "id": "ep709-syl-1",
+              "order": 1,
+              "title": "1.1 Seminar: Meaning, Concepts, and Types",
+              "neTitle": "१.१ गोष्ठी (सेमिनार) : अर्थ, अवधारणा र प्रकारहरू",
+              "paragraphs": [
+                "The word 'seminar' originates from the Latin word 'seminarium', which means 'seed plot' or 'nursery' where young plants are nurtured until they grow strong. In higher education and academic research, a seminar serves the exact same purpose: it is a structured intellectual gathering where ideas are planted, discussed, questioned, and developed through active participation. Unlike a traditional classroom lecture, where a teacher speaks continuously and students listen passively, a seminar is a learner-centered and research-oriented academic forum. Participants come prepared with readings, working papers, or research findings, and they engage in guided dialogue under the moderation of a chair, facilitator, or professor.",
+                "At the M.Phil. and doctoral levels, the seminar holds a central place in scholarship. It trains researchers to think independently, defend arguments with evidence, listen respectfully to opposing perspectives, and refine rough ideas into publishable academic papers. In essence, a seminar rests on three core pillars: focused subject matter, collaborative inquiry, and critical discussion. Every participant acts simultaneously as a learner and a contributor, turning individual study into collective knowledge creation.",
+                "Depending on scale, purpose, format, and academic level, seminars can be classified into several distinct types. First, a 'Classroom or Departmental Seminar' (also known as a Mini Seminar) is a small-scale academic session organized within a university department or course module. In this setting, graduate students present term papers or literature reviews to their peers and course instructor, followed by immediate feedback. It is the most common training ground for academic presentation skills.",
+                "Second, a 'Major or Institutional Seminar' is conducted at the college or university level and invites faculty members, research scholars, and invited guests from sister institutions. It generally spans a full day or two days and explores a broader academic theme through multiple paper presentations. Third, a 'National Seminar' brings together researchers, educators, and policy thinkers from across an entire country. National seminars often receive institutional funding or research grants and aim to address issues of national academic, cultural, or social importance.",
+                "Fourth, an 'International Seminar' involves scholars, keynote speakers, and delegates from multiple countries. These seminars foster cross-cultural academic exchange, comparative research, and global scholarly networks. Fifth, in the contemporary digital era, 'Online Seminars or Webinars' have become widely popular. Conducted via video-conferencing platforms, webinars remove geographical and travel barriers, enabling global participation at minimal cost. Finally, a 'Hybrid Seminar' combines physical attendance in a seminar hall with live online participation, offering both face-to-face networking and digital accessibility."
+              ],
+              "neParagraphs": [
+                "'सेमिनार' (Seminar) शब्द ल्याटिन भाषाको 'सेमिनारियम' (Seminarium) बाट बनेको हो, जसको अर्थ 'बीउ रोप्ने नर्सरी' हुन्छ। उच्च शिक्षा र अनुसन्धानमा सेमिनार यस्तो सङ्गठित प्राज्ञिक थलो हो जहाँ विचारहरू रोपिन्छन्, बहस गरिन्छन् र सक्रिय सहभागिताबाट परिपक्व बन्छन्। शिक्षकले एकतर्फी पढाउने र विद्यार्थीले निष्क्रिय सुन्ने परम्परागत व्याख्यान (Lecture) भन्दा फरक, सेमिनार विद्यार्थी-केन्द्रित र अनुसन्धान-उन्मुख हुन्छ।",
+                "एम.फिल. र विद्यावारिधि तहमा सेमिनारले स्वतन्त्र चिन्तन गर्न, प्रमाणसहित तर्क प्रस्तुत गर्न, असहमति सुन्न र अपूर्ण विचारलाई प्रकाशनयोग्य लेखमा बदल्न तालिम दिन्छ। प्रत्येक सहभागीले एकैसाथ सिकारु र ज्ञान-निर्माता दुवै भूमिका निर्वाह गर्दछन्।",
+                "स्तर र आकारका आधारमा सेमिनारका मुख्य प्रकारहरू : (१) कक्षागत/विभागीय वा मिनी सेमिनार (कक्षाभित्र शोधपत्र वा समीक्षा प्रस्तुत गरी तत्काल प्रतिक्रिया लिइने), (२) संस्थागत वा प्रमुख सेमिनार (कलेज वा विश्वविद्यालय स्तरमा १-२ दिन चल्ने), (३) राष्ट्रिय सेमिनार (देशभरका विज्ञ र शोधकर्ता जुटेर राष्ट्रिय मुद्दामा विमर्श गर्ने), (४) अन्तर्राष्ट्रिय सेमिनार (विदेशी विद्वान् र कीनोट वक्तासहित विश्वस्तरीय प्राज्ञिक आदानप्रदान), (५) अनलाइन सेमिनार वा वेबिनार (जुम/मिट जस्ता माध्यमबाट कम खर्चमा विश्वव्यापी पहुँच), र (६) हाइब्रिड सेमिनार (प्रत्यक्ष सभाहल र अनलाइन सहभागिताको संयोजन)।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-2",
+              "order": 2,
+              "title": "1.2 The Seminar Method of Teaching and Learning: Merits and Limitations",
+              "neTitle": "१.२ शिक्षण-सिकाइको सेमिनार विधि : लाभ र सीमाहरू",
+              "paragraphs": [
+                "In modern university pedagogy, the seminar method is widely recognized as one of the most advanced and democratic methods of teaching and learning. Traditional lecture-based teaching follows a one-way transmission model in which the teacher acts as the sole authority and students memorize notes for examinations. By contrast, the seminar method treats higher-education students, especially M.Phil. and Ph.D. scholars, as emerging colleagues and active producers of knowledge. Through preparing a paper, presenting it aloud, and responding to spontaneous questions, learners develop higher-order cognitive skills as defined in Bloom's taxonomy, including analysis, synthesis, evaluation, and creation.",
+                "The merits of the seminar method are substantial across intellectual, psychological, and social dimensions. First, it cultivates independent research and self-study habits because a presenter must read primary and secondary sources thoroughly before facing an informed audience. Second, it builds critical thinking and analytical confidence: defending one's thesis against sharp questions forces a student to examine hidden assumptions and strengthen weak evidence. Third, it enhances communication, public speaking, and academic listening skills, preparing scholars for university teaching, policy advocacy, and international conferences.",
+                "Fourth, the seminar method promotes democratic academic culture. Every voice matters in the discussion, and diverse interpretations (for example, comparing Eastern philosophical traditions with modern analytical frameworks) can be tested openly in a respectful space. Fifth, it provides immediate peer and faculty feedback, allowing researchers to identify flaws early and improve their manuscripts before journal submission.",
+                "At the same time, the seminar method carries notable limitations that organizers and educators must manage carefully. First, it is time-consuming: covering a single complex topic through paper reading and open discussion takes far longer than a concise lecture, making it difficult to finish vast syllabi within strict semester schedules. Second, its success depends heavily on participant preparation; if presenters write superficial papers or the audience arrives without reading background material, the discussion becomes shallow or repetitive.",
+                "Third, a few outspoken or dominant participants may monopolize the floor while shy or second-language learners remain silent unless the chairperson intervenes skillfully. Fourth, in large undergraduate classrooms with eighty or a hundred students, genuine seminar interaction breaks down because not everyone has time to present or speak. Fifth, organizing formal seminars requires administrative coordination, venue arrangements, and financial resources. Therefore, the seminar method is most effective when paired with clear guidelines, small group sizes, strong moderation, and prior preparation."
+              ],
+              "neParagraphs": [
+                "आधुनिक विश्वविद्यालय शिक्षामा सेमिनार विधिलाई सबैभन्दा उन्नत र लोकतान्त्रिक शिक्षण पद्धति मानिन्छ। परम्परागत व्याख्यानमा शिक्षक एकमात्र आधिकारिक वक्ता हुन्छन् र विद्यार्थी रटान गर्दछन्। यसको विपरीत, सेमिनार विधिले एम.फिल. र पिएचडी शोधार्थीलाई सह-अनुसन्धाता मान्दछ। कार्यपत्र तयार गर्ने, वाचन गर्ने र तुरुन्त उठेका प्रश्नको उत्तर दिने क्रममा ब्लुमको वर्गीकरण (Bloom's Taxonomy) का उच्च बौद्धिक स्तर (विश्लेषण, संश्लेषण, मूल्याङ्कन र सिर्जना) विकसित हुन्छन्।",
+                "सेमिनार विधिको प्रमुख लाभ (Merits) : (१) स्वतन्त्र अनुसन्धान र स्वाध्याय बानी बस्छ, (२) आलोचनात्मक सोच (Critical Thinking) र तार्किक आत्मविश्वास बढ्छ, (३) सार्वजनिक भाषण र प्राज्ञिक श्रवण सीप खारिन्छ, (४) लोकतान्त्रिक र बहुलवादी संस्कृति (उदाहरण : पूर्वीय र पाश्चात्य दर्शनको तुलना) प्रवर्द्धन हुन्छ, र (५) जर्नलमा पठाउनुअघि नै प्राध्यापक-सहपाठीबाट तुरुन्त सुधार सुझाव मिल्छ।",
+                "प्रमुख सीमा (Limitations) : (१) एउटै विषयमा धेरै समय लाग्ने भएकाले लामो पाठ्यक्रम हतारमा सकाउन गाह्रो हुन्छ, (२) सहभागी र श्रोताले पूर्व-पठन नगरी आएमा बहस सतही बन्छ, (३) केही मुखर वक्ताले समय ओगट्ने र लजालु विद्यार्थी मौन बस्ने जोखिम रहन्छ, (४) ८०-१०० विद्यार्थी भएको ठूलो कक्षामा प्रभावकारी हुँदैन, र (५) हल, उपकरण र बजेट व्यवस्थापन चाहिन्छ।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-3",
+              "order": 3,
+              "title": "1.3 Difference Between Seminar, Symposium, and Conference",
+              "neTitle": "१.३ सेमिनार, सिम्पोजियम र सम्मेलन (Conference) बीचको भिन्नता",
+              "paragraphs": [
+                "In everyday academic speech, the terms 'seminar', 'symposium', and 'conference' are sometimes used interchangeably, yet they refer to distinct types of scholarly gatherings with different sizes, structures, and interaction patterns. Understanding these differences helps organizers choose the right format for their academic goal.",
+                "A 'seminar' is a relatively small, interactive, and discussion-oriented gathering (typically 15 to 50 participants) focused on a specific topic, text, or research question. Its defining feature is active two-way dialogue: a presenter shares a paper or working idea, and participants engage in extended critical conversation, questioning, and collaborative exploration. A 'symposium' is a more formal academic meeting in which several invited experts or specialists present short, prepared speeches on different aspects of a single well-defined theme. In a symposium, the audience primarily listens to the expert panel and asks brief questions at the end; there is less open peer-to-peer debate than in a seminar, and the emphasis lies on bringing multiple authoritative viewpoints together, resulting in an edited volume.",
+                "A 'conference', on the other hand, is a large-scale professional or academic event involving dozens, hundreds, or even thousands of delegates over two to five days. A conference covers a broad disciplinary field (such as Eastern Philosophy, Business Research, or Linguistics) and runs multiple parallel tracks, plenary keynote speeches, paper sessions, workshops, and networking meals simultaneously. While seminars prioritize deep interactive learning in a single room, conferences prioritize large-scale dissemination of new research, professional networking, and disciplinary community building."
+              ],
+              "neParagraphs": [
+                "दैनिक व्यवहारमा यी तीन शब्द उस्तै सुनिए तापनि आकार, संरचना र अन्तर्क्रियाका हिसाबले यिनीहरू फरक प्राज्ञिक कार्यक्रम हुन्। उद्देश्यअनुसार सही ढाँचा छान्न यिनको भेद बुझ्नु आवश्यक छ।",
+                "'सेमिनार' सानो र अन्तर्क्रियात्मक (सामान्यतः १५-५० जना) प्राज्ञिक सभा हो, जहाँ एउटै सटीक प्रश्नमाथि कार्यपत्र वाचन र गहन दुईतर्फी संवाद हुन्छ। 'सिम्पोजियम' औपचारिक विज्ञ-प्यानल सभा हो, जसमा आमन्त्रित विशेषज्ञहरूले एउटै विषयका विभिन्न पाटामा पालैपालो तयार मन्तव्य दिन्छन्; दर्शक प्रश्न छोटो हुन्छ र प्रायः सम्पादित पुस्तक (Edited Volume) प्रकाशनमा जोड दिइन्छ।",
+                "'सम्मेलन (Conference)' चाहिँ दर्जनौँ वा सयौँ/हजारौँ सहभागी जुट्ने २-५ दिन लामो बृहत् प्राज्ञिक महाकुम्भ हो। यसले सम्पूर्ण विषय-क्षेत्र समेट्दै समानान्तर सत्र (Parallel Tracks), मुख्य प्रवचन (Plenary Keynote), कार्यशाला र नेटवर्किङ सँगसँगै सञ्चालन गर्दछ।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": [
+                {
+                  "headers": [
+                    "Feature",
+                    "Seminar",
+                    "Symposium",
+                    "Conference"
+                  ],
+                  "rows": [
+                    [
+                      "Scale & Size",
+                      "Small to medium (15–50 participants).",
+                      "Small to medium (panel of 3–6 experts plus audience).",
+                      "Large scale (100 to 1,000+ delegates)."
+                    ],
+                    [
+                      "Duration",
+                      "A few hours to 1–2 days.",
+                      "Usually half a day to 1 full day.",
+                      "Typically 2 to 5 days."
+                    ],
+                    [
+                      "Scope of Topic",
+                      "Narrow, focused subject or specific problem.",
+                      "Single central theme examined from multiple expert angles.",
+                      "Broad disciplinary area with many sub-themes and parallel tracks."
+                    ],
+                    [
+                      "Nature of Interaction",
+                      "Highly interactive, two-way open discussion and peer critique.",
+                      "Expert-led formal speeches followed by structured Q&A.",
+                      "Formal keynote lectures, parallel paper presentations, brief Q&A, networking."
+                    ],
+                    [
+                      "Primary Purpose",
+                      "Deep critical inquiry, collaborative learning, paper refinement.",
+                      "Comparing authoritative viewpoints on one issue.",
+                      "Sharing latest research widely, career networking, formal proceedings."
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ep709-syl-4",
+              "order": 4,
+              "title": "1.4 Purpose of Organizing a Seminar: Recognizing the Problem and Formulating Objectives",
+              "neTitle": "१.४ गोष्ठी आयोजनाको उद्देश्य : समस्या पहिचान र उद्देश्य निर्धारण",
+              "paragraphs": [
+                "Every meaningful academic seminar begins not with logistics, such as booking a hall or printing banners, but with recognizing an intellectual, social, or methodological problem. In academic terminology, 'recognizing the problem' means identifying a clear gap in existing knowledge, an unresolved theoretical debate, a newly emerging social challenge, or a methodological difficulty that requires collective scholarly examination. For instance, a department of Eastern Philosophy might notice that traditional Sanskrit philosophical texts are rarely applied to contemporary environmental ethics or modern mental-health debates. That gap becomes the driving rationale for organizing a seminar.",
+                "Once the core problem is clearly recognized, the organizers must translate that concern into concrete, measurable, and realistic 'objectives'. Formulating clear objectives serves three practical functions: first, it tells funding agencies and university authorities why the seminar deserves support; second, it guides paper presenters so their submissions remain relevant; and third, it allows organizers to evaluate afterward whether the seminar succeeded.",
+                "Well-formulated seminar objectives usually start with clear action verbs such as 'to examine', 'to analyze', 'to compare', 'to identify', 'to evaluate', or 'to propose'. Good objectives follow the SMART principle: Specific, Measurable, Achievable, Relevant, and Time-bound. For example, instead of a vague goal like 'to talk about Eastern Philosophy', a strong seminar lists specific objectives such as: (1) to examine classical Sankhya and Yoga perspectives on mental suffering and well-being; (2) to bring philosophers and psychologists together to evaluate practical applications of meditation; and (3) to compile peer-reviewed seminar papers into an edited departmental publication within six months."
+              ],
+              "neParagraphs": [
+                "कुनै पनि सार्थक सेमिनारको सुरुवात हल बुकिङ वा ब्यानर छपाइबाट होइन, बरु बौद्धिक, सामाजिक वा विधिगत 'समस्या पहिचान' (Recognizing the Problem) बाट हुन्छ। समस्या पहिचान भन्नाले विद्यमान ज्ञानको रिक्तता (Knowledge Gap), अनुत्तरित सैद्धान्तिक विवाद वा आधुनिक सामाजिक चुनौती चिन्नु हो (जस्तै : पूर्वीय संस्कृत ग्रन्थहरूलाई आधुनिक वातावरणीय नीतिशास्त्र वा मानसिक स्वास्थ्यमा कम प्रयोग गरिएको अभाव)।",
+                "समस्या पहिचानपछि त्यसलाई ठोस, मापनयोग्य र व्यावहारिक 'उद्देश्य' (Objectives) मा ढालिन्छ। स्पष्ट उद्देश्यले तीन काम गर्छ : दाता वा विश्वविद्यालयलाई औचित्य प्रमाणित गर्ने, शोधपत्र प्रस्तोतालाई दिशा देखाउने, र गोष्ठीपछि सफलताको मूल्याङ्कन गर्ने।",
+                "राम्रा उद्देश्यहरू 'परीक्षण गर्न (to examine)', 'विश्लेषण गर्न (to analyze)', 'तुलना गर्न (to compare)' जस्ता सक्रिय क्रियापदबाट सुरु हुन्छन् र SMART (Specific, Measurable, Achievable, Relevant, Time-bound) नियम पालना गर्दछन् — जस्तै ६ महिनाभित्र समकक्षी समीक्षा गरिएका कार्यपत्रको सम्पादित पुस्तक निकाल्ने लक्ष्य।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-5",
+              "order": 5,
+              "title": "1.5 Topic and Subtopics / Theme and Subthemes of a Seminar",
+              "neTitle": "१.५ गोष्ठीको शीर्षक, विषय (Theme) र उप-विषयहरू (Subthemes)",
+              "paragraphs": [
+                "Selecting the right title, central theme, and subthemes is one of the most important creative and academic tasks in seminar planning. The 'title' is the formal public name of the event, while the 'theme' expresses the overarching intellectual problem or unifying idea that binds every session together. Because a single broad theme can be approached from many angles, organizers divide the main theme into smaller, manageable 'subtopics' or 'subthemes'. These subthemes appear in the Call for Papers and help structure the program schedule into coherent thematic sessions.",
+                "When choosing a title, theme, and subthemes, organizers must consider several critical factors. First, 'academic relevance and contemporary urgency' ensure that the topic matters both to current scholarship and to society. Second, 'clarity and specificity' prevent the seminar from becoming too vague; an overly broad title such as 'Philosophy and Society' invites disconnected papers, whereas 'Relevance of Eastern Philosophy in Contemporary Civic Ethics and Mental Well-being' gives sharp focus. Third, 'scope for interdisciplinary dialogue' allows scholars from related fields (such as philosophy, sociology, management, and law) to contribute rich insights.",
+                "Fourth, organizers must consider 'alignment with target participants and institutional expertise'. Subthemes should match the research strengths of the host faculty, visiting resource persons, and prospective paper presenters. Fifth, 'logical balance and non-overlapping structure' ensure that each subtheme covers a distinct dimension of the main theme without repeating another subtheme. For example, under the main theme 'Revisiting Nyaya-Vaisheshika and Mimamsa in the 21st Century', clear subthemes could be: (1) Logic, Epistemology, and Critical Thinking; (2) Metaphysics, Atomism, and Modern Science; (3) Hermeneutics, Language, and Legal Interpretation; and (4) Ethical Conduct and Sustainable Living."
+              ],
+              "neParagraphs": [
+                "सही शीर्षक (Title), केन्द्रीय विषय (Theme) र उप-विषय (Subthemes) छान्नु गोष्ठी योजनाको प्रमुख सिर्जनात्मक कार्य हो। 'शीर्षक' सार्वजनिक नाम हो, 'थिम' ले सबै सत्रलाई जोड्ने केन्द्रीय बौद्धिक प्रश्न व्यक्त गर्छ, र 'उप-थिम' हरूले बृहत् विषयलाई साना व्यवस्थित सत्रमा बाँड्दछन्।",
+                "छनोटका मुख्य आधारहरू : (१) प्राज्ञिक सान्दर्भिकता र समसामयिक आवश्यकता, (२) स्पष्टता र सन्तुलित दायरा ('दर्शन र समाज' जस्तो अति अस्पष्ट शीर्षकले छरिएका लेख निम्त्याउँछ, बरु 'समसामयिक नागरिक नीतिशास्त्रमा पूर्वीय दर्शनको सान्दर्भिकता' जस्तो सटीक शीर्षक उत्तम हुन्छ), (३) अन्तर-विषयक (Interdisciplinary) संवादको सम्भावना, (४) आयोजक संकाय र लक्षित सहभागीको दक्षतासँग मेल, र (५) तार्किक सन्तुलन तथा नदोहोरिने (Non-overlapping / MECE) संरचना।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-6",
+              "order": 6,
+              "title": "1.6 Planning of a Seminar: Requirements and Components",
+              "neTitle": "१.६ गोष्ठीको योजना : आवश्यकता र प्रमुख अङ्गहरू",
+              "paragraphs": [
+                "A successful seminar never happens by accident; it is the result of systematic planning across academic, administrative, technical, and financial dimensions. Organizers generally divide seminar planning into three sequential phases: pre-seminar planning, during-seminar management, and post-seminar follow-up. Each phase involves specific components that must be decided early and monitored carefully.",
+                "In the pre-seminar phase, the core requirements include: (1) Conceptualizing the theme, objectives, and subthemes; (2) Constituting the organizing and technical committees; (3) Determining the date, duration, and mode (physical, online, or hybrid) while avoiding clashes with university examinations or major public holidays; (4) Preparing a realistic budget and securing institutional funding or grants; (5) Booking a suitable venue equipped with proper seating, acoustics, projector, microphone, backup power, and high-speed internet; (6) Inviting keynote speakers, session chairs, and critiques well in advance; (7) Designing and distributing the seminar brochure and Call for Papers; and (8) Managing abstract submission, peer screening, registration, and printed or digital seminar kits.",
+                "During the seminar, smooth execution requires strict time management, clear registration desks, welcoming hospitality (tea, water, meals), reliable audio-visual monitoring, accurate recording of attendance and proceedings (rapporteur notes), and active moderation during Q&A discussions so that every presenter receives fair time and constructive feedback. In the post-seminar phase, organizers distribute participation and presentation certificates, settle financial accounts and receipts, send thank-you letters to speakers and sponsors, collect participant evaluation forms, and edit selected papers for publication in an institutional journal or conference proceedings volume."
+              ],
+              "neParagraphs": [
+                "सफल गोष्ठी संयोगले होइन, बरु प्राज्ञिक, प्रशासनिक, प्राविधिक र वित्तीय आयाम समेटेको ३-चरणीय व्यवस्थित योजनाबाट सम्पन्न हुन्छ : पूर्व-गोष्ठी योजना, गोष्ठी सञ्चालन, र गोष्ठी-पश्चात् अनुगमन।",
+                "पूर्व-गोष्ठी चरणका ८ आवश्यक कार्य : (१) थिम-उद्देश्य निर्माण, (२) समिति गठन, (३) परीक्षा र चाडपर्व नजुध्ने गरी मिति-अवधि-मोड तय, (४) यथार्थपरक बजेट र अनुदान व्यवस्था, (५) प्रोजेक्टर, माइक, ब्याकअप बिजुली र उच्च गतिको इन्टरनेटयुक्त हल बुकिङ, (६) मुख्य वक्ता र समालोचकको अग्रिम निमन्त्रणा, (७) ब्रोशर र Call for Papers प्रसारण, र (८) सार-सङ्क्षेप जाँच र दर्ता किट तयारी।",
+                "गोष्ठीका क्रममा कडा समय-नियन्त्रण, दर्ता डेस्क, आतिथ्य, ध्वनि-दृश्य (AV) अनुगमन, प्रतिवेदक (Rapporteur) टिपोट र मर्यादित प्रश्नोत्तर चलाउनुपर्छ। गोष्ठीपछि प्रमाणपत्र वितरण, बिल-भौचर फर्छ्योट, धन्यवाद पत्र, मूल्याङ्कन फाराम सङ्कलन र छानिएका लेखहरूको 'सेमिनार प्रोसिडिङ्स' वा जर्नल प्रकाशन गरिन्छ।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-7",
+              "order": 7,
+              "title": "1.7 Target Audience and Reader Community",
+              "neTitle": "१.७ लक्षित दर्शक (Target Audience) र पाठक समुदाय (Reader Community)",
+              "paragraphs": [
+                "Every academic seminar is designed for a specific 'target audience' (the group of people who will attend, listen, present, and engage in discussion) and a broader 'reader community' (those who will later read the published abstracts, proceedings, or journal articles emerging from the seminar). Clearly identifying both groups before launching the event shapes the language, level of difficulty, publicity channels, and registration structure of the seminar.",
+                "For an M.Phil. or postgraduate academic seminar, the primary target audience typically includes M.Phil. and Ph.D. scholars, university lecturers, subject-matter researchers, master's students, and occasionally policy practitioners or educators from allied disciplines. If the audience consists mostly of specialists, presenters can use technical philosophical or methodological terminology freely. However, if the seminar welcomes an interdisciplinary audience or practitioners from outside the department, presenters must explain specialized terms in clear, accessible language so that meaningful dialogue occurs across disciplinary boundaries.",
+                "Similarly, understanding the 'reader community' guides post-seminar publication choices. If the resulting papers are meant for university scholars in Nepal and South Asia, publishing in a bilingual or English peer-reviewed regional journal indexed in NepJOL or DOAJ reaches them effectively. Knowing who is listening in the hall and who will read the proceedings later ensures that the seminar communicates clearly and leaves a lasting scholarly impact."
+              ],
+              "neParagraphs": [
+                "प्रत्येक गोष्ठीको एक 'लक्षित दर्शक' (हलभित्र सुन्ने, प्रश्न सोध्ने र कार्यपत्र पढ्ने समूह) र फराकिलो 'पाठक समुदाय' (पछि प्रकाशित सार-सङ्क्षेप वा लेख पढ्ने वर्ग) हुन्छ। यी दुवै समूहको पहिचानले गोष्ठीको भाषा, गहिराइ र प्रचार शैली तय गर्दछ।",
+                "एम.फिल. गोष्ठीका लक्षित दर्शकमा शोधार्थी, प्राध्यापक, अनुसन्धानकर्ता र सम्बद्ध विषयका नीति-निर्माणकर्ता पर्दछन्। दर्शक एउटै विषयका विज्ञ भए प्राविधिक संस्कृत वा दार्शनिक शब्द सहजै प्रयोग गर्न सकिन्छ; अन्तर-विषयक दर्शक भए जटिल शब्द सरल भाषामा खुलाउनुपर्छ।",
+                "त्यसैगरी नेपाल र दक्षिण एसियाका पाठक समुदायलाई लक्षित गर्दा NepJOL वा DOAJ मा सूचीकृत द्विभाषिक वा अङ्ग्रेजी जर्नलमा लेख प्रकाशन गर्नु प्रभावकारी हुन्छ।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-8",
+              "order": 8,
+              "title": "1.8 Participants: Online vs. Physical Presence",
+              "neTitle": "१.८ सहभागी उपस्थिति : अनलाइन बनाम भौतिक सहभागिता",
+              "paragraphs": [
+                "Modern academic seminars operate in one of three participant modes: physical (in-person), online (virtual), or hybrid (a blend of both). Each mode carries distinct practical requirements, advantages, and challenges that organizers must weigh carefully against their goals and budget.",
+                "In a 'physical seminar', presenters and attendees gather together in an auditorium or seminar hall. Physical presence offers unmatched human warmth, natural body language, spontaneous hallway conversations, stronger audience focus, and deep professional networking over tea breaks. However, physical seminars are expensive (requiring hall booking, travel reimbursements, accommodation, printing, and catering), and they limit participation to those who can travel and afford the time away from work.",
+                "In an 'online seminar' (webinar), participants connect from anywhere in the world through platforms such as Zoom, Microsoft Teams, or Google Meet. Online participation drastically reduces travel and venue costs, increases inclusivity for international speakers and distant scholars, and makes recording sessions effortless. Its drawbacks include screen fatigue, occasional internet instability, reduced non-verbal interaction, and weaker informal networking. A 'hybrid seminar' attempts to capture the best of both worlds by hosting core speakers and local scholars in a physical room while streaming live to remote participants. While highly inclusive, hybrid events require dedicated technical staff so that online participants can hear room microphones clearly and ask questions on equal footing with in-person attendees."
+              ],
+              "neParagraphs": [
+                "आधुनिक गोष्ठीहरू भौतिक (प्रत्यक्ष), अनलाइन (भर्चुअल) र हाइब्रिड (दुवैको मिश्रण) गरी तीन ढाँचामा चल्दछन्। प्रत्येकका विशिष्ट लाभ र चुनौती हुन्छन्।",
+                "भौतिक उपस्थितिमा आत्मीय मानवीय सम्बन्ध, हाउभाउ (Body Language), चिया-ब्रेकका अनौपचारिक संवाद र उच्च एकाग्रता मिल्छ; तर यात्रा, आवास, हल र खानपान खर्च उच्च हुन्छ तथा भौगोलिक दूरी बाधक बन्छ।",
+                "अनलाइन (Zoom/Teams/Meet) ले यात्रा खर्च शून्य पार्छ, विश्वभरका विज्ञ जोड्छ र रेकर्डिङ सहज बनाउँछ; तर स्क्रिन थकान (Screen Fatigue) र इन्टरनेट अवरोध यसको कमजोरी हो। हाइब्रिड मोडले दुवै लाभ जोड्दछ, तर अनलाइन श्रोताले हलको आवाज प्रष्ट सुन्न र प्रश्न राख्न विशेष प्राविधिक टोली चाहिन्छ।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-9",
+              "order": 9,
+              "title": "1.9 Paper Presentation: Roles of the Presenter and the Critique",
+              "neTitle": "१.९ कार्यपत्र प्रस्तुति : प्रस्तोता र समालोचकको भूमिका",
+              "paragraphs": [
+                "The intellectual heart of any seminar lies in the paper presentation session, which thrives on the constructive interaction between two key academic roles: the 'presenter' (author) and the 'critique' (discussant or reviewer), guided by a session chairperson.",
+                "The 'presenter' is responsible for preparing an original, well-researched paper ahead of the deadline and delivering its core argument clearly within the allotted time (often 10 to 15 minutes). A skilled presenter does not read a twenty-page manuscript word-for-word in a monotone voice. Instead, the presenter uses concise slides or structured speaking notes to highlight the research problem, theoretical framework, methodology, key evidence, and main conclusions, while keeping eye contact and speaking at a steady pace. Afterward, the presenter listens openly to questions without becoming defensive, clarifies ambiguities, and notes valid suggestions for future revision.",
+                "The 'critique' (also called the discussant) plays an equally vital scholarly role. Rather than attacking the author personally or offering empty praise, an effective critique reads the submitted paper carefully before the session and provides balanced, evidence-based evaluation. A good critique begins by summarizing the paper's central thesis and strengths, then points out conceptual gaps, questionable assumptions, methodological weaknesses, or overlooked literature, and concludes with constructive questions and actionable recommendations for improvement. Together, the presenter and the critique model healthy academic dialogue, that rigorous criticism aims to improve scholarship, not humiliate the scholar."
+              ],
+              "neParagraphs": [
+                "गोष्ठीको बौद्धिक प्राण सत्र-अध्यक्षको निर्देशनमा चल्ने 'प्रस्तोता' (Presenter) र 'समालोचक' (Critique / Discussant) बीचको रचनात्मक संवादमा निहित हुन्छ।",
+                "'प्रस्तोता' ले तोकिएको मितिअघि मौलिक कार्यपत्र बुझाई निर्धारित समय (१०-१५ मिनेट) भित्र बीस पाना सिधै पढेर होइन, बरु स्पष्ट स्लाइड वा बुँदाबाट शोध समस्या, विधि, प्रमाण र मुख्य निष्कर्ष प्रभावकारी ढङ्गले राख्नुपर्दछ। प्रश्नोत्तरमा रक्षात्मक नभई खुला मनले सुझाव टिप्नुपर्छ।",
+                "'समालोचक' ले पत्र पहिले नै ध्यानपूर्वक पढी व्यक्तिगत आक्रमण वा अन्धो प्रशंसा नगरी पहिले लेखकको मूल तर्क र सबल पक्षको सम्मान गर्नुपर्छ, अनि विधिगत कमजोरी, छुटेका साहित्य र तार्किक रिक्तता देखाई रचनात्मक सुधार सुझाव दिनुपर्छ।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-10",
+              "order": 10,
+              "title": "1.10 Organizing Committee, Convener, and Technical Committee and Their Roles",
+              "neTitle": "१.१० आयोजक समिति, संयोजक र प्राविधिक समितिको भूमिका",
+              "paragraphs": [
+                "Because organizing a seminar involves simultaneous academic, logistical, financial, and technological tasks, responsibilities are formally divided among structured committees. Clear role division prevents duplication of effort, last-minute confusion, and accountability gaps.",
+                "At the top stands the 'Organizing Committee', chaired by the head of department, dean, or senior professor, which oversees overall policy, institutional approvals, budgeting, venue arrangements, hospitality, publicity, and post-seminar financial settlement. Serving as the operational hub of the Organizing Committee is the 'Convener' (or Seminar Coordinator). The Convener acts as the chief organizer and bridge between university leadership, sponsors, speakers, and sub-committees, the initial concept note and grant proposal, calling planning meetings, monitoring timelines, issuing official invitation letters, and ensuring every logistical detail runs smoothly on the day of the event.",
+                "Working alongside the administrative team is the 'Technical Committee' (often combined with or distinct from the Academic/Scientific Committee). In academic terms, the Academic/Technical Committee prepares the Call for Papers, screens submitted abstracts and full papers for quality and plagiarism, assigns paper sessions and chairs, and edits the proceedings. In operational terms, the Technical Support team manages projectors, sound systems, live-streaming platforms, online links, slide transitions, recording, and digital certificates. The table below summarizes these distinct roles:"
+              ],
+              "neParagraphs": [
+                "गोष्ठीमा एकैसाथ प्राज्ञिक, प्रशासनिक, वित्तीय र प्राविधिक काम हुने भएकाले कार्य-दोहोरोपन र अन्योल टार्न समितिहरूबीच स्पष्ट जिम्मेवारी बाँडिन्छ।",
+                "विभागीय प्रमुख वा डीनको अध्यक्षतामा रहने 'आयोजक समिति' ले समग्र नीति, संस्थागत स्वीकृति, बजेट, हल, आतिथ्य र वित्तीय फस्र्योट हेर्दछ। 'संयोजक' (Convener) गोष्ठीको केन्द्रीय कार्यकारी इन्जिन हो, जसले विश्वविद्यालय प्रशासन, दाता, वक्ता र उप-समितिबीच पुल बनी अवधारणापत्र बनाउने, बैठक बोलाउने र दिनभरिको समन्वय गर्दछ।",
+                "'प्राविधिक/प्राज्ञिक समिति' ले Call for Papers तयार पार्ने, सार-सङ्क्षेप र पूर्ण लेखको गुणस्तर तथा प्लेजियारिजम जाँच्ने, सत्र र अध्यक्ष तोक्ने, प्रोसिडिङ्स सम्पादन गर्ने तथा प्रोजेक्टर, ध्वनि, लाइभ-स्ट्रिमिङ र डिजिटल प्रमाणपत्र सञ्चालन गर्ने काम गर्दछ।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": [
+                {
+                  "headers": [
+                    "Body / Role",
+                    "Primary Focus",
+                    "Key Responsibilities"
+                  ],
+                  "rows": [
+                    [
+                      "Organizing Committee",
+                      "Overall governance, logistics, finance, hospitality",
+                      "Approves overall plan and budget; secures venue, meals, banners, kits, and transport; coordinates reception and registration desks; settles accounts."
+                    ],
+                    [
+                      "Convener",
+                      "Central leadership and coordination",
+                      "Drafts concept note and grant proposal; convenes meetings; communicates with keynote speakers and donors; supervises timelines; solves urgent problems."
+                    ],
+                    [
+                      "Technical / Academic Committee",
+                      "Scholarly quality and AV/IT execution",
+                      "Reviews abstracts and papers; checks plagiarism; groups papers into thematic tracks; manages microphones, projectors, Zoom/hybrid streaming, and proceedings."
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ep709-syl-11",
+              "order": 11,
+              "title": "1.11 Writing a Proposal for a Grant to Organize a Seminar",
+              "neTitle": "१.११ गोष्ठी आयोजनाका लागि अनुदान प्रस्ताव (Grant Proposal) लेखन",
+              "paragraphs": [
+                "Large departmental, national, or international seminars often require external or institutional financial support from university research cells, national academies, University Grants Commissions (UGC), or cultural foundations. To secure funding, the Convener must submit a formal, persuasive 'Seminar Grant Proposal'. A strong proposal proves that the seminar addresses an urgent scholarly gap, has qualified organizers, follows a realistic timeline, and uses public or institutional funds transparently.",
+                "A standard seminar grant proposal contains eight essential sections: (1) Title Page and Institutional Profile; (2) Concept Note / Background and Problem Statement (explaining why the seminar is needed now); (3) Clear Aims and Objectives; (4) Tentative Themes, Subthemes, and Program Schedule; (5) Expected Resource Persons, Target Audience, and Participant Numbers; (6) Expected Academic Outcomes (e.g., edited book, journal special issue, policy brief); (7) Detailed Itemized Budget and Co-funding Plan; and (8) Endorsement/Signature of the Head of Department or Campus Chief. Below is a concise, model grant proposal illustrating this structure:"
+              ],
+              "neParagraphs": [
+                "बृहत् गोष्ठीका लागि विश्वविद्यालय अनुसन्धान सेल, विश्वविद्यालय अनुदान आयोग (UGC) वा सांस्कृतिक प्रतिष्ठानबाट आर्थिक सहयोग जुटाउन संयोजकले औपचारिक 'अनुदान प्रस्ताव' पेश गर्नुपर्दछ। बलियो प्रस्तावले गोष्ठीको समयोचित महत्त्व, आयोजकको क्षमता र पारदर्शी बजेट प्रमाणित गर्दछ।",
+                "मानक अनुदान प्रस्तावका ८ अनिवार्य खण्ड : (१) शीर्षक पृष्ठ र संस्था परिचय, (२) अवधारणापत्र/समस्या कथन (यो गोष्ठी अहिले किन आवश्यक छ?), (३) स्पष्ट लक्ष्य र SMART उद्देश्य, (४) विषय, उप-विषय र प्रारम्भिक तालिका, (५) अपेक्षित विज्ञ वक्ता र सहभागी संख्या, (६) अपेक्षित प्रतिफल (पुस्तक/विशेषाङ्क/नीति-पत्र), (७) वस्तुगत बजेट विवरण र सह-लगानी योजना, र (८) विभागीय प्रमुख वा क्याम्पस प्रमुखको सिफारिस।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": [
+                {
+                  "headers": [
+                    "Sample Grant Proposal Structure (Model Template)",
+                    "Details"
+                  ],
+                  "rows": [
+                    [
+                      "1. Title of Proposed Seminar",
+                      "National Seminar on 'Eastern Philosophical Traditions and Contemporary Ethical Challenges'"
+                    ],
+                    [
+                      "2. Organizing Institution & Convener",
+                      "Central Department of Philosophy, Rajarshi Janak University | Convener: [Name], Lecturer/Coordinator"
+                    ],
+                    [
+                      "3. Rationale / Problem Statement",
+                      "Modern civic, ecological, and mental-health crises require ethical frameworks beyond purely materialistic models. Classical Eastern systems (Sankhya, Yoga, Nyaya, Mimamsa, Vedanta) offer rich analytical tools that remain under-examined in contemporary Nepali public policy and education."
+                    ],
+                    [
+                      "4. Objectives",
+                      "1. To examine ethical principles in classical Eastern traditions.\n2. To foster dialogue among 40 researchers, faculty, and M.Phil./Ph.D. scholars.\n3. To publish 15 peer-reviewed papers in an edited seminar volume."
+                    ],
+                    [
+                      "5. Tentative Date, Venue & Mode",
+                      "Two days in Chaitra 2082 | University Seminar Hall (Hybrid Mode: 45 physical + 60 online participants)."
+                    ],
+                    [
+                      "6. Estimated Budget Breakdown",
+                      "Venue & AV/Streaming: NPR 25,000 | Keynote Honoraria & Travel: NPR 40,000 | Meals & Refreshments (2 days): NPR 55,000 | Printing, Kits & Certificates: NPR 20,000 | Proceedings Publication: NPR 40,000 | Total Requested: NPR 180,000 (University Match: NPR 30,000)."
+                    ],
+                    [
+                      "7. Expected Outcomes",
+                      "Edited peer-reviewed proceedings with ISBN, strengthened inter-university research network, and M.Phil. student training."
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ep709-syl-12",
+              "order": 12,
+              "title": "1.12 Seminar Brochure Format",
+              "neTitle": "१.१२ सेमिनार ब्रोशर (Brochure / Call for Papers) को ढाँचा",
+              "paragraphs": [
+                "A 'seminar brochure' (often also called a Call for Papers flyer or information leaflet) is the official public invitation and informational roadmap of a seminar. Whether circulated as a printed tri-fold pamphlet or a clean digital PDF, the brochure gives prospective speakers, paper presenters, students, and sponsors everything they need to know at a glance. An effective brochure balances completeness with visual clarity and avoids overcrowded paragraphs.",
+                "A standard academic seminar brochure includes the following components in logical order: (1) Host University, Faculty, and Department Name (with official logo if printed); (2) Formal Title, Status (e.g., National/International), Date, Venue, and Mode of the Seminar; (3) Brief 'About the University/Department' and 'Concept Note / Theme Overview'; (4) List of Subthemes for Paper Submissions; (5) Call for Papers and Submission Guidelines (abstract word limit, full-paper word limit, font, citation style such as APA 7th, and submission email); (6) Important Dates (deadlines for abstract submission, acceptance notification, full-paper submission, registration, and seminar dates); (7) Registration Fee Structure and Payment Details (if applicable); (8) Chief Patron, Patron, Advisory Board, Convener, and Organizing Committee Members; and (9) Contact Information (email, phone, campus address). A practical sample brochure is presented both here in summary format and in full detail in Unit 4 (Question 3)."
+              ],
+              "neParagraphs": [
+                "सेमिनार ब्रोशर गोष्ठीको आधिकारिक निमन्त्रणापत्र र सूचनात्मक मार्गचित्र हो। छापिएको होस् वा PDF, ब्रोशरले वक्ता, प्रस्तोता, विद्यार्थी र प्रायोजकलाई एकै नजरमा सम्पूर्ण आवश्यक जानकारी दिन्छ।",
+                "मानक ब्रोशरमा क्रमैसँग ९ अङ्ग हुन्छन् : (१) आयोजक विश्वविद्यालय र विभागको नाम/लोगो, (२) औपचारिक शीर्षक, स्तर, मिति, स्थान र मोड, (३) विश्वविद्यालय/विभाग परिचय र अवधारणा (Theme Overview), (४) कार्यपत्र आह्वानका उप-विषय सूची, (५) लेखन निर्देश (Abstract/Full paper शब्द-सीमा, फन्ट, APA 7th शैली र इमेल), (६) महत्त्वपूर्ण मितिहरू (सार, स्वीकृति, पूर्ण लेख र दर्ता अन्तिम मिति), (७) दर्ता शुल्क, (८) प्रमुख संरक्षक, सल्लाहकार, संयोजक र आयोजक समिति, र (९) सम्पर्क विवरण। पूर्ण नमुना एकाइ ४ (प्रश्न ३) मा दिइएको छ।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep709-unit-2",
+      "unitNumber": 2,
+      "title": "Unit II: Academic Writing (Practicing Article Writing)",
+      "neTitle": "एकाइ २ : प्राज्ञिक लेखन — शोध लेख रचना अभ्यास",
+      "hoursLabel": "Module II (~24 Hours)",
+      "neHoursLabel": "मोड्युल २ (करिब २४ घण्टा)",
+      "officialSyllabusBullets": [
+        "Academic writing — definition, purpose, examples & Features of review article",
+        "Difference: research proposal / research report / research paper; review article / research paper / seminar paper",
+        "Format of long and short writing tasks; Format of dissertation and journal article (IMRaD)",
+        "Assessing internet sources critically (CRAAP) & Critical thinking",
+        "Avoiding plagiarism & Outlining ideas",
+        "What makes a good summary, stages of summarizing",
+        "Organizing paragraphs, linking paragraphs together, introduction and conclusion",
+        "Argument, discussion & the language of discussion; Rewriting, proofreading & common student errors",
+        "Style guidelines (APA 7th, MLA, Chicago formatting consistency)"
+      ],
+      "neOfficialSyllabusBullets": [
+        "प्राज्ञिक लेखन (परिभाषा, उद्देश्य, उदाहरण) र समीक्षा लेख (Review Article) का विशेषता",
+        "अनुसन्धान प्रस्ताव / प्रतिवेदन / शोधपत्र र समीक्षा लेख / शोध लेख / गोष्ठी पत्रबीच भिन्नता",
+        "लामो र छोटो लेखन ढाँचा; शोधप्रबन्ध (Dissertation) र जर्नल लेख (IMRaD) को ढाँचा",
+        "इन्टरनेट स्रोतहरूको आलोचनात्मक मूल्याङ्कन (CRAAP) र समालोचनात्मक चिन्तन",
+        "साहित्यिक चोरी (Plagiarism) बाट जोगिने उपाय र विचारको रूपरेखा (Outlining)",
+        "राम्रो सारांश (Summary) का गुण र सारांश लेखनका चरणहरू",
+        "अनुच्छेद सङ्गठन, अनुच्छेद-सम्बद्धता (Linking), परिचय र निष्कर्ष लेखन",
+        "तर्क-विमर्श र विमर्शको भाषा (Language of Discussion); पुनर्लेखन, प्रुफरिडिङ र सामान्य त्रुटिहरू",
+        "शैली निर्देशिका (APA 7th, MLA र Chicago ढाँचागत एकरूपता)"
+      ],
+      "chapters": [
+        {
+          "id": "ep709-ch-2",
+          "title": "Unit II: Academic Writing (Practicing Article Writing)",
+          "neTitle": "एकाइ २ : प्राज्ञिक लेखन — शोध लेख रचना अभ्यास",
+          "topics": [
+            {
+              "id": "ep709-syl-13",
+              "order": 13,
+              "title": "2.1 Academic Writing: Definition, Purpose, Key Features, and Examples",
+              "neTitle": "२.१ प्राज्ञिक लेखन : परिभाषा, उद्देश्य, मुख्य विशेषता र उदाहरण",
+              "paragraphs": [
+                "Academic writing is a formal, structured, and evidence-based style of writing used in universities, research institutes, and scholarly publications. Unlike personal diary entries, casual text messages, or dramatic creative fiction, academic writing communicates complex ideas clearly, objectively, and logically to a community of scholars and students. As Bailey (2018) and Yugay and Hosseini (2025) emphasize, academic writing is not merely about using difficult vocabulary; rather, it is about precision, fairness, clear organization, and backing every claim with verifiable proof.",
+                "Academic writing serves four primary purposes. First, 'to inform and report' original research findings, experimental observations, or historical discoveries to the wider scholarly community. Second, 'to analyze and synthesize' existing theories, philosophical texts, or empirical studies in order to reveal patterns, contradictions, or gaps in knowledge. Third, 'to persuade through reasoned argument': convincing informed readers that a particular interpretation, policy solution, or theoretical model is valid based on logic and credible evidence. Fourth, 'to demonstrate mastery and earn academic credentials', such as when students write term papers, M.Phil. theses, or doctoral dissertations.",
+                "Several defining features distinguish academic writing from everyday prose. It is 'formal in tone' (avoiding slang, contractions like 'don't', and overly emotional exclamations), 'objective and impersonal' (focusing on evidence and ideas rather than personal bias), 'explicit and structured' (using clear signposting, headings, and topic sentences), 'evidence-driven' (citing primary and secondary sources honestly), and 'cautious' (using hedging expressions such as 'the evidence suggests' rather than sweeping generalizations like 'this proves beyond all doubt'). Common examples of academic writing include research articles, literature review articles, book reviews, seminar papers, research proposals, abstracts, M.Phil. theses, Ph.D. dissertations, and scholarly monographs."
+              ],
+              "neParagraphs": [
+                "प्राज्ञिक लेखन (Academic Writing) विश्वविद्यालय, अनुसन्धान संस्थान र जर्नलहरूमा प्रयोग हुने औपचारिक, व्यवस्थित र प्रमाण-आधारित लेखन शैली हो। व्यक्तिगत डायरी वा आख्यानभन्दा भिन्न यो लेखन कठिन शब्द थुपार्न होइन, बरु सटीकता, निष्पक्षता, स्पष्ट संरचना र प्रमाणित आधारमा जटिल विचार सञ्चार गर्न केन्द्रित हुन्छ।",
+                "यसका ४ मुख्य उद्देश्य : (१) नयाँ ज्ञान र अनुसन्धान नतिजा सूचित/प्रतिवेदन गर्नु, (२) विद्यमान सिद्धान्तको विश्लेषण, संश्लेषण र रिक्तता पहिचान गर्नु, (३) तर्क र प्रमाणद्वारा विद्वान्‌हरूलाई सहमत गराउनु, र (४) शोधपत्र/थेसिसमार्फत प्राज्ञिक दक्षता प्रमाणित गर्नु।",
+                "प्रमुख विशेषताहरू : औपचारिक भाषा (अनौपचारिक शब्द र संक्षेपण don't/can't नराख्ने), वस्तुनिष्ठता, स्पष्ट संरचना र शीर्षक-संकेत, इमान्दार सन्दर्भ-उल्लेख (Citation), र सावधान भाषा वा Hedging ('प्रमाणले सङ्केत गर्छ' लेख्ने, अतिशयोक्ति नगर्ने)। उदाहरणमा शोध लेख, समीक्षा लेख, पुस्तक समीक्षा, सेमिनार पत्र, प्रस्ताव, थेसिस र शोधग्रन्थ पर्दछन्।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-14",
+              "order": 14,
+              "title": "2.2 Features of a Review Article",
+              "neTitle": "२.२ समीक्षा लेख (Review Article) का मुख्य विशेषताहरू",
+              "paragraphs": [
+                "A 'review article' (also called a literature review paper or state-of-the-art review) is a specialized scholarly article that surveys, evaluates, and synthesizes previously published research on a specific topic rather than reporting newly collected field data or laboratory experiments. Beginners often mistake a review article for a simple list of article summaries ('Author A said X; Author B said Y'). In reality, a high-quality review article is a creative act of intellectual synthesis that maps the evolution of a field and charts directions for future study.",
+                "Key features of a strong review article include: (1) 'Comprehensive and Systematic Scope': it draws from a wide body of credible primary studies, classic texts, and recent journal articles across defined databases and timeframes; (2) 'Thematic rather than Chronological Organization': instead of summarizing one book per paragraph, it groups studies by shared concepts, debates, methodologies, or schools of thought; (3) 'Critical Evaluation': it compares strengths, contradictions, and methodological limits across studies; (4) 'Identification of Research Gaps': it pinpoints what scholars have overlooked or left unresolved; and (5) 'Conceptual Contribution': it often proposes a new classification, theoretical framework, or future research agenda. Review articles typically contain an Abstract, Introduction (explaining scope and selection criteria), Thematic Body Sections, Critical Synthesis/Gaps, Conclusion, and an extensive Bibliography."
+              ],
+              "neParagraphs": [
+                "समीक्षा लेख (Literature Review Paper) भन्नाले नयाँ क्षेत्रीय तथ्याङ्क वा प्रयोगशाला परीक्षण नगरी पहिले प्रकाशित भइसकेका शोध अध्ययनहरूको सर्वेक्षण, मूल्याङ्कन र संश्लेषण गर्ने विशिष्ट प्राज्ञिक लेख हो। 'लेखक क ले यसो भने, ख ले उसो भने' भनी सूची बनाउनु मात्र समीक्षा लेख होइन; यो त ज्ञानको विकासक्रम र आगामी मार्गचित्र कोर्ने सिर्जनात्मक बौद्धिक संश्लेषण हो।",
+                "अब्बल समीक्षा लेखका ५ विशेषता : (१) व्यापक र व्यवस्थित दायरा (निर्दिष्ट डाटाबेस र समयसीमा भित्रका प्रमुख ग्रन्थ-लेख समेट्ने), (२) कालक्रमभन्दा विषयगत/थीमगत सङ्गठन (एकै अवधारणा वा बहसअनुसार अध्ययन समूहीकृत गर्ने), (३) समालोचनात्मक मूल्याङ्कन (अध्ययनहरूका सबलता, विरोधाभास र विधिगत सीमा तुलना गर्ने), (४) शोध रिक्तता (Research Gap) पहिचान, र (५) नवीन वर्गीकरण वा सैद्धान्तिक ढाँचा प्रस्ताव।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-15",
+              "order": 15,
+              "title": "2.3 Difference Between Research Proposal, Research Report, and Research Paper",
+              "neTitle": "२.३ शोध प्रस्ताव, शोध प्रतिवेदन र शोधपत्र (लेख) बीचको भिन्नता",
+              "paragraphs": [
+                "Graduate students frequently encounter three related documents (the 'research proposal', the 'research report', and the 'research paper') at different stages of the research lifecycle. Although all three belong to academic research, they differ sharply in timing, tense, audience, length, and primary purpose.",
+                "A 'research proposal' is written before the study begins. It is a forward-looking plan written mainly in the future tense ('this study will examine...'). Its purpose is to persuade a university committee or funding agency that the proposed topic is important, feasible, ethical, and methodologically sound. A 'research report' (such as an M.Phil. thesis, dissertation, or project report) is written after the study is completed. Written in the past tense regarding procedures ('data were collected...'), it provides an exhaustive, detailed record of the entire investigation (often 60 to 250 pages), including full instruments, raw tables, and complete literature reviews.",
+                "A 'research paper' (journal article) is also written after completing research (or a focused portion of it), but it is concise, tightly argued, and written for peer-reviewed publication (typically 4,000 to 8,000 words, or 12 to 25 pages). Rather than printing every minor detail, a research paper highlights the most original findings and their contribution to international scholarship. The table below summarizes these distinctions:"
+              ],
+              "neParagraphs": [
+                "अनुसन्धान जीवनचक्रका तीन चरणमा यी तीन कागजात तयार हुन्छन् र यिनीहरू समय, क्रियापदको काल (Tense), लम्बाइ र उद्देश्यमा भिन्न छन्।",
+                "'शोध प्रस्ताव (Research Proposal)' अध्ययन सुरु गर्नुअघि भविष्यत् काल ('अध्ययनले परीक्षण गर्नेछ...') मा लेखिन्छ र समिति वा दातालाई विषयको औचित्य र विधिगत सम्भाव्यता मनाउन पेश गरिन्छ। 'शोध प्रतिवेदन / थेसिस (Research Report)' अध्ययन सकिएपछि भूतकाल ('तथ्याङ्क सङ्कलन गरियो...') मा लेखिने ६०-२५० पानाको विस्तृत अभिलेख हो जसमा प्रश्नावली र कच्चा तालिकासमेत समेटिन्छ।",
+                "'शोधपत्र / जर्नल लेख (Research Paper)' चाहिँ अनुसन्धानको प्रमुख मौलिक प्राप्तिलाई समकक्षी-समीक्षित जर्नल प्रकाशनका लागि ४,०००-८,००० शब्दमा सघन र सटीक IMRaD ढाँचामा प्रस्तुत गर्ने लेख हो।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": [
+                {
+                  "headers": [
+                    "Criterion",
+                    "Research Proposal",
+                    "Research Report (Thesis/Project)",
+                    "Research Paper (Journal Article)"
+                  ],
+                  "rows": [
+                    [
+                      "Stage of Research",
+                      "Before conducting the research (planning stage).",
+                      "After completing the research (documentation stage).",
+                      "After completing the research (publication stage)."
+                    ],
+                    [
+                      "Primary Purpose",
+                      "To gain institutional approval or research funding.",
+                      "To fulfill degree requirements or report full project results to sponsors.",
+                      "To communicate original findings concisely to the wider scholarly community."
+                    ],
+                    [
+                      "Dominant Tense",
+                      "Future tense ('will analyze', 'proposes to').",
+                      "Past tense for methods/results; present for established theory.",
+                      "Past tense for methods/results; present for general truths and implications."
+                    ],
+                    [
+                      "Typical Length",
+                      "5 to 20 pages (1,500–5,000 words).",
+                      "60 to 250+ pages.",
+                      "12 to 25 pages (4,000–8,000 words)."
+                    ],
+                    [
+                      "Key Sections",
+                      "Title, Problem Statement, Objectives, Brief Literature Review, Proposed Methodology, Work Plan/Budget.",
+                      "Preliminaries, Introduction, Extensive Literature Review, Detailed Methodology, Full Data Analysis, Conclusion, Appendices.",
+                      "Title, Abstract, Keywords, IMRaD (Introduction, Method, Results, Discussion), Conclusion, Selective References."
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ep709-syl-16",
+              "order": 16,
+              "title": "2.4 Difference Between Review Article, Research Paper, and Seminar Paper",
+              "neTitle": "२.४ समीक्षा लेख, शोधपत्र (Research Paper) र सेमिनार पत्र बीचको भिन्नता",
+              "paragraphs": [
+                "Within academic writing courses and graduate departments, scholars also need to distinguish clearly among a 'review article', an original 'research paper', and a 'seminar paper'. Each genre plays a distinct role in scholarly communication.",
+                "An original 'research paper' (empirical or primary-text research article) generates new primary knowledge (whether through surveys, interviews, experiments, or close hermeneutic analysis of primary Sanskrit or philosophical texts), and follows a formal IMRaD or thesis-driven publication format. A 'review article', by contrast, does not collect new raw data; instead, it systematically examines dozens of existing studies to synthesize consensus, evaluate debates, and uncover research gaps.",
+                "A 'seminar paper', meanwhile, is an exploratory or analytical paper prepared specifically for oral presentation and critical discussion in a classroom or academic seminar. Unlike a polished journal article, a seminar paper may present preliminary findings, test a bold new hypothesis, and leave room for peer feedback; it is written with both oral delivery (15 minutes) and scholarly dialogue in mind. After receiving critique at the seminar, a good seminar paper is often revised and expanded into a publishable research paper or review article."
+              ],
+              "neParagraphs": [
+                "यी तीनै प्राज्ञिक विधाका भूमिका अलग छन्। 'मौलिक शोधपत्र' ले सर्वेक्षण, अन्तर्वार्ता, प्रयोग वा मूल संस्कृत ग्रन्थको व्याख्यामार्फत बिल्कुलै नयाँ प्राथमिक ज्ञान उत्पादन गर्छ र IMRaD वा तर्क-प्रधान प्रकाशन ढाँचा पछ्याउँछ।",
+                "'समीक्षा लेख' ले नयाँ कच्चा डेटा सङ्कलन नगरी दर्जनौँ पूर्व-प्रकाशित अध्ययनहरूको व्यवस्थित संश्लेषण गरी सहमति, विवाद र शोध रिक्तता (Gap) देखाउँछ।",
+                "'सेमिनार पत्र' चाहिँ १५ मिनेटको मौखिक प्रस्तुति र कक्षागत/गोष्ठी बहसका लागि तयार पारिने प्रारम्भिक वा अन्वेषणात्मक मस्यौदा हो, जसमा सहपाठी-समालोचकको सुझाव लिएपछि जर्नल लेखका रूपमा परिष्कृत गरिन्छ।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": [
+                {
+                  "headers": [
+                    "Dimension",
+                    "Review Article",
+                    "Research Paper",
+                    "Seminar Paper"
+                  ],
+                  "rows": [
+                    [
+                      "Source of Material",
+                      "Existing published literature (secondary synthesis).",
+                      "Original data, fieldwork, experiments, or primary texts.",
+                      "Course readings, preliminary research, or focused conceptual inquiry."
+                    ],
+                    [
+                      "Primary Goal",
+                      "Map the field, resolve contradictions, identify research gaps.",
+                      "Answer a specific research question with original findings.",
+                      "Stimulate live seminar discussion and test emerging ideas."
+                    ],
+                    [
+                      "Review Process",
+                      "Rigorous blind peer review by journal editors/reviewers.",
+                      "Rigorous blind peer review by journal editors/reviewers.",
+                      "Screened by seminar convener/professor and critiqued live by peers/discussants."
+                    ],
+                    [
+                      "Tone & Flexibility",
+                      "Authoritative, evaluative, comprehensive.",
+                      "Formal, tight, strictly structured for permanent record.",
+                      "Scholarly yet accessible enough for oral presentation and live debate."
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ep709-syl-17",
+              "order": 17,
+              "title": "2.5 The Format of Long and Short Writing Tasks",
+              "neTitle": "२.५ लामो र छोटो प्राज्ञिक लेखन कार्यको ढाँचा",
+              "paragraphs": [
+                "Academic assignments and scholarly publications fall broadly into 'short writing tasks' and 'long writing tasks'. Knowing how formatting expectations shift with length prevents writers from writing a five-page essay like a fifty-page thesis, or vice versa.",
+                "'Short writing tasks' (ranging from 300 to 2,500 words) include short exam answers, 2-mark/8-mark responses, abstracts, critical response essays, book reviews, and standard five-paragraph essays. Because space is tight, short tasks avoid formal chapter breaks, separate title pages, or lengthy literature reviews. Instead, they rely on an immediate opening hook or thesis statement, focused body paragraphs (each carrying one clear idea supported by a concise example), and a brief, decisive concluding paragraph. In short exam answers, clarity and directness matter far more than decorative background history.",
+                "'Long writing tasks' (ranging from 3,000 words up to 60,000 words) include term research papers, seminar monographs, literature reviews, M.Phil. theses, and doctoral dissertations. Long tasks cannot rely on memory or informal flow alone; they require explicit architectural scaffolding. This includes a formal title page, abstract, numbered hierarchical headings and subheadings, an automated table of contents, systematic transitions between chapters or sections, tables and figures with numbered captions, formal in-text citations, and a complete APA or Chicago bibliography at the end."
+              ],
+              "neParagraphs": [
+                "लेखनको लम्बाइअनुसार संरचना र अपेक्षा फरक पर्दछ। 'छोटो लेखन कार्य' (३०० देखि २,५०० शब्द : जस्तै २/८ अङ्क परीक्षा उत्तर, सारांश, पुस्तक समीक्षा, छोटो निबन्ध) मा अलग अध्याय वा लामो शीर्षक-पृष्ठ राखिँदैन; बरु सिधै मूल तर्क (Thesis), एक-एक विचार बोक्ने सन्तुलित अनुच्छेद र छोटो निष्कर्ष लेखिन्छ।",
+                "'लामो लेखन कार्य' (३,००० देखि ६०,०००+ शब्द : जस्तै टर्म पेपर, सेमिनार मोनोग्राफ, एम.फिल. थेसिस, विद्यावारिधि शोधग्रन्थ) मा स्पष्ट संरचनात्मक खाका चाहिन्छ — जस्तै शीर्षक पृष्ठ, सारांश (Abstract), क्रमिक शीर्षक-उपशीर्षक, विषयसूची, अनुभाग बीचको जोडाइ, तालिका-चित्र र पूर्ण APA/Chicago सन्दर्भ सूची।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-18",
+              "order": 18,
+              "title": "2.6 Format of Dissertation (Research Report) and Journal Article (Research Paper)",
+              "neTitle": "२.६ शोधग्रन्थ (Dissertation) र जर्नल लेख (Journal Article) को ढाँचा",
+              "paragraphs": [
+                "Although a dissertation (research report) and a journal article (research paper) both present original scholarship, their internal formats differ substantially because they serve different institutional functions. Understanding both formats is crucial for graduate students who wish to convert their M.Phil. or Ph.D. thesis into published articles.",
+                "A 'dissertation or thesis' follows a classic multi-chapter book-like format divided into three macro-parts: (1) 'Preliminary Pages' (Title Page, Declaration, Supervisor's Recommendation/Approval Sheet, Acknowledgements, Abstract, Table of Contents, List of Tables/Figures, Abbreviations); (2) 'Main Body Chapters': typically Chapter 1: Introduction (Background, Problem Statement, Objectives/Questions, Significance, Delimitations, Operational Definitions), Chapter 2: Review of Literature (Thematic Review, Theoretical/Conceptual Framework, Research Gap), Chapter 3: Research Methodology (Design, Population/Sampling or Primary Texts, Data Collection Tools, Ethical Considerations), Chapter 4: Data Analysis / Textual Interpretation and Findings, and Chapter 5: Summary, Conclusions, and Recommendations; and (3) 'End Matter' (Complete References and Appendices containing questionnaires, interview transcripts, or raw data).",
+                "A 'journal article' (standard research paper manuscript) condenses that entire journey into a single, seamless structure, often modeled on the IMRaD framework (Introduction, Methods, Results, and Discussion) in empirical sciences, or a structured Argumentative Essay format in philosophy and humanities. A standard manuscript comprises: (1) Title (concise, informative, 10–15 words); (2) Author Name(s), Affiliation, and ORCID/Email; (3) 'Abstract' (150–250 words summarizing the problem, purpose, method, key findings, and main conclusion in one self-contained paragraph); (4) 'Keywords' (4–6 searchable terms); (5) 'Introduction' (context, gap, and thesis/objectives, integrating concise literature review directly); (6) 'Methodology / Framework'; (7) 'Results / Textual Analysis'; (8) 'Discussion and Implications'; (9) 'Conclusion'; and (10) 'References' (strictly only works cited in the paper)."
+              ],
+              "neParagraphs": [
+                "शोधग्रन्थ (थेसिस) पुस्तकजस्तो तीन बृहत् भागमा संरचित हुन्छ : (१) प्रारम्भिक पाना (शीर्षक, घोषणापत्र, सुपरीवेक्षक स्वीकृति, धन्यवाद, सारांश, विषयसूची, तालिका/चित्र सूची), (२) मुख्य ५ अध्याय (अध्याय १ परिचय र समस्या, अध्याय २ साहित्य समीक्षा र सैद्धान्तिक खाका, अध्याय ३ अनुसन्धान विधि र नैतिकता, अध्याय ४ तथ्याङ्क/पाठ विश्लेषण, अध्याय ५ सारांश, निष्कर्ष र सुझाव), र (३) अन्तिम भाग (विस्तृत ग्रन्थसूची र प्रश्नावली/अन्तर्वार्ता राखिएको अनुसूची/Appendices)।",
+                "जर्नल लेख चाहिँ यही सम्पूर्ण यात्रालाई छरितो, एकीकृत IMRaD वा दार्शनिक तर्क ढाँचामा समेट्दछ : (१) संक्षिप्त शीर्षक (१०-१५ शब्द), (२) लेखक र ORCID/इमेल, (३) सारांश (१५०-२५० शब्द) र ४-६ कुञ्जी शब्द, (४) परिचय (साहित्य समीक्षा र लक्ष्यसहित), (५) विधि/ढाँचा, (६) नतिजा/विश्लेषण, (७) विवेचना र सीमा, (८) निष्कर्ष, र (९) पाठभित्र उद्धृत स्रोतको मात्र सन्दर्भ सूची (References)।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": [
+                {
+                  "headers": [
+                    "Feature",
+                    "Dissertation / Thesis (Research Report)",
+                    "Journal Article (Research Paper)"
+                  ],
+                  "rows": [
+                    [
+                      "Purpose & Audience",
+                      "Degree evaluation by internal supervisors and external examiners.",
+                      "Global scholarly dissemination; evaluated by anonymous peer reviewers."
+                    ],
+                    [
+                      "Scope",
+                      "Broad, exhaustive coverage demonstrating full training in the field.",
+                      "Narrow, sharp focus on one specific research question or key finding."
+                    ],
+                    [
+                      "Literature Review",
+                      "Often an entire standalone chapter reviewing all relevant background studies.",
+                      "Concise, selective synthesis integrated directly into the Introduction."
+                    ],
+                    [
+                      "Methodology",
+                      "Detailed justification of design, sampling, instruments, and raw protocols.",
+                      "Brief, precise description sufficient only for transparency or replication."
+                    ],
+                    [
+                      "Appendices & Preliminaries",
+                      "Extensive preliminaries (approval pages, acknowledgements) and raw appendices.",
+                      "No formal dedication/acknowledgement pages (brief note only) and minimal or online-only appendices."
+                    ],
+                    [
+                      "Reference List",
+                      "Exhaustive bibliography of consulted and cited works.",
+                      "Targeted list containing strictly the sources cited inside the article."
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ep709-syl-19",
+              "order": 19,
+              "title": "2.7 Assessing Internet Sources Critically",
+              "neTitle": "२.७ इन्टरनेट स्रोतहरूको समालोचनात्मक मूल्याङ्कन (CRAAP परीक्षण)",
+              "paragraphs": [
+                "In modern research, scholars retrieve journals, e-books, government reports, and archival manuscripts online within seconds. However, the internet also hosts millions of unverified blogs, biased opinion pieces, AI-generated summaries, and predatory pseudo-journals. Relying blindly on the first search result undermines academic credibility. Therefore, every academic writer must assess internet sources critically before citing them.",
+                "One widely taught framework for evaluating online sources is the 'CRAAP Test', alongside domain and peer-review verification: (1) 'Currency': When was the page published or updated? For fast-moving fields like bibliometrics or publication ethics, outdated statistics mislead readers, though classic philosophical texts remain timeless if cited from authoritative scholarly editions. (2) 'Relevance': Does the source directly support your research level (graduate scholarship vs. high-school summary)? (3) 'Authority': Who wrote or published it? Look for academic degrees, university affiliations, institutional publishers (e.g., .edu, .ac.uk, .gov, reputable university presses, or recognized databases like JSTOR, DOAJ, and PubMed). Anonymous blogs without author credentials should be avoided.",
+                "(4) 'Accuracy': Are claims backed by citations, primary data, or peer review? Can the facts be cross-checked in independent sources? Beware of spelling errors, broken links, or fabricated quotes. (5) 'Purpose and Bias': Why does the site exist: to advance scholarly truth, or to sell a product, promote political propaganda, or attract clicks? For example, while Wikipedia is helpful for initial orientation and locating primary citations at the bottom of a page, it should never be cited as a final scholarly authority in an M.Phil. paper."
+              ],
+              "neParagraphs": [
+                "इन्टरनेटमा सेकेन्डभरमै सामग्री भेटिए पनि अज्ञान ब्लग, पक्षपाती लेख र फर्जी वेबसाइटका कारण सबै अनलाइन स्रोत सन्दर्भयोग्य हुँदैनन्। तसर्थ प्राज्ञिक लेखकले स्रोत जाँच्न प्रसिद्ध CRAAP परीक्षण प्रयोग गर्नुपर्दछ :",
+                "(१) C — Currency (ताजापन): पृष्ठ कहिले प्रकाशित वा अद्यावधिक भयो? (बिब्लियोमेट्रिक्स वा तथ्याङ्कमा ताजा वर्ष अनिवार्य; यद्यपि प्राचीन दर्शनका प्रामाणिक संस्करण कालजयी हुन्छन्), (२) R — Relevance (सान्दर्भिकता): के यो स्नातक/एम.फिल. शोध स्तरको छ?, (३) A — Authority (प्रामाणिकता/अधिकार): लेखकको योग्यता र संस्थागत पृष्ठभूमि (.edu, .gov, विश्वविद्यालय प्रेस, JSTOR, DOAJ) के छ? अनाम ब्लग त्याग्ने, (४) A — Accuracy (शुद्धता): दाबीमा सन्दर्भ, प्राथमिक डेटा र समकक्षी समीक्षा छ कि छैन?, र (५) P — Purpose (उद्देश्य/पूर्वाग्रह): उद्देश्य सत्य खोज हो कि विज्ञापन/प्रचार? विकिपिडिया प्रारम्भिक जानकारी र तलका स्रोत पत्ता लगाउन मात्र काम लाग्छ, अन्तिम प्राज्ञिक प्रमाणका रूपमा उद्धृत गर्नु हुँदैन।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-20",
+              "order": 20,
+              "title": "2.8 Critical Thinking in Academic Writing",
+              "neTitle": "२.८ प्राज्ञिक लेखनमा समालोचनात्मक सोच (Critical Thinking)",
+              "paragraphs": [
+                "Critical thinking is the intellectual engine of advanced academic writing. In everyday conversation, 'being critical' often means complaining or finding fault negatively. In academic scholarship, however, 'critical thinking' means objectively analyzing arguments, questioning hidden assumptions, checking the quality of evidence, comparing competing interpretations, and arriving at well-reasoned independent conclusions. Without critical thinking, a paper merely repeats what other writers have already said (descriptive writing) instead of advancing understanding (analytical writing).",
+                "An academic writer applies critical thinking at every stage of writing. While reading sources, the critical writer asks: 'What is the author's central claim? What evidence supports it? Is that evidence representative or cherry-picked? Does the conclusion logically follow from the premises, or is there a hidden fallacy or cultural bias?' For instance, when reading an English commentary on Sankhya or Nyaya philosophy, a critical M.Phil. researcher checks whether the translator imposed Western categories onto Sanskrit terms like 'prakriti' or 'padartha' rather than accepting the translation uncritically.",
+                "Inside the written paper itself, critical thinking is visible when the writer moves beyond summary to evaluation and synthesis. Instead of writing 'Sharma says X', a critical writer explains why Sharma's interpretation works for certain texts, where Radhakrishnan or Hiriyanna disagrees, what textual evidence resolves the disagreement, and what implications follow. Critical thinking also requires intellectual humility, acknowledging counter-arguments fairly and stating the limits of one's own study rather than pretending to hold absolute certainty."
+              ],
+              "neParagraphs": [
+                "दैनिक जीवनमा 'आलोचना' भन्नाले दोष खोज्नु बुझिए पनि प्राज्ञिक लेखनमा 'समालोचनात्मक सोच' भन्नाले तर्कको निष्पक्ष विश्लेषण गर्नु, लुकेका मान्यता जाँच्नु, प्रमाणको गुणस्तर तौलनु, प्रतिस्पर्धी व्याख्याहरू तुलना गर्नु र तर्कसङ्गत स्वतन्त्र निष्कर्षमा पुग्नु हो। यसबिना लेखन केवल 'वर्णनात्मक' मात्र रहन्छ।",
+                "पढ्ने क्रममा शोधकर्ताले सोध्छ : लेखकको मूल दाबी के हो? प्रमाण पर्याप्त छ कि छानिएको मात्र हो? के निष्कर्ष आधारवाक्यबाट तार्किक रूपमा निस्कन्छ? जस्तै पूर्वीय दर्शनको अङ्ग्रेजी अनुवाद पढ्दा अनुवादकले 'प्रकृति' वा 'पदार्थ' माथि पाश्चात्य अर्थ थोपरेका त छैनन् भनी जाँच्नुपर्छ।",
+                "लेखनभित्र समालोचनात्मक सोच तब देखिन्छ जब लेखक 'शर्माले यसो भने' मा नअड्की राधाकृष्णन् वा हिरियण्णाको मतभेद केलाउँदै मौलिक पाठगत प्रमाणले सन्तुलित निष्कर्ष निकाल्दछ र विपक्षी तर्क तथा आफ्नो सीमा इमान्दारीपूर्वक स्वीकार्दछ।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-21",
+              "order": 21,
+              "title": "2.9 Avoiding Plagiarism",
+              "neTitle": "२.९ प्लेजियारिजम (बौद्धिक चोरी) र यसबाट बच्ने उपायहरू",
+              "paragraphs": [
+                "Academic integrity rests on honesty and respect for intellectual property. 'Plagiarism' is the act of presenting someone else's words, ideas, data, arguments, tables, or creative work as one's own without proper acknowledgment and citation. Whether committed deliberately to save time or accidentally through careless note-taking, plagiarism is considered one of the most serious offenses in higher education, leading to rejected manuscripts, failed degrees, or professional disgrace.",
+                "Plagiarism takes several forms that writers must recognize: (1) 'Direct (Verbatim) Plagiarism': copying sentences word-for-word without quotation marks and citation; (2) 'Mosaic (Patchwriting) Plagiarism': copying a paragraph and merely changing a few synonyms using a thesaurus while keeping the original sentence structure; (3) 'Paraphrasing Plagiarism': rewriting someone's unique argument or insight in your own words without citing the original author; (4) 'Self-Plagiarism': resubmitting your own previously published article or graded term paper as brand-new work without disclosure; and (5) 'Unethical AI Copying': pasting unverified or unedited AI-generated text as original research.",
+                "Academic writers avoid plagiarism by practicing four disciplined habits: First, 'Careful Note-Taking': when taking notes from books or PDFs, immediately record the author, year, and exact page number, and put quotation marks around any copied phrase. Second, 'Quoting Selectively and Accurately': use exact quotation marks (or indented block quotes for 40+ words in APA 7th) only when the original wording is especially authoritative or classic, and always include page numbers. Third, 'Genuine Paraphrasing and Summarizing': read the passage, close the book, write the idea completely in your own voice and sentence structure, verify against the original to ensure accuracy without copying phrasing, and add an in-text citation. Fourth, 'Using Reference Managers and Similarity Checkers': tools such as Zotero or Mendeley ensure accurate citations, while similarity tools (e.g., Turnitin or iThenticate) help verify that no accidental textual overlap remains before submission."
+              ],
+              "neParagraphs": [
+                "अर्काको शब्द, विचार, तर्क, तथ्याङ्क, तालिका वा रचनालाई उचित श्रेय र सन्दर्भ नदिई आफ्नै रूपमा पेश गर्नु 'प्लेजियारिजम' (Plagiarism / बौद्धिक चोरी) हो। यो जानीजानी होस् वा लापरवाहीले, उच्च शिक्षामा गम्भीर नैतिक अपराध मानिन्छ।",
+                "यसका ५ रूप : (१) प्रत्यक्ष चोरी (Direct : उद्धरण चिह्न र सन्दर्भबिना हुबहु सार्नु), (२) मोजाइक / प्याचराइटिङ (Mosaic : वाक्य संरचना उही राखी केही पर्यायवाची शब्द मात्र फेर्नु), (३) सन्दर्भहीन भावानुवाद (Paraphrasing Plagiarism), (४) आत्म-चोरी (Self-Plagiarism : आफ्नै पुरानो प्रकाशित लेख वा ग्रेड पाएको काम खुलासा नगरी पुनः बुझाउनु), र (५) अनैतिक एआई प्रतिलिपि (AI text जस्ताको तस्तै सार्नु)।",
+                "बच्ने ४ अनुशासित उपाय : (१) टिपोट गर्दा नै लेखक, वर्ष र पृष्ठ संख्या लेखी हुबहु वाक्यमा चिह्न लगाउने, (२) अत्यन्त आधिकारिक वाक्य मात्र शुद्ध उद्धरण चिह्न र पृष्ठ संख्या (४०+ शब्दमा Block Quote) सहित राख्ने, (३) पुस्तक बन्द गरी विचार आफ्नै भाषा-संरचनामा मौलिक रूपले लेखी स्रोत सन्दर्भ दिने, र (४) Zotero/Mendeley तथा Turnitin/iThenticate बाट समानता जाँच गर्ने।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-22",
+              "order": 22,
+              "title": "2.10 Outlining the Ideas",
+              "neTitle": "२.१० विचारहरूको रूपरेखा निर्माण (Outlining)",
+              "paragraphs": [
+                "Before drafting a long research paper or thesis chapter, experienced writers create an 'outline', a structured blueprint showing the logical sequence of main points, sub-points, evidence, and transitions. Jumping straight into writing without an outline often produces rambling paragraphs, repetition, and missing links in the argument. Outlining saves writing time because it allows the author to test and rearrange the structure of ideas while they are still short bullets rather than rewriting twenty pages of prose.",
+                "Writers commonly use two types of outlines. A 'Topic Outline' uses brief words or noun phrases to map major sections and sub-sections quickly during early brainstorming. A 'Sentence Outline' expresses each heading and sub-point as a complete declarative sentence, forcing the writer to clarify the exact claim of each paragraph before drafting. Every formal outline follows three rules: parallelism (items at the same level share the same grammatical form), coordination (main points carry equal weight), and subordination (supporting evidence sits nested under its parent claim).",
+                "For example, an outline for a short paper on Mimamsa vs. Vedanta might look like this: I. Introduction (A. Context of Vedic hermeneutics; B. Thesis statement comparing Karma-kanda and Jnana-kanda). II. Epistemological Differences (A. Six Pramanas in Bhatta Mimamsa vs. Advaita; B. Self-validity of knowledge). III. Concept of Liberation (A. Mimamsa view of Svarga and cessation of rebirth; B. Vedanta view of Jivanmukti and Brahman-realization). IV. Conclusion (Restatement of synthesis and relevance today)."
+              ],
+              "neParagraphs": [
+                "लामो शोधपत्र लेख्नुअघि अनुभवी लेखकले 'रूपरेखा' (Outline — मुख्य बुँदा, उप-बुँदा, प्रमाण र प्रवाहको श्रेणीबद्ध खाका) तयार गर्दछन्। रूपरेखाबिना सिधै लेख्न थाल्दा दोहोरोपन, असङ्गत प्रवाह र तर्क छुट्ने समस्या आउँछ।",
+                "मुख्य दुई रूपरेखा : (१) विषय रूपरेखा (Topic Outline : संक्षिप्त नामपदावलीमा आधारित प्रारम्भिक नक्सा) र (२) वाक्य रूपरेखा (Sentence Outline : प्रत्येक बुँदालाई पूर्ण वाक्यमा लेखेको खाका, जसले अनुच्छेदको दाबी स्पष्ट पार्छ)।",
+                "औपचारिक रूपरेखाका ३ नियम : समानान्तरता (Parallelism : एउटै तहका बुँदाको व्याकरणिक रूप मिल्नु), समन्वय (Coordination : मुख्य बुँदाको स्तर बराबर हुनु), र अधीनस्थता (Subordination : सहायक प्रमाण मूल बुँदाभित्र क्रमबद्ध हुनु)।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-23",
+              "order": 23,
+              "title": "2.11 What Makes a Good Summary and Stages of Summarizing",
+              "neTitle": "२.११ उत्तम सारांश (Summary) का गुण र सारांश लेखनका चरणहरू",
+              "paragraphs": [
+                "Summarizing is an essential everyday skill in academic writing, used in literature reviews, abstracts, seminar critiques, and synthesis paragraphs. A 'summary' condenses a longer source text into a much shorter version while preserving the original author's central argument and key supporting points completely in the writer's own words.",
+                "What makes a good summary? First, 'accuracy and objectivity': it faithfully represents the original author's view without distorting it or inserting the summarizer's personal opinion (evaluation belongs in a critique, not inside a pure summary). Second, 'conciseness and selectivity': it captures only major claims and essential evidence, leaving out minor anecdotes, repetitive examples, and decorative details. Third, 'originality of phrasing': it uses fresh sentence structures and vocabulary rather than copying chunks of the source. Fourth, 'proper attribution': it begins with a clear reporting signal (e.g., 'According to Chatterjee and Datta (2016)...') and cites the source properly.",
+                "Summarizing works best when done in five systematic stages: Stage 1: 'Skim and Read Thoroughly': read the source first to grasp the overall thesis, then re-read carefully to identify section boundaries. Stage 2: 'Highlight Key Points and Delete Redundancy': underline topic sentences and main claims while crossing out secondary illustrations. Stage 3: 'Make Brief Margin Notes': jot down the core idea of each section in short keywords without looking closely at full sentences. Stage 4: 'Draft from Notes in Your Own Words': write a connected paragraph using your notes and reporting verbs. Stage 5: 'Verify and Cite': compare your draft against the original text to confirm zero factual distortion and zero copied phrasing, then insert the formal citation."
+              ],
+              "neParagraphs": [
+                "सारांश (Summary) भन्नाले लामो मूल पाठको केन्द्रीय तर्क र प्रमुख सहायक बुँदालाई लेखककै आफ्नै भाषामा संक्षिप्त रूपमा प्रस्तुत गर्नु हो। यो साहित्य समीक्षा, एब्स्ट्र्याक्ट र सेमिनार समालोचनामा सधैँ प्रयोग हुन्छ।",
+                "उत्तम सारांशका ४ गुण : (१) शुद्धता र वस्तुनिष्ठता (मूल लेखकको मत नबिगार्ने र निजी मूल्याङ्कन नघुसाउने), (२) संक्षिप्तता र चयनशीलता (अनावश्यक उदाहरण र दोहोराइ छाड्ने), (३) भाषाको मौलिकता (स्रोतका वाक्य नसार्ने), र (४) स्पष्ट श्रेय (स्रोत उल्लेख र उद्धरण गर्ने)।",
+                "सारांश लेखनका ५ चरण : (१) मूल पाठ सरसर्ती र गहिराइमा पढ्ने, (२) मुख्य दाबी रेखांकन गरी गौण उदाहरण हटाउने, (३) किनारामा छोटा कुञ्जी शब्दमा नोट बनाउने, (४) मूल पुस्तक बन्द गरी आफ्नै शब्द र रिपोर्टिङ क्रियाबाट ड्राफ्ट लेख्ने, र (५) मूलसँग भिडाई तथ्य-शुद्धता र सन्दर्भ प्रमाणित गर्ने।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-24",
+              "order": 24,
+              "title": "2.12 Organizing Paragraphs and Linking Paragraphs Together",
+              "neTitle": "२.१२ अनुच्छेद सङ्गठन (TEEL/PEEL) र अनुच्छेदहरू जोड्ने कला",
+              "paragraphs": [
+                "The paragraph is the basic building block of clear academic prose. A well-organized academic paragraph focuses on a single unified idea, unlike newspaper writing, where one-sentence paragraphs are common, or disorganized student essays, where five unrelated topics are crammed into one giant block of text. Most effective academic paragraphs follow the 'PEEL' or 'TEEL' structure: Topic sentence (introducing the main idea), Explanation (clarifying the concept or reasoning), Evidence/Example (textual quotation, statistic, or concrete case), and Link (connecting back to the paper's thesis or forward to the next paragraph).",
+                "A paragraph achieves internal quality through 'unity' (every sentence serves the topic sentence) and 'coherence' (sentences flow smoothly from known information to new information). To prevent a paper from reading like disconnected boxes, writers must also master 'linking paragraphs together'. Smooth inter-paragraph linkage relies on four techniques: (1) 'Transitional Words and Phrases' at the start of a new paragraph (such as 'However', 'Furthermore', 'In contrast', 'Consequently'); (2) 'Echoing or Repetition of Key Concepts' (picking up a key noun or idea from the last sentence of Paragraph A in the first sentence of Paragraph B); (3) 'Demonstrative Pronouns with Nouns' (writing 'This limitation...', 'Such dualism...', rather than a vague standalone 'This'); and (4) 'Logical Signposting' ('Having examined Sankhya metaphysics, we now turn to Yoga practice...')."
+              ],
+              "neParagraphs": [
+                "स्पष्ट प्राज्ञिक गद्यको आधारशिला व्यवस्थित 'अनुच्छेद' हो। असल प्राज्ञिक अनुच्छेदले एउटै एकीकृत विचार प्रस्तुत गर्छ र प्रायः TEEL / PEEL ढाँचा अपनाउँछ : Topic sentence (मुख्य विषय-वाक्य), Explanation (अवधारणा व्याख्या), Evidence/Example (प्रमाण वा उदाहरण), र Link (शोध-वाक्य वा अर्को अनुच्छेदसँग जोडाइ)।",
+                "अनुच्छेदभित्र विषय-वाक्यप्रति बफादार 'एकता' (Unity) र चिनिएको जानकारीबाट नयाँ जानकारीतिर बग्ने 'सुसङ्गति' (Coherence) हुनैपर्छ। अनुच्छेदहरू बीचको चिल्लो जोडाइका ४ विधि : (१) संयोजक शब्द (However, Furthermore, In contrast, Consequently), (२) अघिल्लो अनुच्छेदको अन्त्यको मुख्य शब्द पछिल्लो सुरुमा प्रतिध्वनि गर्ने, (३) 'This limitation...' वा 'Such dualism...' जस्ता संज्ञासहितका दर्शक सर्वनाम, र (४) स्पष्ट मार्ग-संकेत (Signposting : 'साङ्ख्यपछि अब योगतर्फ लागौँ...')।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": [
+                {
+                  "headers": [
+                    "Logical Relationship",
+                    "Useful Linking / Transitional Expressions"
+                  ],
+                  "rows": [
+                    [
+                      "Addition / Continuation",
+                      "Furthermore, moreover, in addition, similarly, equally important."
+                    ],
+                    [
+                      "Contrast / Concession",
+                      "However, in contrast, conversely, nevertheless, although, whereas, despite this."
+                    ],
+                    [
+                      "Cause and Effect",
+                      "Therefore, consequently, as a result, thus, hence, owing to this."
+                    ],
+                    [
+                      "Illustration / Example",
+                      "For instance, for example, specifically, to illustrate, notably."
+                    ],
+                    [
+                      "Summary / Conclusion",
+                      "In conclusion, overall, to synthesize, taken together, ultimately."
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ep709-syl-25",
+              "order": 25,
+              "title": "2.13 Writing Effective Introductions and Conclusions",
+              "neTitle": "२.१३ प्रभावकारी परिचय (Introduction) र निष्कर्ष (Conclusion) लेखन",
+              "paragraphs": [
+                "The introduction and conclusion frame the entire academic paper, creating the crucial first and final impressions on examiners and peer reviewers. A weak introduction leaves the reader confused about why the paper matters, while an abrupt conclusion leaves the argument feeling unfinished.",
+                "An effective 'Introduction' typically follows John Swales's famous 'CARS' (Create a Research Space) funnel model, moving smoothly from broad context to narrow focus. First, establish the general academic territory and explain why the topic is important. Second, narrow down by briefly reviewing what previous scholars have established and identifying a specific gap, controversy, or unresolved question. Third, occupy that niche by stating the paper's clear purpose, research questions, methodology, and 'thesis statement' (central argument), often closing with a brief roadmap outlining the sections that follow.",
+                "An effective 'Conclusion' reverses that funnel, moving from the specific findings of the paper back out to broader significance. A strong conclusion performs three tasks: (1) it restates the central thesis and synthesizes the main findings in fresh words (without copying the introduction verbatim); (2) it explains the broader theoretical, educational, or practical implications of those findings; and (3) it notes any honest limitations of the study and recommends concrete directions for future research. Crucially, a conclusion must never introduce completely new data, new citations, or unexamined arguments at the very last minute."
+              ],
+              "neParagraphs": [
+                "परिचय र निष्कर्षले सम्पूर्ण शोधपत्रलाई चौकोसमा सजाउँछन्। कमजोर परिचयले पाठकलाई 'किन लेखियो?' भनी अल्मल्याउँछ भने अपुरो निष्कर्षले तर्क अधुरो छोड्दछ।",
+                "प्रभावकारी परिचयले John Swales को प्रसिद्ध 'CARS' (Create a Research Space — सोली/Funnel ढाँचा) पछ्याउँछ : (Move 1) बृहत् विषय-क्षेत्र र महत्त्व स्थापना गर्ने, (Move 2) पूर्व-अध्ययनको सार दिई विशिष्ट शोध रिक्तता (Gap) वा विवाद देखाउने, र (Move 3) उद्देश्य, शोध प्रश्न, विधि, मुख्य थीसिस कथन र खण्ड-संकेतद्वारा त्यो रिक्तता भर्ने।",
+                "प्रभावकारी निष्कर्षले उल्टो सोली ढाँचामा तीन काम गर्छ : (१) परिचय नसारी मौलिक शब्दमा केन्द्रीय तर्क र मुख्य प्राप्ति संश्लेषण गर्ने, (२) सैद्धान्तिक वा व्यावहारिक महत्त्व खुलाउने, र (३) अध्ययनका सीमा स्वीकार्दै भविष्यको शोध मार्ग सुझाउने। निष्कर्षमा कहिल्यै नयाँ कच्चा तथ्याङ्क वा नयाँ सन्दर्भ थप्नु हुँदैन।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-26",
+              "order": 26,
+              "title": "2.14 Argument and Discussion, and the Language of Discussion",
+              "neTitle": "२.१४ तर्क-विवेचना र विमर्शको प्राज्ञिक भाषा (Hedging)",
+              "paragraphs": [
+                "At the graduate level, strong academic writing goes beyond reporting facts to constructing a reasoned 'argument and discussion'. An academic argument is not a personal quarrel; it is a disciplined chain of reasoning consisting of a debatable 'claim' (thesis), verifiable 'evidence' (data, quotations, logical analysis), 'warrants' (explanations showing how the evidence proves the claim), and respectful engagement with 'counter-arguments' and 'rebuttals'. In the Discussion section of a paper, the writer interprets what the results mean, compares them with prior literature, explains unexpected findings, and evaluates competing viewpoints fairly.",
+                "To convey scholarly fairness and precision, writers use a specialized register known as 'the language of discussion'. Two features define this language: 'hedging (cautious language)' and 'neutral reporting verbs'. Because absolute certainty is rare in humanities and social science research, scholars avoid arrogant absolutes like 'always', 'never', or 'undoubtedly proves'. Instead, they use cautious modals ('may', 'might', 'could'), cautious verbs ('suggests', 'indicates', 'appears to'), and qualifying adverbs ('frequently', 'largely', 'to a certain extent'). For instance, writing 'These findings suggest that daily meditation reduces perceived anxiety' is far more academically defensible than writing 'Meditation cures all mental illness'.",
+                "Likewise, academic writers vary reporting verbs to signal their stance toward cited authors accurately: neutral verbs ('states', 'observes', 'notes', 'describes'), supportive verbs ('demonstrates', 'establishes', 'confirms'), or tentative/critical verbs ('claims', 'argues', 'contends', 'assumes'). Combining balanced counter-arguments ('While some scholars contend that..., textual evidence indicates that...') with measured language gives academic writing genuine authority."
+              ],
+              "neParagraphs": [
+                "स्नातकोत्तर र शोध स्तरमा प्राज्ञिक तर्क भन्नाले व्यक्तिगत झगडा होइन, बरु 'दाबी' (Claim/Thesis), प्रमाणित 'आधार' (Evidence), 'तार्किक जोडाइ' (Warrant) र 'प्रति-तर्कको न्यायपूर्ण खण्डन' (Rebuttal) को अनुशासित शृङ्खला हो। विवेचना (Discussion) खण्डमा नतिजाको अर्थ खोलिन्छ, पूर्व-शोधसँग तुलना गरिन्छ र सीमा बताइन्छ।",
+                "विमर्शको भाषामा दुई मुख्य गुण हुन्छन् : (१) 'सावधान भाषा / Hedging' — मानविकी र समाजशास्त्रमा अन्धो निरपेक्ष दाबी ('सधैँ', 'निःसन्देह प्रमाणित गर्छ') नगरी विनम्र र सटीक भाषा ('may, might, suggests, indicates, tends to') प्रयोग गर्नु; जस्तै 'ध्यानले चिन्ता घटाउने सङ्केत दिन्छ' लेख्नु 'ध्यानले सबै रोग निको पार्छ' भन्नुभन्दा प्राज्ञिक रूपमा सुरक्षित हुन्छ।",
+                "(२) 'निष्पक्ष र सटीक रिपोर्टिङ क्रियापद' — तटस्थ ('states, observes, notes'), समर्थक ('demonstrates, establishes') र आलोचक/अनुमानित ('claims, contends, assumes') क्रियाको विवेकपूर्ण छनोट गर्नु।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-27",
+              "order": 27,
+              "title": "2.15 Rewriting and Proofreading: Common Types of Errors in Student Writing",
+              "neTitle": "२.१५ पुनःलेखन (Rewriting) र प्रुफरिडिङ (Proofreading) तथा सामान्य त्रुटि",
+              "paragraphs": [
+                "Good academic writing is rarely produced in a single sitting; it emerges through disciplined 'rewriting' (revision) and meticulous 'proofreading'. Although beginners often treat these two words as synonyms, they happen at different stages. 'Rewriting (Revision)' focuses on big-picture improvements: rethinking weak arguments, reordering messy paragraphs, deleting repetitive sentences, strengthening topic sentences, expanding thin evidence, and tightening clarity. 'Proofreading', by contrast, is the final surface-level inspection performed after all ideas and revisions are locked in. By definition, proofreading is the careful, word-by-word checking of a finished manuscript to eliminate mechanical errors in grammar, spelling, punctuation, capitalization, formatting, and citation consistency before submission.",
+                "Useful points of improvement during rewriting include checking whether every paragraph directly answers the research question, replacing vague pronouns ('it', 'they', 'this') with clear nouns, converting wordy passive strings into crisp sentences where appropriate, and verifying that every table and heading matches the text. During final proofreading (best done slowly after taking a short break from the screen, or by reading aloud), writers must watch closely for the most common errors found in student manuscripts:"
+              ],
+              "neParagraphs": [
+                "उत्कृष्ट प्राज्ञिक लेखन एकै बसाइमा बन्दैन; यो अनुशासित 'पुनःलेखन' (Rewriting/Revision) र सूक्ष्म 'प्रुफरिडिङ' (Proofreading) बाट जन्मन्छ। यी एउटै चरण होइनन् : 'पुनःलेखन' ठूलो (Macro) स्तरको सुधार हो जसमा कमजोर तर्क सच्याउने, अनुच्छेद क्रम मिलाउने, दोहोराइ हटाउने र प्रमाण थप्ने काम गरिन्छ।",
+                "'प्रुफरिडिङ' चाहिँ सम्पूर्ण विचार र ढाँचा पक्का भइसकेपछि अन्त्यमा गरिने सूक्ष्म (Micro) शब्द-प्रति-शब्द जाँच हो, जसले हिज्जे, व्याकरण, कर्ता-क्रिया मेल (Subject-Verb Agreement), काल (Tense), विरामचिह्न (Comma splice / Run-on), अस्पष्ट सर्वनाम ('this/it') र सन्दर्भ सूची मिलानमा रहेका प्राविधिक त्रुटि निर्मूल पार्छ।",
+                "थकानपछि विश्राम लिएर वा ठूलो स्वरमा पढेर (वा अन्त्यबाट पछाडितिर वाक्य जाँचेर) प्रुफरिडिङ गर्दा आँखाले सधैँ झुक्किने सूक्ष्म गल्ती पनि सहजै भेटिन्छन्।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": [
+                {
+                  "headers": [
+                    "Type of Common Error",
+                    "Incorrect Example",
+                    "Corrected Academic Version"
+                  ],
+                  "rows": [
+                    [
+                      "Subject–Verb Agreement",
+                      "The collection of ancient manuscripts are preserved.",
+                      "The collection of ancient manuscripts is preserved."
+                    ],
+                    [
+                      "Run-on / Comma Splice",
+                      "Sankhya is dualistic, Yoga accepts Ishvara.",
+                      "Sankhya is dualistic; however, Yoga accepts Ishvara."
+                    ],
+                    [
+                      "Sentence Fragment",
+                      "Although the seminar covered twenty research papers.",
+                      "Although the seminar covered twenty research papers, time remained limited."
+                    ],
+                    [
+                      "Informal Contractions & Slang",
+                      "Don't forget that kids learn lots of stuff in seminars.",
+                      "Researchers must recognize that students gain substantial insight in seminars."
+                    ],
+                    [
+                      "Dangling / Misplaced Modifier",
+                      "Running late, the seminar hall seemed far away.",
+                      "Running late, the presenter felt that the seminar hall was far away."
+                    ],
+                    [
+                      "Tense & Citation Inconsistency",
+                      "Bailey (2018) argued that paraphrasing was vital. (inconsistent with APA present/past convention)",
+                      "Bailey (2018) argues that paraphrasing is vital (consistent literary/scholarly present)."
+                    ],
+                    [
+                      "Spelling / Homophone Errors",
+                      "Their are many principals in Nyaya philosophy.",
+                      "There are many principles in Nyaya philosophy."
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ep709-syl-28",
+              "order": 28,
+              "title": "2.16 Style Guidelines",
+              "neTitle": "२.१६ लेखन शैली निर्देशिका (Style Guidelines र APA 7th)",
+              "paragraphs": [
+                "Every university department, conference, and scholarly journal enforces specific 'style guidelines' so that published work looks uniform, professional, and easy to verify. Style guidelines govern two levels of writing: mechanical prose style and formal documentation style (such as APA 7th Edition, MLA 9th Edition, or Chicago Style).",
+                "At the level of prose style, academic guidelines recommend: (1) using clear, concise, active-voice sentences whenever clarity benefits, while reserving passive voice for moments when the action matters more than the actor (e.g., 'Surveys were distributed to 120 participants'); (2) avoiding gender-biased or discriminatory language (using 'humankind' or 'researchers... they' instead of universal 'mankind/he'); (3) spelling out numbers under ten in prose while using numerals for data, dates, and pages; and (4) maintaining consistent spelling (either American or British English consistently throughout the manuscript, rather than mixing 'organize' and 'organise' on the same page).",
+                "At the level of documentation and formatting, researchers in social sciences, education, and interdisciplinary Eastern Philosophy programs commonly follow 'APA 7th Edition' (American Psychological Association). APA 7th specifies standard 1-inch margins, legible fonts such as Times New Roman 12 pt, clear heading hierarchies, author-date in-text citations such as (Bailey, 2018, p. 45), exact block-quote indentation for quotations of 40 words or more, and an alphabetical hanging-indented Reference list where every in-text citation matches an end reference entry cleanly. Careful adherence to style guidelines signals scholarly professionalism to examiners and journal editors alike."
+              ],
+              "neParagraphs": [
+                "विश्वविद्यालय र जर्नलहरूले एकरूपता, विश्वसनीयता र सहज जाँचका लागि कडा शैली नियम लागू गर्दछन्, जसले गद्य शैली र सन्दर्भ प्रणाली दुवै समेट्छ।",
+                "गद्य शैलीका नियम : (१) स्पष्ट हुने ठाउँमा सक्रिय वाच्य (Active Voice) र कार्य मुख्य भएको विधि खण्डमा कर्मवाच्य (Passive Voice) बीच सन्तुलन, (२) लैङ्गिक वा जातिगत पूर्वाग्रहरहित (Bias-free) भाषा ('mankind' को साटो 'humankind', एकवचन 'they'), (३) दसभन्दा साना संख्या अक्षरमा र डेटा/पृष्ठ/मिति अङ्कमा, र (४) पूरै लेखमा एउटै अङ्ग्रेजी हिज्जे (या त American या British) कायम राख्ने।",
+                "सन्दर्भ प्रणालीमा मानविकी तथा सामाजिक शास्त्रमा प्रायः APA 7th Edition प्रचलित छ : १-इन्च मार्जिन, Times New Roman 12 pt, स्पष्ट शीर्षक तह, पाठभित्र (Author, Year, p. XX) उद्धरण, ४०+ शब्दको Block Quote, र अन्त्यमा वर्णानुक्रमअनुसार Hanging Indent सन्दर्भ सूची (जहाँ पाठमा उद्धृत हरेक स्रोत अन्त्यमा हुनैपर्छ)।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep709-unit-3",
+      "unitNumber": 3,
+      "title": "Unit III: Publication (Article Publication & Journal Quality)",
+      "neTitle": "एकाइ ३ : प्राज्ञिक प्रकाशन र जर्नलको गुणस्तर मूल्याङ्कन",
+      "hoursLabel": "Module III (~8 Hours)",
+      "neHoursLabel": "मोड्युल ३ (करिब ८ घण्टा)",
+      "officialSyllabusBullets": [
+        "Journal and its quality: Impact Factor (JIF), SCImago Journal Rank (SJR), Article Influence Score, H-index",
+        "Journal indexing databases (Web of Science, Scopus, DOAJ, PubMed, NepJOL) & avoiding predatory journals"
+      ],
+      "neOfficialSyllabusBullets": [
+        "जर्नल र यसको गुणस्तर : Impact Factor (JIF), SJR, Article Influence Score र H-index",
+        "जर्नल अनुक्रमणिका डाटाबेस (WoS, Scopus, DOAJ, NepJOL) र प्रीडेटरी जर्नलबाट बच्ने उपाय"
+      ],
+      "chapters": [
+        {
+          "id": "ep709-ch-3",
+          "title": "Unit III: Publication (Article Publication & Journal Quality)",
+          "neTitle": "एकाइ ३ : प्राज्ञिक प्रकाशन र जर्नलको गुणस्तर मूल्याङ्कन",
+          "topics": [
+            {
+              "id": "ep709-syl-29",
+              "order": 29,
+              "title": "3.1 The Academic Publication Process and Assessing Journal Quality",
+              "neTitle": "३.१ प्राज्ञिक प्रकाशन प्रक्रिया र जर्नल गुणस्तर मूल्याङ्कन",
+              "paragraphs": [
+                "Completing a strong research paper is only half of the academic journey; the second half is publishing it in a reputable, peer-reviewed scholarly journal so that fellow researchers, students, and policy thinkers can read, test, and build upon the work. In the publication workflow, the author selects a suitable journal whose scope matches the paper, formats the manuscript according to the journal's 'Author Guidelines', submits it through an editorial portal, and undergoes 'peer review', usually double-blind peer review, in which neither the author nor the expert reviewers know each other's identities. Based on reviewer reports, the editor makes a decision: accept, minor revision, major revision, or reject.",
+                "Because thousands of academic journals exist worldwide (ranging from highly prestigious international publications to low-quality 'predatory' journals that publish anything for a quick fee without genuine peer review), researchers and universities need reliable ways to measure 'journal quality'. Broadly, journal quality is evaluated through two complementary mechanisms: 'qualitative expert judgment' (rigor of the editorial board, double-blind peer review integrity, COPE ethical compliance, publisher reputation) and 'quantitative bibliometric indicators' (citation-based metrics that measure how frequently and influentially a journal's articles are cited by other scholars).",
+                "Among quantitative metrics, four major indicators appear in the syllabus and international research evaluation: Journal Impact Factor (JIF), SCImago Journal Rank (SJR), Article Influence Score (AIS), and the H-Index. Understanding how each metric works, and what its limitations are, protects researchers from misusing numbers or falling victim to fake metrics."
+              ],
+              "neParagraphs": [
+                "शोधपत्र पूरा गर्नु आधा यात्रा मात्र हो; बाँकी यात्रा त्यसलाई प्रतिष्ठित, समकक्षी-समीक्षित (Peer-Reviewed) जर्नलमा प्रकाशित गर्नु हो। प्रक्रियामा लेखकले विषय सुहाउँदो जर्नल छानी निर्देशअनुसार पाण्डुलिपि पठाउँछ, अनि सम्पादकले प्रारम्भिक जाँच (Desk Check) गरी 'दोहोरो-अन्धा समकक्षी समीक्षा' (Double-Blind Peer Review : लेखक र समीक्षक एकअर्काप्रति अज्ञात रहने) मा पठाउँछन्। समीक्षक प्रतिवेदनपछि स्वीकृत, आंशिक सुधार, बृहत् सुधार वा अस्वीकार निर्णय हुन्छ।",
+                "हजारौँ जर्नलमध्ये असल र शिकारी (Predatory) जर्नल छुट्याउन जर्नल गुणस्तर दुई तरिकाले जाँचिन्छ : (क) गुणात्मक मूल्याङ्कन (सम्पादकमण्डल योग्यता, निष्पक्ष समीक्षा, COPE नैतिकता, प्रकाशक प्रतिष्ठा र डाटाबेस सूचीकरण), र (ख) परिमाणात्मक बिब्लियोमेट्रिक सूचक (JIF, SJR, AIS, H-Index)।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            },
+            {
+              "id": "ep709-syl-30",
+              "order": 30,
+              "title": "3.2 Major Journal Quality Metrics: Impact Factor, SJR, Article Influence, and H-Index",
+              "neTitle": "३.२ जर्नल गुणस्तरका ४ प्रमुख सूचक : JIF, SJR, AIS र H-Index",
+              "paragraphs": [
+                "1. 'Journal Impact Factor (JIF)': Developed originally by Eugene Garfield and published annually by Clarivate Analytics in the Journal Citation Reports (JCR) for journals indexed in Web of Science, the Impact Factor measures the average number of citations received per recently published article in a journal. Specifically, a journal's 2-year Impact Factor in a given year (say, 2025) is calculated by dividing the total citations in 2025 to articles published in that journal during 2023 and 2024 by the total number of 'citable items' (research and review articles) published in those two years. For example, if a journal published 100 articles in 2023–2024 and received 300 citations to them in 2025, its JIF is 3.0. While widely respected, JIF has well-known limitations: it treats all citations equally regardless of the citing journal's prestige, uses a narrow two-year window (disadvantaging humanities and philosophy where citations grow slowly), and can be skewed by a handful of viral review articles.",
+                "2. 'SCImago Journal Rank (SJR)': Powered by Elsevier's Scopus database and developed by the SCImago research group, SJR improves upon the simple Impact Factor by applying a prestige-weighted PageRank-like algorithm over a three-year citation window. In SJR, not all citations carry equal weight: one citation coming from a top-ranked international journal counts for far more than one citation from a low-tier journal. Furthermore, SJR normalizes for field-specific citation habits (since medicine cites heavily while philosophy cites slowly) and limits excessive self-citations. Based on SJR scores within each subject category, journals are ranked into four quartiles: Q1 (top 25%), Q2 (25–50%), Q3 (50–75%), and Q4 (bottom 25%).",
+                "3. 'Article Influence Score (AIS)': Derived from Clarivate's Eigenfactor dataset (using a five-year citation window in Web of Science), the Article Influence Score measures the average influence of each individual article in a journal during the first five years after publication. Like SJR, AIS weights citations by the prestige of the citing journals and excludes journal self-citations. What makes AIS intuitive is its scale: the average article across the entire Web of Science database has an Article Influence Score of 1.00. Therefore, an AIS of 2.50 means that articles in that journal exert 2.5 times more scholarly influence than the average indexed article, while an AIS of 0.40 indicates below-average influence.",
+                "4. 'H-Index (Hirsch Index)': Proposed by physicist Jorge E. Hirsch in 2005, the H-Index was originally designed to measure an individual researcher's combined productivity and citation impact, and is now widely applied to journals as well (e.g., Google Scholar's h5-index or SCImago's journal H-index). A journal (or author) has an H-Index of h if h of its published articles have each received at least h citations. For instance, a journal with an H-Index of 20 has published at least 20 articles that have each been cited 20 or more times. Unlike JIF, the H-Index cannot be inflated by a single lucky paper, because raising h requires sustained quality across many articles. However, older journals naturally accumulate higher H-indices than newer journals."
+              ],
+              "neParagraphs": [
+                "१. Journal Impact Factor (JIF - Clarivate Web of Science) : Eugene Garfield द्वारा विकसित; कुनै वर्ष (जस्तै २०२५) अघिल्ला २ वर्ष (२०२३-२०२४) मा प्रकाशित लेखहरूले पाएको कुल उद्धरणलाई ती २ वर्षका 'उद्धरणयोग्य लेख' सङ्ख्याले भाग गर्दा आउने औसत (जस्तै ३०० / १०० = ३.०)। सीमा : २-वर्षे छोटो अवधिले बिस्तारै उद्धृत हुने दर्शनशास्त्रलाई मर्का पार्छ र सबै उद्धरणलाई समान मान्छ।",
+                "२. SCImago Journal Rank (SJR - Elsevier Scopus) : ३ वर्षे अवधिमा PageRank जस्तै प्रतिष्ठा-भारित (Prestige-weighted) गणना गर्छ। प्रतिष्ठित जर्नलको १ उद्धरणले कमजोर जर्नलको भन्दा बढी मूल्य बोक्छ, विषय-अनुसार समायोजन गर्छ र Q1 (उत्कृष्ट २५%), Q2, Q3, Q4 क्वाट्राइलमा वर्गीकरण गर्छ।",
+                "३. Article Influence Score (AIS - Eigenfactor/WoS) : ५ वर्षे अवधिमा प्रत्येक लेखको औसत प्रभाव नाप्छ, जर्नलको आत्म-उद्धरण हटाउँछ, र सम्पूर्ण WoS को औसत आधार `१.००` मान्छ (AIS २.५० = औसतभन्दा २.५ गुणा प्रभावशाली)।",
+                "४. H-Index (Jorge Hirsch, 2005) : लेखक वा जर्नलका कम्तीमा 'h' वटा लेखले कम्तीमा 'h' पटक उद्धरण पाएमा H-Index 'h' हुन्छ (जस्तै H=२० भन्नाले २० लेखमा कम्तीमा २०-२० उद्धरण)। एउटै भाइरल लेखले कृत्रिम बढाउन नसक्ने भएकाले निरन्तर उत्पादकत्व र गुणस्तर सँगै नाप्दछ।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": [
+                {
+                  "headers": [
+                    "Metric",
+                    "Database / Provider",
+                    "Time Window & Formula Principle",
+                    "Key Strength & Limitation"
+                  ],
+                  "rows": [
+                    [
+                      "Journal Impact Factor (JIF)",
+                      "Web of Science / Clarivate (JCR)",
+                      "2 years (or 5-year JIF); average citations per citable paper.",
+                      "Strength: Widely recognized global standard.\nLimitation: Unweighted citations; biased against slow-citing humanities; 2-year window is short."
+                    ],
+                    [
+                      "SCImago Journal Rank (SJR)",
+                      "Scopus / SCImago",
+                      "3 years; weighted by prestige of citing journal and normalized by field.",
+                      "Strength: Evaluates citation quality, caps self-citations, divides journals into Q1–Q4 quartiles.\nLimitation: Dependent on Scopus coverage."
+                    ],
+                    [
+                      "Article Influence Score (AIS)",
+                      "Web of Science / Eigenfactor",
+                      "5 years; weighted influence per article normalized so database mean = 1.00.",
+                      "Strength: Long 5-year window, excludes self-citations, easy benchmark against 1.00.\nLimitation: Only covers Web of Science journals."
+                    ],
+                    [
+                      "H-Index",
+                      "Scopus, Web of Science, Google Scholar",
+                      "Cumulative (or 5-year h5); h articles cited at least h times each.",
+                      "Strength: Balances quantity and sustained impact; resists single-outlier distortion.\nLimitation: Favors older journals/senior scholars over new ones."
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ep709-syl-31",
+              "order": 31,
+              "title": "3.3 Journal Indexing Databases and Avoiding Predatory Journals",
+              "neTitle": "३.३ जर्नल सूचीकरण डाटाबेस र शिकारी (Predatory) जर्नलबाट सुरक्षा",
+              "paragraphs": [
+                "A 'journal indexing database' is a curated digital catalog that verifies, stores, and links bibliographic metadata (titles, abstracts, keywords, authors, DOIs, and citations) of vetted academic journals so that researchers worldwide can discover trustworthy literature easily. Being indexed in a respected database serves as an external stamp of quality because indexing agencies screen applicant journals for regular publication schedules, transparent peer review, qualified editorial boards, ISSN registration, and ethical standards.",
+                "Major international and regional indexing databases include: (1) 'Web of Science (Clarivate Analytics)': comprising the Science Citation Index Expanded (SCIE), Social Sciences Citation Index (SSCI), Arts & Humanities Citation Index (AHCI), and Emerging Sources Citation Index (ESCI), renowned as the strictest gold-standard citation database; (2) 'Scopus (Elsevier)': the largest curated abstract and citation database covering science, social sciences, humanities, and global peer-reviewed journals; (3) 'DOAJ (Directory of Open Access Journals)': a respected community-curated index exclusively for legitimate, peer-reviewed open-access journals that charge no hidden barriers to readers; (4) 'PubMed / MEDLINE' (for biomedical and health sciences); (5) 'ERIC' (Education Resources Information Center, for educational research); (6) 'JSTOR and Philosopher's Index' (vital for philosophy, religion, and humanities); (7) 'Google Scholar' (a broad web-based academic search engine, useful for discovery, though less strictly vetted); and (8) 'NepJOL (Nepal Journals Online)' and national university commission lists (such as Nepal's UGC recognized peer-reviewed journal list), which index credible Nepali and South Asian scholarship.",
+                "Finally, every M.Phil. scholar must learn to spot and avoid 'predatory journals'. Predatory journals exploit authors (especially early-career researchers under publication pressure) by sending flattering spam emails promising 'rapid 48-hour publication' in exchange for Article Processing Charges (APCs) without real peer review. Warning signs of predatory journals include: claiming fake metrics like 'Global Impact Factor' or 'Universal Impact Factor' instead of authentic Clarivate JIF or Scopus SJR; missing or false claims of indexing in DOAJ, Scopus, or Web of Science; unusually broad scopes accepting physics, poetry, and philosophy in the same issue; hidden fees disclosed only after acceptance; and grammatical errors on the journal website. Checking a journal directly inside mjl.clarivate.com, scopus.com, doaj.org, or nepjol.info ensures that an author's hard work appears in a genuinely respected venue."
+              ],
+              "neParagraphs": [
+                "जर्नल सूचीकरण (Indexing) डाटाबेस भन्नाले नियमित प्रकाशन, समकक्षी समीक्षा र ISSN/DOI मापदण्ड पूरा गरेका विश्वसनीय जर्नलहरूको प्रमाणित डिजिटल भण्डार हो। प्रमुख विश्वसनीय डाटाबेस : Web of Science (SCIE, SSCI, AHCI, ESCI), Scopus (सबैभन्दा बृहत् समीक्षा डाटाबेस), DOAJ (प्रमाणित Open Access जर्नल), PubMed/MEDLINE, ERIC, JSTOR र Philosopher's Index (दर्शनका लागि प्रमुख), Google Scholar (खोजका लागि उपयोगी तर कडा जाँच नभएको), र नेपालको आधिकारिक NepJOL तथा UGC मान्यताप्राप्त सूची।",
+                "'शिकारी (Predatory) जर्नल' ले शोधकर्तालाई '४८ घण्टामा छिटो प्रकाशन' को लोभ्याउने इमेल पठाई वास्तविक समकक्षी समीक्षाबिना नै Article Processing Charge (APC) असुल्छन्। ५ रातो झण्डा : (१) Global Impact Factor जस्ता नक्कली सूचक दाबी, (२) WoS/Scopus/DOAJ मा नभएको झुट्टा दाबी, (३) एउटै अङ्कमा भौतिकशास्त्र, कविता र दर्शन सबै छाप्ने, (४) स्वीकृतिपछि मात्र लुकेको शुल्क माग्ने, र (५) व्याकरण त्रुटियुक्त वेबसाइट। सधैँ mjl.clarivate.com, scopus.com, doaj.org र nepjol.info मा प्रत्यक्ष ISSN रुजु गर्नुपर्छ।"
+              ],
+              "bullets": [],
+              "neBullets": [],
+              "sutras": [],
+              "callouts": [],
+              "tables": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "totalChapters": 3,
+  "totalTopics": 31,
+  "totalTables": 9
+}

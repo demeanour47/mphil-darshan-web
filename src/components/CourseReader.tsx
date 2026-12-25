@@ -4,21 +4,32 @@ import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import {
   Bookmark,
+  BookMarked,
   BookOpen,
   CheckCircle2,
   ChevronDown,
   ChevronUp,
   Circle,
+  Columns2,
   Eye,
-  Filter,
+  Flame,
   Globe,
   HelpCircle,
   Lightbulb,
   Printer,
   Sparkles,
 } from "lucide-react";
-import type { CourseData, ParagraphBlock, TopicItem, TopicKind } from "@/types/mphil";
+import type {
+  CourseCheatingCode,
+  CourseData,
+  CourseSyllabusData,
+  ParagraphBlock,
+  TopicItem,
+  TopicKind,
+} from "@/types/mphil";
 import { useStudyProgress } from "@/lib/storage";
+import { SyllabusPane } from "@/components/SyllabusPane";
+import { CheatingCodeView } from "@/components/CheatingCodeView";
 
 const COURSE_BANNER: Record<string, string> = {
   ep705: "from-amber-600 via-orange-600 to-red-600",
@@ -26,6 +37,36 @@ const COURSE_BANNER: Record<string, string> = {
   ep707: "from-rose-600 via-pink-600 to-purple-700",
   ep708: "from-violet-600 via-indigo-600 to-blue-700",
   ep709: "from-sky-600 via-blue-600 to-indigo-700",
+};
+
+// Maps Syllabus Unit number to corresponding Exam Last-Hour section IDs
+const UNIT_TO_SECTION_IDS: Record<string, Record<number, string[]>> = {
+  ep705: {
+    1: ["ep705-sec-1"],
+    2: ["ep705-sec-2"],
+    3: ["ep705-sec-3"],
+  },
+  ep706: {
+    1: ["ep706-sec-1", "ep706-sec-2"],
+    2: ["ep706-sec-1"],
+    3: ["ep706-sec-2"],
+  },
+  ep707: {
+    1: ["ep707-sec-3"],
+    2: ["ep707-sec-4"],
+    3: ["ep707-sec-3", "ep707-sec-4"],
+  },
+  ep708: {
+    1: ["ep708-sec-1"],
+    2: ["ep708-sec-2"],
+    3: ["ep708-sec-3"],
+    4: ["ep708-sec-4"],
+  },
+  ep709: {
+    1: ["ep709-sec-1"],
+    2: ["ep709-sec-2"],
+    3: ["ep709-sec-3"],
+  },
 };
 
 function renderFormattedParagraph(block: ParagraphBlock, idx: number) {
@@ -62,7 +103,10 @@ function StudyBoxCard({
     <div className="my-3 rounded-2xl border border-amber-300/80 dark:border-amber-700/60 bg-gradient-to-br from-amber-50/90 via-yellow-50/70 to-orange-50/70 dark:from-amber-950/40 dark:via-slate-900 dark:to-orange-950/30 p-3.5 sm:p-4 space-y-2">
       <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wide text-amber-900 dark:text-amber-300">
         <Lightbulb className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0" />
-        {titleLabel || (isEnglishDefault ? "Study Box & Memory Cues" : "अध्ययन पेटिका (Study Box / Memory Cues)")}
+        {titleLabel ||
+          (isEnglishDefault
+            ? "Study Box & Memory Cues"
+            : "अध्ययन पेटिका (Study Box / Memory Cues)")}
       </div>
 
       {box.rememberingCues && (
@@ -77,7 +121,9 @@ function StudyBoxCard({
       {box.thingsToRemember && (
         <div className="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">
           <span className="font-bold text-emerald-800 dark:text-emerald-300">
-            {isEnglishDefault && !titleLabel ? "📌 Things to Remember: " : "📌 सम्झनैपर्ने मुख्य बुँदा : "}
+            {isEnglishDefault && !titleLabel
+              ? "📌 Things to Remember: "
+              : "📌 सम्झनैपर्ने मुख्य बुँदा : "}
           </span>
           {box.thingsToRemember}
         </div>
@@ -86,7 +132,9 @@ function StudyBoxCard({
       {box.backgroundInfo && (
         <div className="text-xs sm:text-[13px] text-slate-700 dark:text-slate-300 leading-relaxed">
           <span className="font-bold text-indigo-800 dark:text-indigo-300">
-            {isEnglishDefault && !titleLabel ? "📚 Background & Additional Info: " : "📚 पृष्ठभूमि तथा थप जानकारी : "}
+            {isEnglishDefault && !titleLabel
+              ? "📚 Background & Additional Info: "
+              : "📚 पृष्ठभूमि तथा थप जानकारी : "}
           </span>
           {box.backgroundInfo}
         </div>
@@ -104,13 +152,28 @@ function StudyBoxCard({
   );
 }
 
-export function CourseReader({ course }: { course: CourseData }) {
+type ViewMode = "side-by-side" | "syllabus" | "last-hour" | "cheat";
+
+export function CourseReader({
+  course,
+  syllabus,
+  cheatingCode,
+}: {
+  course: CourseData;
+  syllabus: CourseSyllabusData;
+  cheatingCode: CourseCheatingCode;
+}) {
   const { progress, toggleMastered, toggleBookmark } = useStudyProgress();
+
+  const [viewMode, setViewMode] = useState<ViewMode>("side-by-side");
+  const [selectedUnit, setSelectedUnit] = useState<number | "all">("all");
+  const [syncUnitFilter, setSyncUnitFilter] = useState(true);
+  const [dualScrollLock, setDualScrollLock] = useState(true);
 
   const [sectionFilter, setSectionFilter] = useState<string>("all");
   const [kindFilter, setKindFilter] = useState<"all" | TopicKind>("all");
   const [marksFilter, setMarksFilter] = useState<"all" | 2 | 8 | 12>("all");
-  const [cramMode, setCramMode] = useState(false); // Last-Hour Memory Boxes Only
+  const [cramMode, setCramMode] = useState(false);
   const [onlyUnmastered, setOnlyUnmastered] = useState(false);
   const [onlyBookmarked, setOnlyBookmarked] = useState(false);
   const [localSearch, setLocalSearch] = useState("");
@@ -119,10 +182,22 @@ export function CourseReader({ course }: { course: CourseData }) {
 
   const isEp709 = course.id === "ep709";
 
+  const syncedSectionIds = useMemo(() => {
+    if (!syncUnitFilter || selectedUnit === "all") return null;
+    return UNIT_TO_SECTION_IDS[course.id]?.[selectedUnit] || null;
+  }, [syncUnitFilter, selectedUnit, course.id]);
+
   const filteredTopics = useMemo(() => {
     const q = localSearch.trim().toLowerCase();
     return course.topics.filter((t) => {
       if (sectionFilter !== "all" && t.sectionId !== sectionFilter) return false;
+      if (
+        syncedSectionIds &&
+        t.kind !== "question_bank_2082" &&
+        !syncedSectionIds.includes(t.sectionId)
+      ) {
+        return false;
+      }
       if (kindFilter !== "all" && t.kind !== kindFilter) return false;
       if (marksFilter !== "all" && t.marks !== marksFilter) return false;
       if (onlyUnmastered && progress.masteredIds.includes(t.id)) return false;
@@ -138,6 +213,7 @@ export function CourseReader({ course }: { course: CourseData }) {
   }, [
     course.topics,
     sectionFilter,
+    syncedSectionIds,
     kindFilter,
     marksFilter,
     onlyUnmastered,
@@ -152,20 +228,287 @@ export function CourseReader({ course }: { course: CourseData }) {
   ).length;
   const pct = Math.round((masteredInCourse / Math.max(1, course.topics.length)) * 100);
 
-  const toggleCollapse = (id: string) => {
-    setCollapsedIds((prev) => ({ ...prev, [id]: !prev[id] }));
-  };
+  // Renders the Exam Last-Hour Reading Column (used in both Side-by-Side and Last-Hour Only modes)
+  const renderLastHourStream = (compactSideMode: boolean) => (
+    <div className="space-y-4">
+      {compactSideMode && (
+        <div className="rounded-2xl border border-amber-200 dark:border-amber-800/70 bg-gradient-to-br from-amber-50/90 via-white to-orange-50/70 dark:from-amber-950/35 dark:via-slate-900 dark:to-slate-900 p-4 shadow-2xs">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-amber-900 dark:text-amber-300">
+              <Eye className="w-4 h-4 text-amber-600" />
+              {isEp709 && ep709Lang === "en"
+                ? "Exam Last-Hour Reading & 2082 Solved Bank"
+                : "परीक्षा अन्तिम घण्टा (Q&A + Study Boxes + २०८२ हल)"}
+            </div>
+            <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-600 text-white">
+              {filteredTopics.length} शीर्षक / प्रश्न
+            </span>
+          </div>
+          {isEp709 && (
+            <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">
+              {ep709Lang === "en"
+                ? "Quick Study Boxes for all 31 syllabus modules + full 13 Solved 2082 Question Paper items (toggle 'Cram Mode' above for full prose)."
+                : "सबै ३१ एकाइका Study Box स्मरण सूत्र + २०८२ सालका १३ वटै हल गरिएका प्रश्नोत्तर।"}
+            </p>
+          )}
+        </div>
+      )}
+
+      {filteredTopics.length === 0 ? (
+        <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-10 text-center text-sm text-slate-500">
+          चयन गरिएको फिल्टरमा कुनै विषय फेला परेन।
+        </div>
+      ) : (
+        filteredTopics.map((topic) => {
+          const isDone = progress.masteredIds.includes(topic.id);
+          const isStar = progress.bookmarkedIds.includes(topic.id);
+          const isCollapsed = Boolean(collapsedIds[topic.id]);
+          // In EP 709 Side-by-Side, show StudyBox + Solved 2082 Paper full answers without repeating full unit prose unless Cram is unchecked?
+          // Keep user-controlled cramMode + allow expanding any EP 709 topic on click; show full answer on 2082 QB automatically!
+          const hideBodyForCompactEp709 =
+            compactSideMode &&
+            isEp709 &&
+            topic.kind !== "question_bank_2082" &&
+            !cramMode &&
+            collapsedIds[topic.id] !== false;
+
+          return (
+            <article
+              key={topic.id}
+              id={topic.id}
+              className={`scroll-mt-44 rounded-2xl border transition-all bg-white dark:bg-slate-900 p-4 sm:p-5 shadow-2xs ${
+                isDone
+                  ? "border-emerald-300 dark:border-emerald-800/70"
+                  : "border-slate-200 dark:border-slate-800"
+              }`}
+            >
+              {/* Card Header */}
+              <div className="flex flex-wrap items-start justify-between gap-2.5">
+                <div className="space-y-1 flex-1 min-w-0">
+                  <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-bold">
+                    <span className="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                      #{topic.order}
+                    </span>
+                    <span className="text-slate-500 dark:text-slate-400 truncate max-w-[230px]">
+                      {topic.sectionTitle}
+                    </span>
+                    {topic.marks && (
+                      <span className="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 dark:bg-amber-500/20 dark:text-amber-300">
+                        {topic.marks} अङ्क
+                      </span>
+                    )}
+                    {topic.kind === "question_bank_2082" && (
+                      <span className="px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-800 dark:bg-indigo-500/20 dark:text-indigo-300">
+                        २०८२ प्रश्नबैंक
+                      </span>
+                    )}
+                  </div>
+
+                  <h2 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white leading-snug">
+                    {isEp709 && ep709Lang === "ne" && topic.neTitle
+                      ? topic.neTitle
+                      : topic.title}
+                  </h2>
+
+                  {isEp709 && ep709Lang === "dual" && topic.neTitle && (
+                    <div className="text-xs sm:text-sm font-bold text-sky-700 dark:text-sky-300">
+                      नेपाली : {topic.neTitle}
+                    </div>
+                  )}
+                </div>
+
+                {/* Action buttons */}
+                <div className="no-print flex items-center gap-1 shrink-0">
+                  <button
+                    type="button"
+                    onClick={() => toggleMastered(topic.id)}
+                    className={`px-2 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1 border transition-colors ${
+                      isDone
+                        ? "bg-emerald-600 text-white border-emerald-600"
+                        : "bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-emerald-50"
+                    }`}
+                    title="पढेँ / Mastered भनी चिन्ह लगाउनुहोस्"
+                  >
+                    {isDone ? (
+                      <CheckCircle2 className="w-3.5 h-3.5" />
+                    ) : (
+                      <Circle className="w-3.5 h-3.5" />
+                    )}
+                    <span className="hidden xl:inline">{isDone ? "पढियो" : "चिन्ह"}</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => toggleBookmark(topic.id)}
+                    className={`p-1.5 rounded-xl border transition-colors ${
+                      isStar
+                        ? "bg-rose-500 text-white border-rose-500"
+                        : "bg-slate-50 dark:bg-slate-800 text-slate-500 border-slate-200 dark:border-slate-700"
+                    }`}
+                    aria-label="Bookmark topic"
+                  >
+                    <Bookmark className="w-4 h-4" />
+                  </button>
+
+                  {!cramMode && (
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setCollapsedIds((prev) => ({
+                          ...prev,
+                          [topic.id]: hideBodyForCompactEp709 ? false : !isCollapsed,
+                        }))
+                      }
+                      className="p-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300"
+                      aria-label={isCollapsed || hideBodyForCompactEp709 ? "Expand" : "Collapse"}
+                    >
+                      {isCollapsed || hideBodyForCompactEp709 ? (
+                        <ChevronDown className="w-4 h-4" />
+                      ) : (
+                        <ChevronUp className="w-4 h-4" />
+                      )}
+                    </button>
+                  )}
+                </div>
+              </div>
+
+              {/* Study Box Always Visible */}
+              {topic.studyBox && (!isEp709 || ep709Lang !== "ne") && (
+                <StudyBoxCard box={topic.studyBox} isEnglishDefault={isEp709} />
+              )}
+
+              {isEp709 &&
+                (ep709Lang === "ne" || ep709Lang === "dual") &&
+                topic.neStudyBox && (
+                  <StudyBoxCard
+                    box={topic.neStudyBox}
+                    titleLabel="अध्ययन पेटिका (नेपाली स्मरणीय सङ्केत)"
+                    isEnglishDefault={false}
+                  />
+                )}
+
+              {/* Full Narrative Body + Tables */}
+              {!cramMode && !isCollapsed && !hideBodyForCompactEp709 && (
+                <div className="mt-3 pt-2 border-t border-slate-100 dark:border-slate-800">
+                  {isEp709 && ep709Lang === "dual" && topic.neParagraphs ? (
+                    <div className="grid grid-cols-1 xl:grid-cols-2 gap-4">
+                      <div>
+                        <div className="text-[11px] font-bold uppercase tracking-wider text-sky-700 dark:text-sky-400 mb-1">
+                          Original Academic English
+                        </div>
+                        {topic.paragraphs.map((p, idx) => renderFormattedParagraph(p, idx))}
+                      </div>
+                      <div className="rounded-xl bg-sky-50/50 dark:bg-sky-950/20 border border-sky-200/70 dark:border-sky-800/40 p-3">
+                        <div className="text-[11px] font-bold uppercase tracking-wider text-sky-800 dark:text-sky-300 mb-1">
+                          सरल नेपाली व्याख्या (Nepali Companion)
+                        </div>
+                        {topic.neParagraphs.map((npText, i) => (
+                          <p
+                            key={i}
+                            className="text-sm text-slate-800 dark:text-slate-200 leading-relaxed my-2"
+                          >
+                            {npText}
+                          </p>
+                        ))}
+                      </div>
+                    </div>
+                  ) : isEp709 && ep709Lang === "ne" && topic.neParagraphs ? (
+                    <div>
+                      {topic.neParagraphs.map((npText, i) => (
+                        <p
+                          key={i}
+                          className="text-sm sm:text-[15px] text-slate-700 dark:text-slate-200 leading-relaxed my-2"
+                        >
+                          {npText}
+                        </p>
+                      ))}
+                    </div>
+                  ) : (
+                    <div>
+                      {topic.paragraphs.map((p, idx) => renderFormattedParagraph(p, idx))}
+                    </div>
+                  )}
+
+                  {topic.tables.map((tbl, tIdx) => (
+                    <div
+                      key={tIdx}
+                      className="my-4 overflow-x-auto thin-scroll rounded-xl border border-slate-200 dark:border-slate-700"
+                    >
+                      <table className="w-full text-left border-collapse min-w-[420px]">
+                        <thead>
+                          <tr className="bg-slate-900 text-white dark:bg-slate-800 text-xs">
+                            {tbl.headers.map((h, hIdx) => (
+                              <th key={hIdx} className="p-2.5 font-bold whitespace-pre-line">
+                                {h}
+                              </th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody className="divide-y divide-slate-200 dark:divide-slate-700 text-xs sm:text-[13px]">
+                          {tbl.rows.map((row, rIdx) => (
+                            <tr
+                              key={rIdx}
+                              className="odd:bg-white even:bg-slate-50/70 dark:odd:bg-slate-900 dark:even:bg-slate-800/40"
+                            >
+                              {row.map((cell, cIdx) => (
+                                <td
+                                  key={cIdx}
+                                  className="p-2.5 text-slate-700 dark:text-slate-200 whitespace-pre-line align-top"
+                                >
+                                  {cell}
+                                </td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  ))}
+                </div>
+              )}
+
+              {hideBodyForCompactEp709 && (
+                <button
+                  type="button"
+                  onClick={() => setCollapsedIds((prev) => ({ ...prev, [topic.id]: false }))}
+                  className="mt-2 text-xs font-bold text-sky-700 dark:text-sky-300 hover:underline"
+                >
+                  + पूर्ण व्याख्या पनि यहीँ खोल्नुहोस् (बायाँपट्टि पाठ्यक्रम नोट्स छ)
+                </button>
+              )}
+            </article>
+          );
+        })
+      )}
+
+      {/* References Section */}
+      {course.references.length > 0 && (
+        <section className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-2xs">
+          <h2 className="text-base font-extrabold text-slate-900 dark:text-white mb-3">
+            {isEp709
+              ? "References (APA 7th Edition)"
+              : "प्रमुख सन्दर्भ ग्रन्थसूची (References - APA 7th)"}
+          </h2>
+          <ol className="list-decimal pl-5 space-y-1.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+            {course.references.map((ref, idx) => (
+              <li key={idx}>{ref}</li>
+            ))}
+          </ol>
+        </section>
+      )}
+    </div>
+  );
 
   return (
-    <div className="max-w-7xl mx-auto px-3 sm:px-6 py-4 sm:py-7">
+    <div className="max-w-[1440px] mx-auto px-3 sm:px-6 py-4 sm:py-6">
       {/* Course Banner */}
       <div
         className={`rounded-2xl bg-gradient-to-r ${
           COURSE_BANNER[course.id] || COURSE_BANNER.ep705
-        } text-white p-5 sm:p-6 shadow-md mb-5`}
+        } text-white p-5 sm:p-6 shadow-md mb-4`}
       >
         <div className="flex flex-wrap items-start justify-between gap-4">
-          <div className="space-y-1.5 max-w-3xl">
+          <div className="space-y-1.5 max-w-4xl">
             <div className="flex flex-wrap items-center gap-2 text-xs font-bold">
               <span className="px-2.5 py-0.5 rounded-full bg-white/20">
                 {course.code} ({course.codeNp})
@@ -174,7 +517,10 @@ export function CourseReader({ course }: { course: CourseData }) {
                 {course.credits}
               </span>
               <span className="px-2.5 py-0.5 rounded-full bg-black/20">
-                {course.topics.length} सम्पूर्ण शीर्षक / प्रश्न
+                पाठ्यक्रम मुख्य: {syllabus.totalTopics} उपविषय
+              </span>
+              <span className="px-2.5 py-0.5 rounded-full bg-black/20">
+                अन्तिम घण्टा: {course.topics.length} प्रश्न-शीर्षक
               </span>
             </div>
             <h1 className="text-xl sm:text-2xl font-extrabold leading-snug">
@@ -186,7 +532,7 @@ export function CourseReader({ course }: { course: CourseData }) {
             </div>
           </div>
 
-          {/* Progress Circle / Stat */}
+          {/* Progress Box */}
           <div className="bg-black/25 backdrop-blur-xs rounded-2xl p-3.5 min-w-[165px] text-center">
             <div className="text-[11px] font-semibold uppercase tracking-wider text-white/80">
               अध्ययन प्रगति (Mastery)
@@ -203,67 +549,55 @@ export function CourseReader({ course }: { course: CourseData }) {
             <div className="text-[10px] mt-1 text-amber-200 font-bold">{pct}% सम्पन्न</div>
           </div>
         </div>
-
-        <div className="flex flex-wrap gap-1.5 mt-4">
-          {course.keyHighlights.map((hl) => (
-            <span
-              key={hl}
-              className="text-[11px] bg-white/15 px-2.5 py-1 rounded-lg backdrop-blur-xs"
-            >
-              ✓ {hl}
-            </span>
-          ))}
-        </div>
       </div>
 
-      {/* Controls & Sticky Toolbar */}
+      {/* Primary 4-Mode Workspace Switcher + Toolbar */}
       <div className="no-print sticky top-14 z-30 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md rounded-2xl border border-slate-200 dark:border-slate-800 p-3 sm:p-4 shadow-sm mb-5 space-y-3">
+        {/* Top Mode Tabs */}
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-1.5">
-            <button
-              type="button"
-              onClick={() => setCramMode((v) => !v)}
-              className={`px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1.5 transition-all ${
-                cramMode
-                  ? "bg-amber-500 text-slate-950 shadow-sm"
-                  : "bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-800"
-              }`}
-            >
-              <Eye className="w-3.5 h-3.5" />
-              {cramMode ? "पूर्ण उत्तर देखाउनुहोस्" : "अन्तिम घण्टा मोड (Study Boxes Only)"}
-            </button>
-
-            <button
-              type="button"
-              onClick={() => setOnlyUnmastered((v) => !v)}
-              className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-colors border ${
-                onlyUnmastered
-                  ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950 border-transparent"
-                  : "bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700"
-              }`}
-            >
-              पढ्न बाँकी मात्र
-            </button>
-
-            <button
-              type="button"
-              onClick={() => setOnlyBookmarked((v) => !v)}
-              className={`px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1 border ${
-                onlyBookmarked
-                  ? "bg-rose-600 text-white border-rose-600"
-                  : "bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700"
-              }`}
-            >
-              <Bookmark className="w-3.5 h-3.5" /> बुकमार्क
-            </button>
-
-            <button
-              type="button"
-              onClick={() => window.print()}
-              className="hidden sm:inline-flex px-3 py-1.5 rounded-xl text-xs font-bold items-center gap-1 bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:bg-slate-100"
-            >
-              <Printer className="w-3.5 h-3.5" /> Print
-            </button>
+            {(
+              [
+                {
+                  id: "side-by-side",
+                  icon: <Columns2 className="w-3.5 h-3.5" />,
+                  label: "Side-by-Side (मुख्य + अन्तिम घण्टा)",
+                  activeCls: "bg-indigo-600 text-white shadow-sm",
+                },
+                {
+                  id: "syllabus",
+                  icon: <BookMarked className="w-3.5 h-3.5" />,
+                  label: `पाठ्यक्रम मुख्य नोट्स (${syllabus.totalTopics})`,
+                  activeCls: "bg-teal-700 text-white shadow-sm",
+                },
+                {
+                  id: "last-hour",
+                  icon: <Eye className="w-3.5 h-3.5" />,
+                  label: `परीक्षा अन्तिम घण्टा (${course.topics.length})`,
+                  activeCls: "bg-amber-600 text-white shadow-sm",
+                },
+                {
+                  id: "cheat",
+                  icon: <Flame className="w-3.5 h-3.5" />,
+                  label: "🔥 Cheating Code (चिटिङ कोड)",
+                  activeCls: "bg-gradient-to-r from-orange-600 to-rose-600 text-white shadow-sm",
+                },
+              ] as const
+            ).map((m) => (
+              <button
+                key={m.id}
+                type="button"
+                onClick={() => setViewMode(m.id)}
+                className={`px-3 py-1.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1.5 transition ${
+                  viewMode === m.id
+                    ? m.activeCls
+                    : "bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-700"
+                }`}
+              >
+                {m.icon}
+                <span>{m.label}</span>
+              </button>
+            ))}
           </div>
 
           {/* EP 709 Bilingual Toggle */}
@@ -273,7 +607,7 @@ export function CourseReader({ course }: { course: CourseData }) {
               {(
                 [
                   ["en", "English"],
-                  ["dual", "Side-by-Side (EN + ने)"],
+                  ["dual", "Dual (EN + ने)"],
                   ["ne", "सरल नेपाली"],
                 ] as const
               ).map(([mode, lbl]) => (
@@ -294,353 +628,275 @@ export function CourseReader({ course }: { course: CourseData }) {
           )}
         </div>
 
-        {/* Section + Marks + Filter Input */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-2.5 items-center">
-          <div className="md:col-span-5">
-            <select
-              value={sectionFilter}
-              onChange={(e) => setSectionFilter(e.target.value)}
-              aria-label="Filter by section"
-              className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-800 dark:text-slate-100"
-            >
-              <option value="all">सबै खण्ड ({course.topics.length} विषय)</option>
-              {course.sections.map((s) => (
-                <option key={s.id} value={s.id}>
-                  {s.title} ({s.topicIds.length})
-                </option>
-              ))}
-            </select>
-          </div>
+        {/* Sub-filters (hidden in Cheat Code mode) */}
+        {viewMode !== "cheat" && (
+          <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100 dark:border-slate-800">
+            <div className="flex flex-wrap items-center gap-1.5">
+              {(viewMode === "side-by-side" || viewMode === "last-hour") && (
+                <>
+                  <button
+                    type="button"
+                    onClick={() => setCramMode((v) => !v)}
+                    className={`px-2.5 py-1 rounded-xl text-[11px] font-bold flex items-center gap-1 transition-all ${
+                      cramMode
+                        ? "bg-amber-500 text-slate-950 shadow-sm"
+                        : "bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-800"
+                    }`}
+                  >
+                    <Eye className="w-3 h-3" />
+                    {cramMode ? "पूर्ण उत्तर देखाउनुहोस्" : "Study Boxes Only"}
+                  </button>
 
-          <div className="md:col-span-4 flex flex-wrap items-center gap-1">
-            <Filter className="w-3.5 h-3.5 text-slate-400 mr-0.5" />
-            {(
-              [
-                ["all", "सबै"],
-                ["question_bank_2082", "२०८२ प्रश्नबैंक"],
-              ] as const
-            ).map(([k, label]) => (
-              <button
-                key={k}
-                type="button"
-                onClick={() => setKindFilter(k)}
-                className={`px-2.5 py-1 rounded-lg text-[11px] font-bold ${
-                  kindFilter === k
-                    ? "bg-indigo-600 text-white"
-                    : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300"
-                }`}
-              >
-                {label}
-              </button>
-            ))}
-            {([12, 8, 2] as const).map((m) => (
-              <button
-                key={m}
-                type="button"
-                onClick={() => setMarksFilter((cur) => (cur === m ? "all" : m))}
-                className={`px-2 py-1 rounded-lg text-[11px] font-bold ${
-                  marksFilter === m
-                    ? "bg-amber-600 text-white"
-                    : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300"
-                }`}
-              >
-                {m} अङ्क
-              </button>
-            ))}
-          </div>
+                  <button
+                    type="button"
+                    onClick={() => setOnlyUnmastered((v) => !v)}
+                    className={`px-2.5 py-1 rounded-xl text-[11px] font-bold border ${
+                      onlyUnmastered
+                        ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950 border-transparent"
+                        : "bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700"
+                    }`}
+                  >
+                    पढ्न बाँकी
+                  </button>
 
-          <div className="md:col-span-3">
-            <input
-              type="text"
-              value={localSearch}
-              onChange={(e) => setLocalSearch(e.target.value)}
-              placeholder="यो विषयभित्र खोज्नुहोस्..."
-              className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-3 py-1.5 text-xs text-slate-900 dark:text-white placeholder:text-slate-400"
-            />
-          </div>
-        </div>
-      </div>
+                  <button
+                    type="button"
+                    onClick={() => setOnlyBookmarked((v) => !v)}
+                    className={`px-2.5 py-1 rounded-xl text-[11px] font-bold flex items-center gap-1 border ${
+                      onlyBookmarked
+                        ? "bg-rose-600 text-white border-rose-600"
+                        : "bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700"
+                    }`}
+                  >
+                    <Bookmark className="w-3 h-3" /> बुकमार्क
+                  </button>
 
-      {/* Main Content + Desktop Quick Section Sidebar */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-        {/* Sidebar TOC on lg+ */}
-        <aside className="no-print hidden lg:block lg:col-span-3 sticky top-44 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 max-h-[72vh] overflow-y-auto thin-scroll">
-          <div className="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-2 flex items-center gap-1.5">
-            <BookOpen className="w-3.5 h-3.5" /> विषयसूची ({filteredTopics.length})
-          </div>
-          <div className="space-y-2.5">
-            {course.sections.map((sec) => (
-              <div key={sec.id}>
-                <button
-                  type="button"
-                  onClick={() => setSectionFilter(sec.id === sectionFilter ? "all" : sec.id)}
-                  className="text-left text-xs font-bold text-slate-800 dark:text-slate-100 hover:text-indigo-600 dark:hover:text-indigo-400 mb-1"
-                >
-                  {sec.title}
-                </button>
-                <div className="pl-2 border-l border-slate-200 dark:border-slate-700 space-y-1">
-                  {course.topics
-                    .filter((t) => t.sectionId === sec.id)
-                    .map((t) => {
-                      const done = progress.masteredIds.includes(t.id);
-                      return (
-                        <a
-                          key={t.id}
-                          href={`#${t.id}`}
-                          className={`block text-[11px] leading-snug py-0.5 hover:underline ${
-                            done
-                              ? "text-emerald-700 dark:text-emerald-400 font-semibold"
-                              : "text-slate-600 dark:text-slate-400"
-                          }`}
-                        >
-                          {done ? "✓ " : ""}
-                          {t.order}. {isEp709 && ep709Lang === "ne" && t.neTitle ? t.neTitle : t.title}
-                        </a>
-                      );
-                    })}
-                </div>
-              </div>
-            ))}
-          </div>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setKindFilter((k) => (k === "question_bank_2082" ? "all" : "question_bank_2082"))
+                    }
+                    className={`px-2.5 py-1 rounded-xl text-[11px] font-bold ${
+                      kindFilter === "question_bank_2082"
+                        ? "bg-indigo-600 text-white"
+                        : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300"
+                    }`}
+                  >
+                    २०८२ प्रश्नबैंक
+                  </button>
 
-          <div className="mt-4 pt-3 border-t border-slate-200 dark:border-slate-800 space-y-2">
-            <Link
-              href="/visuals"
-              className="w-full py-2 px-3 rounded-xl bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 text-xs font-bold flex items-center justify-center gap-1.5"
-            >
-              <Sparkles className="w-3.5 h-3.5" /> सचित्र स्मार्ट-आर्ट हेर्नुहोस्
-            </Link>
-            <Link
-              href="/practice"
-              className="w-full py-2 px-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 text-xs font-bold flex items-center justify-center gap-1.5"
-            >
-              <HelpCircle className="w-3.5 h-3.5" /> फ्ल्याशकार्ड र अभ्यास
-            </Link>
-          </div>
-        </aside>
+                  {([12, 8, 2] as const).map((m) => (
+                    <button
+                      key={m}
+                      type="button"
+                      onClick={() => setMarksFilter((cur) => (cur === m ? "all" : m))}
+                      className={`px-2 py-1 rounded-lg text-[11px] font-bold ${
+                        marksFilter === m
+                          ? "bg-amber-600 text-white"
+                          : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300"
+                      }`}
+                    >
+                      {m} अङ्क
+                    </button>
+                  ))}
+                </>
+              )}
 
-        {/* Topics Stream */}
-        <div className="lg:col-span-9 space-y-4">
-          {filteredTopics.length === 0 ? (
-            <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-10 text-center text-sm text-slate-500">
-              चयन गरिएको फिल्टरमा कुनै विषय फेला परेन।
+              {viewMode === "side-by-side" && (
+                <>
+                  <button
+                    type="button"
+                    onClick={() => setSyncUnitFilter((s) => !s)}
+                    className={`px-2.5 py-1 rounded-xl text-[11px] font-bold border ${
+                      syncUnitFilter
+                        ? "bg-teal-600 text-white border-teal-600"
+                        : "bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700"
+                    }`}
+                  >
+                    {syncUnitFilter ? "🔗 एकाइ सिङ्क ON" : "एकाइ सिङ्क OFF"}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setDualScrollLock((s) => !s)}
+                    className="hidden lg:inline-flex px-2.5 py-1 rounded-xl text-[11px] font-bold border bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700"
+                  >
+                    {dualScrollLock ? "⇕ Dual Pane Scroll" : "⇕ Full Page Scroll"}
+                  </button>
+                </>
+              )}
             </div>
-          ) : (
-            filteredTopics.map((topic) => {
-              const isDone = progress.masteredIds.includes(topic.id);
-              const isStar = progress.bookmarkedIds.includes(topic.id);
-              const isCollapsed = Boolean(collapsedIds[topic.id]);
 
-              return (
-                <article
-                  key={topic.id}
-                  id={topic.id}
-                  className={`scroll-mt-44 rounded-2xl border transition-all bg-white dark:bg-slate-900 p-4 sm:p-6 shadow-xs ${
-                    isDone
-                      ? "border-emerald-300 dark:border-emerald-800/70"
-                      : "border-slate-200 dark:border-slate-800"
-                  }`}
+            <div className="flex items-center gap-2 w-full sm:w-auto">
+              {(viewMode === "last-hour" || (viewMode === "side-by-side" && !syncUnitFilter)) && (
+                <select
+                  value={sectionFilter}
+                  onChange={(e) => setSectionFilter(e.target.value)}
+                  aria-label="Filter Last-Hour Section"
+                  className="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-2.5 py-1.5 text-xs font-semibold text-slate-800 dark:text-slate-100 max-w-[210px]"
                 >
-                  {/* Card Header */}
-                  <div className="flex flex-wrap items-start justify-between gap-3">
-                    <div className="space-y-1 flex-1 min-w-0">
-                      <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-bold">
-                        <span className="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
-                          #{topic.order}
-                        </span>
-                        <span className="text-slate-500 dark:text-slate-400 truncate max-w-xs sm:max-w-md">
-                          {topic.sectionTitle}
-                        </span>
-                        {topic.marks && (
-                          <span className="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 dark:bg-amber-500/20 dark:text-amber-300">
-                            {topic.marks} अङ्क
-                          </span>
-                        )}
-                        {topic.kind === "question_bank_2082" && (
-                          <span className="px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-800 dark:bg-indigo-500/20 dark:text-indigo-300">
-                            २०८२ प्रश्नबैंक
-                          </span>
-                        )}
-                      </div>
+                  <option value="all">सबै खण्ड ({course.topics.length})</option>
+                  {course.sections.map((s) => (
+                    <option key={s.id} value={s.id}>
+                      {s.title} ({s.topicIds.length})
+                    </option>
+                  ))}
+                </select>
+              )}
 
-                      <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white leading-snug">
-                        {isEp709 && ep709Lang === "ne" && topic.neTitle
-                          ? topic.neTitle
-                          : topic.title}
-                      </h2>
+              <input
+                type="text"
+                value={localSearch}
+                onChange={(e) => setLocalSearch(e.target.value)}
+                placeholder="दुवै प्यानमा खोज्नुहोस्..."
+                className="flex-1 sm:w-52 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-3 py-1.5 text-xs text-slate-900 dark:text-white placeholder:text-slate-400"
+              />
 
-                      {isEp709 && ep709Lang === "dual" && topic.neTitle && (
-                        <div className="text-sm font-bold text-sky-700 dark:text-sky-300">
-                          नेपाली : {topic.neTitle}
-                        </div>
-                      )}
-                    </div>
-
-                    {/* Action buttons */}
-                    <div className="no-print flex items-center gap-1.5 shrink-0">
-                      <button
-                        type="button"
-                        onClick={() => toggleMastered(topic.id)}
-                        className={`px-2.5 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1 border transition-colors ${
-                          isDone
-                            ? "bg-emerald-600 text-white border-emerald-600"
-                            : "bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-emerald-50"
-                        }`}
-                        title="पढेँ / Mastered भनी चिन्ह लगाउनुहोस्"
-                      >
-                        {isDone ? (
-                          <CheckCircle2 className="w-3.5 h-3.5" />
-                        ) : (
-                          <Circle className="w-3.5 h-3.5" />
-                        )}
-                        <span className="hidden sm:inline">{isDone ? "पढियो" : "चिन्ह"}</span>
-                      </button>
-
-                      <button
-                        type="button"
-                        onClick={() => toggleBookmark(topic.id)}
-                        className={`p-1.5 rounded-xl border transition-colors ${
-                          isStar
-                            ? "bg-rose-500 text-white border-rose-500"
-                            : "bg-slate-50 dark:bg-slate-800 text-slate-500 border-slate-200 dark:border-slate-700"
-                        }`}
-                        aria-label="Bookmark topic"
-                      >
-                        <Bookmark className="w-4 h-4" />
-                      </button>
-
-                      {!cramMode && (
-                        <button
-                          type="button"
-                          onClick={() => toggleCollapse(topic.id)}
-                          className="p-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300"
-                          aria-label={isCollapsed ? "Expand" : "Collapse"}
-                        >
-                          {isCollapsed ? (
-                            <ChevronDown className="w-4 h-4" />
-                          ) : (
-                            <ChevronUp className="w-4 h-4" />
-                          )}
-                        </button>
-                      )}
-                    </div>
-                  </div>
-
-                  {/* Study Box Always Visible (unless explicitly collapsed) */}
-                  {topic.studyBox && (!isEp709 || ep709Lang !== "ne") && (
-                    <StudyBoxCard box={topic.studyBox} isEnglishDefault={isEp709} />
-                  )}
-
-                  {isEp709 &&
-                    (ep709Lang === "ne" || ep709Lang === "dual") &&
-                    topic.neStudyBox && (
-                      <StudyBoxCard
-                        box={topic.neStudyBox}
-                        titleLabel="अध्ययन पेटिका (नेपाली स्मरणीय सङ्केत)"
-                        isEnglishDefault={false}
-                      />
-                    )}
-
-                  {/* Full Narrative Body + Tables */}
-                  {!cramMode && !isCollapsed && (
-                    <div className="mt-3 pt-2 border-t border-slate-100 dark:border-slate-800">
-                      {isEp709 && ep709Lang === "dual" && topic.neParagraphs ? (
-                        <div className="grid grid-cols-1 xl:grid-cols-2 gap-5">
-                          <div>
-                            <div className="text-[11px] font-bold uppercase tracking-wider text-sky-700 dark:text-sky-400 mb-1">
-                              Original Academic English
-                            </div>
-                            {topic.paragraphs.map((p, idx) => renderFormattedParagraph(p, idx))}
-                          </div>
-                          <div className="rounded-xl bg-sky-50/50 dark:bg-sky-950/20 border border-sky-200/70 dark:border-sky-800/40 p-3.5">
-                            <div className="text-[11px] font-bold uppercase tracking-wider text-sky-800 dark:text-sky-300 mb-1">
-                              सरल नेपाली व्याख्या (Nepali Companion)
-                            </div>
-                            {topic.neParagraphs.map((npText, i) => (
-                              <p
-                                key={i}
-                                className="text-sm text-slate-800 dark:text-slate-200 leading-relaxed my-2"
-                              >
-                                {npText}
-                              </p>
-                            ))}
-                          </div>
-                        </div>
-                      ) : isEp709 && ep709Lang === "ne" && topic.neParagraphs ? (
-                        <div>
-                          {topic.neParagraphs.map((npText, i) => (
-                            <p
-                              key={i}
-                              className="text-sm sm:text-[15px] text-slate-700 dark:text-slate-200 leading-relaxed my-2"
-                            >
-                              {npText}
-                            </p>
-                          ))}
-                        </div>
-                      ) : (
-                        <div>
-                          {topic.paragraphs.map((p, idx) => renderFormattedParagraph(p, idx))}
-                        </div>
-                      )}
-
-                      {/* Data Tables (e.g. EP 709 Comparisons, Grant Proposal, Seminar Brochure) */}
-                      {topic.tables.map((tbl, tIdx) => (
-                        <div
-                          key={tIdx}
-                          className="my-4 overflow-x-auto thin-scroll rounded-xl border border-slate-200 dark:border-slate-700"
-                        >
-                          <table className="w-full text-left border-collapse min-w-[520px]">
-                            <thead>
-                              <tr className="bg-slate-900 text-white dark:bg-slate-800 text-xs">
-                                {tbl.headers.map((h, hIdx) => (
-                                  <th key={hIdx} className="p-2.5 font-bold whitespace-pre-line">
-                                    {h}
-                                  </th>
-                                ))}
-                              </tr>
-                            </thead>
-                            <tbody className="divide-y divide-slate-200 dark:divide-slate-700 text-xs sm:text-[13px]">
-                              {tbl.rows.map((row, rIdx) => (
-                                <tr
-                                  key={rIdx}
-                                  className="odd:bg-white even:bg-slate-50/70 dark:odd:bg-slate-900 dark:even:bg-slate-800/40"
-                                >
-                                  {row.map((cell, cIdx) => (
-                                    <td
-                                      key={cIdx}
-                                      className="p-2.5 text-slate-700 dark:text-slate-200 whitespace-pre-line align-top"
-                                    >
-                                      {cell}
-                                    </td>
-                                  ))}
-                                </tr>
-                              ))}
-                            </tbody>
-                          </table>
-                        </div>
-                      ))}
-                    </div>
-                  )}
-                </article>
-              );
-            })
-          )}
-
-          {/* References Section */}
-          {course.references.length > 0 && (
-            <section className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-xs">
-              <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white mb-3">
-                {isEp709 ? "References (APA 7th Edition)" : "प्रमुख सन्दर्भ ग्रन्थसूची (References - APA 7th)"}
-              </h2>
-              <ol className="list-decimal pl-5 space-y-1.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
-                {course.references.map((ref, idx) => (
-                  <li key={idx}>{ref}</li>
-                ))}
-              </ol>
-            </section>
-          )}
-        </div>
+              <button
+                type="button"
+                onClick={() => window.print()}
+                className="hidden sm:inline-flex px-2.5 py-1.5 rounded-xl text-xs font-bold items-center gap-1 bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700"
+              >
+                <Printer className="w-3.5 h-3.5" />
+              </button>
+            </div>
+          </div>
+        )}
       </div>
+
+      {/* BODY BY ACTIVE MODE */}
+      {viewMode === "cheat" && (
+        <CheatingCodeView
+          data={cheatingCode}
+          langMode={isEp709 ? ep709Lang : "ne"}
+        />
+      )}
+
+      {viewMode === "side-by-side" && (
+        <div className="space-y-4">
+          {/* Mobile Quick Switch Notice & Jump Anchor */}
+          <div className="lg:hidden flex items-center justify-between gap-2 rounded-xl bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800 px-3 py-2 text-xs font-bold text-indigo-900 dark:text-indigo-200">
+            <span>📘 पाठ्यक्रम नोट्स तल, अन्तिम घण्टा त्यसपछि:</span>
+            <a
+              href="#exam-last-hour-pane"
+              className="px-2.5 py-1 rounded-lg bg-indigo-600 text-white shrink-0"
+            >
+              ⚡ अन्तिम घण्टा ↓
+            </a>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+            {/* LEFT PANE: Official Syllabus Main Notes */}
+            <div
+              className={`lg:col-span-6 min-w-0 ${
+                dualScrollLock
+                  ? "lg:max-h-[78vh] lg:overflow-y-auto lg:pr-1.5 thin-scroll"
+                  : ""
+              }`}
+            >
+              <SyllabusPane
+                syllabus={syllabus}
+                selectedUnitNumber={selectedUnit}
+                onSelectUnitNumber={setSelectedUnit}
+                searchQuery={localSearch}
+                ep709Lang={ep709Lang}
+              />
+            </div>
+
+            {/* RIGHT PANE: Exam Last-Hour Reading */}
+            <div
+              id="exam-last-hour-pane"
+              className={`lg:col-span-6 min-w-0 scroll-mt-44 ${
+                dualScrollLock
+                  ? "lg:max-h-[78vh] lg:overflow-y-auto lg:pr-1.5 thin-scroll"
+                  : ""
+              }`}
+            >
+              {renderLastHourStream(true)}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {viewMode === "syllabus" && (
+        <div className="max-w-5xl mx-auto">
+          <SyllabusPane
+            syllabus={syllabus}
+            selectedUnitNumber={selectedUnit}
+            onSelectUnitNumber={setSelectedUnit}
+            searchQuery={localSearch}
+            ep709Lang={ep709Lang}
+          />
+        </div>
+      )}
+
+      {viewMode === "last-hour" && (
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <aside className="no-print hidden lg:block lg:col-span-3 sticky top-48 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 max-h-[72vh] overflow-y-auto thin-scroll">
+            <div className="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-2 flex items-center gap-1.5">
+              <BookOpen className="w-3.5 h-3.5" /> अन्तिम घण्टा विषयसूची ({filteredTopics.length})
+            </div>
+            <div className="space-y-2.5">
+              {course.sections.map((sec) => (
+                <div key={sec.id}>
+                  <button
+                    type="button"
+                    onClick={() => setSectionFilter(sec.id === sectionFilter ? "all" : sec.id)}
+                    className="text-left text-xs font-bold text-slate-800 dark:text-slate-100 hover:text-indigo-600 dark:hover:text-indigo-400 mb-1"
+                  >
+                    {sec.title}
+                  </button>
+                  <div className="pl-2 border-l border-slate-200 dark:border-slate-700 space-y-1">
+                    {course.topics
+                      .filter((t) => t.sectionId === sec.id)
+                      .map((t) => {
+                        const done = progress.masteredIds.includes(t.id);
+                        return (
+                          <a
+                            key={t.id}
+                            href={`#${t.id}`}
+                            className={`block text-[11px] leading-snug py-0.5 hover:underline ${
+                              done
+                                ? "text-emerald-700 dark:text-emerald-400 font-semibold"
+                                : "text-slate-600 dark:text-slate-400"
+                            }`}
+                          >
+                            {done ? "✓ " : ""}
+                            {t.order}.{" "}
+                            {isEp709 && ep709Lang === "ne" && t.neTitle ? t.neTitle : t.title}
+                          </a>
+                        );
+                      })}
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-4 pt-3 border-t border-slate-200 dark:border-slate-800 space-y-2">
+              <button
+                type="button"
+                onClick={() => setViewMode("cheat")}
+                className="w-full py-2 px-3 rounded-xl bg-gradient-to-r from-orange-600 to-rose-600 text-white text-xs font-bold flex items-center justify-center gap-1.5"
+              >
+                <Flame className="w-3.5 h-3.5" /> Cheating Code हेर्नुहोस्
+              </button>
+              <Link
+                href="/visuals"
+                className="w-full py-2 px-3 rounded-xl bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 text-xs font-bold flex items-center justify-center gap-1.5"
+              >
+                <Sparkles className="w-3.5 h-3.5" /> सचित्र स्मार्ट-आर्ट
+              </Link>
+              <Link
+                href="/practice"
+                className="w-full py-2 px-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 text-xs font-bold flex items-center justify-center gap-1.5"
+              >
+                <HelpCircle className="w-3.5 h-3.5" /> फ्ल्याशकार्ड र अभ्यास
+              </Link>
+            </div>
+          </aside>
+
+          <div className="lg:col-span-9">{renderLastHourStream(false)}</div>
+        </div>
+      )}
     </div>
   );
 }

@@ -15,6 +15,7 @@ import {
   Sparkles,
   Sun,
   X,
+  Zap,
 } from "lucide-react";
 import type { SearchHit } from "@/lib/data";
 import { useStudyProgress, useThemeMode } from "@/lib/storage";
@@ -150,6 +151,17 @@ export function AppShell({
               श्लोक (१२३)
             </Link>
             <Link
+              href="/cheating-codes"
+              className={`px-3 py-1.5 rounded-lg transition-colors flex items-center gap-1 ${
+                isActive("/cheating-codes")
+                  ? "bg-gradient-to-r from-orange-600 to-rose-600 text-white font-semibold shadow-xs"
+                  : "text-orange-700 dark:text-orange-300 hover:bg-orange-50 dark:hover:bg-orange-950/40 font-bold"
+              }`}
+            >
+              <Zap className="w-3.5 h-3.5" />
+              Cheating Code
+            </Link>
+            <Link
               href="/practice"
               className={`px-3 py-1.5 rounded-lg transition-colors flex items-center gap-1 ${
                 isActive("/practice")
@@ -228,6 +240,14 @@ export function AppShell({
                 <div className="text-xs font-extrabold">SmartArts</div>
                 <div className="text-xs font-medium">सचित्र स्मार्ट-आर्ट</div>
               </Link>
+              <Link
+                href="/cheating-codes"
+                onClick={() => setMobileMenuOpen(false)}
+                className="p-2.5 rounded-xl border border-orange-500/30 bg-orange-500/10 text-orange-700 dark:text-orange-300 text-left col-span-2 sm:col-span-1"
+              >
+                <div className="text-xs font-extrabold">🔥 Cheating Code</div>
+                <div className="text-xs font-medium">परीक्षा ट्रिक र सूत्र</div>
+              </Link>
             </div>
           </div>
         )}
@@ -237,7 +257,7 @@ export function AppShell({
       <main className="flex-1">{children}</main>
 
       {/* Mobile Bottom Dock Navigation */}
-      <nav className="no-print md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md px-1 py-1.5 grid grid-cols-5 gap-0.5 text-[10px] font-semibold">
+      <nav className="no-print md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md px-0.5 py-1.5 grid grid-cols-6 gap-0.5 text-[9.5px] font-semibold">
         <Link
           href="/"
           className={`flex flex-col items-center justify-center py-1 rounded-lg ${
@@ -254,7 +274,7 @@ export function AppShell({
           }`}
         >
           <Compass className="w-4 h-4 mb-0.5" />
-          स्मार्ट-आर्ट
+          कला
         </Link>
         <button
           type="button"
@@ -266,6 +286,15 @@ export function AppShell({
           <BookOpen className="w-4 h-4 mb-0.5" />
           ५ विषय
         </button>
+        <Link
+          href="/cheating-codes"
+          className={`flex flex-col items-center justify-center py-1 rounded-lg ${
+            isActive("/cheating-codes") ? "text-orange-600 dark:text-orange-400" : "text-slate-500 dark:text-slate-400"
+          }`}
+        >
+          <Zap className="w-4 h-4 mb-0.5" />
+          कोड
+        </Link>
         <Link
           href="/shlokas"
           className={`flex flex-col items-center justify-center py-1 rounded-lg ${
@@ -334,7 +363,13 @@ export function AppShell({
                         {hit.courseCode}
                       </span>
                       <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300">
-                        {hit.kind === "shloka" ? "श्लोक / सूत्र" : "विषय / प्रश्नोत्तर"}
+                        {hit.kind === "shloka"
+                          ? "श्लोक / सूत्र"
+                          : hit.kind === "syllabus"
+                            ? "मुख्य पाठ्यक्रम"
+                            : hit.kind === "cheat"
+                              ? "Cheating Code"
+                              : "अन्तिम घण्टा प्रश्नोत्तर"}
                       </span>
                       {hit.marks && (
                         <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-500/20 dark:text-amber-300">

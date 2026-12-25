@@ -11,6 +11,7 @@ import {
   GraduationCap,
   Layers,
   Sparkles,
+  Zap,
 } from "lucide-react";
 import type { CourseData, DatasetManifest } from "@/types/mphil";
 import { useStudyProgress } from "@/lib/storage";
@@ -61,10 +62,16 @@ export function HomeDashboardClient({
           </h1>
 
           <p className="text-xs sm:text-base text-slate-300 leading-relaxed max-w-3xl">
-            पाँचै विषय (<b>EP 705 – EP 709</b>) का सम्पूर्ण <b>{manifest.totalTopics}</b> शीर्षक, <b>अध्ययन पेटिका</b>, <b>{manifest.totalShlokas}</b> शास्त्रीय संस्कृत श्लोक, अन्तर्क्रियात्मक <b>SmartArts</b>, EP 709 को <b>English ↔ नेपाली Toggle</b> तथा <b>{manifest.total2082Questions}</b> समाधानसहितका २०८२ परीक्षा प्रश्न एउटै मोबाइल-मैत्री वेबसाइटमा।
+            पाँचै विषय (<b>EP 705 – EP 709</b>) का पाठ्यक्रमअनुसार <b>मुख्य अध्ययन ग्रन्थ (Side-by-Side)</b>, <b>परीक्षा अन्तिम घण्टा र Study Boxes</b>, <b>🔥 Cheating Codes</b>, <b>{manifest.totalShlokas}</b> संस्कृत श्लोक, अन्तर्क्रियात्मक <b>SmartArts</b> र <b>{manifest.total2082Questions}</b> समाधानसहितका २०८२ परीक्षा प्रश्न एउटै मोबाइल-मैत्री वेबसाइटमा।
           </p>
 
           <div className="flex flex-wrap gap-2.5 pt-2">
+            <Link
+              href="/cheating-codes"
+              className="px-4 py-2.5 rounded-xl bg-gradient-to-r from-orange-500 to-rose-500 hover:from-orange-400 hover:to-rose-400 text-white font-extrabold text-xs sm:text-sm inline-flex items-center gap-1.5 shadow-sm transition-colors"
+            >
+              <Zap className="w-4 h-4" /> 🔥 Cheating Codes (५ विषय)
+            </Link>
             <Link
               href="/visuals"
               className="px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-xs sm:text-sm inline-flex items-center gap-1.5 shadow-sm transition-colors"
@@ -197,12 +204,21 @@ export function HomeDashboardClient({
                       style={{ width: `${cPct}%` }}
                     />
                   </div>
-                  <Link
-                    href={`/courses/${c.id}`}
-                    className={`w-full py-2.5 px-4 rounded-xl bg-gradient-to-r ${c.badgeGradient} text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-1.5 shadow-xs hover:opacity-95 transition-opacity`}
-                  >
-                    अध्ययन र प्रश्नोत्तर खोल्नुहोस् <ArrowRight className="w-4 h-4" />
-                  </Link>
+                  <div className="flex items-center gap-2">
+                    <Link
+                      href={`/courses/${c.id}`}
+                      className={`flex-1 py-2.5 px-3 rounded-xl bg-gradient-to-r ${c.badgeGradient} text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-xs hover:opacity-95 transition-opacity`}
+                    >
+                      Side-by-Side अध्ययन <ArrowRight className="w-3.5 h-3.5" />
+                    </Link>
+                    <Link
+                      href={`/cheating-codes#${c.id}`}
+                      className="py-2.5 px-3 rounded-xl bg-orange-50 dark:bg-orange-950/40 text-orange-700 dark:text-orange-300 border border-orange-200 dark:border-orange-800/70 font-extrabold text-xs inline-flex items-center gap-1 hover:bg-orange-100 transition"
+                      title="Exam Cheating Code"
+                    >
+                      <Zap className="w-3.5 h-3.5" /> Code
+                    </Link>
+                  </div>
                 </div>
               </div>
             );
