@@ -934,7 +934,7 @@ export function CourseReader({
             </a>
           </div>
 
-          <div className="flex flex-col lg:flex-row gap-4 items-start">
+          <div className="flex flex-col lg:flex-row gap-2.5 items-start">
             {/* LEFT PANE: Official Syllabus Main Notes */}
             <div
               className={`w-full lg:flex-1 min-w-0 transition-all ${

@@ -59,14 +59,15 @@ export function WaterHourglassSvg({
 
   const dimCls =
     size === "sm"
-      ? "w-6 h-9"
+      ? "w-5 h-8"
       : size === "lg"
-      ? "w-28 h-44"
-      : "w-[70px] h-[126px]";
+      ? "w-24 h-44"
+      : "w-[34px] h-[132px]";
 
   return (
     <svg
       viewBox="0 0 110 200"
+      preserveAspectRatio={size === "md" ? "none" : "xMidYMid meet"}
       className={`${dimCls} transition-transform duration-1000 ease-in-out select-none ${
         isFlipping ? "rotate-180 scale-105" : "rotate-0"
       }`}
@@ -515,28 +516,28 @@ export function DualPaneWaterHourglass() {
     <>
       <aside
         aria-label={isEn ? "Live Water Hourglass Reading Timer" : "प्रत्यक्ष जल-घटी अध्ययन समय"}
-        className="no-print hidden lg:flex flex-col items-center justify-center shrink-0 w-[86px] self-stretch select-none"
+        className="no-print hidden lg:flex flex-col items-center justify-center shrink-0 w-[44px] self-stretch select-none"
       >
-        <div className="sticky top-1/2 -translate-y-1/2 w-full rounded-2xl border border-sky-200/90 dark:border-sky-800/70 bg-gradient-to-b from-sky-50/95 via-white to-indigo-50/90 dark:from-slate-900 dark:via-slate-900 dark:to-sky-950/50 p-2 shadow-md flex flex-col items-center gap-1.5">
-          {/* Lap Badge */}
+        <div className="sticky top-1/2 -translate-y-1/2 w-full rounded-xl border border-sky-200/90 dark:border-sky-800/70 bg-gradient-to-b from-sky-50/95 via-white to-indigo-50/90 dark:from-slate-900 dark:via-slate-900 dark:to-sky-950/50 py-1.5 px-1 shadow-sm flex flex-col items-center gap-1">
+          {/* Compact Lap Badge */}
           <button
             type="button"
             onClick={() => setLogOpen(true)}
-            className="w-full py-0.5 px-1 rounded-lg bg-amber-100 dark:bg-amber-500/20 text-amber-900 dark:text-amber-300 text-[9.5px] font-black text-center hover:bg-amber-200 dark:hover:bg-amber-500/30 transition"
-            title={isEn ? "Click to open full reading log & laps" : "पूर्ण पठन समय र ल्याप इतिहास हेर्न क्लिक गर्नुहोस्"}
+            className="w-full py-0.5 rounded-md bg-amber-100 dark:bg-amber-500/20 text-amber-900 dark:text-amber-300 text-[9px] font-black text-center hover:bg-amber-200 dark:hover:bg-amber-500/30 transition"
+            title={isEn ? `Lap ${state.laps.length + 1} • Total ${formatHMS(state.totalSeconds)} — Click for Reading Log` : `ल्याप ${state.laps.length + 1} • कुल ${formatHMS(state.totalSeconds)} — पूर्ण अभिलेख हेर्न क्लिक गर्नुहोस्`}
           >
-            {isEn ? `LAP ${state.laps.length + 1}` : `ल्याप ${state.laps.length + 1}`}
+            L{state.laps.length + 1}
           </button>
 
-          {/* Animated Crystal Water Hourglass */}
+          {/* Tall & Thin Animated Crystal Water Hourglass */}
           <button
             type="button"
             onClick={() => setLogOpen(true)}
-            className="group focus:outline-none hover:scale-[1.03] transition-transform"
+            className="group focus:outline-none hover:scale-[1.04] transition-transform"
             title={
               isEn
-                ? `Hourglass ${pct}% — Click for Reading Log`
-                : `जल-घटी ${pct}% — पूर्ण विवरणका लागि क्लिक गर्नुहोस्`
+                ? `Hourglass ${pct}% • Total ${formatHMS(state.totalSeconds)} — Click for Reading Log`
+                : `जल-घटी ${pct}% • कुल ${formatHMS(state.totalSeconds)} — विवरणका लागि क्लिक गर्नुहोस्`
             }
           >
             <WaterHourglassSvg
@@ -547,41 +548,39 @@ export function DualPaneWaterHourglass() {
             />
           </button>
 
-          {/* Live MM:SS Timer inside current hour */}
-          <div className="text-center leading-tight">
-            <div className="text-[12px] font-black font-mono text-sky-800 dark:text-sky-300">
-              {formatMS(state.lapSeconds)}
-            </div>
-            <div className="text-[9px] font-bold text-slate-500 dark:text-slate-400">
-              {isEn ? "Total" : "कुल"} {formatHMS(state.totalSeconds)}
-            </div>
-          </div>
+          {/* Compact MM:SS */}
+          <button
+            type="button"
+            onClick={() => setLogOpen(true)}
+            className="text-[9.5px] font-black font-mono text-sky-800 dark:text-sky-300 tracking-tighter leading-none"
+            title={isEn ? `Total reading: ${formatHMS(state.totalSeconds)}` : `कुल अध्ययन: ${formatHMS(state.totalSeconds)}`}
+          >
+            {formatMS(state.lapSeconds)}
+          </button>
 
-          {/* Controls: Pause/Play + Stats */}
-          <div className="flex items-center gap-1 w-full">
-            <button
-              type="button"
-              onClick={toggleManualPause}
-              className={`flex-1 py-1 rounded-lg flex items-center justify-center transition ${
-                isRunning
-                  ? "bg-sky-600 hover:bg-sky-700 text-white"
-                  : "bg-amber-500 hover:bg-amber-600 text-slate-950"
-              }`}
-              aria-label={isRunning ? "Pause reading timer" : "Resume reading timer"}
-              title={isRunning ? (isEn ? "Pause" : "रोक्नुहोस्") : isEn ? "Resume" : "सुचारु"}
-            >
-              {isRunning ? <Pause className="w-3 h-3" /> : <Play className="w-3 h-3" />}
-            </button>
-            <button
-              type="button"
-              onClick={() => setLogOpen(true)}
-              className="flex-1 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 flex items-center justify-center transition"
-              aria-label="Open Reading Log"
-              title={isEn ? "Reading Log & Laps" : "अध्ययन अभिलेख र ल्याप"}
-            >
-              <BarChart3 className="w-3 h-3" />
-            </button>
-          </div>
+          {/* Slim Stacked Pause/Play + Log Buttons */}
+          <button
+            type="button"
+            onClick={toggleManualPause}
+            className={`w-full py-1 rounded-md flex items-center justify-center transition ${
+              isRunning
+                ? "bg-sky-600 hover:bg-sky-700 text-white"
+                : "bg-amber-500 hover:bg-amber-600 text-slate-950"
+            }`}
+            aria-label={isRunning ? "Pause reading timer" : "Resume reading timer"}
+            title={isRunning ? (isEn ? "Pause" : "रोक्नुहोस्") : isEn ? "Resume" : "सुचारु"}
+          >
+            {isRunning ? <Pause className="w-2.5 h-2.5" /> : <Play className="w-2.5 h-2.5" />}
+          </button>
+          <button
+            type="button"
+            onClick={() => setLogOpen(true)}
+            className="w-full py-1 rounded-md bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 flex items-center justify-center transition"
+            aria-label="Open Reading Log"
+            title={isEn ? "Reading Log & Laps" : "अध्ययन अभिलेख र ल्याप"}
+          >
+            <BarChart3 className="w-2.5 h-2.5" />
+          </button>
         </div>
       </aside>
 
