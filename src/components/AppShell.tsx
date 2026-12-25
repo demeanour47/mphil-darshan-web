@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import {
   AArrowDown,
   AArrowUp,
+  BookA,
   BookOpen,
   Compass,
   Flame,
@@ -145,6 +146,17 @@ export function AppShell({
                 {c.label}
               </Link>
             ))}
+            <Link
+              href="/glossary"
+              className={`px-2.5 py-1.5 rounded-lg transition-colors flex items-center gap-1 ${
+                isActive("/glossary")
+                  ? "bg-teal-600 text-white font-semibold"
+                  : "text-teal-700 dark:text-teal-300 hover:bg-teal-50 dark:hover:bg-teal-950/40 font-semibold"
+              }`}
+            >
+              <BookA className="w-3.5 h-3.5" />
+              {isEn ? "Glossary" : "शब्दकोश"}
+            </Link>
             <Link
               href="/shlokas"
               className={`px-2.5 py-1.5 rounded-lg transition-colors flex items-center gap-1 ${
@@ -325,6 +337,14 @@ export function AppShell({
                 <div className="text-xs font-medium">{isEn ? "Diagram Studio" : "सचित्र स्मार्ट-आर्ट"}</div>
               </Link>
               <Link
+                href="/glossary"
+                onClick={() => setMobileMenuOpen(false)}
+                className="p-2.5 rounded-xl border border-teal-500/30 bg-teal-500/10 text-teal-700 dark:text-teal-300 text-left"
+              >
+                <div className="text-xs font-extrabold">📖 {isEn ? "Glossary (100)" : "शब्दकोश (१००)"}</div>
+                <div className="text-xs font-medium">{isEn ? "Terms & Infographics" : "पारिभाषिक शब्द र उदाहरण"}</div>
+              </Link>
+              <Link
                 href="/cheating-codes"
                 onClick={() => setMobileMenuOpen(false)}
                 className="p-2.5 rounded-xl border border-orange-500/30 bg-orange-500/10 text-orange-700 dark:text-orange-300 text-left col-span-2 sm:col-span-1"
@@ -480,18 +500,22 @@ export function AppShell({
                           {isEn
                             ? hit.kind === "shloka"
                               ? "Shloka / Sutra"
-                              : hit.kind === "syllabus"
-                                ? "Main Syllabus"
-                                : hit.kind === "cheat"
-                                  ? "Cheat Code"
-                                  : "Last-Hour Q&A"
+                              : hit.kind === "glossary"
+                                ? "Glossary Term"
+                                : hit.kind === "syllabus"
+                                  ? "Main Syllabus"
+                                  : hit.kind === "cheat"
+                                    ? "Cheat Code"
+                                    : "Last-Hour Q&A"
                             : hit.kind === "shloka"
                               ? "श्लोक / सूत्र"
-                              : hit.kind === "syllabus"
-                                ? "मुख्य पाठ्यक्रम"
-                                : hit.kind === "cheat"
-                                  ? "Cheating Code"
-                                  : "अन्तिम घण्टा प्रश्नोत्तर"}
+                              : hit.kind === "glossary"
+                                ? "पारिभाषिक शब्दकोश"
+                                : hit.kind === "syllabus"
+                                  ? "मुख्य पाठ्यक्रम"
+                                  : hit.kind === "cheat"
+                                    ? "Cheating Code"
+                                    : "अन्तिम घण्टा प्रश्नोत्तर"}
                         </span>
                         {hit.marks && (
                           <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-500/20 dark:text-amber-300">

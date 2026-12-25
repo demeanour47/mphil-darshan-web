@@ -1,0 +1,602 @@
+[
+  {
+    "id": "ep706-g01",
+    "courseId": "ep706",
+    "school": "Nyaya",
+    "termNe": "प्रत्यक्ष प्रमाण",
+    "termRoman": "Pratyaksha Pramana",
+    "termEn": "Direct Sensory Perception",
+    "explanationNe": "न्याय दर्शनमा 'प्रत्यक्ष' यथार्थ ज्ञानको प्रथम, आधारभूत र अत्यन्त विश्वसनीय प्रमाण मानिन्छ। महर्षि गौतमको न्यायसूत्र अनुसार इन्द्रिय र बाह्य विषयको सन्निकर्षबाट उत्पन्न हुने अव्यपदेश्य (शब्दरहित), अव्यभिचारी (अभ्रान्त) र व्यवसायात्मक (निश्चयात्मक) ज्ञान नै प्रत्यक्ष प्रमाण हो। यसलाई अन्य सबै प्रमाणहरूको मूल आधारस्तम्भ मानिन्छ, किनकि अनुमान, उपमान र शब्द प्रमाणको कार्यप्रणाली प्रत्यक्ष ज्ञानमै निर्भर रहन्छ।\n\nसंरचना र स्पष्टताका आधारमा प्रत्यक्षलाई निर्विकल्पक र सविकल्पक गरी दुई प्रमुख भेदमा विभाजन गरिन्छ। निर्विकल्पक प्रत्यक्षमा वस्तुको नाम, जाति वा विशेषण नछुट्याई केवल शुद्ध स्वरूपको प्राथमिक ग्रहण हुन्छ, जुन अतीन्द्रिय रहन्छ। सविकल्पक प्रत्यक्षमा भने नाम, जाति, गुण र सम्बन्धसहित वस्तुको स्पष्ट निश्चय हुन्छ। इन्द्रिय-सन्निकर्षको प्रकृतिअनुसार यसलाई लौकिक र अलौकिक गरी पुनः वर्गीकरण गरिएको छ।",
+    "explanationEn": "In Nyaya philosophy, Pratyaksha (direct perception) is the primary, foundational, and most decisive means of valid knowledge. According to Gautama's Nyaya Sutra, perception is definite, non-erroneous, and non-verbalized cognition produced directly through the contact of a sense organ with its object. It serves as the epistemic bedrock for all other means of knowledge, because inference, comparison, and verbal testimony ultimately depend upon perceptual data.\n\nBased on cognitive clarity and structure, perception is divided into two main stages: indeterminate (nirvikalpaka) and determinate (savikalpaka). In indeterminate perception, the object is grasped in its bare existence without relational qualifiers such as name or class, whereas determinate perception apprehends the object clearly with its name, universal, qualities, and relations. Depending on the mode of contact, Nyaya further classifies perception into ordinary (laukika) and extraordinary (alaukika) forms.",
+    "exampleNe": "अँध्यारोबाट उज्यालो कोठामा पस्दा पहिले आँखाले अगाडि कुनै वस्तु मात्र देख्नु निर्विकल्पक प्रत्यक्ष हो, जहाँ 'यो टेबुल हो' भन्ने शब्द वा वर्ग खुल्दैन। अर्को क्षणमै चक्षुरिन्द्रियको सन्निकर्ष स्पष्ट भई 'यो काठको खैरो टेबुल हो' भनी नाम र गुणसहित निश्चय हुनु सविकल्पक प्रत्यक्ष हो।",
+    "exampleEn": "Upon stepping from darkness into a lit room, first registering an undifferentiated shape before naming it is indeterminate perception (nirvikalpaka). A moment later, clearly recognizing it through eye-object contact as 'this brown wooden table' with its name and qualities is determinate perception (savikalpaka).",
+    "infographic": {
+      "etymologyOrFormulaNe": "प्रति + अक्ष = इन्द्रिय–विषय सन्निकर्षजन्य अव्यभिचारी ज्ञान",
+      "etymologyOrFormulaEn": "Prati + Aksha = Sense-object contact yielding definite, non-erroneous cognition",
+      "flowStepsNe": [
+        "इन्द्रिय र विषयको सन्निकर्ष",
+        "निर्विकल्पक शुद्ध प्राथमिक ग्रहण",
+        "सविकल्पक सनाम निश्चयात्मक ज्ञान"
+      ],
+      "flowStepsEn": [
+        "Sense contacts external object",
+        "Indeterminate bare cognition arises",
+        "Determinate named judgment forms"
+      ],
+      "contrastNe": "परोक्ष प्रमाण (अनुमान, उपमान, शब्द) बाट भिन्न साक्षात् प्रमाण",
+      "contrastEn": "Contrasts with indirect pramanas (inference, analogy, testimony)",
+      "memoryHookNe": "प्रत्यक्ष ज्येष्ठ प्रमाण: अव्यपदेश्य + अव्यभिचारी + व्यवसायात्मक।",
+      "memoryHookEn": "Pratyaksha = Non-verbal + Non-erroneous + Definite direct cognition."
+    }
+  },
+  {
+    "id": "ep706-g02",
+    "courseId": "ep706",
+    "school": "Nyaya",
+    "termNe": "षड्विध सन्निकर्ष",
+    "termRoman": "Shadvidha Sannikarsha",
+    "termEn": "Sixfold Sense-Object Contact",
+    "explanationNe": "न्याय दर्शनमा लौकिक प्रत्यक्ष ज्ञान उत्पन्न हुन इन्द्रिय र विषयबीचको प्रत्यक्ष वा परोक्ष सम्बन्ध आवश्यक मानिन्छ, जसलाई 'सन्निकर्ष' भनिन्छ। वस्तु, त्यसको गुण, कर्म, जाति, समवाय र अभावजस्ता भिन्न-भिन्न पदार्थहरूको प्रत्यक्ष एउटै प्रकारको सम्पर्कबाट सम्भव नहुने भएकाले नैयायिकहरूले छ प्रकारका सन्निकर्षको सिद्धान्त प्रतिपादन गरेका छन्।\n\nती छ सन्निकर्ष हुन्— संयोग, संयुक्त-समवाय, संयुक्त-समवेत-समवाय, समवाय, समवेत-समवाय र विशेषण-विशेष्यभाव। द्रव्यको प्रत्यक्ष संयोगबाट हुन्छ भने द्रव्यमा रहेको गुण वा कर्मको प्रत्यक्ष संयुक्त-समवायबाट हुन्छ। गुणत्व वा जातित्वजस्ता सूक्ष्म धर्मको ज्ञान संयुक्त-समवेत-समवायबाट प्राप्त हुन्छ। त्यस्तै, श्रोत्रेन्द्रिय र शब्दबीच समवाय तथा शब्दत्वमा समवेत-समवाय सन्निकर्ष कार्यरत रहन्छ। अन्त्यमा, अभाव र समवायको प्रत्यक्ष विशेषण-विशेष्यभाव सन्निकर्षद्वारा सम्पन्न हुने न्याय मान्यता छ।",
+    "explanationEn": "In Nyaya epistemology, ordinary perceptual knowledge requires an appropriate contact, called sannikarsha, between a sense organ and its object. Because substances, qualities, actions, universals, inherence, and non-existence differ ontologically, a single mode of contact cannot account for perceiving all of them. Therefore, Nyaya thinkers formulated the doctrine of sixfold sense-object contact.\n\nThese six contacts are conjunction (samyoga), inherence in the conjoined (samyukta-samavaya), inherence in what inheres in the conjoined (samyukta-samaveta-samavaya), inherence (samavaya), inherence in the inherent (samaveta-samavaya), and the qualifier-qualified relation (visheshana-visheshya-bhava). A substance is perceived through conjunction, its quality through inherence in the conjoined, and the universal of that quality through the third contact. Sound is grasped via inherence, soundness via the fifth, and non-existence through the sixth relation.",
+    "exampleNe": "आँखाले घडा देख्दा 'संयोग', घडाको रातो रङ्ग देख्दा 'संयुक्त-समवाय' र त्यस रङ्गमा रहेको रङ्गत्व जाति देख्दा 'संयुक्त-समवेत-समवाय' सन्निकर्ष हुन्छ। त्यस्तै, खाली टेबुलमा घडाको अभाव देख्दा 'विशेषण-विशेष्यभाव' सन्निकर्षले कार्य गर्दछ।",
+    "exampleEn": "Seeing a jar involves conjunction (samyoga), seeing its red color involves inherence in the conjoined, and grasping its redness-universal involves the third contact. Likewise, perceiving the absence of a jar on an empty table occurs through the qualifier-qualified relation.",
+    "infographic": {
+      "etymologyOrFormulaNe": "लौकिक प्रत्यक्ष = इन्द्रिय + षड्विध सन्निकर्ष (संयोगदेखि विशेषण-विशेष्यभावसम्म)",
+      "etymologyOrFormulaEn": "Ordinary Perception = Sense + 6 Contacts (Substance to Absence)",
+      "flowStepsNe": [
+        "द्रव्यमा संयोग, गुणमा संयुक्त-समवाय",
+        "शब्दमा समवाय, शब्दत्वमा समवेत-समवाय",
+        "अभाव र समवायमा विशेषण-विशेष्यभाव"
+      ],
+      "flowStepsEn": [
+        "Conjunction grasps physical substances",
+        "Inherence links qualities and sound",
+        "Qualifier-qualified relation perceives absence"
+      ],
+      "contrastNe": "अलौकिक सन्निकर्ष (सामान्यलक्षण, ज्ञानलक्षण, योगज) भन्दा भिन्न",
+      "contrastEn": "Contrasts with extraordinary contacts (samanyalakshana, jnanalakshana, yogaja)",
+      "memoryHookNe": "छ सन्निकर्ष: द्रव्य-गुण-जाति-शब्द-शब्दत्व-अभावको क्रम।",
+      "memoryHookEn": "6 Contacts cover: Substance, Quality, Universal, Sound, Soundness, Absence."
+    }
+  },
+  {
+    "id": "ep706-g03",
+    "courseId": "ep706",
+    "school": "Nyaya",
+    "termNe": "अनुमान र व्याप्ति",
+    "termRoman": "Anumana & Vyapti",
+    "termEn": "Inference & Invariable Concomitance",
+    "explanationNe": "न्याय दर्शनमा प्रत्यक्ष ज्ञानपश्चात् प्राप्त हुने प्रमाणलाई 'अनुमान' भनिन्छ। अतीन्द्रिय वा परोक्ष विषयको ज्ञान ज्ञात चिह्न वा लिङ्ग (हेतु) को माध्यमबाट प्राप्त गर्नु नै अनुमानको मुख्य स्वरूप हो। यस प्रक्रियामा लिङ्गको दर्शन, व्याप्तिको स्मरण र परामर्श गरी तीन मानसिक चरणहरू सक्रिय रहन्छन्, जसले पक्षमा साध्यको अस्तित्व सिद्ध गर्दछन्।\n\nअनुमानको वास्तविक प्राण वा मेरुदण्ड नै 'व्याप्ति' हो। हेतु र साध्यबीचको नित्य, अपरिवर्तनीय र उपाधिरहित साहचर्य नियमलाई व्याप्ति भनिन्छ—अर्थात् जहाँ-जहाँ हेतु हुन्छ, त्यहाँ-त्यहाँ साध्य अनिवार्यतः रहन्छ। व्याप्ति बिनाको अनुमान केवल अनिश्चित अड्कल मात्र ठहर्छ। प्रयोगको प्रयोजनका आधारमा अनुमानलाई स्वार्थानुमान (आफ्नै निश्चयका लागि) र परार्थानुमान (अरूलाई बुझाउनका लागि) गरी दुई भागमा वर्गीकरण गरिन्छ।",
+    "explanationEn": "In Nyaya philosophy, anumana (inference) literally means knowledge that follows after prior perceptual cognition. It is the process of knowing an unperceived object (sadhya) in a subject (paksha) through a perceived mark or reason (hetu). The inferential process operates through observing the mark in the subject, recollecting its universal relation, and synthesizing both in a reflective judgment known as paramarsha.\n\nThe logical lifeblood of inference is vyapti, or invariable concomitance. Vyapti denotes the unconditional, exceptionless, and universal co-presence of the reason with the probandum—meaning wherever the reason exists, the probandum necessarily exists, free from any adventitious condition (upadhi). Without vyapti, inference collapses into mere guesswork. Depending on purpose, Nyaya divides inference into inference for oneself (svarthanumana) and inference for others (pararthanumana).",
+    "exampleNe": "टाढाको पहाड (पक्ष) मा धुवाँ (हेतु) देखेर 'जहाँ-जहाँ धुवाँ हुन्छ, त्यहाँ आगो हुन्छ' भन्ने भान्छाघरमा देखेको व्याप्ति स्मरण गर्नु र पहाडमा आगो (साध्य) रहेको निष्कर्ष निकाल्नु अनुमान हो। तर आगोबाट धुवाँ हुनुमा 'भिजेको दाउरा' जस्तो उपाधि रहने हुँदा धुवाँबाट आगोको अनुमान वैध हुन्छ, उल्टो हुँदैन।",
+    "exampleEn": "Seeing smoke (hetu) on a distant hill (paksha), recalling the invariable rule 'wherever there is smoke, there is fire' observed in a kitchen, and concluding fire (sadhya) on the hill is anumana. Conversely, inferring smoke from fire fails because fire produces smoke only under the adventitious condition (upadhi) of wet fuel.",
+    "infographic": {
+      "etymologyOrFormulaNe": "अनु + मान = व्याप्ति (उपाधिरहित सहचार) + पक्षधर्मता + परामर्श",
+      "etymologyOrFormulaEn": "Anumana = Unconditional Vyapti + Mark in Subject + Reflective Paramarsha",
+      "flowStepsNe": [
+        "पक्षमा हेतुको प्रत्यक्ष दर्शन",
+        "हेतु–साध्यको नित्य व्याप्ति स्मरण",
+        "परामर्शद्वारा साध्यको निश्चय"
+      ],
+      "flowStepsEn": [
+        "Observe mark in subject",
+        "Recall invariable concomitance (vyapti)",
+        "Synthesize and conclude probandum"
+      ],
+      "contrastNe": "चार्वाकद्वारा व्याप्ति–असम्भवताको आक्षेप र अनुमान अस्वीकार",
+      "contrastEn": "Opposed by Carvaka skepticism rejecting universal vyapti",
+      "memoryHookNe": "व्याप्ति बिना अनुमान लङ्गडो हुन्छ; व्याप्ति उपाधिरहित साहचर्य हो।",
+      "memoryHookEn": "Vyapti is the backbone of inference—unconditional co-presence without upadhi."
+    }
+  },
+  {
+    "id": "ep706-g04",
+    "courseId": "ep706",
+    "school": "Nyaya",
+    "termNe": "पञ्चावयव न्याय",
+    "termRoman": "Panchavayava",
+    "termEn": "Five-Membered Indian Syllogism",
+    "explanationNe": "अरूलाई कुनै दार्शनिक वा व्यावहारिक सत्य प्रमाणित गरी बुझाउन प्रयोग गरिने परार्थानुमानको शास्त्रीय विधिलाई न्याय दर्शनमा 'पञ्चावयव न्याय' भनिन्छ। पाश्चात्य अरस्तूवादी तर्कशास्त्रमा केवल तीन अवयव (प्रमुख आधारवाक्य, लघु आधारवाक्य र निष्कर्ष) मात्र हुन्छन्, तर भारतीय न्याय परम्पराले आगमन र निगमन दुवैलाई समेट्दै पाँच पूर्ण अङ्गहरूको व्यवस्थित ढाँचा प्रस्तुत गरेको छ।\n\nयी पाँच अवयव क्रमशः प्रतिज्ञा, हेतु, उदाहरण, उपनय र निगमन हुन्। 'प्रतिज्ञा' ले सिद्ध गर्नुपर्ने मुख्य कथन प्रस्तुत गर्दछ, 'हेतु' ले त्यसको तार्किक कारण दिन्छ, र 'उदाहरण' ले दृष्टान्तसहित व्याप्तिको सार्वभौम नियम दर्शाउँछ। 'उपनय' ले सो सार्वभौम नियमलाई प्रस्तुत पक्षमा लागू गर्दछ भने 'निगमन' ले सिद्ध निष्कर्षको अन्तिम घोषणा गर्दछ।",
+    "explanationEn": "In Nyaya logic, Panchavayava is the formal five-membered syllogistic structure used in inference for others (pararthanumana) to demonstrate a truth convincingly to an interlocutor. Unlike Aristotelian syllogism, which relies on three purely deductive propositions, the Nyaya syllogism integrates both inductive grounding and deductive application into one unified argumentative sequence.\n\nIts five members are proposition (pratijna), reason (hetu), exemplification (udaharana), application (upanaya), and conclusion (nigamana). The proposition states the thesis to be proved; the reason offers the supporting mark; the exemplification states the universal concomitance backed by a concrete example; the application connects that universal rule to the present case; and the conclusion restates the thesis as a proven fact.",
+    "exampleNe": "(१) प्रतिज्ञा: यो पहाड अग्निमान् छ। (२) हेतु: किनकि यहाँ धुवाँ छ। (३) उदाहरण: जहाँ धुवाँ हुन्छ त्यहाँ आगो हुन्छ, जस्तै भान्छाघर। (४) उपनय: यो पहाड पनि आगोव्याप्त धुवाँयुक्त छ। (५) निगमन: तसर्थ यो पहाड अग्निमान् छ।",
+    "exampleEn": "(1) Pratijna: This hill has fire. (2) Hetu: Because it has smoke. (3) Udaharana: Wherever there is smoke there is fire, as in a kitchen. (4) Upanaya: This hill has smoke invariantly linked to fire. (5) Nigamana: Therefore, this hill has fire.",
+    "infographic": {
+      "etymologyOrFormulaNe": "परार्थानुमान = प्रतिज्ञा + हेतु + उदाहरण + उपनय + निगमन",
+      "etymologyOrFormulaEn": "Pararthanumana = Pratijna + Hetu + Udaharana + Upanaya + Nigamana",
+      "flowStepsNe": [
+        "प्रतिज्ञा र हेतुद्वारा प्रस्तावना",
+        "उदाहरणद्वारा दृष्टान्तसहित व्याप्ति",
+        "उपनय र निगमनद्वारा सिद्धि"
+      ],
+      "flowStepsEn": [
+        "State thesis and supporting reason",
+        "Provide universal rule with example",
+        "Apply rule and affirm conclusion"
+      ],
+      "contrastNe": "अरस्तूको तीन-अवयवी न्याय र बौद्ध–वेदान्तको तीन-अवयवी मत",
+      "contrastEn": "Contrasts with Aristotle's 3-step deductive syllogism",
+      "memoryHookNe": "प्र–हे–उ–उप–नि: प्रस्ताव, कारण, नियम–दृष्टान्त, प्रयोग र निष्कर्ष।",
+      "memoryHookEn": "5 Steps (P-H-U-U-N): Thesis, Reason, Example+Rule, Application, Conclusion."
+    }
+  },
+  {
+    "id": "ep706-g05",
+    "courseId": "ep706",
+    "school": "Nyaya",
+    "termNe": "सद्हेतु र हेत्वाभास",
+    "termRoman": "Sadhetu & Hetvabhasa",
+    "termEn": "Valid Reason & Logical Fallacies",
+    "explanationNe": "अनुमानको यथार्थता र वैधता मुख्यतः प्रयुक्त हेतुको शुद्धतामा निर्भर रहन्छ। न्याय दर्शनमा निर्दोष र प्रमाणित कारणलाई 'सद्हेतु' भनिन्छ। सद्हेतु बन्नका लागि पाँच अनिवार्य लक्षणहरू पूरा हुनुपर्दछ—पक्षसत्त्व (पक्षमा रहनु), सपक्षसत्त्व (समान उदाहरणमा रहनु), विपक्षव्यावृत्ति (विपरीत उदाहरणमा नरहनु), अबाधितविषयत्व (प्रत्यक्षादिबाट बाधित नहुनु) र असत्प्रतिपक्षत्व (विरोधी हेतु नहुनु)।\n\nयसविपरीत, जो हेतु यथार्थमा कारण नभई केवल सद्हेतुजस्तो आभास मात्र दिन्छ, त्यसलाई 'हेत्वाभास' वा तार्किक दोष भनिन्छ। उपर्युक्त पाँच लक्षणमध्ये कुनै एकको उल्लङ्घन हुँदा पाँच प्रकारका हेत्वाभास उत्पन्न हुन्छन्—सव्यभिचार (अनैकान्तिक), विरुद्ध, सत्प्रतिपक्ष, असिद्ध र बाधित। दार्शनिक शास्त्रार्थ र न्यायिक तर्कमा भ्रामक युक्ति पहिचान गरी खण्डन गर्न हेत्वाभासको ज्ञान अत्यन्त उपयोगी मानिन्छ।",
+    "explanationEn": "The validity of any inference depends fundamentally on the soundness of its reason (hetu). In Nyaya logic, a valid reason is termed sadhetu, and it must satisfy five strict conditions: presence in the subject (pakshasattva), presence in positive corroborative instances (sapakshasattva), complete absence from negative instances (vipakshasad-vyavritti), non-contradiction by stronger means of knowledge (abadhitavishayatva), and absence of an equally strong counter-reason (asatpratipakshatva).\n\nConversely, a hetvabhasa is a pseudo-reason or logical fallacy that merely mimics a valid reason without fulfilling all five criteria. Violating each criterion produces one of the five classical fallacies: the irregular (savyabhichara), contradictory (viruddha), counter-balanced (satpratipaksha), unestablished (asiddha), and sublated (badhita). Identifying these fallacies protects philosophical debate from deceptive reasoning.",
+    "exampleNe": "'आगो चिसो छ, किनकि त्यो द्रव्य हो' भन्नुमा 'द्रव्यत्व' हेतु प्रत्यक्ष प्रमाणद्वारा आगोको तातोपनसँग बाधित हुने हुँदा यो 'बाधित' हेत्वाभास हो। त्यस्तै 'गगनकमल सुगन्धित छ, किनकि त्यो कमल हो' भन्नुमा पक्ष नै अस्तित्वहीन हुँदा 'आश्रयासिद्ध' हेत्वाभास हुन्छ।",
+    "exampleEn": "Arguing 'fire is cold because it is a substance' commits the badhita (sublated) fallacy because tactile perception directly contradicts fire being cold. Similarly, claiming 'a sky-lotus is fragrant because it is a lotus' commits the ashrayasiddha fallacy since the subject does not exist.",
+    "infographic": {
+      "etymologyOrFormulaNe": "सद्हेतु = ५ लक्षण पूर्ण | हेत्वाभास = हेतु + आभास (लक्षणभङ्ग)",
+      "etymologyOrFormulaEn": "Sadhetu = 5 Rules Met | Hetvabhasa = Pseudo-reason Breaking a Rule",
+      "flowStepsNe": [
+        "पाँच लक्षणयुक्त निर्दोष सद्हेतु",
+        "कुनै एक लक्षणको उल्लङ्घन",
+        "पञ्चविध हेत्वाभास (दोष) को उदय"
+      ],
+      "flowStepsEn": [
+        "Valid reason meets 5 marks",
+        "Any mark gets violated",
+        "Corresponding logical fallacy arises"
+      ],
+      "contrastNe": "सद्हेतु (अनुमान-साधक) र दुष्टहेतु / हेत्वाभास (अनुमान-बाधक)",
+      "contrastEn": "Sadhetu (valid proof) vs. Hetvabhasa (fallacious pseudo-proof)",
+      "memoryHookNe": "५ हेत्वाभास: सव्यभिचार, विरुद्ध, सत्प्रतिपक्ष, असिद्ध, बाधित।",
+      "memoryHookEn": "5 Fallacies: Irregular, Contradictory, Counter-balanced, Unestablished, Sublated."
+    }
+  },
+  {
+    "id": "ep706-g06",
+    "courseId": "ep706",
+    "school": "Nyaya",
+    "termNe": "उपमान प्रमाण",
+    "termRoman": "Upamana Pramana",
+    "termEn": "Knowledge by Comparison / Analogy",
+    "explanationNe": "न्याय दर्शनले स्वीकार गरेका चार प्रमाणमध्ये 'उपमान' तृतीय स्वतन्त्र प्रमाण हो। ज्ञात वस्तुको सादृश्य वा समानताका आधारमा पहिले नदेखिएको वा अपरिचित वस्तुको नाम र त्यसले बुझाउने अर्थ (संज्ञा-संज्ञी सम्बन्ध) बीचको ज्ञान प्राप्त गर्नु नै उपमान प्रमाण हो। महर्षि गौतमका अनुसार प्रसिद्ध वस्तुको साधर्म्यबाट साध्य वस्तुको ज्ञान सिद्धि हुनु नै उपमान हो।\n\nयस प्रक्रियामा तीन तत्वहरू क्रमशः सक्रिय हुन्छन्—पहिले विश्वसनीय व्यक्तिबाट सादृश्यबोधक वाक्य (अतिदेशवाक्य) सुन्नु, त्यसपछि वन वा अन्य स्थानमा उस्तै आकारको अपरिचित वस्तु प्रत्यक्ष देख्नु, र पूर्वश्रुत वाक्यको स्मरण गरी 'यही वस्तु त्यो नामको वाच्य हो' भनी निश्चय गर्नु। वैशेषिक दर्शनले यसलाई अनुमानमै अन्तर्भाव गरे तापनि न्यायले यसलाई स्वतन्त्र प्रमाण मान्दछ।",
+    "explanationEn": "Upamana (knowledge by comparison) is recognized by the Nyaya school as the third independent means of valid knowledge. According to Gautama, upamana is the cognition of the denotative relation between an unfamiliar word (samjna) and the object it signifies (samjni), established through similarity to a well-known object. It operates when someone learns an authoritative statement of resemblance, later encounters a similar unfamiliar object, and identifies its name.\n\nThe distinctive result of upamana is neither the mere observation of similarity nor an inference from a universal rule, but the immediate grasping of a linguistic naming relation. While the Vaisheshika school reduces comparison to inference and Mimamsa defines it differently, Nyaya defends upamana as an irreducible, autonomous pramana.",
+    "exampleNe": "सहरिया व्यक्तिले वनमा रहने व्यक्तिबाट 'गवय (नीलगाई) गाईजस्तै हुन्छ' भन्ने वचन सुन्छ। पछि ऊ जङ्गल जाँदा गाईजस्तै देखिने अपरिचित पशु देखेर पहिलेको वचन सम्झिन्छ र 'यो पशु नै गवय शब्दको वाच्य अर्थ हो' भनी ज्ञान प्राप्त गर्दछ।",
+    "exampleEn": "A city dweller hears from a forester that a gavaya (wild ox) resembles a cow. Later in the forest, seeing an unfamiliar animal resembling a cow, he recalls the forester's words and knows directly that this animal is what the word 'gavaya' denotes.",
+    "infographic": {
+      "etymologyOrFormulaNe": "उपमान = सादृश्य ज्ञान + अतिदेशवाक्य स्मरण → संज्ञा-संज्ञी सम्बन्ध बोध",
+      "etymologyOrFormulaEn": "Upamana = Perceived Similarity + Recalled Analogy → Name-Object Link",
+      "flowStepsNe": [
+        "ज्ञात वस्तुसँग सादृश्य वाक्य श्रवण",
+        "अपरिचित समान वस्तुको प्रत्यक्ष दर्शन",
+        "नाम र वस्तुको सम्बन्ध निश्चय"
+      ],
+      "flowStepsEn": [
+        "Hear analogy to familiar object",
+        "Perceive similar unfamiliar object",
+        "Grasp word-object naming relation"
+      ],
+      "contrastNe": "वैशेषिक (अनुमानमा अन्तर्भाव) र मीमांसा (भिन्न व्याख्या)",
+      "contrastEn": "Subsumed under inference by Vaisheshika; distinct view in Mimamsa",
+      "memoryHookNe": "उपमानको फल: सादृश्यबाट 'संज्ञा–संज्ञी सम्बन्ध' (नाम–अर्थ) को ज्ञान।",
+      "memoryHookEn": "Upamana delivers name-object knowledge via similarity (Cow → Gavaya)."
+    }
+  },
+  {
+    "id": "ep706-g07",
+    "courseId": "ep706",
+    "school": "Nyaya",
+    "termNe": "शब्द प्रमाण र शाब्दबोध",
+    "termRoman": "Shabda Pramana & Shabdabodha",
+    "termEn": "Reliable Testimony & Verbal Understanding",
+    "explanationNe": "न्याय दर्शनमा 'आप्तवाक्य' अर्थात् यथार्थ वक्ताको वचनलाई 'शब्द प्रमाण' भनिन्छ। जो व्यक्तिले सत्यलाई साक्षात् जानेको छ र निष्कपट भावले अरूलाई जस्ताको तस्तै बताउन चाहन्छ, त्यस्तो विश्वसनीय व्यक्तिलाई 'आप्त' भनिन्छ। मानवीय ज्ञानको विशाल भण्डार प्रत्यक्ष वा अनुमानले मात्र सम्भव नहुने हुनाले शास्त्र, इतिहास र विशेषज्ञ वचन बुझ्न शब्द प्रमाण अपरिहार्य मानिन्छ।\n\nवाक्य सुनेर वा पढेर श्रोताको मनमा उत्पन्न हुने यथार्थ अर्थग्रहणलाई 'शाब्दबोध' भनिन्छ। शाब्दबोध सार्थक हुन चार कारण वा शर्त आवश्यक पर्दछन्—आकाङ्क्षा (पदहरूको परस्पर अपेक्षा), योग्यता (अर्थमा बाधरहित अनुकूलता), सन्निधि (पदहरूको निकटता वा अविच्छिन्न उच्चारण) र तात्पर्यज्ञान (वक्ताको अभिप्रायको बोध)। वैशेषिक र बौद्ध दर्शनले शब्दलाई अनुमानमै समेटे पनि न्यायले यसलाई स्वतन्त्र प्रमाण मान्दछ।",
+    "explanationEn": "In Nyaya epistemology, shabda pramana is verbal testimony defined as the statement of a trustworthy authority (aptavakya). An apta is a reliable person who directly knows the truth and communicates it sincerely without deceit. Because direct perception and inference cannot independently verify all historical, scientific, or scriptural truths, reliable testimony is indispensable for human knowledge.\n\nThe meaningful comprehension arising in the listener from an authoritative sentence is called shabdabodha. For genuine verbal understanding to occur, four conditions must be fulfilled: syntactic expectancy among words (akanksha), semantic compatibility without contradiction (yogyata), temporal and spatial contiguity of utterance (sannidhi), and grasp of the speaker's intended meaning (tatparyajnana). Unlike Vaisheshika, which subsumes testimony under inference, Nyaya upholds it as an autonomous pramana.",
+    "exampleNe": "'आगोले सिञ्चति' (आगोले भिजाउँछ) भन्नुमा योग्यता छैन, र 'गाई... घण्टापछि... आऊ' भन्नुमा सन्निधि छैन, त्यसैले शाब्दबोध हुँदैन। तर 'गाई ल्याऊ' र भोजनको समयमा 'सैन्धव (नुन) ल्याऊ' भन्दा आकाङ्क्षा, योग्यता, सन्निधि र तात्पर्य चारै पूरा भई स्पष्ट शाब्दबोध हुन्छ।",
+    "exampleEn": "'He wets with fire' lacks semantic compatibility (yogyata), and uttering 'bring' and 'a cow' hours apart lacks contiguity (sannidhi), blocking comprehension. Conversely, saying 'bring saindhava' at dinner conveys 'salt' rather than 'horse' because expectancy, compatibility, contiguity, and speaker's intent (tatparya) align.",
+    "infographic": {
+      "etymologyOrFormulaNe": "शब्द प्रमाण = आप्तोपदेश | शाब्दबोध = आकाङ्क्षा + योग्यता + सन्निधि + तात्पर्य",
+      "etymologyOrFormulaEn": "Shabda = Trustworthy Word | Shabdabodha = Expectancy + Fitness + Contiguity + Intent",
+      "flowStepsNe": [
+        "यथार्थदर्शी आप्त वक्ताको वाक्य",
+        "चार वाक्य-कारणहरूको पूर्णता",
+        "श्रोतामा स्पष्ट शाब्दबोध उदय"
+      ],
+      "flowStepsEn": [
+        "Trustworthy speaker utters sentence",
+        "Four sentence conditions align",
+        "Clear verbal understanding arises"
+      ],
+      "contrastNe": "वैशेषिक र बौद्ध (शब्दको अनुमानमा अन्तर्भाव) र मीमांसा (अपौरुषेय वेद)",
+      "contrastEn": "Reduced to inference by Vaisheshika/Buddhists; impersonal Veda in Mimamsa",
+      "memoryHookNe": "आप्तवाक्यं शब्दः; शाब्दबोधका ४ स्तम्भ: आकाङ्क्षा, योग्यता, सन्निधि, तात्पर्य।",
+      "memoryHookEn": "Shabda = Trustworthy testimony; 4 pillars: Akanksha, Yogyata, Sannidhi, Tatparya."
+    }
+  },
+  {
+    "id": "ep706-g08",
+    "courseId": "ep706",
+    "school": "Nyaya",
+    "termNe": "परतःप्रामाण्यवाद",
+    "termRoman": "Paratah-Pramanyavada",
+    "termEn": "Extrinsic Validity of Knowledge",
+    "explanationNe": "भारतीय दर्शनमा ज्ञानको सत्यता (प्रामाण्य) र असत्यता (अप्रामाण्य) कसरी उत्पन्न हुन्छ र कसरी निश्चय गरिन्छ भन्ने प्रश्नमा न्याय दर्शनले 'परतःप्रामाण्यवाद' को सिद्धान्त अपनाएको छ। यस मतअनुसार ज्ञानको सत्यता न त ज्ञान उत्पन्न गर्ने सामान्य सामग्रीबाट स्वतः जन्मिन्छ, न त ज्ञानसँगै स्वतः सिद्ध हुन्छ; बरु यसको उत्पत्ति र निश्चय दुवै बाह्य कारणमा निर्भर गर्दछन्।\n\nज्ञान उत्पन्न गर्ने कारणमा 'गुण' (निर्दोष इन्द्रिय वा सम्यक् सन्निकर्ष) हुँदा सत्य ज्ञान (प्रमा) र 'दोष' (रोग, अन्धकार वा भ्रम) हुँदा असत्य ज्ञान (अप्रमा) उत्पन्न हुन्छ। त्यस्तै, ज्ञान सत्य हो कि असत्य भनी जान्नका लागि ज्ञानपछिको व्यावहारिक सफलता अर्थात् 'संवादी प्रवृत्ति' (प्रवृत्तिसामर्थ्य) परीक्षण गर्नुपर्दछ। यसरी न्यायले विज्ञानसम्मत व्यावहारिक परीक्षणलाई प्राथमिकता दिन्छ।",
+    "explanationEn": "In Indian epistemology, Nyaya advocates Paratah-Pramanyavada—the doctrine of the extrinsic validity and invalidity of knowledge. Addressing how truth (pramanya) and falsity (apramanya) originate and are ascertained, Nyaya holds that neither arises automatically from the mere conditions that produce cognition itself, nor is truth self-evident the moment a cognition occurs.\n\nInstead, truth originates from specific excellences (guna) in the causal conditions, such as healthy sense organs and clear light, while error arises from defects (dosha), such as visual impairment or dimness. Likewise, the validity of a cognition is ascertained extrinsically through subsequent practical verification—whether acting on that knowledge yields successful results (pravritti-samarthya). This contrasts sharply with Mimamsa's doctrine of intrinsic validity (svatah-pramanya).",
+    "exampleNe": "मरुभूमिमा टाढा पानी देखिएको ज्ञान सत्य हो कि मरीचिका हो भन्ने कुरा देख्नेबित्तिकै स्वतः निश्चय हुँदैन। त्यहाँ गएर पिउँदा तिर्खा मेटिएमा (प्रवृत्तिसामर्थ्य) ज्ञान सत्य प्रमाणित हुन्छ, र बालुवा मात्र भेटिएमा ज्ञान असत्य ठहर्छ।",
+    "exampleEn": "When seeing shimmering water in a desert, the cognition does not guarantee its own truth immediately. Only by walking there and actually quenching thirst (pravritti-samarthya) is the cognition verified as true; finding dry sand proves it false.",
+    "infographic": {
+      "etymologyOrFormulaNe": "उत्पत्ति: गुण (प्रमा) / दोष (अप्रमा) | ज्ञप्ति: प्रवृत्तिसामर्थ्य (व्यावहारिक सिद्धि)",
+      "etymologyOrFormulaEn": "Origin: Guna (Truth) / Dosha (Error) | Proof: Practical Verification",
+      "flowStepsNe": [
+        "कारण-गुण वा दोषबाट ज्ञान-उत्पत्ति",
+        "ज्ञानका आधारमा व्यावहारिक प्रवृत्ति",
+        "सफल फलबाट प्रामाण्य निश्चय"
+      ],
+      "flowStepsEn": [
+        "Cognition arises from guna/dosha",
+        "Agent acts upon the cognition",
+        "Practical success confirms validity"
+      ],
+      "contrastNe": "मीमांसाको स्वतःप्रामाण्यवाद (उत्पत्ति–ज्ञप्ति स्वतः सत्य) र सांख्य मत",
+      "contrastEn": "Contrasts with Mimamsa's Svatah-Pramanyavada (intrinsic truth)",
+      "memoryHookNe": "न्यायमा सत्यता र असत्यता दुवै 'परतः'—उत्पत्ति गुण/दोषबाट, जाँच व्यवहारबाट।",
+      "memoryHookEn": "Both truth and error are extrinsic (Paratah): tested by practical success."
+    }
+  },
+  {
+    "id": "ep706-g09",
+    "courseId": "ep706",
+    "school": "Nyaya",
+    "termNe": "अन्यथाख्यातिवाद",
+    "termRoman": "Anyathakhyativada",
+    "termEn": "Theory of Misplaced Perceptual Error",
+    "explanationNe": "भ्रम वा मिथ्या ज्ञानको व्याख्या गर्ने न्याय दर्शनको सिद्धान्तलाई 'अन्यथाख्यातिवाद' भनिन्छ। जब हामी अँध्यारो वा कम उज्यालोमा डोरीलाई सर्प वा सिपीलाई चाँदी ठान्दछौँ, तब त्यो भ्रम कसरी हुन्छ भन्ने प्रश्नमा न्यायले कुनै असत् वस्तुको सृष्टि नभएको, बरु विद्यमान वास्तविक वस्तुलाई अर्कै रूपमा (अन्यथा) ग्रहण गरिएको तर्क प्रस्तुत गर्दछ।\n\nन्यायका अनुसार भ्रममा आलम्बन बन्ने दुवै वस्तु—सामनेको सिपी र पहिले बजारमा देखिएको चाँदी—आ-आफ्नो स्थानमा पूर्णतः सत्य हुन्। दोषपूर्ण प्रकाश वा समानताका कारण स्मृतिमा रहेको चाँदीत्व 'ज्ञानलक्षण सन्निकर्ष' द्वारा सामनेको सिपीमा आरोपित हुन पुग्छ। अतः भ्रम कुनै काल्पनिक वस्तुको दर्शन नभई दुई वास्तविक पदार्थहरूबीचको गलत सम्बन्ध-स्थापना (अयथार्थ संसर्ग) मात्र हो भन्ने न्यायको यथार्थवादी निष्कर्ष छ।",
+    "explanationEn": "Anyathakhyativada is the Nyaya realist theory of perceptual error, explaining illusions such as mistaking a shell for silver or a rope for a snake. Refusing to treat error as the perception of sheer non-being or an indescribable illusion, Nyaya argues that error consists in perceiving a real object as something other than what it is (anyatha)—misplacing a real attribute onto a real substrate.\n\nIn the shell-silver illusion, both the shell before the perceiver and the silverness previously experienced elsewhere are objectively real. Due to defective conditions and perceived similarity, the remembered silverness is presented via extraordinary cognition-based contact (jnanalakshana sannikarsha) and wrongly fused with the shell. Thus, error is a false relational synthesis between two real elements.",
+    "exampleNe": "उज्यालो कम भएको बेला भुइँमा रहेको सिपी (शुक्ति) लाई 'यो चाँदी हो' भनी देख्दा सामुन्नेको सिपी पनि सत्य हो र पहिले बजारमा देखेको चाँदी पनि सत्य हो। केवल दोषका कारण अन्यत्रको चाँदीत्व सिपीमा आरोपित भई भ्रम उत्पन्न भएको हो।",
+    "exampleEn": "Mistaking a glistening shell in dim light for silver involves two real things: the shell present on the ground and the real silver seen earlier in a shop. Error occurs solely because the remembered silver-attribute is mistakenly projected onto the shell.",
+    "infographic": {
+      "etymologyOrFormulaNe": "अन्यथा + ख्याति = एक वास्तविक वस्तुलाई अन्य वास्तविक रूपले ग्रहण",
+      "etymologyOrFormulaEn": "Anyatha + Khyati = Perceiving a real object otherwise via misplaced attribute",
+      "flowStepsNe": [
+        "सामने वास्तविक वस्तु (सिपी) को दर्शन",
+        "दोष र सादृश्यले पूर्वज्ञात चाँदी स्मरण",
+        "ज्ञानलक्षण सन्निकर्षद्वारा गलत आरोपण"
+      ],
+      "flowStepsEn": [
+        "Perceive real substrate (shell) imperfectly",
+        "Similarity triggers memory of real silver",
+        "Misattribute silverness onto the shell"
+      ],
+      "contrastNe": "शून्यवादी असत्ख्याति, प्राभाकर अख्याति र अद्वैतको अनिर्वचनीयख्याति",
+      "contrastEn": "Contrasts with Asatkhyati, Akhyati, and Advaita's Anirvachaniyakhyati",
+      "memoryHookNe": "अन्यथाख्याति: सिपी पनि सत्य, चाँदी पनि सत्य; गल्ती केवल गलत सम्बन्ध (संसर्ग) मा।",
+      "memoryHookEn": "Anyathakhyati: Both shell and silver are real; error lies in false relation."
+    }
+  },
+  {
+    "id": "ep706-g10",
+    "courseId": "ep706",
+    "school": "Nyaya-Vaisheshika",
+    "termNe": "असत्कार्यवाद / आरम्भवाद",
+    "termRoman": "Asatkaryavada (Arambhavada)",
+    "termEn": "Theory of Non-pre-existent Effect / New Creation",
+    "explanationNe": "कार्य र कारणको सम्बन्ध व्याख्या गर्ने क्रममा न्याय-वैशेषिक दर्शनले 'असत्कार्यवाद' वा 'आरम्भवाद' को सिद्धान्त प्रतिपादन गरेको छ। यस सिद्धान्तअनुसार कार्य आफ्नो उत्पत्तिभन्दा पहिले उपादान कारणमा सूक्ष्म वा अव्यक्त रूपमा विद्यमान हुँदैन, बरु उत्पत्तिपूर्व कार्यको कारणमा पूर्ण अभाव (प्रागभाव) रहन्छ। कारणहरूको विशिष्ट संयोगबाट सर्वथा नयाँ गुण र स्वरूपयुक्त कार्यको आरम्भ वा सृष्टि हुने भएकाले यसलाई आरम्भवाद भनिएको हो।\n\nयदि कार्य पहिले नै कारणमा विद्यमान हुन्थ्यो भने कारणलाई अलग कार्य भन्नु नपर्ने र कर्ताको श्रम निरर्थक हुने नैयायिक तर्क छ। जस्तै—धागोमा कपडा पहिले नै हुँदैन; तन्तुहरूको संयोगबाट नयाँ 'पट' (कपडा) उत्पन्न हुन्छ, जसको नाम, रूप र प्रयोजन धागोभन्दा भिन्न हुन्छ। यो सांख्यको सत्कार्यवादको ठीक विपरीत मत हो।",
+    "explanationEn": "Asatkaryavada, also called Arambhavada (the doctrine of new beginning), is the causal theory shared by Nyaya and Vaisheshika. It maintains that an effect (karya) does not pre-exist in its material cause prior to its production; rather, before coming into being, it is completely non-existent (pragabhava) in the cause. When material causes combine through efficient conditions, an entirely new entity with distinct structure and utility is newly originated.\n\nNyaya-Vaisheshika thinkers argue that if the effect already existed inside the cause, the efforts of the agent and the separate naming of cause and effect would be meaningless. For example, cloth does not pre-exist in threads; it emerges as a genuinely new whole (avayavi) distinct from its constituent threads, opposing Sankhya's Satkaryavada.",
+    "exampleNe": "तानमा धागो राख्नुअघि कपडाको अस्तित्व हुँदैन; जुलाहाको परिश्रमले धागोहरू जोडिँदा 'कपडा' नामक सर्वथा नयाँ अवयवी वस्तु आरम्भ हुन्छ। त्यस्तै, माटाको दुई कपाल (टुक्रा) जोड्दा नयाँ घडा उत्पन्न हुन्छ, जुन कपालहरूभन्दा भिन्न कार्य हो।",
+    "exampleEn": "Before weaving, cloth has no existence inside raw threads; through the weaver's effort, the threads combine to originate cloth as a genuinely new whole. Similarly, joining two clay halves (kapalas) brings forth a new pot distinct from its parts.",
+    "infographic": {
+      "etymologyOrFormulaNe": "उत्पत्तिपूर्व कार्य असत् (प्रागभाव) → कारणसंयोगबाट नूतन कार्यको आरम्भ",
+      "etymologyOrFormulaEn": "Effect non-existent prior to origin → Causal synthesis begins new entity",
+      "flowStepsNe": [
+        "उत्पत्तिपूर्व कारणमा कार्यको प्रागभाव",
+        "समवायि-असमवायि-निमित्त कारणको संयोग",
+        "नवीन गुण–कर्मयुक्त अवयवीको आरम्भ"
+      ],
+      "flowStepsEn": [
+        "Effect lacks pre-existence (pragabhava)",
+        "Material and efficient causes combine",
+        "Genuinely new whole originates"
+      ],
+      "contrastNe": "सांख्यको सत्कार्यवाद (परिणामवाद) र वेदान्तको विवर्तवाद",
+      "contrastEn": "Opposed to Sankhya Satkaryavada (Parinamavada) and Advaita Vivartavada",
+      "memoryHookNe": "असत्कार्यवाद = आरम्भवाद: कार्य पहिले असत् थियो, कारणसंयोगले नयाँ बन्यो।",
+      "memoryHookEn": "Asatkaryavada = Arambhavada: Effect is brand new, not hidden in the cause."
+    }
+  },
+  {
+    "id": "ep706-g11",
+    "courseId": "ep706",
+    "school": "Vaisheshika",
+    "termNe": "सप्त पदार्थ",
+    "termRoman": "Sapta Padartha",
+    "termEn": "Seven Ontological Categories",
+    "explanationNe": "वैशेषिक दर्शनको समग्र तत्त्वमीमांसा 'सप्त पदार्थ' को अवधारणामा आधारित छ। 'पदार्थ' भन्नाले पद (शब्द) द्वारा बोध गराइने वा ज्ञानको विषय बन्न सक्ने वास्तविक सत्ता भन्ने बुझिन्छ। महर्षि कणादले वैशेषिक सूत्रमा छ भाव पदार्थहरूको स्पष्ट विवेचना गर्नुभएको थियो, र पछि प्रशस्तपाद तथा शिवादित्य आदि आचार्यहरूले अभावलाई सातौँ स्वतन्त्र पदार्थका रूपमा व्यवस्थित गर्नुभयो।\n\nयी सात पदार्थहरू हुन्—द्रव्य, गुण, कर्म, सामान्य, विशेष, समवाय र अभाव। पहिला छ पदार्थहरू भावात्मक (अस्तित्वमूलक) हुन् भने सातौँ अभावात्मक हो। द्रव्य सबै गुण र कर्मको आधार हो; सामान्यले वस्तुहरूमा एकता दर्शाउँछ; विशेषले नित्य द्रव्यहरूको पार्थक्य बुझाउँछ; समवायले नित्य सम्बन्ध जोड्दछ र अभावले निषेधात्मक यथार्थतालाई समेट्दछ। यसरी वैशेषिक दर्शनले समग्र विश्वको तार्किक वर्गीकरण गरेको छ।",
+    "explanationEn": "The entire metaphysics of the Vaisheshika school is structured around the doctrine of Sapta Padartha, the seven fundamental categories of reality. Here, padartha literally means the referent of a word—everything that is real, knowable, and nameable. While Kanada initially enumerated six positive (bhava) categories in the Vaisheshika Sutra, later systematizers integrated non-existence (abhava) as the seventh distinct category.\n\nThese seven categories are substance (dravya), quality (guna), action (karma), universal (samanya), particularity (vishesha), inherence (samavaya), and non-existence (abhava). The first six represent positive modes of being, whereas the seventh accounts for real absences. Together, they provide a comprehensive, pluralistic-realist taxonomy capable of explaining all physical objects, mental states, relations, and cosmic structures.",
+    "exampleNe": "चलिरहेको सेतो घोडामा: घोडा 'द्रव्य', सेतो रङ्ग 'गुण', दौडिनु 'कर्म', अश्वत्व 'सामान्य', उसका परमाणुहरूको पृथक्ता 'विशेष', यी सबैको अयुतसिद्ध सम्बन्ध 'समवाय', र त्यस घोडामा गाईपन नहुनु 'अभाव' हो। यसरी एकै दृश्यमा सातै पदार्थ घटित हुन्छन्।",
+    "exampleEn": "In a running white horse: the horse is dravya (substance), whiteness is guna (quality), running is karma (action), horseness is samanya (universal), its atoms' uniqueness is vishesha, their inseparable bond is samavaya, and its not being a cow is abhava.",
+    "infographic": {
+      "etymologyOrFormulaNe": "पदार्थ = ज्ञेयत्व + अभिधेयत्व = ६ भाव (द्रव्य–समवाय) + १ अभाव",
+      "etymologyOrFormulaEn": "Padartha = Knowable & Nameable = 6 Positive + 1 Negative Category",
+      "flowStepsNe": [
+        "आधारभूत सत्ता: द्रव्य, गुण, कर्म",
+        "नियामक तत्त्व: सामान्य, विशेष, समवाय",
+        "निषेधात्मक यथार्थ: चतुर्विध अभाव"
+      ],
+      "flowStepsEn": [
+        "Core entities: Substance, Quality, Action",
+        "Organizers: Universal, Particularity, Inherence",
+        "Negative reality: Fourfold Non-existence"
+      ],
+      "contrastNe": "न्यायका १६ पदार्थ (तर्कशास्त्रीय) र सांख्यका २५ तत्त्व",
+      "contrastEn": "Contrasts with Nyaya's 16 epistemological padarthas and Sankhya's 25 tattvas",
+      "memoryHookNe": "७ पदार्थ: द्रव्य, गुण, कर्म, सामान्य, विशेष, समवाय, अभाव।",
+      "memoryHookEn": "7 Categories: Substance, Quality, Action, Universal, Particularity, Inherence, Absence."
+    }
+  },
+  {
+    "id": "ep706-g12",
+    "courseId": "ep706",
+    "school": "Vaisheshika",
+    "termNe": "नवद्रव्य",
+    "termRoman": "Nava Dravya",
+    "termEn": "Nine Fundamental Substances",
+    "explanationNe": "वैशेषिक दर्शनका सात पदार्थहरूमध्ये प्रथम तथा सर्वाधिक आधारभूत पदार्थ 'द्रव्य' हो, जुन गुण र कर्मको आश्रय (आधार) तथा समवायि कारण हुन्छ। गुण वा कर्म स्वतन्त्र रूपमा रहन सक्दैनन्, तिनीहरूलाई आश्रय दिन द्रव्य अनिवार्य हुन्छ। वैशेषिक आचार्यहरूले सृष्टिका सम्पूर्ण भौतिक तथा चेतन तत्त्वहरूलाई 'नवद्रव्य' अर्थात् नौ आधारभूत द्रव्यहरूमा समेटेका छन्।\n\nती नौ द्रव्यहरू हुन्—पृथिवी, जल, तेज, वायु, आकाश, काल, दिक्, आत्मा र मन। यिनमध्ये पृथिवी, जल, तेज र वायु नित्य परमाणु रूपमा र अनित्य कार्य रूपमा गरी दुई प्रकारले रहन्छन्। आकाश, काल, दिक् र आत्मा विभु (सर्वव्यापी) तथा नित्य छन् भने मन अणु (सूक्ष्म) र नित्य मानिन्छ। यी नवद्रव्यले नै जड र चेतन दुवै जगत्‌को यथार्थ आधार निर्माण गर्दछन्।",
+    "explanationEn": "Among the seven Vaisheshika categories, dravya (substance) is the foremost and foundational category, defined as the substratum of qualities (guna) and actions (karma), and the inherent cause of composite products. Because qualities and motions cannot float independently, they must inhere in a substance. Vaisheshika classifies all fundamental substances of the universe into nine irreducible realities known as Nava Dravya.\n\nThese nine substances are earth (prithivi), water (ap), fire (tejas), air (vayu), ether (akasha), time (kala), space (dik), self (atman), and mind (manas). The first four physical elements exist as eternal atoms and non-eternal composites; ether, time, space, and selves are eternal and all-pervasive; and mind is eternal yet atomic in size.",
+    "exampleNe": "मानिसको शरीर पृथिवी आदि पञ्चमहाभूतले बनेको छ, जसमा आवाज 'आकाश' गुण हो, जन्म-मृत्युको क्रम 'काल' मा र पूर्व-पश्चिमको भेद 'दिक्' मा हुन्छ। सुख-दुःख अनुभव गर्ने चेतन 'आत्मा' र भित्री इन्द्रिय 'मन' मिलेर नवद्रव्यको व्यवहार चलिरहन्छ।",
+    "exampleEn": "A human body is composed of earth, water, fire, and air; its spoken sound resides in ether (akasha); its aging unfolds in time (kala) and direction in space (dik); while its conscious self (atman) experiences pleasure and pain via the atomic mind (manas).",
+    "infographic": {
+      "etymologyOrFormulaNe": "द्रव्य = गुणाश्रय + समवायिकारण | ५ भूत + काल + दिक् + आत्मा + मन",
+      "etymologyOrFormulaEn": "Dravya = Locus of Quality & Action | 5 Elements + Time, Space, Self, Mind",
+      "flowStepsNe": [
+        "४ भूत: पृथिवी–जल–तेज–वायु (नित्य/अनित्य)",
+        "४ विभु: आकाश–काल–दिक्–आत्मा (नित्य)",
+        "१ आणविक अन्तःकरण: नित्य मन"
+      ],
+      "flowStepsEn": [
+        "4 Atomic elements: Earth–Water–Fire–Air",
+        "4 Pervasive eternals: Ether–Time–Space–Self",
+        "1 Eternal atomic internal organ: Mind"
+      ],
+      "contrastNe": "चार्वाक (४ भूत मात्र) र सांख्य (प्रकृति–पुरुष द्वैत) बाट भिन्न बहुलवाद",
+      "contrastEn": "Pluralism contrasting with Carvaka's 4 elements and Sankhya dualism",
+      "memoryHookNe": "९ द्रव्य = पञ्चभूत + काल–दिक् + आत्मा–मन (मूर्त ४ + विभु ४ + अणुमन १)।",
+      "memoryHookEn": "9 Substances: 4 Atomic Elements + 4 All-Pervasive + 1 Atomic Mind."
+    }
+  },
+  {
+    "id": "ep706-g13",
+    "courseId": "ep706",
+    "school": "Vaisheshika",
+    "termNe": "समवाय",
+    "termRoman": "Samavaya",
+    "termEn": "Inherence (Inseparable Relation)",
+    "explanationNe": "वैशेषिक दर्शनमा स्वीकार गरिएको छैटौँ पदार्थ 'समवाय' हो, जसलाई 'अयुतसिद्ध सम्बन्ध' भनिन्छ। जो दुई वस्तुहरू विनष्ट नभएसम्म एक-अर्काबाट पृथक् भएर रहन सक्दैनन्, तिनीहरूबीचको नित्य र आन्तरिक सम्बन्ध नै समवाय हो। यो केवल दुई द्रव्यहरूबीच हुने अस्थायी 'संयोग' जस्तो गुण होइन, बरु स्वतः एक स्वतन्त्र, नित्य र सर्वव्यापी सम्बन्ध पदार्थ हो।\n\nसमवाय सम्बन्ध मुख्यतः पाँच जोडीमा पाइन्छ—अवयव र अवयवी (धागो र कपडा), द्रव्य र गुण (गुलाब र रातो रङ्ग), द्रव्य र कर्म (चल्दो बाण र गति), जाति र व्यक्ति (गोत्व र गाई), तथा नित्य द्रव्य र विशेष (परमाणु र त्यसको विशेष)। यदि समवाय स्वीकार नगरिएमा गुण द्रव्यमा कसरी अडिएर बस्छ र अवयवी कसरी बन्छ भन्ने व्याख्या असम्भव हुन्छ।",
+    "explanationEn": "Samavaya (inherence) is the sixth Vaisheshika category, defined as the eternal, inseparable relation between entities that cannot exist independently without losing their identity (ayutasiddha-sambandha). Unlike conjunction (samyoga), which is a temporary, separable quality between two independent substances like a hand and a book, inherence is a permanent, internal bond treated as an independent ontological category.\n\nVaisheshika identifies five exact pairs linked by samavaya: whole and parts (cloth and threads), substance and quality (rose and redness), substance and action (arrow and motion), universal and particular (cowness and a cow), and eternal substances and their ultimate particularity (atoms and vishesha). Without inherence, unified objects and enduring properties could not coherently exist.",
+    "exampleNe": "टेबुल र पुस्तकबीचको सम्बन्ध 'संयोग' हो, किनकि पुस्तक उठाए पनि दुवै अस्तित्वमा रहन्छन्। तर धागो र कपडा वा गुलाब र त्यसको रातो रङ्गबीचको सम्बन्ध 'समवाय' हो, किनकि कपडा धागोबाट र रातोपन गुलाबबाट छुट्याएर अलग राख्न सकिँदैन।",
+    "exampleEn": "A book resting on a table is conjunction (samyoga) because both remain intact when separated. By contrast, redness in a rose or cloth in threads is inherence (samavaya), because neither the cloth nor the redness can exist independently apart from its substratum.",
+    "infographic": {
+      "etymologyOrFormulaNe": "समवाय = अयुतसिद्धयोः सम्बन्धः (नित्य, एक, स्वतन्त्र पदार्थ)",
+      "etymologyOrFormulaEn": "Samavaya = Inseparable Eternal Relation (Ayutasiddha-Sambandha)",
+      "flowStepsNe": [
+        "अवयव–अवयवी र द्रव्य–गुण बीच आन्तरिक बन्धन",
+        "द्रव्य–कर्म, जाति–व्यक्ति र नित्यद्रव्य–विशेष",
+        "विनाश नहुँदासम्म पृथक् रहन असम्भव"
+      ],
+      "flowStepsEn": [
+        "Binds whole-parts and substance-quality",
+        "Binds action, universal, and vishesha",
+        "Cannot separate without destroying entity"
+      ],
+      "contrastNe": "संयोग (अस्थायी र गुण) र वेदान्त–बौद्धद्वारा अनवस्था दोषको आक्षेप",
+      "contrastEn": "Contrasts with Samyoga (temporary quality); critiqued for regress by Advaita",
+      "memoryHookNe": "संयोग छुटिने गुण हो, समवाय नछुटिने नित्य सम्बन्ध हो (५ जोडी)।",
+      "memoryHookEn": "Samyoga is separable contact; Samavaya is inseparable inherence in 5 pairs."
+    }
+  },
+  {
+    "id": "ep706-g14",
+    "courseId": "ep706",
+    "school": "Vaisheshika",
+    "termNe": "विशेष",
+    "termRoman": "Vishesha",
+    "termEn": "Ultimate Particularity",
+    "explanationNe": "जसको नामबाट नै 'वैशेषिक' दर्शनको नामकरण भएको छ, त्यो पाँचौँ पदार्थ 'विशेष' हो। यो नित्य र निरवयव द्रव्यहरू—पृथिवी, जल, तेज र वायुका परमाणुहरू तथा आकाश, काल, दिक्, आत्मा र मन—मा नित्य रूपले समवाय सम्बन्धद्वारा रहने त्यो अन्तिम भेदक तत्त्व हो, जसले एकै जातिका दुई नित्य द्रव्यलाई एक-अर्काबाट पूर्णतः पृथक् गर्दछ।\n\nव्यावहारिक जगत्‌का स्थूल वस्तुहरू त तिनीहरूका अङ्ग र गुणका आधारमा छुट्याउन सकिन्छ, तर एउटै वर्गका दुई पृथिवी-परमाणु वा दुई मुक्त आत्माहरूबीच आन्तरिक र गुणगत समानता हुँदाहुँदै पनि तिनीहरू कसरी अलग-अलग पहिचानिन्छन् भन्ने प्रश्नको उत्तर 'विशेष' ले दिन्छ। अनवस्था दोषबाट बच्न वैशेषिकहरूले विशेषलाई 'स्वतोव्यावर्तक' मानेका छन्—अर्थात् विशेषलाई अरूबाट छुट्याउन अर्को विशेष चाहिँदैन, यसले स्वयं आफ्नो पार्थक्य सिद्ध गर्दछ।",
+    "explanationEn": "Vishesha (ultimate particularity) is the fifth Vaisheshika category and the very concept from which the school derives its name. It resides eternally through inherence in all eternal, partless substances—namely the atoms of earth, water, fire, and air, as well as ether, time, space, selves, and minds—serving as the ultimate principle of individuation.\n\nOrdinary composite things can be distinguished by their differing parts or attributes, but two identical earth atoms or two liberated selves share all universal traits. Vishesha explains why they remain numerically distinct entities rather than collapsing into one. To avoid an infinite regress of differentiators, Vaisheshika holds that each vishesha is self-differentiating (svatovyavartaka), distinguishing both its substratum and itself without needing any further category.",
+    "exampleNe": "दुई उस्तै देखिने जुम्ल्याहा बालकलाई तिनीहरूको कोठी वा तौलको फरकले छुट्याउन सकिन्छ। तर गुण, परिमाण र जाति सबै समान भएका दुई पृथिवी-परमाणु वा दुई मुक्त आत्माहरू अलग-अलग अस्तित्वमा रहनुको कारण तिनीहरूभित्रको 'विशेष' नै हो।",
+    "exampleEn": "Identical twins can be told apart by minor physical marks or weight. However, two earth atoms or two liberated souls share identical qualities and universals, yet remain two distinct realities solely because each possesses its own self-differentiating vishesha.",
+    "infographic": {
+      "etymologyOrFormulaNe": "विशेष = नित्यद्रव्यवृत्तिः अन्त्यो व्यावर्तकः पदार्थः (स्वतोव्यावर्तक)",
+      "etymologyOrFormulaEn": "Vishesha = Ultimate Self-Differentiating Principle in Eternal Substances",
+      "flowStepsNe": [
+        "नित्य र निरवयव द्रव्यहरूमा निवास",
+        "समान परमाणु र आत्माबीच भेद सिद्धि",
+        "स्वतोव्यावर्तक भई अनवस्था निवारण"
+      ],
+      "flowStepsEn": [
+        "Resides in eternal partless substances",
+        "Distinguishes identical atoms and souls",
+        "Self-differentiates to prevent infinite regress"
+      ],
+      "contrastNe": "सामान्य (अनेकमा एकता) को विपरीत विशेष (नित्यमा पार्थक्य)",
+      "contrastEn": "Opposes Samanya (unity in many); Vishesha grounds ultimate uniqueness",
+      "memoryHookNe": "विशेषले 'वैशेषिक' नाम दियो: नित्य द्रव्यहरूको स्वतोव्यावर्तक भेदक तत्त्व।",
+      "memoryHookEn": "Vishesha names Vaisheshika: self-individuating uniqueness of eternal substances."
+    }
+  },
+  {
+    "id": "ep706-g15",
+    "courseId": "ep706",
+    "school": "Vaisheshika",
+    "termNe": "अभाव (चतुर्विध)",
+    "termRoman": "Abhava (Fourfold)",
+    "termEn": "Non-Existence as a Real Category",
+    "explanationNe": "वैशेषिक दर्शनमा सातौँ पदार्थका रूपमा स्वीकार गरिएको 'अभाव' केवल मानसिक कल्पना वा शब्दको खेल नभई बाह्य यथार्थको एक वास्तविक अङ्ग हो। कुनै स्थान वा समयमा कुनै वस्तुको नहुनुलाई नै अभाव भनिन्छ। 'यहाँ घडा छैन' भन्ने प्रतीति 'घडा छ' भन्ने प्रतीतिजत्तिकै यथार्थ भएकाले अभावलाई स्वतन्त्र पदार्थ मानिएको हो।\n\nअभावलाई मुख्यतः चार प्रकारमा विभाजन गरिन्छ—प्रागभाव, प्रध्वंसाभाव, अत्यन्ताभाव र अन्योन्याभाव। उत्पत्तिभन्दा पहिले कारणमा कार्यको नहुनु 'प्रागभाव' हो (अनादि तर सान्त); वस्तु नष्ट भएपछि उत्पन्न हुने अभाव 'प्रध्वंसाभाव' हो (सादि तर अनन्त); तीनै कालमा कहिल्यै नहुने अभाव 'अत्यन्ताभाव' हो (जस्तै वायुमा रूपको अभाव); र एक वस्तुमा अर्को वस्तुको तादात्म्य नहुनु 'अन्योन्याभाव' वा भेद हो (जस्तै घडा कपडा होइन)।",
+    "explanationEn": "Abhava (non-existence) is the seventh Vaisheshika category, uniquely recognizing absence as an objective feature of reality rather than a mere mental construct. The cognition 'there is no jar on the floor' is just as factual and grounded in experience as 'there is a jar,' justifying non-existence as an irreducible category.\n\nClassical Vaisheshika divides abhava into four distinct types. Prior non-existence (pragabhava) is an object's absence before creation—beginningless yet ending when produced. Posterior non-existence (pradhvamsabhava) follows destruction—having a beginning yet endless. Absolute non-existence (atyantabhava) is total absence across all times, such as color in air. Mutual non-existence (anyonyabhava) is difference of identity between two real entities, such as a jar not being a cloth.",
+    "exampleNe": "माटो मुछ्नुअघि घडाको 'प्रागभाव' हुन्छ, र घडा फुटेपछि 'प्रध्वंसाभाव' सुरु हुन्छ। आकाशमा फूल नहुनु वा वायुमा रङ्ग नहुनु 'अत्यन्ताभाव' हो, अनि घडा कपडा नहुनु र कपडा घडा नहुनु 'अन्योन्याभाव' हो।",
+    "exampleEn": "Before molding clay, a jar has prior non-existence (pragabhava); once smashed, it enters posterior non-existence (pradhvamsabhava). Absence of color in air is absolute non-existence (atyantabhava), while a jar not being a cloth is mutual non-existence (anyonyabhava).",
+    "infographic": {
+      "etymologyOrFormulaNe": "अभाव = (१) प्रागभाव + (२) प्रध्वंसाभाव + (३) अत्यन्ताभाव + (४) अन्योन्याभाव",
+      "etymologyOrFormulaEn": "Abhava = 3 Relational Absences (Prag, Pradhvamsa, Atyanta) + 1 Mutual Difference",
+      "flowStepsNe": [
+        "प्रागभाव: अनादि र सान्त (पूर्व-अभाव)",
+        "प्रध्वंसाभाव: सादि र अनन्त (नाश-अभाव)",
+        "अत्यन्त (त्रैकालिक) र अन्योन्याभाव (भेद)"
+      ],
+      "flowStepsEn": [
+        "Pragabhava: beginningless, ends at birth",
+        "Pradhvamsabhava: begins at destruction, endless",
+        "Atyanta (eternal) and Anyonya (mutual difference)"
+      ],
+      "contrastNe": "प्राभाकर मीमांसा र सांख्य (अभावलाई स्वतन्त्र पदार्थ नमान्ने मत)",
+      "contrastEn": "Rejected as a separate category by Prabhakara Mimamsa and Sankhya",
+      "memoryHookNe": "प्राक् (पहिले), प्रध्वंस (पछि), अत्यन्त (कहिल्यै नहुने), अन्योन्य (तादात्म्य भेद)।",
+      "memoryHookEn": "4 Absences: Before (Prag), After (Pradhvamsa), Never (Atyanta), Not-Other (Anyonya)."
+    }
+  },
+  {
+    "id": "ep706-g16",
+    "courseId": "ep706",
+    "school": "Vaisheshika",
+    "termNe": "परमाणुवाद",
+    "termRoman": "Paramanuvada",
+    "termEn": "Vaisheshika Atomic Theory",
+    "explanationNe": "भौतिक सृष्टिको उत्पत्ति र स्वरूप व्याख्या गर्ने वैशेषिक दर्शनको प्रसिद्ध भौतिक सिद्धान्त 'परमाणुवाद' हो। यस दर्शनअनुसार संसारका सारा साकार भौतिक पदार्थहरू विभाजन गर्दै जाँदा जुन अन्तिम, अविभाज्य, नित्य र अतिसूक्ष्म कणमा पुगिन्छ, त्यही 'परमाणु' हो। पृथिवी, जल, तेज र वायु गरी चार भूतद्रव्यका परमाणुहरू नित्य, निरवयव तथा परिमण्डल (गोलाकार) मानिन्छन्, जबकि आकाश परमाणुरहित सर्वव्यापी द्रव्य हो।\n\nप्रारम्भमा जीवहरूको अदृष्ट (कर्मफल) को प्रेरणाबाट ईश्वरको इच्छाअनुसार परमाणुहरूमा स्पन्दन उत्पन्न हुन्छ। दुई परमाणु मिलेर 'द्व्यणुक' (अप्रत्यक्ष) बन्दछ, र तीन द्व्यणुकहरू मिलेर 'त्र्यणुक' वा 'त्रसरेणु' बन्छ, जुन घामको किरणमा देखिने धूलिकण बराबरको प्रथम प्रत्यक्ष योग्य पिण्ड हो। यसै क्रमबाट समस्त स्थूल जगत् निर्मित हुन्छ र प्रलयमा पुनः परमाणुमै विघटित हुन्छ।",
+    "explanationEn": "Paramanuvada is the Vaisheshika atomic theory explaining the origin, structure, and dissolution of the material universe. According to this doctrine, when any composite material object is divided repeatedly, division must halt at an indivisible, partless, eternal, and spherical ultimate particle called a paramanu; otherwise, even a mountain and a mustard seed would share infinitely divisible parts and thus equal size. Only earth, water, fire, and air consist of atoms, whereas ether is non-atomic and pervasive.\n\nActivated at creation by the unseen moral force (adrishta) under divine will, two atoms combine into a dyad (dvyanuka), and three dyads form a triad (tryanuka or trasarenu), the smallest perceptible speck visible in a sunbeam. All gross objects emerge and dissolve through this atomic synthesis.",
+    "exampleNe": "झ्यालको प्वालबाट पसेको घामको किरणमा तैरिरहेको देखिने सूक्ष्म धूलिकण (त्रसरेणु) छवटा परमाणु मिलेर बनेको सानो प्रत्यक्ष रूप हो। यदि वस्तु अनन्त भागमा विभाजन हुने भए सुमेरु पर्वत र सर्स्यूँको दानाको आकार बराबर हुन पुग्नेछ भन्ने तर्क कणादले दिनुभएको छ।",
+    "exampleEn": "A tiny dust mote dancing in a sunbeam through a window represents a tryanuka (triad of six atoms), the smallest visible body. Vaisheshika argues that without indivisible atoms, both Mount Meru and a mustard seed would have infinite parts and equal magnitude.",
+    "infographic": {
+      "etymologyOrFormulaNe": "२ परमाणु = द्व्यणुक (अप्रत्यक्ष) → ३ द्व्यणुक = त्र्यणुक / त्रसरेणु (प्रत्यक्ष)",
+      "etymologyOrFormulaEn": "2 Paramanus = Dvyanuka (Unseen) → 3 Dvyanukas = Tryanuka (Perceptible)",
+      "flowStepsNe": [
+        "नित्य र परिमण्डल ४ भूत-परमाणु",
+        "अदृष्ट–ईश्वरेच्छाबाट द्व्यणुक र त्र्यणुक",
+        "चतुरणुक हुँदै स्थूल भौतिक जगत्"
+      ],
+      "flowStepsEn": [
+        "Eternal spherical atoms of 4 elements",
+        "Adrishta triggers dyads and triads",
+        "Gross composite universe gradually builds"
+      ],
+      "contrastNe": "शङ्कर वेदान्त (जड परमाणुबाट सचेतन व्यवस्था असम्भव भन्ने आक्षेप) र आधुनिक भौतिक अणु",
+      "contrastEn": "Critiqued by Advaita Vedanta; distinct from modern divisible chemical atoms",
+      "memoryHookNe": "अन्तिम अविभाज्य कण परमाणु; ३ द्व्यणुक (६ परमाणु) = प्रत्यक्ष त्रसरेणु।",
+      "memoryHookEn": "Indivisible Paramanu: 2 = Dvyanuka, 3 Dvyanukas (6 atoms) = visible Tryanuka."
+    }
+  },
+  {
+    "id": "ep706-g17",
+    "courseId": "ep706",
+    "school": "Vaisheshika",
+    "termNe": "पीलुपाकवाद",
+    "termRoman": "Pilupakavada",
+    "termEn": "Vaisheshika Theory of Atomic Baking",
+    "explanationNe": "अग्निको संयोगबाट वस्तुको गुणमा आउने परिवर्तन—विशेषतः काँचो कालो माटाको घडा आगोमा पोल्दा रातो कसरी हुन्छ—भन्ने व्याख्या गर्ने वैशेषिक दर्शनको सिद्धान्तलाई 'पीलुपाकवाद' भनिन्छ। संस्कृतमा 'पीलु' शब्दको अर्थ परमाणु र 'पाक' को अर्थ अग्नि-संयोगबाट हुने परिपक्वता वा गुण-परिवर्तन हो। वैशेषिकहरूका अनुसार स्थूल अवयवी द्रव्यभित्र अग्नि प्रवेश गरेर गुण बदल्न सक्दैन।\n\nयसै कारण आगोमा राख्दा अग्निको तेज र वेगात्मक आघातले काँचो घडाका अवयवहरूको संयोग नष्ट भई घडा पुनः पृथिवीका स्वतन्त्र परमाणुहरूमा विघटित हुन्छ। ती अलग-अलग परमाणुहरूमा अग्निसंयोगले कालो रङ्ग नाश भई रातो रङ्ग (पीलुपाक) उत्पन्न हुन्छ। त्यसपछि अदृष्टको प्रभावले रातो गुणयुक्त परमाणुहरू पुनः जोडिएर द्व्यणुक हुँदै रातो घडा तयार हुन्छ। यो सम्पूर्ण प्रक्रिया यति शीघ्र हुन्छ कि मानिसले घडा फुटेको र पुनः बनेको पत्तो पाउँदैन।",
+    "explanationEn": "Pilupakavada is the Vaisheshika theory explaining chemical or qualitative transformation caused by heat, specifically how a black unbaked clay pot turns red when fired in a kiln. Here, pilu means atom and paka means baking or thermal transformation. Vaisheshika holds that a composite whole (avayavi) is solid and impenetrable to subtle fire particles, and that its qualities depend strictly on the qualities of its underlying atoms.\n\nTherefore, when heated, fire breaks the clay pot down to its individual earth atoms. Fire transforms the black color of each separate atom into red (atomic baking), and through adrishta these newly reddened atoms recombine instantaneously into dyads, triads, and a brand-new red pot. Because this destruction and reconstruction occur at lightning speed, the pot appears continuously intact.",
+    "exampleNe": "कुमालेले बनाएको काँचो कालो घडा आवामा पोल्दा आगोले घडालाई अदृश्य रूपमा परमाणुसम्मै टुक्र्याउँछ, प्रत्येक परमाणुको रङ्ग रातो बनाउँछ, र पुनः जोडेर रातो पक्का घडा बनाइदिन्छ—जस्तै छिटो घुमेको राँकोको आगो स्थिर चक्रजस्तै देखिन्छ।",
+    "exampleEn": "When a black raw clay pot is fired in a kiln, heat invisibly dissolves it down to its atoms, turns every single atom red, and reassembles them into a new red pot—appearing uninterrupted just like a rapidly spun torch looks like a continuous ring of fire.",
+    "infographic": {
+      "etymologyOrFormulaNe": "पीलु (परमाणु) + पाक (अग्निज परिवर्तन) = विघटन → परमाणु-पाक → पुनःसंयोग",
+      "etymologyOrFormulaEn": "Pilu (Atom) + Paka (Baking) = Dissolution → Atomic Change → Recombination",
+      "flowStepsNe": [
+        "अग्निआघातले घडा परमाणुमा विघटित",
+        "पृथक् परमाणुमा रातो रङ्ग उत्पत्ति",
+        "अदृष्टद्वारा रातो घडाको पुनःनिर्माण"
+      ],
+      "flowStepsEn": [
+        "Heat dissolves pot to separate atoms",
+        "Fire turns each atom's color red",
+        "Adrishta recombines atoms into new pot"
+      ],
+      "contrastNe": "न्याय दर्शनको पिण्डपाकवाद / पिठरपाकवाद (अवयवी विघटन नहुने मत)",
+      "contrastEn": "Opposed by Nyaya's Pindapakavada (baking without dissolving the whole)",
+      "memoryHookNe": "वैशेषिक पीलुपाक: घडा परमाणुमा टुक्रिन्छ, परमाणु पाक्छ, अनि फेरि घडा बन्छ।",
+      "memoryHookEn": "Vaisheshika Pilupaka: Pot breaks to atoms, atoms bake red, pot reforms."
+    }
+  },
+  {
+    "id": "ep706-g18",
+    "courseId": "ep706",
+    "school": "Nyaya",
+    "termNe": "पिण्डपाकवाद / पिठरपाकवाद",
+    "termRoman": "Pindapakavada",
+    "termEn": "Nyaya Theory of Whole-Body Baking",
+    "explanationNe": "वैशेषिक दर्शनको पीलुपाकवादको खण्डन गर्दै नैयायिकहरूले प्रस्तुत गरेको गुण-परिवर्तनको सिद्धान्तलाई 'पिण्डपाकवाद' वा 'पिठरपाकवाद' भनिन्छ। यहाँ 'पिण्ड' वा 'पिठर' भन्नाले सिङ्गो स्थूल घडा वा अवयवी भन्ने बुझिन्छ। न्याय दर्शनका अनुसार माटाको घडालाई आगोमा पोल्दा घडा परमाणु-परमाणुमा विघटित हुँदैन, बरु सिङ्गो अवयवीकै रूपमा कायम रहन्छ।\n\nनैयायिक तर्कअनुसार यदि घडा परमाणुमा टुक्रिएको भएमा पकाउँदा घडा हराएको वा आकार बिग्रिएको प्रत्यक्ष अनुभव हुनुपर्दथ्यो, र माथिका अन्य भाँडाहरू खस्नुपर्ने थियो; साथै घडामा पहिले बनाइएको चिह्न वा आकार जस्ताको तस्तै रहँदैनथ्यो। न्यायले स्थूल घडा सूक्ष्म छिद्रयुक्त (सच्छिद्र) हुने हुँदा आगोका कणहरू सिधै घडाभित्र प्रवेश गरी सिङ्गो पिण्डमै रङ्ग र कठोरता परिवर्तन गर्दछन् भन्ने व्यावहारिक र प्रत्यक्ष-सम्मत व्याख्या प्रस्तुत गर्दछ।",
+    "explanationEn": "Pindapakavada, also known as Pitharapakavada, is the Nyaya counter-theory to Vaisheshika's atomic baking doctrine. Here, pinda or pithara signifies the whole composite pot (avayavi). Nyaya rejects the idea that a pot breaks down into isolated atoms during firing and is rebuilt afterward.\n\nNyaya argues that if the pot dissolved into loose atoms in the kiln, we would observe its disappearance, pots stacked above it would collapse, and specific potter's marks or spatial proportions would vanish. Instead, because composite bodies are porous rather than rigidly sealed, subtle fire penetrates the intact pot directly, transforming its color from black to red and hardening it while preserving the pot's continuous identity. Thus, baking occurs in the whole body rather than only in detached atoms.",
+    "exampleNe": "एउटा काँचो घडामाथि अरू घडाहरू खप्टेर आवामा पोल्दा तलको घडा परमाणुमा टुक्रिएको भए माथिका घडा खसेर फुट्थे। तर तलको घडा नभाँचिई भित्रैसम्म पाकेर रातो हुनु र त्यसमा कुँदिएको चिह्न यथावत् रहनुले पिण्डपाकवाद सिद्ध हुन्छ।",
+    "exampleEn": "When pots are stacked atop a lower raw pot in a kiln, if the bottom pot dissolved into loose atoms, the upper pots would collapse. Instead, the lower pot remains intact, retains the potter's engraved mark, and turns red throughout via its pores.",
+    "infographic": {
+      "etymologyOrFormulaNe": "पिण्ड / पिठर (सिङ्गो घडा) + पाक = सच्छिद्र अवयवीमा अग्निप्रवेश",
+      "etymologyOrFormulaEn": "Pinda/Pithara (Whole Pot) + Paka = Porous Composite Baked Intact",
+      "flowStepsNe": [
+        "स्थूल घडा सच्छिद्र (प्वालयुक्त) रहनु",
+        "अवयवी नटुटिकन अग्निकणको प्रवेश",
+        "उही घडामा कालोबाट रातो गुणान्तरण"
+      ],
+      "flowStepsEn": [
+        "Composite pot possesses microscopic pores",
+        "Fire penetrates without breaking whole",
+        "Same pot transforms black to red"
+      ],
+      "contrastNe": "वैशेषिकको पीलुपाकवाद (पाकका लागि घडा परमाणुमा विघटित हुने मत)",
+      "contrastEn": "Opposed to Vaisheshika's Pilupakavada (atomic dissolution before baking)",
+      "memoryHookNe": "न्याय पिण्डपाक: घडा सच्छिद्र छ, त्यसैले नटुक्रिकन सिङ्गै पिण्ड पाक्छ।",
+      "memoryHookEn": "Nyaya Pindapaka: Porous pot bakes intact without dissolving into atoms."
+    }
+  },
+  {
+    "id": "ep706-g19",
+    "courseId": "ep706",
+    "school": "Vaisheshika",
+    "termNe": "अदृष्ट",
+    "termRoman": "Adrishta",
+    "termEn": "Unseen Moral Force (Merit & Demerit)",
+    "explanationNe": "वैशेषिक दर्शनको नैतिक तथा भौतिक ब्रह्माण्डशास्त्रलाई जोड्ने अतीन्द्रिय शक्तिलाई 'अदृष्ट' भनिन्छ। शब्दशः 'नदेखिएको' अर्थ बुझाउने अदृष्ट वास्तवमा जीवात्माहरूले पूर्वजन्म वा यसै जन्ममा गरेका शुभ र अशुभ कर्महरूबाट आत्मामा संचित हुने धर्म र अधर्म रूपी गुणहरूको समष्टि हो। वैशेषिक सूत्रमा महर्षि कणादले भौतिक कारणले मात्र व्याख्या गर्न नसकिने प्राकृतिक र आध्यात्मिक घटनाहरूको मूल हेतु अदृष्टलाई मान्नुभएको छ।\n\nजस्तै—आगोको ज्वाला सधैँ माथितिर बल्नु, हावा छड्के बहनु, फलामको सियो चुम्बकतर्फ तानिनु, तथा सृष्टिको आरम्भमा परमाणुहरूमा प्रथम कम्पन वा गति उत्पन्न हुनु अदृष्टकै कारण सम्भव हुन्छ। परवर्ती वैशेषिकहरूले ईश्वरको निर्देशनमा अदृष्टले कार्य गर्दछ भनी व्याख्या गरे। यसरी अदृष्टले प्राकृतिक नियम र कर्मफलको नैतिक न्यायबीच गहिरो सेतु निर्माण गर्दछ।",
+    "explanationEn": "Adrishta—literally 'the unseen'—is the moral and cosmic force in Vaisheshika philosophy that bridges ethics and physics. It represents the accumulated store of unseen merit (dharma) and demerit (adharma) residing as qualities in individual selves (atman) as a result of their past virtuous and vicious deeds. When ordinary perceptible physical causes cannot account for certain natural phenomena or karmic outcomes, Kanada attributes them to adrishta.\n\nClassical examples include the upward movement of fire, the sideways blowing of wind, the attraction of a needle to a magnet, and crucially, the initial motion that brings eternal atoms together at cosmic creation and separates them at dissolution. Later Vaisheshika thinkers held that adrishta operates under the intelligent supervision of Ishvara to ensure cosmic and moral order.",
+    "exampleNe": "कुनै प्रत्यक्ष धक्का वा रसी बिना नै फलामको सियो चुम्बकतर्फ तानिनु, आगो माथितिर मात्र दन्किनु र जीवको कर्मअनुसार सुख-दुःख भोग गर्न योग्य नयाँ शरीर निर्माणका लागि परमाणुहरू जुट्नु अदृष्टकै कार्य हो।",
+    "exampleEn": "An iron needle moving toward a magnet without visible pushing, flames leaping upward, and eternal atoms assembling into a specific body suited to an individual soul's past karma are all explained by the unseen force of adrishta.",
+    "infographic": {
+      "etymologyOrFormulaNe": "अदृष्ट = आत्मामा संचित धर्म + अधर्म (अतीन्द्रिय कर्मसंस्कार)",
+      "etymologyOrFormulaEn": "Adrishta = Unseen Merit (Dharma) + Demerit (Adharma) in Self",
+      "flowStepsNe": [
+        "जीवका शुभ–अशुभ कर्मबाट धर्म–अधर्म संचय",
+        "ईश्वरप्रेरणामा परमाणुमा प्रथम गति–सञ्चार",
+        "कर्मफलानुसार सृष्टि, प्रलय र प्राकृतिक क्रिया"
+      ],
+      "flowStepsEn": [
+        "Deeds store merit/demerit in self",
+        "Prompts initial motion in eternal atoms",
+        "Governs cosmic order and karmic fruits"
+      ],
+      "contrastNe": "मीमांसाको 'अपूर्व' (यज्ञजन्य फलशक्ति) र विज्ञानको यान्त्रिक भौतिक नियम",
+      "contrastEn": "Parallel to Mimamsa's Apurva; contrasts with purely blind materialism",
+      "memoryHookNe": "अदृष्ट = धर्म–अधर्मको अतीन्द्रिय शक्ति, जसले परमाणु र कर्मफल दुवै चलाउँछ।",
+      "memoryHookEn": "Adrishta = Unseen dharma/adharma moving atoms and delivering karma."
+    }
+  },
+  {
+    "id": "ep706-g20",
+    "courseId": "ep706",
+    "school": "Nyaya-Vaisheshika",
+    "termNe": "अपवर्ग / निःश्रेयस",
+    "termRoman": "Apavarga (Nihshreyasa)",
+    "termEn": "Absolute Cessation of Suffering",
+    "explanationNe": "न्याय र वैशेषिक दुवै दर्शनको परम आध्यात्मिक लक्ष्य वा मोक्षलाई 'अपवर्ग' अथवा 'निःश्रेयस' भनिन्छ। महर्षि गौतमको न्यायसूत्रअनुसार दुःख, जन्म, प्रवृत्ति, दोष र मिथ्याज्ञानमध्ये उत्तरोत्तरको नाश हुँदै जानुबाट सम्पूर्ण दुःखहरूको आत्यन्तिक निवृत्ति हुनु नै अपवर्ग हो। न्याय-वैशेषिकले एक्काइस प्रकारका दुःखहरूको पूर्ण र सदाका लागि समाप्तिलाई नै मुक्त अवस्था मान्दछ।\n\nवेदान्तको मोक्षमा आत्मामा नित्य आनन्दको अनुभूति रहन्छ भन्ने मान्यता छ, तर न्याय-वैशेषिक दर्शनले मुक्त अवस्थामा आत्मामा आनन्द होइन, केवल ज्ञान, सुख र दुःखलगायत समस्त आगन्तुक विशेष गुणहरूको अभाव रहन्छ भन्ने तर्क गर्दछ। अतः अपवर्ग पूर्णतः दुःखरहित, पुनर्जन्मरहित र निस्पृह आत्म-स्वरूपको अवस्था हो। न्यायका १६ पदार्थ र वैशेषिकका ७ पदार्थको तत्त्वज्ञानबाट नै यो परम निःश्रेयस प्राप्त हुन्छ।",
+    "explanationEn": "Apavarga or Nihshreyasa denotes the supreme soteriological goal (liberation) in both Nyaya and Vaisheshika philosophy. According to Gautama's Nyaya Sutra, liberation is the absolute and irreversible cessation of all twenty-one forms of suffering (atyantika-duhkha-nivritti). It is attained sequentially: true knowledge (tattvajnana) of the sixteen Nyaya or seven Vaisheshika categories destroys false knowledge (mithyajnana), which eliminates mental defects (dosha), karmic activity (pravritti), rebirth (janma), and finally suffering itself.\n\nUnlike Advaita Vedanta, which characterizes liberation as positive eternal bliss, Nyaya-Vaisheshika defines apavarga negatively as the complete absence of pain—along with the cessation of all adventitious psychic qualities like pleasure, cognition, and desire—leaving the eternal self in a pure, painless, unconditioned state beyond rebirth.",
+    "exampleNe": "सपनामा वा शरीर छँदा मात्र सुख-दुःखको अनुभव हुन्छ, तर जब आत्मा शरीर र मनको बन्धनबाट सदाका लागि मुक्त हुन्छ, तब पाषाणवत् वा गहिरो निद्राभन्दा पनि परको पूर्ण दुःखरहित शान्ति (अपवर्ग) प्राप्त हुन्छ, जहाँ पुनः जन्मको भय हुँदैन।",
+    "exampleEn": "Pleasure and pain occur only while the soul is bound to a body and mind. When true knowledge breaks this bondage, the soul attains apavarga—a state permanently free from all twenty-one pains and rebirth, without even transitory pleasures.",
+    "infographic": {
+      "etymologyOrFormulaNe": "तत्त्वज्ञान → मिथ्याज्ञाननाश → दोषनाश → प्रवृत्त्यभाव → जन्मनाश → दुःखान्त (अपवर्ग)",
+      "etymologyOrFormulaEn": "True Knowledge → Ends Ignorance → Defects → Action → Rebirth → Suffering",
+      "flowStepsNe": [
+        "पदार्थहरूको यथार्थ तत्त्वज्ञान उदय",
+        "मिथ्याज्ञान, राग–द्वेष र पुनर्जन्मको उच्छेद",
+        "आत्यन्तिक दुःखनिवृत्ति (निःश्रेयस प्राप्ति)"
+      ],
+      "flowStepsEn": [
+        "Gain true knowledge of categories",
+        "Eliminate ignorance, defects, and rebirth",
+        "Attain absolute, irreversible pain-cessation"
+      ],
+      "contrastNe": "अद्वैत वेदान्त (सच्चिदानन्दमय ब्रह्मभाव) बाट भिन्न अभावात्मक मोक्ष",
+      "contrastEn": "Contrasts with Advaita Vedanta's positive state of eternal bliss (Ananda)",
+      "memoryHookNe": "अपवर्ग = आनन्दको अनुभूति होइन, २१ प्रकारका दुःखको सदाका लागि पूर्ण निवृत्ति।",
+      "memoryHookEn": "Apavarga = Not positive bliss, but total, final cessation of all suffering."
+    }
+  }
+]

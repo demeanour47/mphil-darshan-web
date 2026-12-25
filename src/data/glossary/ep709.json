@@ -1,0 +1,422 @@
+[
+  {
+    "id": "ep709-g01",
+    "courseId": "ep709",
+    "school": "Seminar",
+    "termNe": "सेमिनार, सिम्पोजियम र सम्मेलन",
+    "termRoman": "Seminar, Symposium & Conference",
+    "termEn": "Three Formats of Academic Gathering",
+    "explanationNe": "उच्च शिक्षा र अनुसन्धानमा ज्ञानको निर्माण, परीक्षण तथा प्रसारका लागि तीन प्रमुख प्राज्ञिक सभा आयोजना गरिन्छन्। 'सेमिनार' ल्याटिन शब्द 'सेमिनारियम' (बीउ रोप्ने नर्सरी) बाट बनेको हो, जहाँ १५ देखि ५० जनासम्मको सानो समूहले विशिष्ट प्रश्न वा कार्यपत्रमाथि गहन दुईतर्फी संवाद गर्दछ। 'सिम्पोजियम' (ग्रीक 'सिम्पोजियोन' — सामूहिक बौद्धिक मन्थन) अलि औपचारिक विज्ञ-प्यानल सभा हो, जसमा तीनदेखि छ जना विशेषज्ञले एउटै विषयका भिन्न पाटामा तयार मन्तव्य दिन्छन् र प्रायः सम्पादित पुस्तक प्रकाशन गरिन्छ।\n\nयसको विपरीत, 'सम्मेलन' (Conference) दुईदेखि पाँच दिन चल्ने बृहत् प्राज्ञिक महाकुम्भ हो, जसमा सयौँ सहभागी, समानान्तर सत्र, मुख्य प्रवचन र कार्यशालाहरू एकसाथ सञ्चालन हुन्छन्। पूर्वीय दर्शनको शास्त्रार्थ परम्परासँग मिल्दोजुल्दो सेमिनारले तर्क परिमार्जन र समकक्षी सिकाइमा मद्दत गर्छ भने सम्मेलनले बृहत् प्राज्ञिक सञ्जाल विस्तार गर्दछ।",
+    "explanationEn": "Higher education and scholarly research rely on three distinct formats of academic gathering to generate, test, and disseminate knowledge. Derived from the Latin 'seminarium' (seed plot), a seminar is a small, interactive forum of roughly fifteen to fifty participants centered on deep two-way dialogue around a focused paper or text. A symposium, rooted in the Greek 'symposion', is a more formal expert-panel meeting in which three to six invited specialists deliver prepared speeches on facets of one unified theme, often culminating in an edited volume.\n\nBy contrast, a conference is a large-scale professional convention spanning two to five days with hundreds of delegates, plenary keynotes, parallel tracks, and networking sessions. Resembling the classical Indic 'shastrartha' debate in spirit, the seminar nurtures critical refinement, whereas the conference broadcasts scholarship across a discipline.",
+    "exampleNe": "राजर्षि जनक विश्वविद्यालयको एम.फिल. कक्षामा पन्ध्र जना शोधार्थीले 'न्याय र बौद्ध दर्शनमा प्रमाण-मीमांसा' विषयमा कार्यपत्र प्रस्तुत गरी प्रश्नोत्तर गर्नु सेमिनार हो। चार जना प्रतिष्ठित वेदान्त र शैव विद्वान्‌ले एउटै मञ्चबाट 'मोक्षको स्वरूप' माथि अलग-अलग व्याख्यान दिनु सिम्पोजियम हो, र तीन दिनसम्म समानान्तर कक्षमा सयौँ कार्यपत्र वाचन हुनु अन्तर्राष्ट्रिय दर्शन सम्मेलन हो।",
+    "exampleEn": "In an M.Phil. class at Rajarshi Janak University, fifteen scholars presenting and debating working papers on 'Nyaya and Buddhist Epistemology' constitutes a seminar. Four invited Vedanta and Shaiva experts delivering complementary panel speeches on 'The Nature of Liberation' forms a symposium, while a three-day event with parallel tracks and hundreds of presenters is an international philosophy conference.",
+    "infographic": {
+      "etymologyOrFormulaNe": "Seminarium (बीउ नर्सरी) | Symposion (विज्ञ-प्यानल) | Conferre (बृहत् सम्मेलन)",
+      "etymologyOrFormulaEn": "Seminar (15–50, dialogue) | Symposium (3–6 experts) | Conference (100+, parallel tracks)",
+      "flowStepsNe": [
+        "सेमिनार : सानो समूह, गहन संवाद",
+        "सिम्पोजियम : विज्ञ प्यानल, तयार मन्तव्य",
+        "सम्मेलन : बृहत् सभा, समानान्तर सत्र"
+      ],
+      "flowStepsEn": [
+        "Seminar: small group, deep dialogue",
+        "Symposium: expert panel, formal talks",
+        "Conference: large scale, parallel tracks"
+      ],
+      "contrastNe": "एकातर्फी कक्षा-व्याख्यान (Lecture) बनाम सहभागीमूलक संवाद-केन्द्रित सेमिनार",
+      "contrastEn": "One-way classroom lecture vs. participatory dialogue-centered seminar",
+      "memoryHookNe": "सेमिनार = संवाद र तर्क; सिम्पोजियम = विशेषज्ञ प्यानल; सम्मेलन = महाकुम्भ र समानान्तर सत्र।",
+      "memoryHookEn": "Seminar = Seed-plot dialogue; Symposium = Specialist panel; Conference = Crowd & concurrent tracks."
+    }
+  },
+  {
+    "id": "ep709-g02",
+    "courseId": "ep709",
+    "school": "Academic Writing",
+    "termNe": "IMRAD पाण्डुलिपि ढाँचा",
+    "termRoman": "IMRAD Architecture",
+    "termEn": "Introduction, Methods, Results & Discussion Structure",
+    "explanationNe": "आधुनिक जर्नल शोधपत्र लेखनमा वैज्ञानिक तथा सामाजिक-दार्शनिक अनुसन्धानलाई तार्किक र मानक क्रममा प्रस्तुत गर्ने विश्वव्यापी पाण्डुलिपि संरचनालाई IMRAD भनिन्छ। यसका चार मुख्य स्तम्भ छन् : परिचय (Introduction), अनुसन्धान विधि (Methods), प्राप्ति वा विश्लेषण (Results) र विवेचना (Discussion)। यो ढाँचाले पाठकका चार आधारभूत जिज्ञासालाई क्रमबद्ध उत्तर दिन्छ : किन अध्ययन गरियो, कसरी गरियो, के फेला पर्‍यो र त्यसको अर्थ के हो?\n\nप्रत्येक खण्डले निश्चित कार्य सम्पादन गर्छ र तदनुरूप क्रियापदको काल पनि बदलिन्छ। परिचयमा वर्तमान कालमा शोध-अन्तर र उद्देश्य बताइन्छ, विधि र प्राप्ति खण्डमा भूतकालमा अध्ययन प्रक्रिया र तथ्य प्रस्तुत गरिन्छ, तथा विवेचनामा नतिजालाई पूर्व-साहित्यसँग तुलना गर्दै सीमा र महत्त्व स्पष्ट पारिन्छ। मानविकी र पूर्वीय दर्शनका अनुभवजन्य वा पाठगत शोधपत्रमा समेत स्पष्टताका लागि यही क्रम अपनाइन्छ।",
+    "explanationEn": "IMRAD is the standard global manuscript architecture used in scholarly journal articles to organize empirical and analytical inquiry into four sequential parts: Introduction, Methods, Results, and Discussion. Rather than presenting observations randomly, IMRAD systematically answers four core questions every peer reviewer asks: what problem was studied and why (Introduction), how the inquiry was conducted (Methods), what evidence or textual findings emerged (Results), and what those findings mean in relation to existing scholarship (Discussion).\n\nEach section also carries disciplined tense conventions: present tense frames established knowledge and objectives in the Introduction; past tense reports procedures and findings in Methods and Results; and balanced present-past interplay interprets implications and study limitations in the Discussion. Even qualitative studies in Eastern philosophy increasingly adapt IMRAD to ensure transparency, replicability, and editorial clarity.",
+    "exampleNe": "झापा जिल्लाका विकास आयोजना र शैव दर्शनको नागरिक बोधमाथि लेखिएको गुणात्मक शोधपत्रमा परिचय खण्डले शोध समस्या देखाउँछ, विधि खण्डले अन्तर्वार्ता र कोडिङ प्रक्रिया खुलाउँछ, प्राप्ति खण्डले सहभागीका मुख्य विषयगत निष्कर्ष राख्छ, अनि विवेचना खण्डले शैव दर्शनको 'पञ्चकृत्य' र 'धर्म' सिद्धान्तसँग ती तथ्यको अर्थ जोड्दछ।",
+    "exampleEn": "In a qualitative paper on development projects and civic sense through Shaiva philosophy, the Introduction defines the research gap, Methods details participant interviews and thematic coding, Results presents emergent themes, and Discussion interprets those findings through Shaiva ethical concepts while noting study limitations.",
+    "infographic": {
+      "etymologyOrFormulaNe": "I (किन?) + M (कसरी?) + R (के भेटियो?) + D (अर्थ के हो?)",
+      "etymologyOrFormulaEn": "I (Why?) + M (How?) + R (What found?) + D (So what?)",
+      "flowStepsNe": [
+        "परिचय र विधि : प्रश्नदेखि प्रक्रियासम्म",
+        "नतिजा : निष्पक्ष तथ्य वा पाठ",
+        "विवेचना : पूर्व-साहित्यसँग गहन अर्थ-जोडाइ"
+      ],
+      "flowStepsEn": [
+        "Intro & Methods: question to protocol",
+        "Results: objective data or findings",
+        "Discussion: interpret against prior literature"
+      ],
+      "contrastNe": "कथावाचन वा स्वतन्त्र निबन्ध शैली बनाम चार-स्तम्भी IMRAD शोध संरचना",
+      "contrastEn": "Free-form essay narrative vs. standardized four-pillar IMRAD structure",
+      "memoryHookNe": "IMRAD = घण्टाघर (Hourglass) आकार : फराकिलो परिचय -> साँघुरो विधि-नतिजा -> फराकिलो विवेचना।",
+      "memoryHookEn": "IMRAD hourglass: broad Intro -> narrow Methods & Results -> broad Discussion."
+    }
+  },
+  {
+    "id": "ep709-g03",
+    "courseId": "ep709",
+    "school": "Academic Writing",
+    "termNe": "CARS मोडेल (Swales)",
+    "termRoman": "Swales's CARS Model",
+    "termEn": "Create a Research Space (3 Rhetorical Moves)",
+    "explanationNe": "अङ्ग्रेजी प्राज्ञिक लेखनका विद्वान् जोन स्वाल्स (John Swales, सन् १९९० र २००४) ले शोधपत्रको प्रभावकारी 'परिचय' (Introduction) लेख्न प्रतिपादन गरेको तीन-चरणीय वाक्-रणनीति नै CARS (Create a Research Space) मोडेल हो। सामान्यतः परिचय लेख्दा शोधकर्ताहरू विषयान्तर वा अनावश्यक ऐतिहासिक पृष्ठभूमिमा अल्झिने गर्छन्; तर CARS मोडेलले 'सोली' (Funnel) ढाँचामा बृहत् सन्दर्भबाट सिधै अध्ययनको सटीक लक्ष्यतिर पाठकलाई डोर्‍याउँछ।\n\nयसका तीन चरण (Moves) छन् : पहिलो चरण (Establishing a Territory) मा विषयको प्राज्ञिक महत्त्व र विद्यमान ज्ञानको सारांश स्थापित गरिन्छ; दोस्रो चरण (Establishing a Niche) मा पूर्व-अध्ययनमा रहेको रिक्तता (Gap), विरोधाभास वा अनसुलझिएको प्रश्न औँल्याएर नयाँ अध्ययनको औचित्य सिद्ध गरिन्छ; र तेस्रो चरण (Occupying the Niche) मा प्रस्तुत शोधको उद्देश्य, शोध प्रश्न, विधि तथा मुख्य दाबी घोषणा गरिन्छ।",
+    "explanationEn": "Developed by applied linguist John Swales in 1990 (and refined in 2004), the CARS (Create a Research Space) model provides a three-move rhetorical blueprint for writing persuasive research article introductions. Instead of drifting through overly broad historical background, the CARS model follows a funnel shape that narrows smoothly from the general scholarly conversation down to the author's specific contribution.\n\nIn Move 1 (Establishing a Territory), the writer demonstrates why the topic matters and synthesizes established findings. In Move 2 (Establishing a Niche), the writer pinpoints a specific research gap, unresolved debate, or methodological limitation in prior work, often signaled by contrast markers like 'however' or 'little attention has been paid'. Finally, in Move 3 (Occupying the Niche), the writer announces the study's purpose, research questions, theoretical lens, and organizational roadmap.",
+    "exampleNe": "'अद्वैत वेदान्तमा अविद्याको अवधारणा' विषयक लेखको परिचयमा पहिले वेदान्त दर्शनको महत्त्व र शङ्कराचार्यका भाष्यहरूको चर्चा गरिन्छ (Move 1); त्यसपछि आधुनिक तुलनात्मक अध्ययनहरूले 'अविद्या' लाई केवल मनोवैज्ञानिक भ्रम मान्दा तार्किक पाटो छुटेको औँल्याइन्छ (Move 2); र अन्त्यमा प्रस्तुत लेखले भामती तथा विवरण परम्पराको पाठगत विश्लेषण गर्ने उद्देश्य घोषणा गर्दछ (Move 3)।",
+    "exampleEn": "In an introduction on 'Avidya in Advaita Vedanta', the author first establishes the centrality of Advaita metaphysics (Move 1), then notes that modern comparative studies treat Avidya merely as psychological illusion while overlooking its logical indeterminacy (Move 2), and finally states that this paper analyzes the Bhamati and Vivarana texts to resolve that gap (Move 3).",
+    "infographic": {
+      "etymologyOrFormulaNe": "Move 1 (क्षेत्र स्थापना) -> Move 2 (शोध अन्तर पहिचान) -> Move 3 (अन्तर पूर्ति)",
+      "etymologyOrFormulaEn": "CARS = Territory (Move 1) -> Niche / Gap (Move 2) -> Occupy Niche (Move 3)",
+      "flowStepsNe": [
+        "चरण १ : विषयको महत्त्व स्थापना",
+        "चरण २ : पूर्व-अध्ययनमा रिक्तता",
+        "चरण ३ : उद्देश्य र विधि घोषणा"
+      ],
+      "flowStepsEn": [
+        "Move 1: establish scholarly territory",
+        "Move 2: identify research gap",
+        "Move 3: announce purpose and structure"
+      ],
+      "contrastNe": "अव्यवस्थित पृष्ठभूमि कथा बनाम Swales को तार्किक त्रि-चरणीय सोली परिचय",
+      "contrastEn": "Rambling background history vs. Swales's disciplined three-move funnel introduction",
+      "memoryHookNe": "CARS = क्षेत्र बनाऊ -> प्वाल देखाऊ ('तर/However') -> आफ्नै शोधले त्यो ठाउँ भर।",
+      "memoryHookEn": "CARS: Claim the Territory, Spot the Gap ('However...'), Occupy the Space."
+    }
+  },
+  {
+    "id": "ep709-g04",
+    "courseId": "ep709",
+    "school": "Academic Writing",
+    "termNe": "CRAAP कसी",
+    "termRoman": "CRAAP Test",
+    "termEn": "Critical Assessment of Internet Resources",
+    "explanationNe": "इन्टरनेटमा प्राप्त सामग्रीहरूमध्ये सन्दर्भयोग्य प्राज्ञिक स्रोत र अप्रमाणित ब्लग वा भ्रामक वेबसाइट छुट्याउन प्रयोग गरिने पाँच-सूत्रीय समालोचनात्मक परीक्षण नै CRAAP कसी हो। सारा ब्लेकस्ली र क्यालिफोर्निया स्टेट युनिभर्सिटी, चिकोको पुस्तकालय टोलीले सन् २००४ मा प्रतिपादन गरेको यो कसीले अनलाइन स्रोत जाँच्न पाँच कडाइपूर्ण प्रश्न सोध्छ : Currency (ताजापन वा अद्यावधिक मिति), Relevance (विषय र स्नातकोत्तर स्तरसँगको सान्दर्भिकता), Authority (लेखक र प्रकाशक संस्थाको प्राज्ञिक अधिकार), Accuracy (प्रमाण, उद्धरण तथा समकक्षी समीक्षाको शुद्धता) र Purpose (सत्य खोज कि विज्ञापन/पूर्वाग्रह)।\n\nविशेषतः पूर्वीय दर्शनका वेब सामग्री खोज्दा कतिपय लोकप्रिय ब्लगहरूले संस्कृत श्लोक तोडमोड गर्ने हुँदा GRETIL, SARIT, JSTOR, DOAJ वा विश्वविद्यालयीय वेबसाइट (`.edu`/`.gov`) बाट मात्र प्रमाण जुटाउन CRAAP कसी अनिवार्य हुन्छ।",
+    "explanationEn": "Developed by Sarah Blakeslee and library faculty at California State University, Chico in 2004, the CRAAP Test is a five-criterion checklist for critically evaluating internet sources before citing them in academic work. In an era flooded with unverified blogs, partisan commentary, and AI-generated summaries, the framework assesses five dimensions: Currency (timeliness of publication or updates), Relevance (fit with graduate-level inquiry), Authority (author credentials and reputable institutional publishers like '.edu', '.gov', JSTOR, or DOAJ), Accuracy (verifiable evidence, citations, and peer review), and Purpose (objective scholarship versus commercial sales, propaganda, or clickbait).\n\nFor Eastern philosophy researchers, applying the CRAAP Test prevents relying on misattributed verses on popular devotional blogs and redirects attention toward authoritative digital archives such as GRETIL, SARIT, or peer-reviewed journals.",
+    "exampleNe": "योगसूत्रमाथि इन्टरनेटमा भेटिएको एक अनाम ब्लगमा 'अध्यात्म र क्वान्टम भौतिकी' बारे स्रोतविहीन दाबी पढेर एक शोधार्थीले CRAAP कसी लगाउँदा लेखकको योग्यता नखुलेको (Authority शून्य) र प्राथमिक श्लोकको सन्दर्भ नरहेको (Accuracy कमजोर) पाइएपछि त्यसलाई त्यागी JSTOR को समकक्षी-समीक्षित लेख छनोट गर्दछन्।",
+    "exampleEn": "Upon finding an anonymous blog claiming parallels between Yoga Sutras and quantum physics without citations, a scholar applies the CRAAP Test, notes the lack of author credentials (Authority) and verifiable references (Accuracy), and replaces it with a peer-reviewed journal article from JSTOR.",
+    "infographic": {
+      "etymologyOrFormulaNe": "C (ताजापन) + R (सान्दर्भिकता) + A (अधिकार) + A (शुद्धता) + P (उद्देश्य)",
+      "etymologyOrFormulaEn": "CRAAP = Currency + Relevance + Authority + Accuracy + Purpose",
+      "flowStepsNe": [
+        "मिति र स्नातकोत्तर स्तर जाँच",
+        "लेखक, संस्था र सन्दर्भ परीक्षण",
+        "पूर्वाग्रह वा विज्ञापन उद्देश्य पहिचान"
+      ],
+      "flowStepsEn": [
+        "Check date and academic level",
+        "Verify author, publisher, and citations",
+        "Detect commercial or ideological bias"
+      ],
+      "contrastNe": "पहिलो गुगल नतिजा वा विकिपिडियामा अन्धविश्वास बनाम पञ्च-तत्त्वीय CRAAP स्रोत-परीक्षण",
+      "contrastEn": "Blindly citing top search hits or Wikipedia vs. five-point CRAAP verification",
+      "memoryHookNe": "CRAAP = के ताजा, सान्दर्भिक, आधिकारिक, शुद्ध र निस्वार्थ छ? अनि मात्र सन्दर्भ देऊ!",
+      "memoryHookEn": "Check Currency, Relevance, Authority, Accuracy, Purpose before clicking 'Cite'."
+    }
+  },
+  {
+    "id": "ep709-g05",
+    "courseId": "ep709",
+    "school": "Academic Writing",
+    "termNe": "सारांश र मुख्य शब्द",
+    "termRoman": "Abstract & Keywords",
+    "termEn": "Concise Summary & Search Descriptors",
+    "explanationNe": "शोधपत्र वा शोधग्रन्थको सुरुमै रहने 'सारांश' (Abstract) सम्पूर्ण अध्ययनको १५० देखि २५० शब्दमा समेटिएको स्वायत्त लघुरूप हो, जसले पाठक र सम्पादकलाई पूरा लेख पढ्नुअघि नै अध्ययनको मूल्य बुझाउँछ। एउटा मानक सारांशले पाँच आवश्यक अङ्ग समेट्छ : शोध समस्या वा सन्दर्भ, मुख्य उद्देश्य, अनुसन्धान विधि, प्रमुख प्राप्ति तथा केन्द्रीय निष्कर्ष। सारांशमा कहिल्यै नयाँ उद्धरण, तालिका, अस्पष्ट संक्षेपाक्षर वा लेखभित्र नभएको दाबी राखिँदैन।\n\nसारांशको ठीक मुनि ४ देखि ६ वटा 'मुख्य शब्द' (Keywords) राखिन्छन्। मुख्य शब्दहरू केवल शीर्षकका शब्द दोहोर्‍याउने होइनन्, बरु Scopus, Web of Science वा JSTOR जस्ता डाटाबेसमा अन्य शोधकर्ताले लेख खोज्दा प्रयोग गर्ने मानक पारिभाषिक शब्द-सूचक (Descriptors) हुन्, जसले शोधपत्रको पहुँच र उद्धरण सम्भावना बढाउँछन्।",
+    "explanationEn": "Placed at the beginning of a manuscript or thesis, the abstract is a self-contained, 150- to 250-word miniature version of the entire study that enables editors, reviewers, and readers to evaluate the paper's contribution rapidly. A well-crafted abstract concisely integrates five core elements: background problem, research objective, methodology, primary findings, and overarching conclusion. Because it must stand alone in indexing databases, an abstract never contains footnotes, tables, undefined abbreviations, or claims absent from the main body.\n\nDirectly beneath the abstract appear four to six keywords—carefully chosen search descriptors rather than mere repetitions of title words. Effective keywords align with disciplinary terminology used in Scopus, JSTOR, or Philosopher's Index so that scholars searching digitally can discover and cite the paper.",
+    "exampleNe": "'किरात मुन्धुम र साङ्ख्य दर्शनमा सृष्टि-चिन्तन' विषयक लेखको २०० शब्दको सारांशमा शोध उद्देश्य, तुलनात्मक पाठ-विश्लेषण विधि र दुवै परम्पराको प्रकृति-केन्द्रित निष्कर्ष समेटिन्छ; अनि शीर्षकबाहेक 'Cosmology', 'Oral Tradition', 'Prakriti', 'Comparative Philosophy' जस्ता मुख्य शब्द राखिएमा विश्वव्यापी खोजमा लेख सहजै भेटिन्छ।",
+    "exampleEn": "A 200-word abstract for 'Creation Thought in Kirat Mundhum and Sankhya Philosophy' states the comparative objective, textual-hermeneutic method, and shared ecological conclusions; pairing it with non-title keywords like 'Cosmology', 'Oral Tradition', 'Prakriti', and 'Comparative Philosophy' ensures rapid discovery in academic databases.",
+    "infographic": {
+      "etymologyOrFormulaNe": "Abstract (१५०–२५० शब्द, ५ अङ्ग) + Keywords (४–६ खोज सूचक)",
+      "etymologyOrFormulaEn": "Abstract (150–250 words, 5 moves) + Keywords (4–6 index descriptors)",
+      "flowStepsNe": [
+        "समस्या र उद्देश्य एक-दुई वाक्य",
+        "विधि र मुख्य प्राप्ति स्पष्ट",
+        "निष्कर्षसहित ४–६ मानक मुख्य शब्द"
+      ],
+      "flowStepsEn": [
+        "State problem and aim concisely",
+        "Summarize method and key findings",
+        "Close with conclusion and 4–6 keywords"
+      ],
+      "contrastNe": "अपूर्ण प्रचार वा 'यस लेखमा चर्चा गरिनेछ' शैली बनाम परिणामसहितको पूर्ण सारांश",
+      "contrastEn": "Teaser introduction ('This paper will discuss...') vs. complete results-bearing abstract",
+      "memoryHookNe": "Abstract = पूरा लेखको ऐना (समस्या + उद्देश्य + विधि + नतिजा + निष्कर्ष); Keywords = डाटाबेसको साँचो।",
+      "memoryHookEn": "Abstract = Paper's 5-part mirror (no citations); Keywords = Search engine magnets."
+    }
+  },
+  {
+    "id": "ep709-g06",
+    "courseId": "ep709",
+    "school": "Academic Writing",
+    "termNe": "अनुसन्धान लेख vs समीक्षा लेख",
+    "termRoman": "Research vs. Review Article",
+    "termEn": "Primary Empirical Study vs. Literature Synthesis",
+    "explanationNe": "प्राज्ञिक जर्नलमा प्रकाशित हुने लेखहरूमध्ये 'मौलिक अनुसन्धान लेख' (Research Article) र 'समीक्षा लेख' (Review Article) को प्रकृति र योगदान फरक हुन्छ। अनुसन्धान लेखले सर्वेक्षण, अन्तर्वार्ता, प्रयोग वा मूल संस्कृत-प्राकृत ग्रन्थहरूको प्रत्यक्ष पाठगत विश्लेषणमार्फत बिल्कुलै नयाँ प्राथमिक ज्ञान उत्पादन गर्दछ र प्रायः IMRAD ढाँचामा लेखकको मौलिक प्राप्ति प्रस्तुत गर्दछ।\n\nयसको विपरीत, समीक्षा लेखले नयाँ क्षेत्रीय तथ्याङ्क सङ्कलन नगरी पहिले प्रकाशित भइसकेका दर्जनौँ शोध अध्ययनहरूको व्यवस्थित सर्वेक्षण, समालोचनात्मक तुलना र विषयगत संश्लेषण गर्दछ। यो 'लेखक क ले यसो भने' भन्ने यान्त्रिक सूची मात्र होइन, बरु ज्ञानको विकासक्रम, विद्वान्‌हरूबीचको मतभेद र भविष्यका लागि 'शोध रिक्तता' (Research Gap) उजागर गर्ने उच्च बौद्धिक संश्लेषण हो।",
+    "explanationEn": "Scholarly journals distinguish sharply between an original research article and a review article based on their data source and intellectual aim. A research article generates new primary knowledge—whether through fieldwork, interviews, experiments, or direct hermeneutic analysis of primary Sanskrit or philosophical texts—and reports those original findings using IMRAD or thesis-driven argumentation.\n\nA review article, by contrast, collects no new empirical data; instead, it systematically surveys, evaluates, and synthesizes previously published studies on a defined topic. Far from being a chronological list of isolated summaries, a strong review article organizes scholarship thematically, compares methodological strengths and contradictions, resolves conceptual tensions, and maps concrete research gaps to guide future investigations across the discipline.",
+    "exampleNe": "पाँच सय विद्यार्थीमा ध्यानको प्रभाव नापेर नयाँ तथ्याङ्क प्रस्तुत गर्नु वा पतञ्जलिको 'योगसूत्र' को प्रत्यक्ष व्याख्याबाट नवीन प्रमाण निकाल्नु अनुसन्धान लेख हो। यस्तै, सन् २००० देखि २०२५ सम्म 'योग र मानसिक स्वास्थ्य' मा प्रकाशित असी वटा शोधपत्रको गुणस्तर र रिक्तता संश्लेषण गर्नु समीक्षा लेख हो।",
+    "exampleEn": "Measuring meditation outcomes among 500 students or producing a direct textual analysis of Patanjali's Yoga Sutras yields a research article. Synthesizing eighty studies published between 2000 and 2025 on 'Yoga and Mental Health' to map consensus and research gaps yields a review article.",
+    "infographic": {
+      "etymologyOrFormulaNe": "Research = नयाँ प्राथमिक डेटा/पाठ | Review = पूर्व-शोधको विषयगत संश्लेषण",
+      "etymologyOrFormulaEn": "Research = Primary data/texts | Review = Thematic synthesis of published studies",
+      "flowStepsNe": [
+        "स्रोत : प्राथमिक तथ्य vs प्रकाशित लेख",
+        "लक्ष्य : नवीन उत्तर vs क्षेत्रको नक्सा",
+        "ढाँचा : IMRAD vs विषयगत संश्लेषण"
+      ],
+      "flowStepsEn": [
+        "Source: raw data vs. prior articles",
+        "Goal: new finding vs. field map",
+        "Form: IMRAD vs. thematic synthesis"
+      ],
+      "contrastNe": "सारांशहरूको साधारण सूची (Annotated List) बनाम आलोचनात्मक समीक्षा लेख",
+      "contrastEn": "Mechanical summary list vs. analytical, thematic review synthesis",
+      "memoryHookNe": "Research ले नयाँ इँटा थप्छ; Review ले भएकै इँटाबाट घरको नक्सा र खाली ठाउँ देखाउँछ।",
+      "memoryHookEn": "Research adds a new brick of primary evidence; Review maps the whole wall and missing gaps."
+    }
+  },
+  {
+    "id": "ep709-g07",
+    "courseId": "ep709",
+    "school": "Academic Writing",
+    "termNe": "डिजर्टेसन vs जर्नल लेख",
+    "termRoman": "Dissertation vs. Journal Article",
+    "termEn": "Comprehensive Thesis vs. Focused Peer-Reviewed Paper",
+    "explanationNe": "डिजर्टेसन (शोधग्रन्थ वा थेसिस) र जर्नल लेख दुवै मौलिक अनुसन्धानका उपज भए तापनि यिनको संस्थागत उद्देश्य, पाठक र संरचनामा ठुलो भिन्नता हुन्छ। डिजर्टेसन विश्वविद्यालयबाट एम.फिल. वा पिएचडी उपाधि प्राप्त गर्न आन्तरिक सुपरीवेक्षक र बाह्य परीक्षकसमक्ष बुझाइने ६० देखि २५०+ पानाको विस्तृत प्रतिवेदन हो। यसमा प्रारम्भिक स्वीकृति पाना, छुट्टै साहित्य समीक्षा अध्याय, विस्तृत विधि, प्रश्नावली तथा कच्चा तथ्याङ्कका अनुसूची (Appendices) र व्यापक ग्रन्थसूची समावेश हुन्छन्।\n\nजर्नल लेख चाहिँ विश्वव्यापी समकक्षी विद्वान्‌हरूका लागि अज्ञात समीक्षकद्वारा जाँचिने ४,०००–८,००० शब्दको सघन प्रकाशन हो। यसले एउटै तीक्ष्ण शोध प्रश्नमा केन्द्रित भई परिचयभित्रै संक्षिप्त साहित्य समीक्षा समेट्छ, अतिरिक्त अनुसूची हटाउँछ र पाठभित्र उद्धृत स्रोतको मात्र सटीक सन्दर्भ सूची (References) राख्छ।",
+    "explanationEn": "Although both a dissertation and a journal article communicate original research, their institutional purposes, audiences, and architectures differ markedly. A dissertation or thesis is an exhaustive 60- to 250-page monograph submitted to supervisors and external examiners to earn an M.Phil. or Ph.D. degree. It demonstrates comprehensive mastery through formal preliminary pages, a standalone literature review chapter, exhaustive methodological protocols, raw appendices, and an extensive bibliography.\n\nA journal article, conversely, is a tightly focused 4,000- to 8,000-word manuscript evaluated by anonymous peer reviewers for global scholarly dissemination. It concentrates on one sharp research question, integrates literature selectively inside the Introduction, omits routine appendices, and lists strictly the sources cited in the paper.",
+    "exampleNe": "कुनै शोधार्थीको 'चाणक्यको अर्थशास्त्रमा राज्य र नैतिकता' विषयक २०० पानाको एम.फिल. शोधग्रन्थमा पाँच अध्याय, विस्तृत अनुवाद तालिका र ग्रन्थसूची हुन्छन्। त्यही शोधग्रन्थको चौथो अध्यायबाट 'कर-नीति र राजधर्म' मात्र निकाली ६,००० शब्दको जर्नल लेख बनाउँदा अनावश्यक अध्याय हटाइन्छन् र एउटै तर्कमा ध्यान केन्द्रित गरिन्छ।",
+    "exampleEn": "A 200-page M.Phil. thesis on 'State and Ethics in Kautilya's Arthashastra' contains five full chapters, extensive preliminary pages, and comprehensive appendices. Extracting just the chapter on 'Taxation Ethics and Rajadharma' into a 6,000-word journal article strips out lengthy preliminaries to sharpen one publishable argument.",
+    "infographic": {
+      "etymologyOrFormulaNe": "Dissertation = उपाधिका लागि बृहत् ग्रन्थ | Article = प्रकाशनका लागि तीक्ष्ण खण्ड",
+      "etymologyOrFormulaEn": "Dissertation = Broad degree proof (60–250p) | Article = Sharp peer-reviewed slice (4k–8k words)",
+      "flowStepsNe": [
+        "पाँच अध्याय थेसिसबाट एक विषय छनोट",
+        "साहित्य समीक्षा परिचयमा संक्षिप्त पार",
+        "अनुसूची हटाई सटीक IMRAD आकार देऊ"
+      ],
+      "flowStepsEn": [
+        "Isolate one core thesis question",
+        "Condense review into Introduction",
+        "Trim appendices into tight IMRAD"
+      ],
+      "contrastNe": "समस्त सन्दर्भ र अनुसूचीसहितको थेसिस बनाम उद्धृत स्रोत मात्र भएको जर्नल लेख",
+      "contrastEn": "Exhaustive thesis bibliography & appendices vs. strictly cited journal reference list",
+      "memoryHookNe": "थेसिस = परीक्षा समितिलाई पूरा प्रशिक्षण देखाउने महाग्रन्थ; जर्नल लेख = विश्वलाई छरितो नवीन प्राप्ति सुनाउने प्रहार।",
+      "memoryHookEn": "Dissertation proves full training to examiners; Journal article delivers one sharp contribution to peers."
+    }
+  },
+  {
+    "id": "ep709-g08",
+    "courseId": "ep709",
+    "school": "Academic Writing",
+    "termNe": "साहित्य समीक्षा र अनुसन्धान अन्तर",
+    "termRoman": "Literature Review & Research Gap",
+    "termEn": "Mapping Existing Scholarship to Justify New Study",
+    "explanationNe": "साहित्य समीक्षा (Literature Review) भन्नाले कुनै शोध विषयमा पूर्व-विद्वान्‌हरूले के-कति काम गरिसकेका छन् भनी विश्वसनीय पुस्तक, जर्नल लेख र शोधग्रन्थहरूको आलोचनात्मक अध्ययन तथा विषयगत संश्लेषण गर्नु हो। यसको प्रमुख उद्देश्य पूर्व-अध्ययनका सहमति, वैचारिक द्वन्द्व र विधिगत कमजोरी पत्ता लगाई आफ्नो अध्ययनका लागि स्पष्ट 'अनुसन्धान अन्तर' (Research Gap) उजागर गर्नु हो।\n\nअनुसन्धान अन्तर भन्नाले हालसम्मको ज्ञानमा देखिएको खाली ठाउँ, अनसुलझिएको प्रश्न, अप्रयुक्त दृष्टिकोण वा स्थानीय सन्दर्भको अभाव हो। जस्तो : कश्मीरी शैव दर्शनमाथि पाश्चात्य दार्शनिक विश्लेषण धेरै भए पनि नेपालको स्थानीय नागरिक चेतनासँग जोड्ने गुणात्मक अध्ययन नहुनु स्पष्ट अनुसन्धान अन्तर हो। यही अन्तरले नै नयाँ शोधपत्रको औचित्य र मौलिकता प्रमाणित गर्दछ।",
+    "explanationEn": "A literature review is the systematic, critical synthesis of existing scholarly books, peer-reviewed articles, and theses to establish what is already known, debated, and methodologically assumed in a field. Rather than summarizing sources one by one, an effective review groups scholarship thematically to trace theoretical consensus and intellectual tensions.\n\nThe ultimate purpose of this mapping is to pinpoint a credible 'research gap'—an unexplored question, conflicting finding, neglected primary text, or unexamined local context that justifies a new investigation. For instance, observing that extensive literature examines Kashmir Shaivism metaphysically while almost no qualitative study applies its ethical lens to contemporary civic conduct in Nepal defines a clear research gap, proving that the new study contributes original scholarly value.",
+    "exampleNe": "'शैव आगम र नागरिक दायित्व' माथि शोध गर्दा शोधार्थीले आचार्य बलदेव उपाध्याय, जयदेव सिंह र आधुनिक विकास-अध्ययनका तीस लेखहरूलाई तीन विषयमा बाँडेर समीक्षा गर्दछन्। अन्त्यमा दार्शनिक ग्रन्थ र स्थानीय विकास व्यवहारबीच सेतु नबनेको देखिनु नै उनको अनुसन्धान अन्तर ठहरिन्छ।",
+    "exampleEn": "While researching 'Shaiva Agamas and Civic Duty', a scholar organizes thirty works by Baldev Upadhyaya, Jaideva Singh, and development theorists into three themes. Demonstrating that metaphysical commentaries rarely intersect with empirical local governance in Nepal establishes the exact research gap.",
+    "infographic": {
+      "etymologyOrFormulaNe": "साहित्य समीक्षा (ज्ञानको नक्सा) -> अनुसन्धान अन्तर (खाली ठाउँ) -> नवीन शोध औचित्य",
+      "etymologyOrFormulaEn": "Literature Review (Known map) -> Research Gap (Unexplored blind spot) -> Justification",
+      "flowStepsNe": [
+        "पूर्व-अध्ययन खोजी र विषयगत वर्गीकरण",
+        "मतभेद र विधिगत सीमाको तुलना",
+        "नछोइएको प्रश्न वा सन्दर्भ औँल्याउने"
+      ],
+      "flowStepsEn": [
+        "Gather and group studies by theme",
+        "Compare debates and method limits",
+        "Pinpoint the missing question or context"
+      ],
+      "contrastNe": "स्रोतहरूको निरस सूची ('क ले भने, ख ले भने') बनाम विषयगत संश्लेषण र अन्तर पहिचान",
+      "contrastEn": "Chronological laundry list ('X said; Y said') vs. thematic synthesis revealing a gap",
+      "memoryHookNe": "साहित्य समीक्षा = विद्वान्‌हरूको संवाद सुन्नु; अनुसन्धान अन्तर = संवादमा छुटेको प्रश्न भेट्टाउनु।",
+      "memoryHookEn": "Literature Review listens to the scholarly conversation; Research Gap spots what nobody answered yet."
+    }
+  },
+  {
+    "id": "ep709-g09",
+    "courseId": "ep709",
+    "school": "Publication Ethics",
+    "termNe": "प्लेजियारिजम र भावानुवाद",
+    "termRoman": "Plagiarism & Paraphrasing",
+    "termEn": "Academic Integrity & Ethical Attribution",
+    "explanationNe": "प्राज्ञिक इमानदारीको मूल आधार अर्काको बौद्धिक श्रमलाई उचित श्रेय दिनु हो। 'प्लेजियारिजम' (Plagiarism / बौद्धिक चोरी) भन्नाले अरू कसैको शब्द, विचार, तर्क, तथ्याङ्क वा संरचनालाई सन्दर्भ र उद्धरण नदिई आफ्नै नाममा पेश गर्नु हो। यो हुबहु सार्ने प्रत्यक्ष चोरीदेखि लिएर संरचना उही राखी केही पर्यायवाची शब्द मात्र फेर्ने 'मोजाइक वा प्याचराइटिङ' (Mosaic plagiarism) र आफ्नै पुरानो प्रकाशित काम पुनः बुझाउने 'आत्म-चोरी' (Self-plagiarism) सम्म फैलिन्छ।\n\nयसबाट बच्ने सर्वोत्तम कला 'उचित भावानुवाद' (Paraphrasing) हो : मूल पाठ पढी बुझेपछि पुस्तक बन्द गरी त्यो विचारलाई आफ्नै मौलिक वाक्य-रचना र शब्दमा व्यक्त गर्नु तथा अन्त्यमा अनिवार्य स्रोत-उल्लेख (Citation) गर्नु। सन्दर्भबिनाको भावानुवाद पनि प्लेजियारिजम नै मानिन्छ।",
+    "explanationEn": "Academic integrity depends on honest attribution of intellectual work. Plagiarism is presenting another person's words, ideas, arguments, data, or visual structures as one's own without proper acknowledgment. It ranges from verbatim copying without quotation marks to 'mosaic plagiarism' (patchwriting by swapping a few synonyms while retaining the original syntax) and 'self-plagiarism' (resubmitting one's own previously published or graded work without disclosure).\n\nEthical paraphrasing is the primary safeguard against plagiarism: reading a passage carefully, closing the source, restating the core idea completely in one's own voice and sentence structure, verifying factual fidelity, and attaching an accurate in-text citation. Crucially, paraphrasing without citing the original source still constitutes plagiarism because the underlying idea remains borrowed.",
+    "exampleNe": "चन्द्रधर शर्माको 'अद्वैत र माध्यमिक दर्शन समान देखिन्छन् तर तत्त्वतः भिन्न छन्' भन्ने वाक्यमा 'समान' लाई 'उस्तै' र 'भिन्न' लाई 'अलग' बनाउनु मोजाइक प्लेजियारिजम हो। तर शर्मा (२०००) का अनुसार दुवै मत परमार्थ वर्णनमा उस्तै भाषा प्रयोग गरे पनि सत्तामीमांसामा भिन्न छन् भनी आफ्नै शैली र सन्दर्भसहित लेख्नु शुद्ध भावानुवाद हो।",
+    "exampleEn": "Merely swapping 'similar' for 'alike' in a sentence by Chandradhar Sharma is mosaic plagiarism. Closing the book and writing, 'As Sharma (2000) argues, Advaita and Madhyamaka share negative linguistic strategies while diverging fundamentally in ontology,' represents ethical paraphrasing with proper citation.",
+    "infographic": {
+      "etymologyOrFormulaNe": "Plagium (लैटिन: अपहरण) | शुद्ध भावानुवाद = मौलिक वाक्य + अनिवार्य सन्दर्भ",
+      "etymologyOrFormulaEn": "Plagiarism = Uncredited borrowing | Ethical Paraphrase = Own syntax + Citation",
+      "flowStepsNe": [
+        "मूल पाठ ध्यानपूर्वक पढी अर्थ बुझ्ने",
+        "पुस्तक बन्द गरी आफ्नै वाक्यमा लेख्ने",
+        "तथ्य भिडाई स्रोत-सन्दर्भ थप्ने"
+      ],
+      "flowStepsEn": [
+        "Read source carefully for full meaning",
+        "Close text and write in own syntax",
+        "Verify fidelity and add citation"
+      ],
+      "contrastNe": "पर्यायवाची मात्र फेर्ने प्याचराइटिङ (Patchwriting) बनाम सन्दर्भसहितको मौलिक भावानुवाद",
+      "contrastEn": "Synonym-swapping patchwriting vs. original-syntax paraphrasing with attribution",
+      "memoryHookNe": "भावानुवादमा शब्द र वाक्य तिम्रो, विचार मूल लेखकको — त्यसैले Citation कहिल्यै नछुटाऊ!",
+      "memoryHookEn": "Your words, their idea = Always cite! Swapping synonyms only = Still plagiarism."
+    }
+  },
+  {
+    "id": "ep709-g10",
+    "courseId": "ep709",
+    "school": "Academic Writing",
+    "termNe": "APA सातौँ संस्करण",
+    "termRoman": "APA 7th Edition",
+    "termEn": "Standard Social Science & Philosophy Citation Style",
+    "explanationNe": "मानविकी, समाजशास्त्र, शिक्षा र राजर्षि जनक विश्वविद्यालयको एम.फिल. शोधकार्यमा सन्दर्भ-उल्लेख र पाण्डुलिपि ढाँचागत एकरूपताका लागि प्रयुक्त विश्वव्यापी मानक शैली APA सातौँ संस्करण (American Psychological Association, सन् २०१९/२०२०) हो। यसले लेखक-वर्ष (Author-Date) प्रणाली अपनाउँछ : पाठभित्र कोष्ठकमा `(लेखक, वर्ष)` वा हुबहु उद्धरणमा `(लेखक, वर्ष, पृ. संख्या)` लेखिन्छ र चालीस वा सोभन्दा बढी शब्दको उद्धरणलाई उद्धरण चिह्नबिना बायाँतिरबाट ०.५ इन्च भित्र सारेर 'ब्लक कोट' (Block Quote) बनाइन्छ।\n\nअन्त्यको 'References' सूची वर्णानुक्रममा 'ह्याङ्गिङ इन्डेन्ट' (Hanging Indent) सहित राखिन्छ। सातौँ संस्करणले प्रकाशकको सहर नाम हटाएर सरल बनाएको छ, अनलाइन लेखमा प्रत्यक्ष सक्रिय DOI लिङ्क (`https://doi.org/...`) अनिवार्य मान्छ र बीस जनासम्म लेखक सूचीकृत गर्न अनुमति दिन्छ।",
+    "explanationEn": "The APA 7th Edition (American Psychological Association, 2020) is the standard formatting and citation system across social sciences, education, and RJU's M.Phil. research papers. It uses an author-date in-text citation method, such as '(Sharma, 2016)' for paraphrases or '(Sharma, 2016, p. 45)' for direct quotations, while quotations of forty words or more appear as indented block quotes without quotation marks.\n\nAt the end of the manuscript, an alphabetical 'References' list formatted with hanging indents matches every in-text citation one-to-one. Key updates in the 7th edition include omitting publisher city locations for books, requiring full 'https://doi.org/' URLs for articles, supporting inclusive gender-neutral singular 'they', and shortening three or more authors to 'et al.' from the very first in-text citation.",
+    "exampleNe": "नेपाली वा अङ्ग्रेजी शोधपत्रमा मूल ग्रन्थ वा टिप्पणी उद्धृत गर्दा पाठभित्र `(राधाकृष्णन्, २०२३, पृ. १२४)` वा `(Singh, 1963, p. 42)` लेखिन्छ र तीनभन्दा बढी लेखक भए पहिलो पटकदेखि नै `(Bailey et al., 2018)` राखिन्छ। सन्दर्भ सूचीमा पुस्तक शीर्षक इटालिक गरी प्रकाशक सहर नलेखी प्रकाशकको नाम मात्र दिइन्छ।",
+    "exampleEn": "Inside a paper, a scholar cites '(Singh, 1963, p. 42)' for a direct quote and uses '(Bailey et al., 2018)' from the very first mention for three or more authors. In the reference list, the book title is italicized without the publisher's city, and journal entries include active DOI URLs.",
+    "infographic": {
+      "etymologyOrFormulaNe": "In-text: (लेखक, वर्ष, पृ.) | Reference: लेखक, आद्याक्षर. (वर्ष). *शीर्षक*. प्रकाशक/DOI.",
+      "etymologyOrFormulaEn": "In-text: (Author, Year, p. #) | Reference: Author, A. A. (Year). *Title*. Publisher/DOI.",
+      "flowStepsNe": [
+        "पाठभित्र लेखक-वर्ष एकरूप मिलान",
+        "४०+ शब्दमा चिह्नरहित Block Quote",
+        "अन्त्यमा वर्णानुक्रम Hanging Indent सूची"
+      ],
+      "flowStepsEn": [
+        "Match every in-text (Author, Year)",
+        "40+ words: indented block, no quotes",
+        "Alphabetical hanging-indent References"
+      ],
+      "contrastNe": "फुटनोट-केन्द्रित शिकागो (Chicago) शैली बनाम लेखक-वर्ष आधारित APA सातौँ शैली",
+      "contrastEn": "Footnote-driven Chicago Notes style vs. author-date APA 7th style",
+      "memoryHookNe": "APA 7th नियम : ४०+ शब्द = Block Quote; ३+ लेखक = पहिलोमै et al.; पुस्तकमा सहर हटाऊ, लेखमा DOI राख।",
+      "memoryHookEn": "APA 7th rules: 40+ words = Block; 3+ authors = et al. first time; drop city, keep https://doi.org."
+    }
+  },
+  {
+    "id": "ep709-g11",
+    "courseId": "ep709",
+    "school": "Publication",
+    "termNe": "डबल-ब्लाइन्ड पीयर रिभ्यू",
+    "termRoman": "Double-Blind Peer Review",
+    "termEn": "Anonymous Expert Quality Evaluation",
+    "explanationNe": "प्राज्ञिक प्रकाशनको विश्वसनीयता जोगाउने मुख्य गुणस्तर-नियन्त्रण प्रक्रिया नै 'डबल-ब्लाइन्ड पीयर रिभ्यू' (दोहोरो-अन्धा समकक्षी समीक्षा) हो। यस प्रणालीमा जर्नल सम्पादकले प्रारम्भिक जाँच (Desk Check) पछि पाण्डुलिपिबाट लेखकको नाम, संस्था र परिचय हटाई दुई वा तीन स्वतन्त्र विषय-विशेषज्ञकहाँ पठाउँछन्। यसरी लेखकले समीक्षक को हुन् भन्ने जान्दैनन् र समीक्षकले पनि लेखक को हुन् भन्ने थाहा पाउँदैनन्।\n\nयो दोहोरो गोपनीयताले ठूला प्राध्यापकको नाम वा संस्थागत पदको प्रभाव तथा नयाँ शोधार्थी वा विकासोन्मुख देशप्रतिको अचेतन पूर्वाग्रह हटाएर केवल तर्क, विधि र प्रमाणको शुद्धताका आधारमा मूल्याङ्कन सुनिश्चित गर्दछ। समीक्षकको प्रतिवेदनका आधारमा सम्पादकले स्वीकृत, आंशिक सुधार, बृहत् सुधार वा अस्वीकार निर्णय गर्दछन्।",
+    "explanationEn": "Double-blind peer review is the gold-standard quality-control mechanism in scholarly publishing, particularly across humanities, social sciences, and philosophy. After an editor conducts an initial desk check for scope and ethics, all identifying author metadata—names, institutional affiliations, and file properties—are stripped from the manuscript before it is sent to two or three independent subject experts. Neither the author nor the reviewers know one another's identities.\n\nThis mutual anonymity minimizes prestige bias, institutional favoritism, and personal conflicts, ensuring that evaluation rests strictly on methodological rigor, originality, and textual evidence. Following reviewer recommendations, the editor issues one of four decisions: accept, minor revision, major revision, or reject.",
+    "exampleNe": "यदि नेपालका एक एम.फिल. शोधार्थीले अन्तर्राष्ट्रिय दर्शन जर्नलमा लेख पठाएमा सम्पादकले उनको नाम र विश्वविद्यालय मेटाएर बेलायत र भारतका दुई अज्ञात प्राध्यापककहाँ समीक्षाका लागि पठाउँछन्। शोधार्थीको तर्क बलियो भए परिचय नखुलेकै अवस्थामा पनि प्रतिष्ठित विद्वान्‌कै लेखसरह प्रकाशनका लागि स्वीकृत हुन्छ।",
+    "exampleEn": "When an M.Phil. scholar from Nepal submits a manuscript to an international philosophy journal, the editor anonymizes the file and sends it to two independent experts abroad. Judged purely on primary textual evidence and logic, the emerging scholar's paper receives equal fairness alongside senior professors.",
+    "infographic": {
+      "etymologyOrFormulaNe": "लेखक अज्ञात (Blind 1) <-> सम्पादक मध्यस्थ <-> समीक्षक अज्ञात (Blind 2)",
+      "etymologyOrFormulaEn": "Anonymous Author (Blind 1) <-> Editor Gatekeeper <-> Anonymous Reviewers (Blind 2)",
+      "flowStepsNe": [
+        "लेखक परिचय हटाई Desk Check",
+        "२–३ विशेषज्ञद्वारा निष्पक्ष गुणस्तर जाँच",
+        "Accept / Revision / Reject निर्णय"
+      ],
+      "flowStepsEn": [
+        "Desk check and anonymize manuscript",
+        "2–3 experts evaluate rigor blindly",
+        "Accept, minor/major revise, or reject"
+      ],
+      "contrastNe": "समीक्षकरहित शुल्क-केन्द्रित 'तत्काल प्रकाशन' बनाम दोहोरो-अन्धा समकक्षी समीक्षा",
+      "contrastEn": "Unreviewed pay-to-publish fast tracking vs. double-blind peer evaluation",
+      "memoryHookNe": "Double-Blind = न लेखकले समीक्षक चिन्छ, न समीक्षकले लेखक — केवल तर्क र प्रमाण बोल्छ!",
+      "memoryHookEn": "Double-Blind = Mutual anonymity: arguments face experts, not personal reputations."
+    }
+  },
+  {
+    "id": "ep709-g12",
+    "courseId": "ep709",
+    "school": "Bibliometrics",
+    "termNe": "जर्नल इम्प्याक्ट फ्याक्टर (JIF)",
+    "termRoman": "Journal Impact Factor (JIF)",
+    "termEn": "Clarivate Web of Science 2-Year Citation Metric",
+    "explanationNe": "युजिन गारफिल्डद्वारा विकसित र हाल क्लारिभेट एनालिटिक्स (Clarivate) ले 'वेब अफ साइन्स' (Web of Science) का जर्नलहरूका लागि वार्षिक 'Journal Citation Reports' (JCR) मा प्रकाशित गर्ने विश्वप्रसिद्ध बिब्लियोमेट्रिक सूचक नै जर्नल इम्प्याक्ट फ्याक्टर (JIF) हो। कुनै वर्ष (जस्तै २०२५) को २-वर्षे JIF निकाल्न अघिल्ला दुई वर्ष (२०२३ र २०२४) मा उक्त जर्नलमा प्रकाशित 'उद्धरणयोग्य लेखहरू' (शोध र समीक्षा लेख) ले २०२५ मा पाएको कुल उद्धरण सङ्ख्यालाई ती दुई वर्षका कुल लेख सङ्ख्याले भाग गरिन्छ।\n\nयद्यपि JIF ले जर्नलको औसत दृश्यता देखाउँछ, यसका सीमा पनि छन् : दुई वर्षको छोटो अवधिले बिस्तारै उद्धृत हुने दर्शनशास्त्र र मानविकीलाई मर्का पार्छ, यसले उद्धरण गर्ने जर्नलको प्रतिष्ठा तौलिँदैन र एउटै चर्चित लेखले पूरा जर्नलको स्कोर बढाउन सक्छ।",
+    "explanationEn": "Originally devised by Eugene Garfield and published annually by Clarivate Analytics in the Journal Citation Reports (JCR) for Web of Science-indexed journals, the Journal Impact Factor (JIF) measures the average citation rate of a journal's recent articles. A journal's two-year JIF for a given year (e.g., 2025) divides total citations received in 2025 to items published during 2023–2024 by the total number of citable research and review articles published in those same two years.\n\nWhile widely recognized in research evaluation, JIF carries clear limitations: it treats all citations equally regardless of citing-journal prestige, can be skewed by a single viral review article, and uses a narrow two-year window that structurally disadvantages slow-citing fields like Eastern philosophy and humanities.",
+    "exampleNe": "मानौँ कुनै जर्नलले २०२३ र २०२४ मा जम्मा १०० वटा शोध तथा समीक्षा लेख छाप्यो र ती १०० लेखले २०२५ मा विभिन्न जर्नलबाट कुल ३०० उद्धरण प्राप्त गरे भने त्यस जर्नलको सन् २०२५ को JIF `३०० / १०० = ३.०` हुन्छ। तर 'Global Impact Factor' जस्ता नक्कली दाबी Clarivate को वास्तविक JIF होइनन्।",
+    "exampleEn": "If a Web of Science journal published 100 research and review articles across 2023–2024 and those papers received 300 citations in 2025, its 2025 JIF equals 300 / 100 = 3.0. Importantly, only Clarivate JCR scores are authentic JIFs—labels like 'Global Impact Factor' are bogus.",
+    "infographic": {
+      "etymologyOrFormulaNe": "JIF (Year Y) = Y मा अघिल्ला २ वर्ष (Y-1, Y-2) का लेखले पाएको उद्धरण / ती २ वर्षका कुल लेख",
+      "etymologyOrFormulaEn": "JIF(Y) = Citations in Y to articles from (Y-1, Y-2) / Citable items in (Y-1, Y-2)",
+      "flowStepsNe": [
+        "अघिल्ला २ वर्षका लेख गन्ने",
+        "चालु वर्षको कुल उद्धरण जोड्ने",
+        "भाग गरी औसत प्रभाव निकाल्ने"
+      ],
+      "flowStepsEn": [
+        "Count citable items (past 2 years)",
+        "Sum current-year citations to them",
+        "Divide for unweighted 2-year average"
+      ],
+      "contrastNe": "समान-भारित २-वर्षे JIF बनाम प्रतिष्ठा-भारित ३-वर्षे SJR",
+      "contrastEn": "Unweighted 2-year JIF (Clarivate) vs. prestige-weighted 3-year SJR (Scopus)",
+      "memoryHookNe": "JIF = Clarivate WoS को २-वर्षे साधारण औसत (सबै उद्धरण बराबर); दर्शनमा सानो JIF सामान्य हो।",
+      "memoryHookEn": "JIF = Clarivate's 2-year simple mean; treats every citation equal, rough on slow-citing philosophy."
+    }
+  },
+  {
+    "id": "ep709-g13",
+    "courseId": "ep709",
+    "school": "Bibliometrics",
+    "termNe": "SJR र Q1–Q4 Quartiles",
+    "termRoman": "SCImago Journal Rank (SJR)",
+    "termEn": "Scopus 3-Year Prestige-Weighted Journal Metric",
+    "explanationNe": "एल्सेभियरको स्कोपस (Scopus) डाटाबेसमा आधारित भई सिमागो (SCImago) अनुसन्धान समूहले विकास गरेको 'SCImago Journal Rank' (SJR) जर्नल गुणस्तर नाप्ने परिष्कृत, प्रतिष्ठा-भारित सूचक हो। साधारण JIF ले सबै उद्धरणलाई समान मान्छ, तर SJR ले गुगलको PageRank जस्तो एल्गोरिदममार्फत अघिल्ला तीन वर्षको अवधिमा आएको उद्धरणको 'स्रोत प्रतिष्ठा' जाँच्छ : अर्थात् उच्चस्तरीय जर्नलबाट आएको एक उद्धरणको मूल्य सामान्य जर्नलको उद्धरणभन्दा धेरै हुन्छ। साथै यसले जर्नलको आत्म-उद्धरण सीमित गर्छ र विषय-क्षेत्रअनुसार उद्धरण बानी समायोजन गर्दछ।\n\nप्रत्येक विषय-श्रेणीभित्र SJR स्कोरका आधारमा सबै जर्नललाई चार बराबर क्वाट्राइल (Quartiles) मा बाँडिन्छ : Q1 (शीर्ष २५%), Q2 (२५–५०%), Q3 (५०–७५%) र Q4 (तलको २५%)।",
+    "explanationEn": "Powered by Elsevier's Scopus database and developed by the SCImago research group, the SCImago Journal Rank (SJR) is a prestige-weighted bibliometric indicator evaluated over a three-year citation window. Unlike the simple Impact Factor, SJR applies an iterative PageRank-like algorithm in which not all citations hold equal value: a citation coming from a high-prestige journal carries substantially greater weight than one from a low-tier venue. SJR also caps excessive journal self-citations and normalizes across subject disciplines so slow-citing fields like philosophy are not unfairly penalized against medicine.\n\nWithin each Scopus subject category, journals are ranked into four quartiles based on their SJR scores: Q1 (top 25%), Q2 (25–50%), Q3 (50–75%), and Q4 (bottom 25%).",
+    "exampleNe": "यदि कुनै दर्शनशास्त्र जर्नलका लेखलाई 'Philosophy East and West' (शीर्ष Q1 जर्नल) ले उद्धृत गर्‍यो भने कमजोर स्थानीय पत्रिकाले उद्धृत गरेको भन्दा SJR स्कोर उल्लेखनीय बढ्दछ। स्कोपसको 'Philosophy' श्रेणीमा कुल ४०० जर्नल भए SJR अनुसार शीर्ष १०० जर्नल Q1 वर्गमा पर्दछन्।",
+    "exampleEn": "If an article is cited by a flagship venue like 'Philosophy East and West', that citation boosts the journal's SJR far more than a citation from an obscure bulletin. Among 400 Scopus-indexed philosophy journals, the top 100 by SJR occupy the Q1 quartile.",
+    "infographic": {
+      "etymologyOrFormulaNe": "SJR = ३-वर्षे प्रतिष्ठा-भारित उद्धरण (Scopus) | Q1 (०–२५%), Q2, Q3, Q4",
+      "etymologyOrFormulaEn": "SJR = 3-year prestige-weighted Scopus rank | Quartiles: Q1 (Top 25%) to Q4",
+      "flowStepsNe": [
+        "३ वर्षे उद्धरण र आत्म-उद्धरण सीमा",
+        "उद्धृत गर्ने जर्नलको प्रतिष्ठा भार",
+        "विषयभित्र Q1–Q4 क्वाट्राइल श्रेणीकरण"
+      ],
+      "flowStepsEn": [
+        "3-year window with capped self-cites",
+        "Weight citations by citing-journal prestige",
+        "Rank within field into Q1–Q4 quartiles"
+      ],
+      "contrastNe": "प्रतिष्ठा नतौलिने २-वर्षे JIF बनाम प्रतिष्ठा-भारित र विषय-समायोजित ३-वर्षे SJR",
+      "contrastEn": "Unweighted 2-year JIF vs. prestige-weighted, field-normalized 3-year SJR",
+      "memoryHookNe": "SJR = Scopus को ३-वर्षे PageRank; 'कसले उद्धृत गर्‍यो' पनि गनिन्छ; Q1 = उत्कृष्ट २५%!",
+      "memoryHookEn": "SJR = Scopus 3-year prestige rank: not just how many cites, but WHO cites you; Q1 = Top 25%."
+    }
+  },
+  {
+    "id": "ep709-g14",
+    "courseId": "ep709",
+    "school": "Publication",
+    "termNe": "H-Index र प्रीडेटरी जर्नल",
+    "termRoman": "H-Index & Predatory Journals",
+    "termEn": "Author Productivity Metric & Fraudulent Publishing",
+    "explanationNe": "भौतिकशास्त्री जर्ज इ. हिर्स (Jorge E. Hirsch, सन् २००५) ले प्रतिपादन गरेको 'H-Index' ले अनुसन्धाता वा जर्नलको उत्पादकत्व र निरन्तर प्रभाव दुवै एकसाथ नाप्दछ। यदि कुनै लेखकका कम्तीमा 'h' वटा लेख प्रत्येकले कम्तीमा 'h' पटक उद्धरण प्राप्त गरेका छन् भने उनको H-Index 'h' हुन्छ। एउटै भाइरल लेखले कृत्रिम रूपमा नबढ्ने भएकाले यसले दीर्घकालीन गुणस्तर देखाउँछ, यद्यपि यो युवा शोधकर्ताभन्दा वरिष्ठ विद्वान्‌प्रति झुकेको हुन्छ।\n\nअर्कोतर्फ, छिटो पदोन्नति र प्रकाशन दबाबको नाजायज फाइदा उठाउने ठगी व्यवसाय नै 'प्रीडेटरी (शिकारी) जर्नल' हो। यस्ता जर्नलले '४८ घण्टामा प्रकाशन' को लोभ्याउने इमेल पठाई वास्तविक पीयर रिभ्यूबिनै शुल्क (APC) असुल्छन् र नक्कली इम्प्याक्ट फ्याक्टर दाबी गर्छन्।",
+    "explanationEn": "Proposed by physicist Jorge E. Hirsch in 2005, the H-Index integrates both scholarly productivity and sustained citation impact into a single integer: an author or journal has an index of 'h' if at least 'h' published papers have each been cited at least 'h' times. Unlike simple averages, a single viral paper cannot inflate the H-Index, though senior scholars naturally accumulate higher values than early-career researchers.\n\nIn sharp ethical contrast, predatory journals exploit publish-or-perish pressures through deceptive academic fraud. They solicit manuscripts via flattering spam promising rapid acceptance, collect Article Processing Charges (APCs) without genuine peer review, fabricate editorial boards or fake metrics, and falsely claim indexing. Verifying ISSN numbers in DOAJ, Scopus, Web of Science, or NepJOL protects scholars from such traps.",
+    "exampleNe": "एक प्राध्यापकका १८ लेखमध्ये १० वटाले कम्तीमा १०-१० उद्धरण पाएका छन् तर ११ औँ लेखले ५ मात्र पाएको छ भने उनको H-Index १० हुन्छ। यस्तै, '५ दिनमा ग्यारेन्टी प्रकाशन, मात्र १५० डलर' भन्ने इमेल र 'Universal Impact Factor' देखाउने वेबसाइट प्रीडेटरी जर्नलको स्पष्ट रातो झण्डा हो।",
+    "exampleEn": "If a scholar has published 18 papers and 10 of them each have at least 10 citations while the 11th has only 5, their H-Index is 10. Conversely, an email offering 'guaranteed publication in 5 days for $150' and advertising a 'Universal Impact Factor' signals a predatory journal.",
+    "infographic": {
+      "etymologyOrFormulaNe": "H-Index = h लेख x कम्तीमा h उद्धरण प्रत्येक (Hirsch, 2005) | Predatory = शून्य समीक्षा + शुल्क असुली",
+      "etymologyOrFormulaEn": "H-Index = h papers cited >= h times each (Hirsch, 2005) | Predatory = Pay-to-publish fraud",
+      "flowStepsNe": [
+        "H-Index : निरन्तर लेख र उद्धरण सन्तुलन",
+        "Predatory सङ्केत : ४८ घण्टे स्वीकृति र नक्कली सूचक",
+        "सुरक्षा : DOAJ, Scopus, NepJOL मा रुजु"
+      ],
+      "flowStepsEn": [
+        "H-Index: steady output meets steady cites",
+        "Predatory red flags: spam, fake metrics",
+        "Verify ISSN on DOAJ, Scopus, NepJOL"
+      ],
+      "contrastNe": "प्रामाणिक पीयर-रिभ्यूड र सूचिकृत जर्नल बनाम शुल्क असुल्ने प्रीडेटरी (शिकारी) जर्नल",
+      "contrastEn": "Authentic peer-reviewed indexed journal vs. fee-extracting predatory journal",
+      "memoryHookNe": "H-Index = कम्तीमा 'h' लेखमा 'h' उद्धरण; Predatory = 'छिटो प्रकाशन + नक्कली IF + लुकेको शुल्क' देखे भाग!",
+      "memoryHookEn": "H-Index = h papers with >= h cites; Predatory = '48-hour accept + fake IF + hidden APC' -> Run!"
+    }
+  }
+]

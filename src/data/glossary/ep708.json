@@ -1,0 +1,722 @@
+[
+  {
+    "id": "ep708-g01",
+    "courseId": "ep708",
+    "school": "Carvaka",
+    "termNe": "चतुर्भूतवाद",
+    "termRoman": "Chaturbhutavada",
+    "termEn": "Doctrine of Four Material Elements",
+    "explanationNe": "चार्वाक (लोकायत) दर्शनको तत्त्वमीमांसाको आधारस्तम्भ 'चतुर्भूतवाद' हो। अन्य आस्तिक तथा नास्तिक भारतीय दर्शनहरूले पृथ्वी, जल, तेज, वायु र आकाश गरी पञ्चमहाभूत स्वीकार गरे तापनि चार्वाकले प्रत्यक्ष प्रमाणलाई मात्र मान्ने भएकाले आकाशलाई तत्त्वका रूपमा अस्वीकार गर्दछ। आकाश इन्द्रियगोचर नहुने र केवल अनुमानबाट मात्र सिद्ध गरिने हुँदा चार्वाक दर्शनमा पृथ्वी, जल, तेज र वायु गरी चार स्थूल भौतिक तत्त्वलाई मात्र जगत्‌को एकमात्र मूल कारण मानिन्छ।\n\nयस सिद्धान्त अनुसार सम्पूर्ण सजीव तथा निर्जीव वस्तुहरू यिनै चार भूतहरूको विशेष संयोग र विन्यासबाट उत्पन्न हुन्छन् र मृत्यु वा नाशपछि पुनः यिनै चार तत्त्वमा विलीन हुन्छन्। ईश्‍वर, आत्मा, स्वर्ग, नरक वा परलोकजस्ता अदृश्य सत्ताको अस्तित्व अस्वीकार गर्दै चार्वाकले पूर्णतः इहलोकवादी र भौतिकवादी विश्वदृष्टि प्रस्तुत गर्दछ।",
+    "explanationEn": "Chaturbhutavada is the metaphysical cornerstone of the Carvaka (Lokayata) materialist tradition. Unlike most classical Indian schools that accept five great elements (Panchamahabhuta) including ether (Akasha), Carvaka recognizes direct sensory perception (Pratyaksha) as the sole valid source of knowledge and therefore rejects ether, which can only be inferred rather than directly perceived. Consequently, earth, water, fire, and air are upheld as the only four ultimate, irreducible material realities.\n\nAccording to this doctrine, every living organism and inanimate object arises exclusively from specific combinations and arrangements of these four gross elements, and dissolves back into them upon destruction or death. By grounding all existence in observable matter, Chaturbhutavada rejects transcendent entities such as God, an eternal soul, heaven, or hell, establishing a consistent this-worldly materialism.",
+    "exampleNe": "माटो, पानी, आगोको ताप र हावाको संयोजनबाट घैँटो वा इँटा निर्माण भएझैँ यिनै चार भौतिक तत्त्वको विशेष अनुपातबाट मानव शरीर पनि बन्छ। जसरी नदेखिने खाली ठाउँ (आकाश) लाई हामी आँखाले देख्न सक्दैनौँ तर माटो र पानीलाई प्रत्यक्ष छुन्छौँ, त्यसरी नै चार्वाकले प्रत्यक्ष देखिने चार तत्त्वलाई मात्र सत्य मान्छ।",
+    "exampleEn": "Just as a clay pot is fashioned strictly out of earth, water, heat, and air, the human body is formed solely through a specific proportion of these four physical elements. Since empty space (ether) cannot be directly seen or touched like clay and water, Carvaka accepts only the four perceptible elements as real.",
+    "infographic": {
+      "etymologyOrFormulaNe": "पृथिव्यप्तेजोवायुरिति तत्त्वानि (आकाश अस्वीकृत, प्रत्यक्षगम्य ४ भूत)",
+      "etymologyOrFormulaEn": "Prithivi + Apas + Tejas + Vayu = 4 Real Elements (Akasha rejected)",
+      "flowStepsNe": [
+        "प्रत्यक्ष एकमात्र प्रमाण",
+        "अदृश्य आकाशको अस्वीकार",
+        "चार भूतबाट सृष्टि-लय"
+      ],
+      "flowStepsEn": [
+        "Perception as sole pramana",
+        "Rejection of imperceptible ether",
+        "World formed from 4 elements"
+      ],
+      "contrastNe": "सांख्य-न्याय-वैशेषिकको पञ्चमहाभूतवाद र ईश्वरकर्तृत्ववाद",
+      "contrastEn": "Panchamahabhuta (5 elements) & theistic creationism of Nyaya-Vaisheshika",
+      "memoryHookNe": "आँखाले नदेखिने 'आकाश' कट्यो, बाँकी ४ भूत नै चार्वाकको समग्र जगत् बन्यो।",
+      "memoryHookEn": "No perception, no ether: Carvaka builds the entire cosmos from 4 visible elements."
+    }
+  },
+  {
+    "id": "ep708-g02",
+    "courseId": "ep708",
+    "school": "Carvaka",
+    "termNe": "देहात्मवाद / भूतचैतन्यवाद",
+    "termRoman": "Dehatmavada / Bhutachaitanyavada",
+    "termEn": "Emergent Materialist Consciousness",
+    "explanationNe": "चार्वाक दर्शनमा चेतना र आत्मासम्बन्धी सिद्धान्तलाई देहात्मवाद वा भूतचैतन्यवाद भनिन्छ। यस मत अनुसार शरीरभन्दा पृथक्, अमर र अभौतिक आत्माको कुनै अस्तित्व छैन; बरु चेतनाले युक्त जीवित देह नै आत्मा हो। पृथ्वी, जल, तेज र वायुजस्ता अचेतन चार भूतहरू जब एक विशेष जैविक अनुपातमा परस्पर संयोजित हुन्छन्, तब तिनीहरूबाटै चैतन्य वा चेतनाको आविर्भाव हुन्छ।\n\nचार्वाकले चेतनालाई शरीरको एक आकस्मिक वा आविर्भूत गुण (epiphenomenon) मान्दछ, जुन शरीरको जीवनकालसम्म मात्र रहन्छ। जसरी शरीरको नाश वा विघटन हुन्छ, त्यसैगरी चेतना पनि स्वतः समाप्त हुन्छ। अतः पुनर्जन्म, कर्मफल-भोग वा देहातीत मोक्षको अवधारणा चार्वाक दृष्टिमा तार्किक र प्रत्यक्षप्रमाणसिद्ध मानिँदैन।",
+    "explanationEn": "Dehatmavada, also called Bhutachaitanyavada, represents Carvaka's materialist theory of consciousness and the self. Against orthodox Indian systems that posit an immortal, non-physical soul distinct from the body, Carvaka asserts that the conscious living body itself is the self. Consciousness is not an independent spiritual substance; rather, it emerges naturally when the four non-conscious material elements combine in a specific organic proportion.\n\nIn this framework, consciousness functions as an emergent property (epiphenomenon) dependent entirely on bodily integrity. When the physical organism breaks down at death, the combination dissolves and consciousness vanishes with it. Consequently, Dehatmavada denies transmigration, posthumous karmic retribution, and disembodied liberation.",
+    "exampleNe": "सुपारी, पानको पात, चुन र कत्थामा अलग-अलग रातो रङ हुँदैन, तर ती सबै निश्चित मात्रामा मुखमा चपाउँदा रातो रङ उत्पन्न हुन्छ; वा अन्न र पानीको किण्वन (जाँड बनाउने प्रक्रिया) बाट मादक शक्ति पैदा हुन्छ। त्यसैगरी अचेतन चार भूतको विशेष संयोगबाट देहमा चेतना उत्पन्न हुन्छ।",
+    "exampleEn": "Betel leaf, areca nut, and lime are not red individually, yet chewing them together produces a vivid red color; similarly, fermenting grains and water generates intoxicating power. In the exact same manner, non-conscious elements combine to produce consciousness in a living body.",
+    "infographic": {
+      "etymologyOrFormulaNe": "चैतन्यविशिष्टः कायः पुरुषः — भूतसंयोगात् चैतन्यम्",
+      "etymologyOrFormulaEn": "Consciousness = Emergent property of 4 combined elements (body = self)",
+      "flowStepsNe": [
+        "चार अचेतन भूतको संयोग",
+        "जैविक देहमा चेतना उदय",
+        "मृत्युसँगै चेतनाको समाप्ति"
+      ],
+      "flowStepsEn": [
+        "4 non-conscious elements combine",
+        "Consciousness emerges in body",
+        "Death dissolves both completely"
+      ],
+      "contrastNe": "न्याय, सांख्य र वेदान्तको देहातिरिक्त नित्य आत्मवाद",
+      "contrastEn": "Immortal, body-transcending Atman of Vedanta, Sankhya, and Nyaya",
+      "memoryHookNe": "पान-सुपारीबाट रातो रङ आएझैँ ४ भूतको मिश्रणबाट देहमा चेतना आउँछ।",
+      "memoryHookEn": "Like red juice from betel-lime mix, consciousness is a bodily emergent byproduct."
+    }
+  },
+  {
+    "id": "ep708-g03",
+    "courseId": "ep708",
+    "school": "Carvaka",
+    "termNe": "स्वभाववाद",
+    "termRoman": "Svabhavavada",
+    "termEn": "Naturalism / Inherent Nature Causality",
+    "explanationNe": "चार्वाक दर्शनको कार्य-कारण र सृष्टि प्रक्रियासम्बन्धी सिद्धान्त 'स्वभाववाद' हो। अनुमान प्रमाण र व्याप्ति-सम्बन्धलाई अस्वीकार गर्ने हुनाले चार्वाकले सृष्टिको पछाडि ईश्‍वर, अदृष्ट, नियति वा अलौकिक कर्मसिद्धान्तजस्ता बाह्य नियामक शक्तिको आवश्यकता मान्दैन। यस मत अनुसार प्रत्येक पदार्थ वा घटनाको उत्पत्ति, स्वरूप र विविधता त्यस पदार्थकै आन्तरिक स्वाभाविक गुण (स्वभाव) का कारणले हुन्छ।\n\nप्रकृतिमा देखिने सम्पूर्ण नियमितता वा वैचित्र्य कुनै अदृश्य स्रष्टाको योजना नभई भौतिक तत्त्वहरूको निज-धर्मको परिणाम हो। बृहस्पतिसूत्र तथा सर्वदर्शनसङ्ग्रहमा उद्धृत प्रसिद्ध परम्परा अनुसार वस्तुहरूको गुण स्वभावसिद्ध भएकाले जगत्‌को व्याख्याका लागि अलौकिक कारण खोज्नु व्यर्थ मानिन्छ। यसरी स्वभाववादले भारतीय दर्शनमा प्राचीनतम प्रकृतिवादी व्याख्या प्रस्तुत गर्दछ।",
+    "explanationEn": "Svabhavavada is the Carvaka doctrine of causality and naturalism. Because Carvaka rejects inference (Anumana) and universal invariable concomitance (Vyapti) as ungrounded in direct observation, it denies any external supernatural agency—such as God, unseen cosmic merit (Adrishta), or karmic destiny—governing the universe. Instead, everything arises, persists, and displays diversity strictly through the inherent nature (Svabhava) of material things themselves.\n\nObserved regularities and varieties in the world do not require a divine architect or teleological design; they reflect the intrinsic physical properties of the four elements. By explaining natural phenomena solely through immanent material tendencies, Svabhavavada stands as classical India's earliest thoroughgoing philosophical naturalism.",
+    "exampleNe": "आगो किन तातो हुन्छ, पानी किन शीतल हुन्छ, हावा किन चिसो बग्छ वा काग कालो र मयूर रङ्गीचङ्गी किन हुन्छ भनी सोध्दा यसको उत्तर कुनै ईश्‍वर वा पूर्वजन्मको कर्म होइन, बरु ती वस्तुको आ-आफ्नै प्राकृतिक स्वभाव हो।",
+    "exampleEn": "If one asks why fire is hot, water is cool, wind blows refreshingly, or why a thorn is sharp and a peacock is multicolored, the answer is neither God nor past karma. Each possesses that quality simply by its own inherent natural constitution.",
+    "infographic": {
+      "etymologyOrFormulaNe": "स्वभावादेव सर्वं जायते (अदृष्ट-ईश्वर अस्वीकार)",
+      "etymologyOrFormulaEn": "Cause of phenomena = Intrinsic nature (Svabhava), not God or Adrishta",
+      "flowStepsNe": [
+        "अलौकिक कारणको अस्वीकार",
+        "पदार्थमा निहित निज-शक्ति",
+        "स्वभावद्वारा प्राकृतिक विविधता"
+      ],
+      "flowStepsEn": [
+        "Supernatural agency rejected",
+        "Inherent power inside matter",
+        "Natural diversity via Svabhava"
+      ],
+      "contrastNe": "न्याय-वैशेषिकको अदृष्टवाद र ईश्‍वरकर्तृत्ववाद",
+      "contrastEn": "Nyaya-Vaisheshika Adrishtavada (unseen moral law) and divine creation",
+      "memoryHookNe": "काँडा तिखो र आगो तातो किन? चार्वाकको उत्तर एउटै—'स्वभाव'!",
+      "memoryHookEn": "Why is fire hot and a thorn sharp? Carvaka's single-word answer: Svabhava (nature)."
+    }
+  },
+  {
+    "id": "ep708-g04",
+    "courseId": "ep708",
+    "school": "Jaina",
+    "termNe": "अनेकान्तवाद",
+    "termRoman": "Anekantavada",
+    "termEn": "Doctrine of Many-Sided Reality",
+    "explanationNe": "जैन दर्शनको मूल तत्त्वमीमांसीय सिद्धान्त 'अनेकान्तवाद' हो, जसको अर्थ 'यथार्थता अनेक धर्मात्मक वा बहुआयामिक छ' भन्ने हुन्छ। अन्य दर्शनहरूले सत्यलाई एकपक्षीय रूपमा हेरेर कि त नित्य (जस्तै वेदान्त) वा अनित्य (जस्तै बौद्ध क्षणिकवाद) मात्र मान्दछन्, तर जैन दर्शनले सत्‌लाई उत्पाद (उत्पत्ति), व्यय (नाश) र ध्रौव्य (नित्यता) तीनै गुणले युक्त मान्दछ।\n\nयस सिद्धान्त अनुसार प्रत्येक वस्तुमा अनन्त गुण र पर्यायहरू एकसाथ विद्यमान हुन्छन्। द्रव्यको दृष्टिले वस्तु नित्य रहन्छ भने पर्याय वा अवस्थाको दृष्टिले त्यो निरन्तर परिवर्तनशील र अनित्य हुन्छ। एकाङ्गी वा निरपेक्ष दृष्टिकोणलाई 'एकान्तवाद' मानी खण्डन गर्दै अनेकान्तवादले बौद्धिक सहिष्णुता, समन्वय र वास्तविकताको समग्र बोधको दार्शनिक आधार प्रदान गर्दछ।",
+    "explanationEn": "Anekantavada is the foundational metaphysical doctrine of Jainism, meaning that reality is inherently multi-faceted and possesses infinite attributes. While absolutist systems characterize reality exclusively as eternal and unchanging (as in Advaita Vedanta) or exclusively as momentary and flux (as in Buddhism), Jainism defines real existence (Sat) as simultaneously characterized by origination (Utpada), decay (Vyaya), and permanence (Dhrauvya).\n\nEvery substance remains permanent in its core substratum (Dravya) while continuously undergoing change through its modes and states (Paryaya). By rejecting one-sided dogmatism (Ekantavada), Anekantavada provides an ontological basis for non-absolutism, intellectual humility, and philosophical synthesis across competing worldviews.",
+    "exampleNe": "एउटा सुनको सिक्रीलाई गालेर औँठी बनाउँदा सिक्री रूपी पर्यायको नाश (व्यय) र औँठी रूपी नयाँ पर्यायको उत्पत्ति (उत्पाद) हुन्छ, तर 'सुन' रूपी मूल द्रव्य सधैँ स्थिर (ध्रौव्य) रहन्छ। अन्धाले हात्तीको सुँड, कान वा खुट्टा छामेर फरक वर्णन गरेझैँ सत्य एक पक्षमा सीमित हुँदैन।",
+    "exampleEn": "When a gold necklace is melted to make a ring, the necklace-form perishes (Vyaya) and the ring-form arises (Utpada), yet gold as the underlying substance endures (Dhrauvya). Like the blind men touching different parts of an elephant, human views capture partial facets of a many-sided whole.",
+    "infographic": {
+      "etymologyOrFormulaNe": "उत्पाद-व्यय-ध्रौव्ययुक्तं सत् (अनेक + अन्त = बहुधर्मयुक्त यथार्थ)",
+      "etymologyOrFormulaEn": "Sat (Reality) = Origination + Decay + Permanence (Infinite facets)",
+      "flowStepsNe": [
+        "वस्तुमा अनन्त गुण-पर्याय",
+        "द्रव्य नित्य, पर्याय अनित्य",
+        "एकान्त मतको खण्डन"
+      ],
+      "flowStepsEn": [
+        "Reality holds infinite attributes",
+        "Substance endures, modes change",
+        "One-sided dogmatism transcended"
+      ],
+      "contrastNe": "वेदान्तको केवल नित्यवाद र बौद्धको केवल अनित्य/क्षणिकवाद",
+      "contrastEn": "One-sided Eternalism (Vedanta) or Momentariness (Buddhism)",
+      "memoryHookNe": "सुन स्थिर, गहना बदलिन्छ—नित्य र अनित्यको जैन मिलन नै अनेकान्तवाद।",
+      "memoryHookEn": "Gold stays, ornaments change: permanence plus flux equals Anekantavada."
+    }
+  },
+  {
+    "id": "ep708-g05",
+    "courseId": "ep708",
+    "school": "Jaina",
+    "termNe": "स्याद्वाद / सप्तभङ्गी नय",
+    "termRoman": "Syadvada (Saptabhangi Naya)",
+    "termEn": "Sevenfold Conditional Predication",
+    "explanationNe": "अनेकान्तवादको तार्किक तथा भाषिक अभिव्यक्ति नै 'स्याद्वाद' हो। संस्कृतको 'स्यात्' शब्दको अर्थ सामान्य बोलीचालीमा 'सायद' वा 'सन्देह' भए तापनि जैन न्यायमा यसको अर्थ 'कुनै खास दृष्टि वा सापेक्ष सन्दर्भबाट' भन्ने हुन्छ। मानव भाषा र बुद्धि सीमित भएकाले हामीले वस्तुको अनन्त धर्ममध्ये एक पटकमा एउटै पक्ष मात्र व्यक्त गर्न सक्छौँ, अतः प्रत्येक कथनको अगाडि 'स्यात्' जोड्नु आवश्यक मानिन्छ।\n\nयस सापेक्षतावादी तर्कपद्धतिलाई पूर्णता दिन जैन दर्शनले 'सप्तभङ्गी नय' प्रस्तुत गर्दछ, जसमा अस्ति (छ), नास्ति (छैन) र अवक्तव्य (अवर्णनीय) यी तीन आधारभूत पदहरूको संयोजनबाट सातवटा तार्किक भङ्गिमा (स्यादस्ति, स्यान्नास्ति, स्यादस्ति नास्ति च, स्यादवक्तव्यः आदि) बनाइन्छ। यो सन्देहवाद नभई यथार्थको बहुपक्षीय सत्यता दर्शाउने परिष्कृत तार्किक विधि हो।",
+    "explanationEn": "Syadvada is the logical and epistemological expression of Anekantavada, articulating how a multi-faceted reality can be expressed in finite human language. In Jaina logic, the particle 'syat' does not indicate vague skepticism or uncertainty; rather, it signifies 'from a particular standpoint or under specific conditions.' Because any statement captures only one aspect of an object at a time, qualifying every proposition with 'syat' prevents false absolutism.\n\nThis method culminates in Saptabhangi Naya (sevenfold predication), which combines three basic predicates—existence (asti), non-existence (nasti), and inexpressibility (avaktavya)—into seven coherent logical modes. Rather than denying truth, Syadvada establishes contextual precision and intellectual tolerance.",
+    "exampleNe": "एउटा माटोको घैँटो आफ्नै स्वरूप, स्थान र समयको दृष्टिले 'छ' (स्यादस्ति), तर काठ वा सुनको स्वरूपको दृष्टिले 'छैन' (स्यान्नास्ति)। यदि 'छ' र 'छैन' दुवै एकै क्षणमा भन्न खोजिए त्यो शब्दमा अटाउन नसक्ने हुँदा 'अवक्तव्य' (स्यादवक्तव्यः) हुन्छ—यी सबै सापेक्ष सन्दर्भले सत्य हुन्छन्।",
+    "exampleEn": "A clay pot exists from the standpoint of its own substance, place, and time (Syad-asti), yet does not exist as wood or gold (Syad-nasti). Attempting to express both existence and non-existence simultaneously renders it indescribable in a single word (Syad-avaktavyah)—each statement is true within its specific reference.",
+    "infographic": {
+      "etymologyOrFormulaNe": "स्यात् (सापेक्ष दृष्टि) + सप्तभङ्गी = अस्ति, नास्ति, अवक्तव्यका ७ रूप",
+      "etymologyOrFormulaEn": "Syat ('in a sense') + 7 Predicates (Asti, Nasti, Avaktavya combinations)",
+      "flowStepsNe": [
+        "प्रत्येक कथन सन्दर्भ-सापेक्ष",
+        "स्यात् पदद्वारा एकान्त निषेध",
+        "सात तार्किक भङ्गिमामा समन्वय"
+      ],
+      "flowStepsEn": [
+        "Every claim is context-relative",
+        "'Syat' prevents absolute dogmatism",
+        "7 logical modes capture truth"
+      ],
+      "contrastNe": "शङ्कराचार्यद्वारा आलोचित संशयवाद वा एकान्तिक निरपेक्ष तर्क",
+      "contrastEn": "Unqualified absolutist predication or pure skepticism",
+      "memoryHookNe": "'स्यात्' भनेको 'शंका' होइन 'सापेक्ष दृष्टि' हो; यही ७ भङ्गिमाको सूत्र हो।",
+      "memoryHookEn": "Syat means 'conditionally true,' not 'maybe'—giving 7 contextual truth modes."
+    }
+  },
+  {
+    "id": "ep708-g06",
+    "courseId": "ep708",
+    "school": "Jaina",
+    "termNe": "नयवाद",
+    "termRoman": "Nayavada",
+    "termEn": "Doctrine of Partial Standpoints",
+    "explanationNe": "जैन ज्ञानमीमांसामा 'नय' भन्नाले अनेक धर्मात्मक वस्तुको कुनै एक विशेष पक्षलाई मात्र ग्रहण गर्ने आंशिक दृष्टिकोण वा ज्ञाताको अभिप्राय बुझिन्छ। पूर्ण सत्यको ज्ञाता केवल 'केवली' (सर्वज्ञ) हुन्छन् र त्यो पूर्ण ज्ञान 'प्रमाण' कहलिन्छ; जबकि सामान्य मनुष्यको बौद्धिक ज्ञान 'नय' हो। नयले अन्य पक्षहरूलाई निषेध नगरी आफ्नो सन्दर्भभित्र मात्र सत्यता दाबी गर्दछ, जसलाई 'सापेक्ष नय' भनिन्छ।\n\nतर जब कुनै आंशिक नयले 'मेरो दृष्टिकोण नै एकमात्र पूर्ण सत्य हो' भनी हठ गर्दछ, तब त्यो 'नयाभास' (दुर्नय) बन्दछ। जैन आगमहरूमा नयलाई मुख्यतः द्रव्यार्थिक (सारतत्त्व-केन्द्रित) र पर्यायार्थिक (परिवर्तन-केन्द्रित) गरी दुई वर्ग तथा नैगम, संग्रह, व्यवहार, ऋजुसूत्र, शब्द, समभिरूढ र एवंभूत गरी सात प्रकारमा वर्गीकरण गरिएको छ।",
+    "explanationEn": "In Jaina epistemology, Nayavada is the doctrine of partial standpoints. While Pramana denotes comprehensive knowledge of an object in all its aspects (fully attained by an omniscient Kevalin), a Naya is a valid yet partial viewpoint focusing on one specific facet of a many-sided entity without denying its other facets.\n\nWhen a partial perspective mistakes itself for the absolute, exclusive truth, it degenerates into a fallacy called Nayabhasa (pseudo-standpoint). Classical Jaina texts categorize Nayas broadly into substance-oriented (Dravyarthika) and mode-oriented (Paryayarthika) perspectives, subdivided further into seven specific standpoints ranging from common-sense universal views (Naigama) to strict present-moment linguistic nuances (Evambhuta).",
+    "exampleNe": "एउटा शिक्षकलाई विद्यालयमा 'गुरु', घरमा 'पिता' र देशको दृष्टिले 'नागरिक' भनिन्छ। यी प्रत्येक परिचय आ-आफ्नो सन्दर्भमा सत्य (नय) हुन्, तर कोही व्यक्ति 'उहाँ केवल पिता मात्र हुनुहुन्छ, गुरु होइन' भन्छ भने त्यो आंशिक सत्यलाई पूर्ण ठान्ने भूल (नयाभास) हुन्छ।",
+    "exampleEn": "A person is accurately described as a teacher at school, a parent at home, and a citizen in law. Each description is a valid partial standpoint (Naya), whereas claiming 'he is only a parent and nothing else' turns that partial view into a dogmatic fallacy (Nayabhasa).",
+    "infographic": {
+      "etymologyOrFormulaNe": "सकलदेशि ज्ञान = प्रमाण ; विकलदेशि (आंशिक) ज्ञान = नय (७ भेद)",
+      "etymologyOrFormulaEn": "Pramana (whole view) vs. Naya (partial valid view, 7 types)",
+      "flowStepsNe": [
+        "वस्तुको एक पक्षमा ध्यान",
+        "अन्य पक्षको अस्वीकार नगर्ने",
+        "एक्लो हठ बने 'नयाभास'"
+      ],
+      "flowStepsEn": [
+        "Focuses on one real facet",
+        "Respects unstated other facets",
+        "Becomes Nayabhasa if absolutized"
+      ],
+      "contrastNe": "नयाभास (आंशिक दृष्टिलाई नै पूर्ण सत्य मान्ने एकान्तिक दोष)",
+      "contrastEn": "Nayabhasa (treating a single partial perspective as the whole truth)",
+      "memoryHookNe": "प्रमाण = पूरा तस्बिर, नय = एउटा कोण; त्यो कोण नै सबथोक ठान्नु 'नयाभास'।",
+      "memoryHookEn": "Pramana is the whole picture; Naya is one valid angle; claiming it's the only angle is Nayabhasa."
+    }
+  },
+  {
+    "id": "ep708-g07",
+    "courseId": "ep708",
+    "school": "Jaina",
+    "termNe": "पुद्गल र भौतिक कर्म",
+    "termRoman": "Pudgala & Material Karma",
+    "termEn": "Matter and Physical Karmic Particles",
+    "explanationNe": "अन्य भारतीय दर्शनहरूले कर्मलाई अदृश्य संस्कार, वासना वा अमूर्त 'अदृष्ट' मान्दछन्, तर जैन दर्शनको विशिष्ट मौलिकता के हो भने यसले कर्मलाई सूक्ष्म भौतिक पदार्थ ('पुद्गल') को रूपमा व्याख्या गर्दछ। संस्कृत-प्राकृत परम्परामा 'पूयते गच्छति इति पुद्गलः' अर्थात् जसको संयोग (पूरण) र वियोग (गलन) भइरहन्छ, त्यो जड भौतिक द्रव्य नै पुद्गल हो। शब्द, अन्धकार, प्रकाश, छाया र कर्म समेत पुद्गलकै परिणाम हुन्।\n\nजब जीवमा राग, द्वेष, लोभ वा क्रोधजस्ता कषाय उत्पन्न हुन्छन्, तब जीवका प्रदेशहरूले चारैतिर फैलिएका सूक्ष्म 'कार्मण पुद्गल' कणहरूलाई आफूतिर आकर्षित गर्दछन्। यी भौतिक कर्मकणहरू जीवसँग टाँसिई जीवको स्वाभाविक अनन्त ज्ञान र दर्शनलाई ढाकिदिन्छन्। यसरी कर्मको भौतिक स्वरूप जैन तत्त्वमीमांसाको एक अद्वितीय विशेषता हो।",
+    "explanationEn": "Unlike other Indian philosophical traditions that conceive of karma as an unseen moral potency (Adrishta) or psychological impression (Vasana), Jainism uniquely defines karma as ultra-subtle physical matter known as Pudgala. Etymologically, Pudgala denotes matter capable of continuous integration (purana) and disintegration (galana). In Jaina metaphysics, physical entities such as sound, light, darkness, body, mind-stuff, and karmic particles all belong to Pudgala.\n\nWhenever a soul (Jiva) harbors passions (Kashaya) such as anger, pride, deceit, or greed, its subtle vibrations attract surrounding karmic matter particles (Karmana-vargana). These physical particles adhere to the soul, obscuring its innate infinite knowledge, perception, bliss, and energy.",
+    "exampleNe": "जसरी तेल लगाएको शरीरमा बाहिरको धुलो सजिलै टाँसिन्छ वा पानी सफा भए पनि त्यसमा मसी वा रंग मिसिँदा पानी धमिलो देखिन्छ, त्यसैगरी राग-द्वेष रूपी कषायको चिसोपनले सूक्ष्म भौतिक कर्मकणहरू शुद्ध आत्मामा टाँसिन्छन् र प्रकाशलाई ढाक्छन्।",
+    "exampleEn": "Just as airborne dust clings effortlessly to an oiled body, or ink clouds clear water, subtle physical karmic particles stick to the soul lubricated by passions like greed and anger, veiling its natural luminosity.",
+    "infographic": {
+      "etymologyOrFormulaNe": "पूरणात् गलनात् च पुद्गलः (अणु-स्कन्धमय जड भौतिक द्रव्य)",
+      "etymologyOrFormulaEn": "Pudgala = Matter that combines (Pur) & breaks (Gal); Karma = Fine matter",
+      "flowStepsNe": [
+        "जीवमा राग-द्वेष (कषाय) उदय",
+        "सूक्ष्म कार्मण पुद्गलको आकर्षण",
+        "आत्मिक गुणहरूको आवरण"
+      ],
+      "flowStepsEn": [
+        "Passions arise in the soul",
+        "Fine karmic matter attracted",
+        "Innate soul qualities veiled"
+      ],
+      "contrastNe": "न्याय-मीमांसाको अमूर्त 'अदृष्ट' र बौद्धको मानसिक 'चेतना' रूप कर्म",
+      "contrastEn": "Non-material Adrishta (Nyaya) or purely mental volitional Karma (Buddhism)",
+      "memoryHookNe": "अन्यत्र कर्म अमूर्त 'अदृष्ट' हो, तर जैनमा कर्म आत्मामा टाँसिने सूक्ष्म 'पुद्गल' धुलो हो।",
+      "memoryHookEn": "Other schools treat karma as invisible force; Jainism treats it as physical Pudgala dust."
+    }
+  },
+  {
+    "id": "ep708-g08",
+    "courseId": "ep708",
+    "school": "Jaina",
+    "termNe": "आस्रव, बन्ध, संवर र निर्जरा",
+    "termRoman": "Asrava, Bandha, Samvara & Nirjara",
+    "termEn": "Four-Stage Dynamics of Karma & Liberation",
+    "explanationNe": "जैन दर्शनका सात (वा नौ) तत्त्वहरूमध्ये आस्रव, बन्ध, संवर र निर्जराले जीवको बन्धन र मोक्षको गतिशील प्रक्रियालाई वैज्ञानिक ढङ्गले स्पष्ट पार्दछन्। मन, वचन र कायको क्रिया (योग) तथा राग-द्वेषका कारण जीवमा बाहिरबाट कर्म-पुद्गलको प्रवेश हुनु 'आस्रव' हो। प्रवेश गरेका ती कर्मकणहरू कषायका कारण जीवका प्रदेशसँग दूध र पानीझैँ गाढा भई टाँसिनु 'बन्ध' हो, जसले जीवलाई संसार-चक्रमा बाँध्छ।\n\nयसको विपरीत, विवेक, व्रत र संयमद्वारा नयाँ कर्मको आगमनलाई रोक्ने प्रक्रिया 'संवर' कहलिन्छ। नयाँ कर्म रोकिएपछि तपस्या, ध्यान र प्रायश्चित्तद्वारा पूर्वसञ्चित पुराना कर्महरूलाई क्रमशः क्षय पारी आत्माबाट हटाउनु 'निर्जरा' हो। जब सम्पूर्ण कर्म पूर्णतः क्षीण हुन्छन्, तब जीव 'मोक्ष' अवस्था (अनन्त चतुष्टय) मा प्रतिष्ठित हुन्छ।",
+    "explanationEn": "Among the seven core categories (Tattvas) of Jainism, Asrava, Bandha, Samvara, and Nirjara map the exact causal mechanics of bondage and liberation. Asrava (influx) occurs when mental, vocal, and bodily activities draw subtle karmic matter toward the soul. Bandha (bondage) follows when passions glue those incoming particles into the soul, obscuring its true nature.\n\nLiberation begins with reversing this flow: Samvara (stoppage) blocks the entry of fresh karmic particles through mindfulness, vows, and restraint. Once new influx ceases, Nirjara (shedding) gradually burns away previously accumulated karma through austerity and meditation. When all karmic matter is completely exhausted, the soul achieves Moksha.",
+    "exampleNe": "एउटा प्वाल परेको डुङ्गामा चारैतिरबाट पानी भित्र पस्नु 'आस्रव' हो र त्यो पानीले डुङ्गा भारी भई डुब्न खोज्नु 'बन्ध' हो। यदि डुङ्गाको प्वाल टालेर नयाँ पानी पस्न बन्द गरियो भने त्यो 'संवर' हो, र भित्र जम्मा भएको पुरानो पानी बाल्टिनले फालेर डुङ्गा हलुका बनाउनु 'निर्जरा' हो।",
+    "exampleEn": "Water leaking into a boat through holes is Asrava, and the boat sinking under that weight is Bandha. Plugging the holes to stop fresh water from entering is Samvara, while bailing out the accumulated water so the boat floats freely is Nirjara.",
+    "infographic": {
+      "etymologyOrFormulaNe": "आस्रव (आगमन) + बन्ध (जकडन) → संवर (रोक) + निर्जरा (क्षय) = मोक्ष",
+      "etymologyOrFormulaEn": "Influx (Asrava) + Bond (Bandha) → Stoppage (Samvara) + Shedding (Nirjara)",
+      "flowStepsNe": [
+        "आस्रव-बन्ध: कर्म प्रवेश र टाँसाइ",
+        "संवर: नयाँ कर्मको द्वार बन्द",
+        "निर्जरा: पुरानो कर्मको तप-क्षय"
+      ],
+      "flowStepsEn": [
+        "Asrava & Bandha: Karma enters/sticks",
+        "Samvara: Blocks new karmic influx",
+        "Nirjara: Purges old karma via tapas"
+      ],
+      "contrastNe": "बौद्धको तृष्णाक्षय वा वेदान्तको केवल ज्ञानमार्गी सद्योमुक्ति",
+      "contrastEn": "Sudden liberation by knowledge alone (Advaita) without physical karma-shedding",
+      "memoryHookNe": "डुङ्गाको प्वाल टाल्नु 'संवर', पसेको पानी फाल्नु 'निर्जरा'—सजिलो जैन मोक्ष-समीकरण!",
+      "memoryHookEn": "Plug the boat's leak (Samvara), bail out old water (Nirjara)—the Jaina path to Moksha."
+    }
+  },
+  {
+    "id": "ep708-g09",
+    "courseId": "ep708",
+    "school": "Jaina",
+    "termNe": "त्रिरत्न र पञ्चमहाव्रत",
+    "termRoman": "Triratna & Panchamahavrata",
+    "termEn": "Three Jewels & Five Great Vows",
+    "explanationNe": "आचार्य उमास्वातिद्वारा रचित 'तत्त्वार्थसूत्र' को प्रथम सूत्र 'सम्यग्दर्शनज्ञानचारित्राणि मोक्षमार्गः' अनुसार जैन आचारमीमांसाको केन्द्रविन्दु 'त्रिरत्न' हो। यथार्थ तत्त्वहरूप्रति निश्चयात्मक श्रद्धा 'सम्यग्दर्शन' हो, संशय-विपर्ययरहित यथार्थ बोध 'सम्यग्ज्ञान' हो र अशुभ कर्म त्यागी शुभ आचरण गर्नु 'सम्यक्चारित्र' हो। यी तीनै रत्नको अविभाज्य एकता बिना मोक्ष सम्भव मानिँदैन।\n\nसम्यक्चारित्रको व्यावहारिक अनुष्ठानका लागि जैन मुनिहरूले 'पञ्चमहाव्रत' को कठोर पालन गर्दछन्: अहिंसा (मन-वचन-कायले जीवहत्या नगर्नु), सत्य (प्रिय र हितकर सत्य बोल्नु), अस्तेय (चोरी नगर्नु), ब्रह्मचर्य (सम्पूर्ण कामवासना त्याग) र अपरिग्रह (आसक्ति र सम्पत्ति-संग्रह त्याग)। गृहस्थहरूका लागि यिनै नियम आंशिक रूपमा 'अणुव्रत' का रूपमा निर्धारित छन्।",
+    "explanationEn": "As proclaimed in the opening aphorism of Umasvati's Tattvarthasutra ('Samyag-darshana-jnana-charitrani moksha-margah'), the Jaina ethical path rests on the indivisible unity of the Three Jewels (Triratna): Right Faith (unshaken conviction in truth), Right Knowledge (clear comprehension of soul and matter), and Right Conduct (disciplined ethical action). Jainism insists that knowledge without right conduct or faith cannot liberate the soul.\n\nRight Conduct finds strict monastic expression in the Panchamahavrata (Five Great Vows): Ahimsa (absolute non-violence in thought, word, and deed), Satya (truthfulness), Asteya (non-stealing), Brahmacharya (complete celibacy), and Aparigraha (non-possession/detachment). Householders practice gentler versions of these same five principles as Anuvratas.",
+    "exampleNe": "जसरी एक रोगी निको हुन चिकित्सकप्रति विश्वास (सम्यग्दर्शन), रोग र औषधिको सही जानकारी (सम्यग्ज्ञान) र नियमित औषधि सेवन एवं पथ्यपालन (सम्यक्चारित्र) तीनवटै चाहिन्छ, त्यसैगरी त्रिरत्न सँगै चाहिन्छ। पञ्चमहाव्रतमध्ये 'अहिंसा' का कारण जैन साधु हिँड्दा समेत कुचोले बाटो सफा गर्दै सूक्ष्म जीव बचाउँछन्।",
+    "exampleEn": "A patient recovers only by trusting the doctor (Right Faith), understanding the prescription (Right Knowledge), and actually taking the medicine (Right Conduct). Guided by the foremost great vow of Ahimsa, Jaina ascetics gently sweep the path ahead and filter drinking water to avoid harming even microscopic life.",
+    "infographic": {
+      "etymologyOrFormulaNe": "त्रिरत्न = सम्यग्दर्शन + ज्ञान + चारित्र ; महाव्रत = अहिंसा-सत्य-अस्तेय-ब्रह्मचर्य-अपरिग्रह",
+      "etymologyOrFormulaEn": "Triratna (Faith+Knowledge+Conduct) + 5 Vows (Ahimsa, Satya, Asteya, Brahmacharya, Aparigraha)",
+      "flowStepsNe": [
+        "सम्यग्दर्शन: तत्त्वमा दृढ श्रद्धा",
+        "सम्यग्ज्ञान: यथार्थ तत्त्वबोध",
+        "चारित्र: पञ्चमहाव्रतको पालन"
+      ],
+      "flowStepsEn": [
+        "Right Faith: Trust in truth",
+        "Right Knowledge: Clear discernment",
+        "Right Conduct: Five Great Vows"
+      ],
+      "contrastNe": "बौद्ध त्रिरत्न (बुद्ध, धर्म, संघ) र पतञ्जलिका अहिंसादि ५ यम",
+      "contrastEn": "Buddhist Triratna (Buddha, Dharma, Sangha) vs. Jaina ethical triad",
+      "memoryHookNe": "तत्त्वार्थसूत्र १.१: दर्शन-ज्ञान-चारित्र = त्रिरत्न; त्यसमा 'अहिंसा' प्रमुख पञ्चमहाव्रत।",
+      "memoryHookEn": "Faith + Knowledge + Conduct = Triratna; Ahimsa leads the 5 Mahavratas."
+    }
+  },
+  {
+    "id": "ep708-g10",
+    "courseId": "ep708",
+    "school": "Bauddha",
+    "termNe": "प्रतीत्यसमुत्पाद",
+    "termRoman": "Pratityasamutpada",
+    "termEn": "Dependent Origination (12-Link Wheel)",
+    "explanationNe": "बौद्ध दर्शनको सम्पूर्ण तत्त्वमीमांसा, ज्ञानमीमांसा र आचारमीमांसाको मेरुदण्ड 'प्रतीत्यसमुत्पाद' हो। 'प्रतीत्य' (अरूमा आश्रित वा अपेक्षित भएर) र 'समुत्पाद' (उत्पत्ति हुनु) को संयोगबाट बनेको यस सिद्धान्त अनुसार जगत्‌मा कुनै पनि वस्तु स्वतन्त्र, अकारण वा आकस्मिक रूपमा उत्पन्न हुँदैन; प्रत्येक कार्य आफ्नो कारण वा प्रत्ययमा निर्भर भएर मात्र उत्पन्न हुन्छ ('अस्मिन् सति इदं भवति')।\n\nशाश्वतवाद (नित्य सत्ता) र उच्छेदवाद (पूर्ण नाश) को अतिबाट जोगिने यसलाई 'मध्यमा प्रतिपदा' भनिन्छ। दुःखको कारण र निवारण बुझाउन बौद्ध परम्पराले १२ निदान (द्वादश निदान-चक्र) प्रस्तुत गर्दछ: अविद्या → संस्कार → विज्ञान → नामरूप → षडायतन → स्पर्श → वेदना → तृष्णा → उपादान → भव → जाति → जरामरण। अविद्याको नाश भएमा यो सम्पूर्ण दुःखचक्र निरुद्ध हुन्छ।",
+    "explanationEn": "Pratityasamutpada (Dependent Origination) is the central pillar of Buddhist philosophy, integrating ontology, causality, and soteriology. Literally meaning 'arising in dependence upon conditions,' it asserts the formula 'When this exists, that comes to be; with the cessation of this, that ceases.' Nothing arises randomly or from an independent, eternal creator; every phenomenon exists strictly within an interconnected web of conditions.\n\nPositioned as the Middle Path between Eternalism (Shashvatavada) and Annihilationism (Ucchedavada), Pratityasamutpada is classically mapped onto the Twelve Links (Dvadasha Nidana) of the wheel of suffering—from Ignorance (Avidya), Mental Formations, Consciousness, and Craving (Trishna) down to Birth, Aging, and Death. Eliminating ignorance breaks the causal chain and brings Nirvana.",
+    "exampleNe": "जसरी बीउ, माटो, पानी, घाम र हावाको संयोग बिना अङ्कुर निस्कँदैन र दीयोको तेल-बत्ती सकिएपछि ज्वाला निभ्छ, त्यसैगरी जीवनको दुःख कुनै दैवी श्राप होइन; अविद्या र तृष्णा रूपी कारण रहँदासम्म दुःखचक्र घुम्छ र कारण हटेपछि दुःख शान्त हुन्छ।",
+    "exampleEn": "A sprout emerges only when seed, soil, moisture, warmth, and air converge, and a flame goes out when oil and wick are spent. Likewise, human suffering is not cosmic fate; it persists while ignorance and craving fuel the twelve-link chain, and ceases when those conditions are removed.",
+    "infographic": {
+      "etymologyOrFormulaNe": "अस्मिन् सति इदं भवति ; अस्य निरोधात् इदं निरुध्यते (१२ निदान-चक्र)",
+      "etymologyOrFormulaEn": "This being, that becomes; this ceasing, that ceases (12 Nidanas)",
+      "flowStepsNe": [
+        "अविद्याबाट संस्कार-तृष्णा उदय",
+        "तृष्णा-उपादानले भव-जन्म बन्धन",
+        "अविद्या क्षयले दुःख-निरोध"
+      ],
+      "flowStepsEn": [
+        "Ignorance fuels craving & grasping",
+        "Grasping generates rebirth & aging",
+        "Ending ignorance halts the wheel"
+      ],
+      "contrastNe": "चार्वाकको यदृच्छावाद/स्वभाववाद र न्यायको ईश्वरकर्तृत्ववाद",
+      "contrastEn": "Accidentalism (Yadrichchhavada), Eternalism (Vedanta), and Divine Creation",
+      "memoryHookNe": "बौद्धको मुटु = प्रतीत्यसमुत्पाद; 'अविद्यादेखि जरामरण' सम्मका १२ कडीको कार्य-कारण चक्र।",
+      "memoryHookEn": "Heart of Buddhism: No first cause—12 linked conditions from Ignorance to Suffering."
+    }
+  },
+  {
+    "id": "ep708-g11",
+    "courseId": "ep708",
+    "school": "Bauddha",
+    "termNe": "क्षणिकवाद र अर्थक्रियाकारित्व",
+    "termRoman": "Kshanikavada & Arthakriyakaritva",
+    "termEn": "Momentariness & Causal Efficacy",
+    "explanationNe": "बौद्ध दर्शनले सर्वप्रथम सम्पूर्ण संस्कृत वस्तुहरूलाई 'अनित्य' मान्यो, जसलाई पछिल्ला सौत्रान्तिक, योगाचार र प्रमाणवादी आचार्यहरू (वसुबन्धु, दिङ्नाग, धर्मकीर्ति र रत्नकीर्ति) ले तार्किक रूपमा 'क्षणिकवाद' मा विकसित गरे। यस सिद्धान्त अनुसार सत् वा वास्तविक वस्तु स्थिर र स्थायी नभई प्रत्येक क्षण उत्पन्न भई अर्को क्षण नष्ट हुने प्रवाहशील घटना मात्र हो।\n\nयसको तार्किक प्रमाण 'अर्थक्रियाकारित्व' (कार्य उत्पन्न गर्ने सामर्थ्य) हो। बौद्ध तर्क अनुसार 'जुन वस्तु वास्तविक (सत्) छ, त्यसले कार्य वा प्रभाव उत्पन्न गर्नैपर्छ (अर्थक्रियाकारी)'। यदि कुनै वस्तु दुई क्षणसम्म एकनास (नित्य) रहन्छ भने त्यसले पहिलो क्षणमै कार्य गर्थ्यो वा कहिल्यै गर्न सक्दैनथ्यो; अतः कार्य-सम्पादन केवल क्षणिक वस्तुबाट मात्र सम्भव छ भन्ने सिद्धान्त नै 'यत् सत् तत् क्षणिकम्' हो।",
+    "explanationEn": "Developing the Buddha's teaching of impermanence (Anitya), later Buddhist logicians such as Vasubandhu, Dharmakirti, and Ratnakirti formulated Kshanikavada—the doctrine of universal momentariness. Every conditioned reality exists for only a single infinitesimal instant (Kshana), perishing immediately upon arising while giving rise to its successor in an unbroken causal stream.\n\nThe rigorous logical proof for momentariness is Arthakriyakaritva (causal efficacy). Only that which produces an observable effect is truly real (Sat). An eternal, unchanging entity cannot act differently at different times—it would either produce all effects at once or never act at all. Therefore, capability to produce effects proves instant-by-instant change: whatever is real is momentary ('Yat sat tat kshanikam').",
+    "exampleNe": "निरन्तर बलिरहेको बत्तीको ज्वाला हेर्दा एउटै स्थिर जस्तो देखिए पनि प्रत्येक क्षण नयाँ तेल जलेर नयाँ ज्वाला निस्किरहेको हुन्छ, वा बगिरहेको नदीमा एकै छिनमा नयाँ पानी बगिसक्छ। भकारीमा थन्क्याइएको स्थिर बीउले होइन, माटो-पानीसँग प्रतिक्रिया गरी छिनछिनमा बदलिन सक्ने बीउले मात्र अङ्कुर रूपी कार्य उत्पन्न गर्छ।",
+    "exampleEn": "A candle flame appears constant, yet every instant new wax burns into a fresh flame; similarly, one never steps into the same river water twice. A static seed sitting in a granary produces nothing—only a seed undergoing instant-by-instant transformation in moist soil exhibits causal efficacy and sprouts.",
+    "infographic": {
+      "etymologyOrFormulaNe": "यत् सत् तत् क्षणिकम् — अर्थक्रियाकारित्वं सत्त्वलक्षणम्",
+      "etymologyOrFormulaEn": "Real = Causally Efficacious (Arthakriyakari) = Momentary (Kshanika)",
+      "flowStepsNe": [
+        "सत्य वस्तुमा कार्य-क्षमता अनिवार्य",
+        "नित्य वस्तुमा क्रमिक कार्य असम्भव",
+        "प्रत्येक क्षण नव-उत्पत्ति र लय"
+      ],
+      "flowStepsEn": [
+        "Real things must produce effects",
+        "Static eternal things cannot change",
+        "Reality is instant-by-instant flux"
+      ],
+      "contrastNe": "न्याय-वैशेषिक र वेदान्तको स्थायी द्रव्यवाद एवं कूटस्थ नित्यवाद",
+      "contrastEn": "Enduring substance realism (Nyaya) and immutable Eternalism (Advaita)",
+      "memoryHookNe": "जसले काम (अर्थक्रिया) गर्छ त्यही सत्य (सत्) हो, र काम गर्न पलपल बदलिनु (क्षणिक) पर्छ।",
+      "memoryHookEn": "Only what acts is real, and to act it must change every instant: Yat sat tat kshanikam."
+    }
+  },
+  {
+    "id": "ep708-g12",
+    "courseId": "ep708",
+    "school": "Bauddha",
+    "termNe": "अनात्मवाद र पञ्चस्कन्ध",
+    "termRoman": "Anatmavada & Panchaskandha",
+    "termEn": "Doctrine of No-Self & Five Aggregates",
+    "explanationNe": "बौद्ध दर्शनलाई अन्य प्रायः सबै भारतीय आस्तिक दर्शनहरूबाट अलग्याउने क्रान्तिकारी सिद्धान्त 'अनात्मवाद' (नैरात्म्यवाद) हो। उपनिषद् र षड्दर्शनले देहभन्दा भिन्न नित्य, कूटस्थ र शाश्वत 'आत्मा' स्वीकार गर्दछन्, तर बुद्धले त्यस्तो कुनै स्थायी आत्म-द्रव्य नभएको घोषणा गरे। 'म' वा 'मेरो' भनिने व्यक्ति कुनै अटल आत्मा नभई निरन्तर परिवर्तनशील पाँच तत्त्वहरूको संघात मात्र हो।\n\nमानव व्यक्तित्वको निर्माण गर्ने यी पाँच संघातलाई 'पञ्चस्कन्ध' भनिन्छ: १. रूप (भौतिक शरीर र पञ्चमहाभूत), २. वेदना (सुख-दुःख-उपेक्षा अनुभूति), ३. संज्ञा (नाम-लक्षण चिन्ने ज्ञान), ४. संस्कार (चेतनामूलक कर्मप्रवृत्ति र वासना) र ५. विज्ञान (चक्षु आदि छ प्रकारका बोध-चेतना)। जसरी पाङ्ग्रा, धुरी र घोडा मिलेर रथ बन्छ, त्यसैगरी पञ्चस्कन्धको संयोजनलाई नै व्यवहारमा 'व्यक्ति' भनिन्छ।",
+    "explanationEn": "Anatmavada (Doctrine of No-Self) distinguishes Buddhism sharply from orthodox Upanishadic and Brahminical traditions. Whereas orthodox schools posit an eternal, unchanging soul (Atman) underlying personal identity, the Buddha rejected any permanent, independent ego-substance as an illusion that fuels craving and attachment. What we label 'I' or 'self' is merely a dynamic, constantly shifting process.\n\nBuddhism analyzes this psychophysical process into Five Aggregates (Panchaskandha): Form/Matter (Rupa), Feeling/Sensation (Vedana), Perception/Recognition (Samjna), Volitional Formations/Dispositions (Samskara), and Consciousness (Vijnana). Like a chariot that exists only as an assembly of axle, wheels, and frame, the 'person' is a conventional label for these five interdependent aggregates.",
+    "exampleNe": "'मिलिन्दपञ्ह' ग्रन्थमा आचार्य नागसेनले राजा मिलिन्दलाई रथको उदाहरण दिन्छन्: पाङ्ग्रा रथ होइन, धुरी रथ होइन, जुवा रथ होइन; ती सबै अङ्गको विशिष्ट मिलनलाई मात्र व्यवहारमा 'रथ' भनिन्छ। त्यस्तै रूप, वेदना, संज्ञा, संस्कार र विज्ञान रूपी पञ्चस्कन्ध बाहेक अलग्गै 'आत्मा' खोज्दा काहीँ भेटिँदैन।",
+    "exampleEn": "In the Milindapanha, Nagasena asks King Milinda whether the wheels, axle, or pole individually constitute a chariot; none is the chariot alone, for 'chariot' is merely a convenient name for their assembly. Likewise, apart from the five aggregates of form, feeling, perception, formations, and consciousness, no separate 'self' exists.",
+    "infographic": {
+      "etymologyOrFormulaNe": "व्यक्ति = रूप + वेदना + संज्ञा + संस्कार + विज्ञान (अतिरिक्त नित्य आत्मा शून्य)",
+      "etymologyOrFormulaEn": "Person = Rupa + Vedana + Samjna + Samskara + Vijnana (No permanent Atman)",
+      "flowStepsNe": [
+        "स्थायी नित्य आत्माको निषेध",
+        "पञ्चस्कन्धको प्रवाहशील मिलन",
+        "'म' भावको विसर्जनबाट मुक्ति"
+      ],
+      "flowStepsEn": [
+        "Eternal soul-substance denied",
+        "5 changing aggregates interact",
+        "Dissolving ego-clinging brings peace"
+      ],
+      "contrastNe": "उपनिषद्, वेदान्त, न्याय, सांख्य र जैनको नित्य आत्मवाद",
+      "contrastEn": "Eternal Atman/Jiva doctrines of Vedanta, Nyaya, Sankhya, and Jainism",
+      "memoryHookNe": "रथका पाङ्ग्रा हटाए रथ बाँकी नरहेझैँ पञ्चस्कन्ध बाहेक छुट्टै 'आत्मा' छैन—अनात्मवाद।",
+      "memoryHookEn": "Remove the chariot parts and no 'chariot' remains—remove the 5 Skandhas and no Atman remains."
+    }
+  },
+  {
+    "id": "ep708-g13",
+    "courseId": "ep708",
+    "school": "Bauddha",
+    "termNe": "दश अव्याकृत प्रश्न",
+    "termRoman": "Dasha Avyakrita",
+    "termEn": "Ten Unanswered Metaphysical Questions",
+    "explanationNe": "पालि त्रिपिटक (विशेषतः मज्झिमनिकायको चूलमालुङ्क्यसुत्त र अग्गिवच्छगोत्तसुत्त) मा भगवान् बुद्धले दस (वा चतुष्कोटि सहित चौध) आधिभौतिक प्रश्नहरूमा मौन धारण गरेको प्रसङ्ग आउँछ, जसलाई 'अव्याकृत प्रश्न' (व्याख्या नगरिएका प्रश्न) भनिन्छ। यी प्रश्नहरू चार विषयमा केन्द्रित छन्: लोक शाश्वत छ वा अशाश्वत? लोक सान्त छ वा अनन्त? जीव र शरीर एक हुन् वा भिन्न? तथागत मृत्यु पछि रहन्छन्, रहँदैनन्, दुवै वा दुवै होइनन्?\n\nबुद्धले यी प्रश्नहरूको उत्तर नदिनु अज्ञानता होइन, बरु व्यावहारिक प्रज्ञा (प्रयोजनवाद) थियो। यस्ता अनन्त तर्कजालले मानिसको दुःख निवारण गर्न वा चित्तलाई शान्त पार्न मद्दत गर्दैनन्; बरु तिनले अहङ्कार र दृष्टि-बन्धन बढाउँछन्। दुःखको यथार्थ निदान (चार आर्यसत्य) नै मानव जीवनको तत्काल आवश्यक लक्ष्य भएको बुद्धको सन्देश थियो।",
+    "explanationEn": "In the Pali Canon (notably the Culamalunkya Sutta and Aggivacchagotta Sutta), the Buddha famously maintained 'noble silence' regarding ten speculative metaphysical questions, known as Dasha Avyakrita (the undeclared or unanswered questions). These cover whether the cosmos is eternal or not, finite or infinite; whether the soul is identical with or distinct from the body; and whether an enlightened Tathagata exists, does not exist, both, or neither after death.\n\nThe Buddha's refusal to answer was not agnostic ignorance, but therapeutic pragmatism. Purely speculative debates fail to reduce craving or alleviate existential suffering, often trapping the mind in dogmatic views (Ditthi). Instead, he directed seekers toward urgent practical liberation through the Four Noble Truths.",
+    "exampleNe": "चूलमालुङ्क्यसुत्तमा बुद्ध भन्दछन्: यदि कसैलाई विषालु वाण लागेको छ भने उसले 'वाण हान्ने मानिस कुन जातको हो, धनुष कुन काठको हो' भनी सोध्दै बस्यो भने उपचार नपाई ऊ मर्छ। पहिले वाण झिकेर घाउको उपचार गर्नु नै बुद्धिमानी हो—अनि मात्र तत्त्ववादको व्यर्थ विवाद रोकिन्छ।",
+    "exampleEn": "In the parable of the poisoned arrow, a wounded man who refuses treatment until he learns the archer's caste, clan, and the wood of the bow will die before his questions are answered. Pulling out the arrow of suffering first is the urgent task; speculative metaphysics must wait.",
+    "infographic": {
+      "etymologyOrFormulaNe": "१० अव्याकृत = लोक (नित्य/अनित्य, सान्त/अनन्त) + जीव-शरीर + तथागत-गति",
+      "etymologyOrFormulaEn": "10 Unanswered: Cosmos (eternal/finite) + Soul/Body + Tathagata post-death",
+      "flowStepsNe": [
+        "शुद्ध आधिभौतिक कुतूहलको त्याग",
+        "दुःख-निवारण (आर्यसत्य) मा ध्यान",
+        "दृष्टि-जालबाट मुक्त 'मौन' प्रज्ञा"
+      ],
+      "flowStepsEn": [
+        "Speculative curiosity set aside",
+        "Focus on ending suffering",
+        "Therapeutic silence frees the mind"
+      ],
+      "contrastNe": "शास्त्रीय वेदान्त र न्यायको अतीन्द्रिय तत्त्वमीमांसीय वाद-विवाद",
+      "contrastEn": "Exhaustive metaphysical speculation of classical Vedanta and Nyaya",
+      "memoryHookNe": "विषालु वाण पहिले झिक्ने, धनुषको जात पछि सोध्ने—बुद्धको व्यावहारिक मौनता नै अव्याकृत।",
+      "memoryHookEn": "Pull out the poisoned arrow first—the Buddha's pragmatic silence on 10 cosmic riddles."
+    }
+  },
+  {
+    "id": "ep708-g14",
+    "courseId": "ep708",
+    "school": "Bauddha",
+    "termNe": "वैभाषिक (बाह्यप्रत्यक्षवाद)",
+    "termRoman": "Vaibhashika (Direct Realism)",
+    "termEn": "Buddhist Direct Realism of External World",
+    "explanationNe": "हीनयान (सर्वास्तिवाद) परम्पराको प्रमुख दार्शनिक सम्प्रदाय 'वैभाषिक' हो, जसको नाम काश्मीरमा आयोजित चतुर्थ बौद्ध संगीतिमा रचित 'अभिधर्ममहाविभाषाशास्त्र' बाट आएको हो। ज्ञानमीमांसामा वैभाषिक मतलाई 'बाह्यप्रत्यक्षवाद' (Direct Realism) भनिन्छ, किनकि यसले चित्तभन्दा बाहिरको भौतिक जगत्‌को वास्तविक अस्तित्व स्वीकार मात्र गर्दैन, त्यो बाह्य वस्तुको ज्ञान प्रत्यक्ष रूपमा हुन्छ भन्ने मान्दछ।\n\nवैभाषिक आचार्यहरूका अनुसार बाह्य पदार्थहरू (परमाणुको संघात) ले हाम्रा इन्द्रियहरूसँग प्रत्यक्ष सन्निकर्ष गर्दा तिनीहरूको यथार्थ स्वरूप सिधै प्रत्यक्षीकृत हुन्छ; ज्ञान र वस्तुको बीचमा कुनै मध्यस्थ 'आकार' वा मानसिक प्रतिबिम्बको आवश्यकता पर्दैन। साथै यो सम्प्रदाय 'सर्वास्तिवाद' (त्रिकाल अर्थात् भूत, वर्तमान र भविष्यका धर्मको सत्ता स्वीकार गर्ने मत) का लागि पनि प्रसिद्ध छ।",
+    "explanationEn": "Vaibhashika is a leading school of early Sarvastivada Buddhism, named after the great Kashmir commentary Abhidharmamahavibhasha-shastra. Epistemologically, it upholds Bahyapratyakshavada (Direct Realism): the external material world exists independently of the mind and is known directly through sensory perception without any mediating mental representation.\n\nAccording to Vaibhashika thinkers, external objects—composed of momentary atomic aggregates—come into direct contact with our sense faculties, enabling immediate perceptual grasp of things as they are. Metaphysically aligned with Sarvastivada ('all exists'), Vaibhashika maintains that elementary dharmas possess intrinsic reality across past, present, and future modes, making it a rigorously realist Buddhist system.",
+    "exampleNe": "जब हामी उज्यालोमा टेबुलमाथिको रातो स्याउ हेर्छौँ, तब वैभाषिक मत अनुसार हाम्रो आँखाले मनभित्रको कुनै तस्वीर होइन, बाहिर अवस्थित वास्तविक स्याउलाई नै सिधा र प्रत्यक्ष देख्दछ। झ्याल खोलेर सिधै पहाड देख्नु जस्तै बाह्य वस्तुको अनुभव प्रत्यक्ष हुन्छ।",
+    "exampleEn": "When we look at a red apple on a table in daylight, Vaibhashika holds that our eyes directly perceive the actual external apple itself—not an internal mental photograph. Just as looking through clear glass reveals the mountain directly, perception touches external reality immediately.",
+    "infographic": {
+      "etymologyOrFormulaNe": "बाह्यार्थस्य प्रत्यक्षता (महाविभाषा-आधारित सर्वास्तिवादी प्रत्यक्षवाद)",
+      "etymologyOrFormulaEn": "External world = Real & Directly Perceived (Bahyapratyakshavada)",
+      "flowStepsNe": [
+        "बाह्य परमाणु-पुञ्जको सत्य अस्तित्व",
+        "इन्द्रिय र वस्तुको सीधा सम्पर्क",
+        "मध्यस्थ प्रतिबिम्ब बिना प्रत्यक्ष ज्ञान"
+      ],
+      "flowStepsEn": [
+        "External atomic world is real",
+        "Direct sense-object contact occurs",
+        "Known immediately without mental copy"
+      ],
+      "contrastNe": "सौत्रान्तिकको बाह्यानुमेयवाद र योगाचारको बाह्यार्थ-निषेध",
+      "contrastEn": "Sautrantika representationalism and Yogacara mind-only idealism",
+      "memoryHookNe": "वैभाषिक = सिधा 'प्रत्यक्ष' बाह्य जगत् देख्ने (Direct Realism); झ्यालबाट सिधा दृश्य।",
+      "memoryHookEn": "Vaibhashika = Direct Realism: no mental middleman, we see the external world straight."
+    }
+  },
+  {
+    "id": "ep708-g15",
+    "courseId": "ep708",
+    "school": "Bauddha",
+    "termNe": "सौत्रान्तिक (बाह्यानुमेयवाद)",
+    "termRoman": "Sautrantika (Representationalism)",
+    "termEn": "Buddhist Inferred External World Realism",
+    "explanationNe": "अभिधर्मका भाष्यग्रन्थहरूभन्दा मूल सूत्रपिटक (सुत्त) लाई नै अन्तिम प्रमाण मान्ने भएकाले यस सम्प्रदायलाई 'सौत्रान्तिक' भनियो। वैभाषिकझैँ सौत्रान्तिकले पनि बाह्य भौतिक जगत्‌को वास्तविक अस्तित्व स्वीकार गर्दछ, तर बाह्य वस्तु सिधै प्रत्यक्ष हुन्छ भन्ने वैभाषिक मतको खण्डन गर्दछ। सौत्रान्तिक मत अनुसार सम्पूर्ण वस्तु क्षणिक भएकाले जुन क्षण इन्द्रियले वस्तुको सम्पर्क गर्छ, अर्को क्षण ज्ञान उत्पन्न हुँदा त्यो बाह्य वस्तु नष्ट भइसकेको हुन्छ।\n\nतसर्थ हामीले प्रत्यक्ष अनुभव गर्ने कुरा बाह्य वस्तु नभई बाह्य वस्तुले चित्तमा छाडेको 'आकार' वा मानसिक प्रतिबिम्ब (साकार-ज्ञानवाद) मात्र हो। त्यो मानसिक आकारको कारण खोज्दा बाह्य वस्तुको अस्तित्व 'अनुमान' द्वारा सिद्ध हुन्छ; यसैकारण सौत्रान्तिक मतलाई 'बाह्यानुमेयवाद' (Representationalism) भनिन्छ।",
+    "explanationEn": "Sautrantika derives its name from relying strictly on the original Buddha-sutras ('Sutranta') rather than later Abhidharma commentaries. Like Vaibhashika, Sautrantika affirms that an external material world exists outside consciousness; however, it rejects direct perception on the grounds of strict momentariness (Kshanikavada). Because every object perishes in the very instant after stimulating the sense organ, the object no longer exists when conscious cognition actually arises.\n\nConsequently, consciousness directly apprehends only the mental representation or imprint (Akara) left behind by the vanished object. The existence of the external object is therefore known indirectly by inference (Anumana) as the necessary cause of that mental imprint—a critical representationalist position known as Bahyanumeyavada.",
+    "exampleNe": "यदि तपाईंले ऐनामा आफ्नो अनुहार वा बाहिरको आकाशको प्रतिबिम्ब देख्नुभयो वा गीलो हिलोमा पञ्जाको छाप देखेर 'यहाँ बाघ हिँडेको रहेछ' भनी अनुमान गर्नुभयो भने त्यो सौत्रान्तिक ज्ञान हो। हामी मनको पर्दामा बनेको छाप (प्रतिबिम्ब) देख्छौँ र बाहिरको वस्तु अनुमान गर्छौँ।",
+    "exampleEn": "Seeing a reflection of the sky in a mirror, or spotting paw prints in wet mud and inferring a tiger passed by, illustrates Sautrantika epistemology. Consciousness directly sees only the sensory imprint left on the mind, and infers the external world that caused it.",
+    "infographic": {
+      "etymologyOrFormulaNe": "बाह्यवस्तु = प्रत्यक्ष अतीत, अतः आकारद्वारा 'अनुमान' (बाह्यानुमेयवाद)",
+      "etymologyOrFormulaEn": "External world inferred via mental imprint (Bahyanumeyavada)",
+      "flowStepsNe": [
+        "क्षणिक वस्तुको तत्काल विनाश",
+        "चित्तमा वस्तुको 'आकार' (प्रतिबिम्ब) शेष",
+        "प्रतिबिम्बबाट बाह्य वस्तुको अनुमान"
+      ],
+      "flowStepsEn": [
+        "Momentary object vanishes rapidly",
+        "Mental imprint remains in mind",
+        "External world inferred from imprint"
+      ],
+      "contrastNe": "वैभाषिकको बाह्यप्रत्यक्षवाद र योगाचारको निरालम्बन विज्ञानवाद",
+      "contrastEn": "Vaibhashika direct perception and Yogacara denial of external objects",
+      "memoryHookNe": "वैभाषिकमा बाह्य वस्तु 'प्रत्यक्ष', सौत्रान्तिकमा मनको छापबाट 'अनुमान' (बाह्यानुमेयवाद)।",
+      "memoryHookEn": "Vaibhashika perceives outside directly; Sautrantika infers it from the mind's photo."
+    }
+  },
+  {
+    "id": "ep708-g16",
+    "courseId": "ep708",
+    "school": "Bauddha",
+    "termNe": "योगाचार (विज्ञानवाद र आलयविज्ञान)",
+    "termRoman": "Yogacara & Alayavijnana",
+    "termEn": "Mind-Only Idealism & Store-House Consciousness",
+    "explanationNe": "महायान बौद्ध दर्शनको प्रमुख धारा 'योगाचार' वा 'विज्ञानवाद' (असङ्ग, वसुबन्धु आदिद्वारा प्रतिपादित) ले बाह्य भौतिक जगत्‌को स्वतन्त्र सत्ता पूर्णतः अस्वीकार गरी 'चित्त वा विज्ञान मात्र सत्य हो' (विज्ञप्तिमात्रता) भन्ने प्रतिपादन गर्दछ। यदि सौत्रान्तिक अनुसार हामी केवल मानसिक आकार नै देख्छौँ भने बाहिर जड पदार्थ मान्नु अनावश्यक कल्पना मात्र हो; अतः सम्पूर्ण दृश्य जगत् चित्तकै प्रक्षेपण वा परिणति हो।\n\nयोगाचारले ज्ञान र कर्मवासनाको भण्डारका रूपमा आठ प्रकारका विज्ञानको परिकल्पना गर्दछ, जसको मूल आधार 'आलयविज्ञान' (Store-house Consciousness) हो। आलयविज्ञानमा पूर्वकर्म र अनुभवका समस्त 'बीज' वा वासनाहरू सञ्चित रहन्छन् र समय आउँदा तिनीहरू परिपक्व भई प्रवृत्तविज्ञान तथा बाह्य जगत्‌को भ्रमका रूपमा प्रकट हुन्छन्। योग-साधनाद्वारा आलयविज्ञानको आश्रय-परावृत्ति भएपछि शुद्ध बोधि प्राप्त हुन्छ।",
+    "explanationEn": "Yogacara, also known as Vijnanavada (Mind-Only Idealism) and systematized by Asanga and Vasubandhu, takes the Sautrantika insight a decisive step further: if consciousness only ever encounters its own internal mental images, positing an external material realm is redundant. Hence, reality is 'cognition-only' (Vijnaptimatrata), and seemingly external objects are projections of consciousness.\n\nTo explain how shared, orderly experience and karma operate without external matter, Yogacara posits eight levels of consciousness grounded in Alayavijnana (Store-house Consciousness). Alayavijnana stores all latent karmic seeds (Bija) and habitual impressions (Vasana) from past experiences, ripening them into active perceptions of subject and object until transformative yogic realization purifies the store-house.",
+    "exampleNe": "सपना देख्दा बाहिर कुनै वास्तविक हात्ती, पर्वत वा नदी नभए पनि मनले नै ती सबै दृश्य, सुख-दुःख र डर सिर्जना गर्दछ; ब्युँझिएपछि ती सबै मनकै कल्पना थिए भन्ने थाहा हुन्छ। त्यसैगरी एक भूमिगत जल-भण्डार (आलयविज्ञान) बाट बिजुली वा बोटबिरुवा फक्रिएझैँ कर्मबीजहरू आलयविज्ञानबाट संसार-अनुभव बनेर फक्रिन्छन्।",
+    "exampleEn": "In a dream, elephants, mountains, and fear appear vividly real even though no physical objects exist outside the dreamer's mind; waking reveals them as mental projections. Likewise, karmic seeds stored inside the subterranean reservoir of Alayavijnana sprout into our everyday sense of an outer world.",
+    "infographic": {
+      "etymologyOrFormulaNe": "विज्ञप्तिमात्रमेवेदम् — आलयविज्ञान (सर्वबीजक) → जगत्‌प्रतीति",
+      "etymologyOrFormulaEn": "Vijnaptimatrata (Cognition-Only) grounded in Alayavijnana (Seed-Store)",
+      "flowStepsNe": [
+        "स्वतन्त्र बाह्य पदार्थको अस्वीकार",
+        "आलयविज्ञानमा कर्म-बीजको संचय",
+        "ग्राह्य-ग्राहक द्वैत रूप प्रक्षेपण"
+      ],
+      "flowStepsEn": [
+        "External matter denied as redundant",
+        "Alayavijnana stores all karmic seeds",
+        "Mind projects subject-object duality"
+      ],
+      "contrastNe": "वैभाषिक-सौत्रान्तिकको बाह्यार्थवाद र माध्यमिकको चित्त-शून्यतावाद",
+      "contrastEn": "External realism (Vaibhashika/Sautrantika) and Madhyamika emptiness of mind too",
+      "memoryHookNe": "सपनाको जगत्‌झैँ बाहिर केही छैन, मनमात्र छ; सबै कर्मबीजको बैंक = आलयविज्ञान।",
+      "memoryHookEn": "Like a dream, all is mind-only; Alayavijnana is the karmic seed-bank."
+    }
+  },
+  {
+    "id": "ep708-g17",
+    "courseId": "ep708",
+    "school": "Bauddha",
+    "termNe": "माध्यमिक (शून्यता र द्विसत्य)",
+    "termRoman": "Madhyamika Shunyata & Two Truths",
+    "termEn": "Emptiness & Conventional vs. Ultimate Truth",
+    "explanationNe": "आचार्य नागार्जुनद्वारा 'मूलमध्यमककारिका' मा प्रतिपादित माध्यमिक दर्शन महायान बौद्ध परम्पराको दार्शनिक शिखर हो। नागार्जुनका अनुसार 'शून्यता' को अर्थ शून्य (अभाव वा नास्तिकता) होइन, बरु 'निःस्वभावता' अर्थात् कुनै पनि वस्तुको स्वतन्त्र, अटल र आत्मनिर्भर 'स्वभाव' नहुनु हो। प्रत्येक वस्तु अरूको अपेक्षा (प्रतीत्यसमुत्पाद) मा निर्भर भएकाले त्यो स्वभाव-शून्य छ ('यः प्रतीत्यसमुत्पादः शून्यतां तां प्रचक्ष्महे')।\n\nयस गहन तत्त्वलाई बुझाउन माध्यमिकले 'द्विसत्य' (दुई सत्य) सिद्धान्त प्रस्तुत गर्दछ: १. 'संवृतिसत्य' (व्यावहारिक वा लौकिक सत्य, जसमा कार्य-कारण, नीति र शास्त्र चल्दछन्) र २. 'परमार्थसत्य' (चतुष्कोटि-विनिर्मुक्त निःस्वभाव शून्यता, जहाँ शब्द र तर्क शान्त हुन्छन्)। संवृति सत्यको सहारा नलिई परमार्थमा पुग्न नसकिने र परमार्थ नबुझी निर्वाण असम्भव हुने नागार्जुनको उद्घोष छ।",
+    "explanationEn": "Systematized by Acharya Nagarjuna in the Mulamadhyamakakarika, Madhyamika represents the philosophical zenith of Mahayana Buddhism. Here, Shunyata (Emptiness) does not mean nihilistic non-existence or a blank void; it means absence of independent, fixed self-nature (Nihsvabhavata). Because all things arise in mutual dependence, they are empty of inherent existence—leading to Nagarjuna's famous equation of Dependent Origination with Emptiness.\n\nTo safeguard ethics and everyday discourse alongside ultimate truth, Madhyamika articulates the Two Truths (Dvisatya): Conventional Truth (Samvriti-satya), where everyday cause-and-effect, language, and moral duties operate validly, and Ultimate Truth (Paramartha-satya), the unconceptualizable emptiness beyond all four logical extremes (Chatushkoti). Realizing ultimate truth depends upon first navigating conventional truth skillfully.",
+    "exampleNe": "समुद्रको छालको आफ्नो कुनै स्वतन्त्र र स्थायी सत्ता हुँदैन; त्यो हावा, पानी र तटको अपेक्षामा उठेको हुनाले स्वभाव-शून्य छ, तर डुङ्गा चलाउने व्यवहार (संवृति) मा छाल सत्य नै मानिन्छ। शून्यता शून्य होइन, बरु सुनौलो घैँटोमा खाली ठाउँ भएजस्तै सर्वसंभावनाको आधार हो।",
+    "exampleEn": "An ocean wave lacks independent, permanent self-existence because it depends entirely on wind, water, and depth, yet for a sailor (conventional truth) the wave is undeniably real. Emptiness is not nothingness—just as a hollow space inside a cup makes it usable, emptiness makes dynamic existence possible.",
+    "infographic": {
+      "etymologyOrFormulaNe": "यः प्रतीत्यसमुत्पादः शून्यतां तां प्रचक्ष्महे — संवृति र परमार्थ (द्विसत्य)",
+      "etymologyOrFormulaEn": "Pratityasamutpada = Shunyata (Lack of inherent essence); 2 Truths",
+      "flowStepsNe": [
+        "प्रत्येक वस्तु पर-निर्भर (निःस्वभाव)",
+        "अतः शून्यता = अभाव होइन",
+        "संवृति व्यवहार र परमार्थ शून्यता"
+      ],
+      "flowStepsEn": [
+        "Everything depends on conditions",
+        "Shunyata = No fixed essence",
+        "Conventional world vs. Ultimate truth"
+      ],
+      "contrastNe": "सर्वास्तिवादको स्वभाववाद र योगाचारको विज्ञान-परमार्थवाद",
+      "contrastEn": "Substantialist Svabhava views and Yogacara's ultimate consciousness",
+      "memoryHookNe": "शून्यता = खाली 'नभएको' होइन, 'पर-निर्भर (निःस्वभाव)' हुनु हो; द्विसत्य: संवृति + परमार्थ।",
+      "memoryHookEn": "Shunyata ≠ nothingness; it means interdependent. Two Truths: Samvriti (daily) & Paramartha (ultimate)."
+    }
+  },
+  {
+    "id": "ep708-g18",
+    "courseId": "ep708",
+    "school": "Shaiva",
+    "termNe": "स्वातन्त्र्यवाद र आभासवाद",
+    "termRoman": "Svatantryavada & Abhasavada",
+    "termEn": "Shaiva Sovereign Will & Reflection Theory",
+    "explanationNe": "काश्मीर शैव (त्रिक) दर्शनको अद्वैत सृष्टि-प्रक्रिया बुझाउने दुई अभिन्न सिद्धान्त 'स्वातन्त्र्यवाद' र 'आभासवाद' हुन्। वेदान्तमा ब्रह्म निष्क्रिय र जगत् माया-विवर्त (भ्रम) मानिन्छ, तर काश्मीर शैवका आचार्य उत्पलदेव र अभिनवगुप्तले परमशिवलाई पूर्ण स्वतन्त्र, चेतन र 'प्रकाश-विमर्शमय' मान्दछन्। शिव कसैको अधीन वा जड मायाको सहायता बिना केवल आफ्नो असीम स्वातन्त्र्य शक्ति (स्वातन्त्र्यवाद) ले यो विश्व रच्दछन्।\n\nयो विश्व शिवभन्दा बाहिर कुनै कच्चा पदार्थबाट होइन, बरु शिवकै विशुद्ध चेतन-दर्पणमा स्वेच्छया 'आभास' (प्रतिबिम्बन) का रूपमा प्रकट हुन्छ, जसलाई 'आभासवाद' भनिन्छ ('स्वेच्छया स्वभित्तौ विश्वमुन्मीलयति')। तसर्थ जगत् मिथ्या वा भ्रम नभई परमशिवकै आनन्दमय लीला र यथार्थ अभिव्यक्ति हो।",
+    "explanationEn": "Svatantryavada and Abhasavada form the twin pillars of Kashmir Shaiva (Trika) non-dual cosmology, expounded by master philosophers like Utpaladeva and Abhinavagupta. Unlike Advaita Vedanta—which views Brahman as actionless and the world as an illusory superimposition (Vivarta) caused by Maya—Kashmir Shaivism conceives Parama Shiva as absolute freedom and dynamic self-awareness (Prakasha-Vimarsha). Under Svatantryavada, Shiva creates, sustains, and dissolves the universe effortlessly through His own sovereign free will without relying on any external material.\n\nThrough Abhasavada (Theory of Manifestation/Reflection), the cosmos appears within the spotless mirror of Shiva's own consciousness like a city reflected in a clear mirror. Therefore, the world is real as an expression of Shiva's joyful, creative luminosity rather than a mere illusion.",
+    "exampleNe": "जसरी एउटा विशाल ऐनामा सहर, पहाड र नदीको प्रतिबिम्ब पर्दा ती दृश्यहरू ऐनाभन्दा बाहिर नतैरिई ऐनाभित्रै स्पष्ट देखिन्छन् र त्यसले ऐनाको शुद्धतालाई मैलो पार्दैन; वा जसरी एक निपुण चित्रकारले बाहिरको कुची-रङ बिना नै मनको भित्तामा स्वतन्त्रतापूर्वक चित्र कोर्दछ, त्यसैगरी शिवले आफ्नै चेतन-भित्तामा विश्व आभासित गराउँछन्।",
+    "exampleEn": "Just as a sprawling city, mountains, and rivers appear clearly inside a spotless mirror without breaking its unity or needing external space, or as a master artist projects a vivid scene directly on the canvas of consciousness, Shiva freely manifests the universe within Himself.",
+    "infographic": {
+      "etymologyOrFormulaNe": "चितिः स्वतन्त्रा विश्वसिद्धिहेतुः — स्वेच्छया स्वभित्तौ विश्वमुन्मीलयति",
+      "etymologyOrFormulaEn": "Svatantrya (Free Will) + Abhasa (Reflection on Shiva's own screen)",
+      "flowStepsNe": [
+        "परमशिव पूर्ण स्वतन्त्र प्रकाश-विमर्श",
+        "बाह्य उपादान बिना स्वेच्छाले सृष्टि",
+        "चेतन-दर्पणमा विश्वको सत्य आभास"
+      ],
+      "flowStepsEn": [
+        "Shiva is dynamic sovereign consciousness",
+        "Manifests world without external stuff",
+        "Cosmos shines like mirror-reflection"
+      ],
+      "contrastNe": "अद्वैत वेदान्तको निष्क्रिय ब्रह्म र विवर्तवाद (जगत्-मिथ्यात्व)",
+      "contrastEn": "Advaita Vedanta's actionless Brahman and Vivartavada (world as illusion)",
+      "memoryHookNe": "वेदान्तमा जगत् 'भ्रम' (विवर्त), काश्मीर शैवमा शिवको 'ऐना-प्रतिबिम्ब' (आभास र स्वातन्त्र्य)।",
+      "memoryHookEn": "Vedanta = Vivarta (illusion); Kashmir Shaivism = Abhasa (real mirror-play of free Shiva)."
+    }
+  },
+  {
+    "id": "ep708-g19",
+    "courseId": "ep708",
+    "school": "Shaiva",
+    "termNe": "प्रत्यभिज्ञा",
+    "termRoman": "Pratyabhijna",
+    "termEn": "Self-Recognition of Shiva-Nature",
+    "explanationNe": "काश्मीर शैव दर्शनको मुख्य सम्प्रदायलाई नै 'प्रत्यभिज्ञा दर्शन' भनिन्छ, जसको प्रवर्तन आचार्य सोमानन्द, उत्पलदेव ('ईश्वरप्रत्यभिज्ञाकारिका') र अभिनवगुप्तले गरेका थिए। 'प्रत्यभिज्ञा' को शाब्दिक अर्थ 'पहिले चिनेको वा आफैँभित्र रहेको तत्त्वलाई पुनः पहिचान गर्नु' (Recognition) हो।\n\nयस दर्शन अनुसार प्रत्येक जीव वास्तवमा सर्वज्ञ र सर्वशक्तिमान् परमशिव नै हो, तर अविद्या वा मलका कारण उसले आफ्नो मूल शिव-स्वरूप बिर्सिएर आफूलाई तुच्छ, सीमित र संसारी ठान्दछ। मोक्षका लागि बाहिर कतै नयाँ ईश्वर खोज्नुपर्दैन वा कुनै अपूर्व वस्तु निर्माण गर्नुपर्दैन; बरु गुरुकृपा र ज्ञानद्वारा 'म नै त्यो अद्वैत शिव हुँ' भनी गुमेको आत्म-स्मृति जागृत हुनु नै प्रत्यभिज्ञा र जीवनमुक्ति हो।",
+    "explanationEn": "Pratyabhijna—literally 'recognition'—is both the central soteriological concept and the primary philosophical school of Kashmir Shaivism, systematized by Somananda, Utpaladeva (Ishvarapratyabhijnakarika), and Abhinavagupta. Rather than acquiring a new spiritual status or creating liberation from scratch, Pratyabhijna means re-cognizing one's already existing, forgotten divine nature.\n\nBecause of cosmic self-limitation (Maya) and spiritual impurities, the individual soul mistakes itself for a weak, finite creature trapped in sorrow. Through scripture, guru's grace, and meditative insight, the veil lifts and the seeker experiences direct self-recognition: 'I am that very infinite Shiva.' Thus, bondage is merely forgetfulness of wholeness, and liberation is instantaneous self-recognition.",
+    "exampleNe": "एउटी प्रेमिकाले आफ्ना प्रियको प्रशंसा अरूबाट धेरै सुनेकी तर नचिनेको अवस्थामा अचानक अगाडि देख्दा वा कुनै व्यक्तिले घाँटीमै रहेको सुनको हार बिर्सिएर घरभरि खोजेपछि एक्कासि छामेर 'अरे, यो त मेरै घाँटीमा रहेछ!' भनी चिन्नु नै प्रत्यभिज्ञा हो। शिव खोज्ने वस्तु होइन, आफ्नै स्वरूप चिन्ने अनुभव हो।",
+    "exampleEn": "Like a person frantically searching the entire house for a lost gold necklace only to realize it has been hanging around their own neck all along, or a lover suddenly recognizing the beloved standing right in front of them, Pratyabhijna is the joyful shock of recognizing one's innate Shiva-nature.",
+    "infographic": {
+      "etymologyOrFormulaNe": "प्रति + अभि + ज्ञा = विस्मृत स्व-शिवत्वको पुनः पहिचान (Recognition)",
+      "etymologyOrFormulaEn": "Pratyabhijna = Re-cognition of innate, forgotten Shiva-hood",
+      "flowStepsNe": [
+        "जीव मूलतः पूर्ण परमशिव नै",
+        "माया र मलले स्वरूप विस्मरण",
+        "अहं-शिव प्रत्यभिज्ञाबाट तत्काल मुक्ति"
+      ],
+      "flowStepsEn": [
+        "Soul is inherently Parama Shiva",
+        "Limiting veils cause self-forgetting",
+        "Instant awakening via self-recognition"
+      ],
+      "contrastNe": "द्वैत शैव वा न्यायको जीव र ईश्वर बीच नित्य भेदवाद",
+      "contrastEn": "Dualistic Shaiva Siddhanta or Nyaya separation between Jiva and Ishvara",
+      "memoryHookNe": "नयाँ पाउनु होइन, आफ्नै घाँटीको हार छामेर चिन्नु नै शैव 'प्रत्यभिज्ञा' हो!",
+      "memoryHookEn": "Not gaining something new—realizing the necklace was on your own neck: Pratyabhijna."
+    }
+  },
+  {
+    "id": "ep708-g20",
+    "courseId": "ep708",
+    "school": "Shaiva",
+    "termNe": "षट्त्रिंशत् तत्त्व र पञ्चकञ्चुक",
+    "termRoman": "36 Tattvas & Pancha Kanchukas",
+    "termEn": "Shaiva 36 Principles & 5 Limiting Sheaths",
+    "explanationNe": "सांख्य दर्शनले प्रकृति र पुरुष सहित २४ वा २५ तत्त्व मात्र मान्दछ, तर शैव (त्रिक तथा शैवसिद्धान्त) दर्शनले सृष्टिको समग्र विकास बुझाउन ३६ तत्त्व (षट्त्रिंशत् तत्त्व) स्वीकार गर्दछ। यी ३६ तत्त्व तीन वर्गमा बाँडिएका छन्: १. शुद्ध तत्त्व (५): शिव, शक्ति, सदाशिव, ईश्वर र शुद्धविद्या; २. शुद्धाशुद्ध तत्त्व (७): माया, पञ्चकञ्चुक र पुरुष; तथा ३. अशुद्ध तत्त्व (२४): प्रकृति, अन्तःकरण र पञ्चमहाभूतसम्मका सांख्य तत्त्व।\n\nयसमध्ये 'पञ्चकञ्चुक' (पाँच कञ्चुकी वा आवरण) को भूमिका अत्यन्त महत्त्वपूर्ण छ। सर्वव्यापी परमशिवले मायाद्वारा आफूलाई संकुचित गरी 'पुरुष' (जीव) बन्दा पाँचवटा कञ्चुक धारण गर्दछन्: कला (सीमित कर्तृत्व), विद्या (सीमित ज्ञान), राग (विषय-आसक्ति), काल (समय-सीमा) र नियति (देश-कार्य-कारणको बन्धन)।",
+    "explanationEn": "While Sankhya enumerates 25 principles (Tattvas) from Purusha and Prakriti downward, Shaiva philosophy—both Kashmir Trika and Shaiva Siddhanta—expands cosmic evolution to 36 Tattvas to show how absolute consciousness descends into matter. These comprise 5 Pure Tattvas (Shiva, Shakti, Sadashiva, Ishvara, Shuddhavidya), 7 Pure-Impure Tattvas (Maya, 5 Kanchukas, and Purusha), and the 24 Impure Tattvas shared with Sankhya.\n\nCrucial among the middle tier are the Pancha Kanchukas—five limiting sheaths or 'cloaks' spun by Maya that contract infinite Shiva into a finite bound soul (Purusha/Pasu): Kala (limited agency), Vidya (limited knowledge), Raga (attachment/desire), Kala-time (temporal limitation), and Niyati (causal/spatial restriction).",
+    "exampleNe": "एउटा सर्वशक्तिमान् सम्राट्ले नाटक खेल्नका लागि भिखारीको भेष वा संकुचित लुगा (कञ्चुक) लगाएर 'म कमजोर छु' भनी अभिनय गरेझैँ परमशिवले पनि सृष्टि-क्रीडाका लागि कला, विद्या, राग, काल र नियति रूपी पाँच कोट पहिरेर सीमित 'जीव' (पुरुष) को रूप धारण गर्दछन्।",
+    "exampleEn": "Just as an all-powerful monarch puts on restrictive actor's costumes to play the role of a helpless beggar on stage, Parama Shiva wears the five limiting cloaks (Kanchukas) of restricted power, partial knowledge, desire, time, and space-causality to experience finite life as Purusha.",
+    "infographic": {
+      "etymologyOrFormulaNe": "३६ तत्त्व = ५ शुद्ध + ७ शुद्धाशुद्ध (माया+५ कञ्चुक+पुरुष) + २४ अशुद्ध",
+      "etymologyOrFormulaEn": "36 Tattvas = 5 Pure + 7 Pure-Impure (Maya+5 Kanchukas+Purusha) + 24 Impure",
+      "flowStepsNe": [
+        "शुद्ध सृष्टि: शिव-शक्ति-ईश्वर",
+        "माया र ५ कञ्चुकद्वारा संकोच",
+        "२४ सांख्य तत्त्वसम्म स्थूल विस्तार"
+      ],
+      "flowStepsEn": [
+        "5 Pure Tattvas of cosmic unity",
+        "Maya & 5 Kanchukas contract Shiva",
+        "24 Sankhya elements manifest matter"
+      ],
+      "contrastNe": "सांख्यको २५ तत्त्व (जहाँ शिव, माया र कञ्चुकको उल्लेख छैन)",
+      "contrastEn": "Sankhya's 25-Tattva dualism (which stops at Purusha and Prakriti)",
+      "memoryHookNe": "सांख्यका २५ + माया-५ कञ्चुक र ५ शुद्ध तत्त्व = शैवको ३६ तत्त्व; ५ कञ्चुक = कला-विद्या-राग-काल-नियति।",
+      "memoryHookEn": "Sankhya 25 + 6 Maya/Kanchukas + 5 Pure = 36 Tattvas (5 Cloaks: Kala, Vidya, Raga, Time, Niyati)."
+    }
+  },
+  {
+    "id": "ep708-g21",
+    "courseId": "ep708",
+    "school": "Shaiva",
+    "termNe": "त्रिमल र चतुर्विध उपाय",
+    "termRoman": "Trimala & Four Upayas",
+    "termEn": "Three Impurities & Four Means of Realization",
+    "explanationNe": "शैव दर्शनमा असीम चेतन तत्त्वलाई 'पशु' (बद्ध जीव) बनाउने तीन मूल अज्ञान-आवरणलाई 'त्रिमल' भनिन्छ: १. 'आणव मल' (पूर्णताको अज्ञान र म अणु वा अपूर्ण छु भन्ने मूल संकोच), २. 'मायीय मल' (जगत्‌लाई भेद र द्वैतका रूपमा देख्नु) र ३. 'कार्म मल' (शुभाशुभ कर्म र संस्कारको बन्धन)। यी तीन मलको क्षय भएपछि जीव पुनः 'पति' (शिव) बन्दछ।\n\nयी मल हटाई प्रत्यभिज्ञा प्राप्त गर्ने साधनाका चार क्रमबद्ध मार्गहरूलाई 'चतुर्विध उपाय' (तन्त्रालोकमा अभिनवगुप्तद्वारा वर्णित) भनिन्छ: १. 'अनुपाय' (गुरु-दृष्टि वा शक्तिपातबाट साधन बिना तत्काल सिद्धि), २. 'शाम्भवोपाय' (संकल्प-शून्य शुद्ध 'इच्छा' र निर्विकल्प समाधि), ३. 'शाक्तोपाय' ('म शिव हुँ' भन्ने शुद्ध ज्ञान वा मन्त्र-भावना) र ४. 'आणवोपाय' (प्राणायाम, ध्यान, जप र बाह्य पूजा आदि स्थूल साधना)।",
+    "explanationEn": "In Shaiva soteriology, the finite soul (Pasu) is bound by Three Impurities (Trimala): Anava Mala (the primal feeling of finitude and lack of wholeness), Mayiya Mala (perceiving reality through dualistic fragmentation and difference), and Karma Mala (the lingering residue of good and bad actions). Removing these three veils restores the soul's inherent Lordship (Patitva).\n\nTo accommodate practitioners of varying capacities, Kashmir Shaivism (especially Abhinavagupta's Tantraloka) teaches Four Means of Realization (Upayas): Anupaya (direct effortless awakening via intense grace), Shambhavopaya (resting in thought-free sheer awareness), Shaktopaya (transforming conceptual thought through mantra and pure self-inquiry), and Anavopaya (gradual disciplines like breath control, visualization, and ritual).",
+    "exampleNe": "एउटा सानो कोठामा थुनिएको व्यक्तिले पहिले झ्याल-ढोकाको चिनारी (आणवोपाय), त्यसपछि शुद्ध विचार (शाक्तोपाय) वा एकै झट्कामा मन शान्त पारेर (शाम्भवोपाय) आकाश देख्न सक्छ; कोही भाग्यमानीलाई त ढोका खोल्नासाथ प्रकाश (अनुपाय) प्राप्त हुन्छ। तीनवटै धुलो (त्रिमल) पखालेपछि ऐना टल्किन्छ।",
+    "exampleEn": "A climber may reach the mountain peak by carefully following stepped stone trails (Anavopaya), using a steady compass (Shaktopaya), taking a direct aerial ridge (Shambhavopaya), or being airlifted effortlessly to the summit by grace (Anupaya)—each clearing the three mists of limitation, duality, and karma.",
+    "infographic": {
+      "etymologyOrFormulaNe": "३ मल (आणव-मायीय-कार्म) → ४ उपाय (अनुपाय, शाम्भव, शाक्त, आणव)",
+      "etymologyOrFormulaEn": "3 Malas (Anava, Mayiya, Karma) cleared by 4 Upayas (No-means to Gradual)",
+      "flowStepsNe": [
+        "आणव-मायीय-कार्म मलले बन्धन",
+        "साधकको क्षमता अनुसार ४ उपाय",
+        "पशुत्व नाश र शिवत्व प्राप्ति"
+      ],
+      "flowStepsEn": [
+        "Three impurities create bondage",
+        "Four tailored methods clear veils",
+        "Finite soul awakens as Shiva"
+      ],
+      "contrastNe": "केवल एउटै कठोर कर्मकाण्ड वा केवल बौद्धिक संन्यास मान्ने एकमार्गी मत",
+      "contrastEn": "Rigid single-method ritualism or exclusively intellectual paths",
+      "memoryHookNe": "त्रिमल = आ-मा-का (आणव, मायीय, कार्म); चतुर्विध उपाय = अ-शां-शा-आ (बिना-साधनदेखि स्थूल योगसम्म)।",
+      "memoryHookEn": "3 Malas: Finitude, Duality, Karma. 4 Upayas: Grace, Thought-free, Mantra-mind, Breath-ritual."
+    }
+  },
+  {
+    "id": "ep708-g22",
+    "courseId": "ep708",
+    "school": "Shakta",
+    "termNe": "कुण्डलिनी र षट्चक्र",
+    "termRoman": "Kundalini & Shatchakra",
+    "termEn": "Coiled Spiritual Energy & Six Subtle Centers",
+    "explanationNe": "शाक्त तथा तान्त्रिक आगम दर्शनमा विश्वमा व्याप्त 'पराशक्ति' नै प्रत्येक मानव पिण्डभित्र सूक्ष्म ऊर्जाका रूपमा अवस्थित छ भन्ने मानिन्छ ('यत् पिण्डे तद् ब्रह्माण्डे')। मेरुदण्डको तल्लो भाग (मूलाधार चक्र) मा साढे तीन फन्का बेरिएर सुप्त सर्पिणीका रूपमा रहेकी यसै आद्य विश्व-चेतना शक्तिलाई 'कुण्डलिनी' भनिन्छ। सामान्य अवस्थामा यो शक्ति बहिर्मुखी भएर सांसारिक भोगमा लिप्त हुन्छ।\n\nतान्त्रिक योग र नाद-साधनाद्वारा जब कुण्डलिनी जागृत हुन्छे, तब ऊ मेरुदण्डको मध्यवर्ती 'सुषुम्ना' नाडी हुँदै माथि उठ्छे र शरीरभित्रका छवटा सूक्ष्म चेतना-केन्द्र ('षट्चक्र') लाई भेदन गर्दछे: मूलाधार, स्वाधिष्ठान, मणिपुर, अनाहत, विशुद्ध र आज्ञा। अन्त्यमा मस्तकको शीर्ष 'सहस्रार' चक्रमा शिव र शक्तिको पूर्ण मिलन (सामरस्य) भई साधक अद्वैत आनन्दमा लीन हुन्छ।",
+    "explanationEn": "In Shakta Tantra philosophy, the supreme cosmic Power (Parashakti) resides microscopically within every human body ('as in the cosmos, so in the body'). Kundalini—literally 'the coiled one'—is this dormant spiritual energy resting in three and a half coils at the base of the spine (Muladhara). In ordinary life, her energy flows outward into sensory distraction and ego-bound experience.\n\nThrough Shakta yogic, mantric, and meditative discipline, Kundalini awakens and ascends through the central subtle channel (Sushumna Nadi), piercing six progressive energy centers (Shatchakra): Muladhara, Svadhishthana, Manipura, Anahata, Vishuddha, and Ajna. Reaching the thousand-petaled crown center (Sahasrara), Shakti unites in blissful non-duality (Samarasya) with Shiva, yielding liberation.",
+    "exampleNe": "जसरी घरको मुख्य विद्युत् ट्रान्सफर्मर (मूलाधार) बाट प्रवाहित करेन्टले तल्ला-तल्लाका छवटा स्विचबोर्ड (षट्चक्र) हुँदै माथिल्लो तलाको मुख्य बत्ती बाल्दछ, वा जसरी बीजभित्र सुतेको विशाल वृक्षको शक्ति अनुकूल पानी-माटो पाएर माथि आकाशतिर फक्रिन्छ, त्यसैगरी कुण्डलिनी मूलाधारबाट सहस्रारसम्म जागृत हुन्छे।",
+    "exampleEn": "Just as electricity stored in a basement transformer rises through six floor-by-floor circuit stations to illuminate the penthouse beacon, or as a mighty tree sleeps coiled inside a tiny seed until nourished to grow skyward, Kundalini rises from the base center through six chakras to illuminate Sahasrara.",
+    "infographic": {
+      "etymologyOrFormulaNe": "मूलाधार (सुप्त कुण्डलिनी) → सुषुम्ना + ६ चक्र → सहस्रार (शिव-शक्ति सामरस्य)",
+      "etymologyOrFormulaEn": "Muladhara (Kundalini) → Sushumna & 6 Chakras → Sahasrara (Shiva-Shakti Union)",
+      "flowStepsNe": [
+        "मूलाधारमा सुप्त कुण्डलिनी जागरण",
+        "सुषुम्ना मार्गमा षट्चक्र भेदन",
+        "सहस्रारमा शिव-शक्ति सामरस्य"
+      ],
+      "flowStepsEn": [
+        "Dormant Kundalini wakes at base",
+        "Ascends Sushumna piercing 6 chakras",
+        "Unites with Shiva at Sahasrara"
+      ],
+      "contrastNe": "शरीरलाई बन्धन वा तुच्छ ठान्ने शुष्क देह-निन्दावादी वैराग्य",
+      "contrastEn": "Body-denying ascetic paths that view physical form as purely impure",
+      "memoryHookNe": "मू-स्वा-म-अ-वि-आ (६ चक्र) पार गरी कुण्डलिनी सहस्रारमा शिवसँग मिल्दा शाक्त सामरस्य!",
+      "memoryHookEn": "Kundalini rises through 6 Chakras along Sushumna to unite Shakti with Shiva at Sahasrara."
+    }
+  },
+  {
+    "id": "ep708-g23",
+    "courseId": "ep708",
+    "school": "Bon",
+    "termNe": "ऋग्पा (क दग् र ल्हुन् ग्रुब्)",
+    "termRoman": "Rigpa (Ka-dag & Lhun-drub)",
+    "termEn": "Primordial Pure Awareness in Bon Dzogchen",
+    "explanationNe": "तिब्बत तथा हिमाली बोन दर्शनको सर्वोच्च नवौँ यान 'जोङ्चेन' (महासन्धि) को आधारभूत ज्ञानमीमांसीय तथा तात्त्विक अवधारणा 'ऋग्पा' (Rig-pa) हो। जोङ्चेनले साधारण, विचारशील र द्वैतमा अल्झिने मन ('सेम्' / Sems) र त्यसभन्दा पर रहेको विशुद्ध, स्वसंवेदन, अद्वैत आदिम चेतना ('ऋग्पा') बीच स्पष्ट भेद गर्दछ। ऋग्पा कुनै नयाँ सिर्जना होइन, बरु प्रत्येक प्राणीमा अनादिदेखि विद्यमान निर्मल बोध हो।\n\nऋग्पा वा अस्तित्वको मूल आधार ('शी' / gZhi) दुई अभिन्न पक्षमा प्रकट हुन्छ: १. 'क दग्' (Ka-dag / आदिम विशुद्धि वा शून्यता), जसको अर्थ ऋग्पा अनादिदेखि नै कुनै पाप, भ्रम र द्वैतले अछूत छ; र २. 'ल्हुन् ग्रुब्' (Lhun-grub / स्वतः-स्फूर्त पूर्णता वा प्रकाश), जसको अर्थ त्यो शून्यता जड नभई त्यसमा करुणा, प्रज्ञा र दिव्य रूपहरू स्वतः प्रकट हुने अनन्त सामर्थ्य निहित छ।",
+    "explanationEn": "Rigpa (primordial pure awareness) is the core epistemological and ontological reality of Dzogchen (the Great Perfection), the ninth and highest vehicle of Himalayan Bon philosophy. Bon Dzogchen draws a decisive distinction between Sem—the ordinary, conceptual mind entangled in dualistic thought and anxiety—and Rigpa, the innate, non-dual, self-knowing awareness that remains ever-present beneath mental fluctuations.\n\nThis primordial ground (gZhi) possesses two inseparable aspects: Ka-dag (primordial purity/emptiness), signifying that awareness has never been stained by delusion or dualism since beginningless time, and Lhun-drub (spontaneous presence/luminosity), signifying that this emptiness is not a blank void but radiates spontaneously with compassion, wisdom, and creative energy.",
+    "exampleNe": "आकाशमा कालो बादल आउँदा र हट्दा बादलले आकाशलाई कहिल्यै मैलो बनाउँदैन; आकाश स्वयं सधैँ शुद्ध (क दग्) रहन्छ, तर त्यही आकाशबाट घाम, प्रकाश र इन्द्रेणी स्वतः प्रकट (ल्हुन् ग्रुब्) हुन्छन्। त्यस्तै मनका विचार (बादल) आउँदै-जाँदै गरे पनि ऋग्पा (आकाश) सदैव निर्मल रहन्छ।",
+    "exampleEn": "Passing storm clouds never stain or scratch the open sky; the sky remains untouched and clear (Ka-dag), while sunlight and rainbows shine spontaneously within its vast expanse (Lhun-drub). Similarly, fleeting thoughts come and go like clouds without ever polluting Rigpa, our sky-like awareness.",
+    "infographic": {
+      "etymologyOrFormulaNe": "ऋग्पा = क दग् (आदिम शून्यता/शुद्धता) + ल्हुन् ग्रुब् (स्वतः-स्फूर्त प्रकाश)",
+      "etymologyOrFormulaEn": "Rigpa = Ka-dag (Primordial Purity) + Lhun-drub (Spontaneous Presence)",
+      "flowStepsNe": [
+        "चञ्चल 'सेम्' (मन) बाट पृथक् बोध",
+        "क दग्: अनादि निर्मल शून्यता",
+        "ल्हुन् ग्रुब्: स्वतः करुणा-ज्योति स्फुरण"
+      ],
+      "flowStepsEn": [
+        "Beyond turbulent conceptual mind (Sem)",
+        "Ka-dag: Stain-free primordial purity",
+        "Lhun-drub: Effortless luminous presence"
+      ],
+      "contrastNe": "द्वैतमा अल्झिने साधारण विचारशील मन ('सेम्') र कठोर प्रयासवादी योग",
+      "contrastEn": "Conceptual dualistic mind (Sem) and effort-bound gradual asceticism",
+      "memoryHookNe": "आकाश = ऋग्पा (क दग् शुद्धता + ल्हुन् ग्रुब् प्रकाश); बादल = साधारण मन ('सेम्')।",
+      "memoryHookEn": "Sky = Rigpa (Ka-dag purity + Lhun-drub radiance); clouds = ordinary thinking mind (Sem)."
+    }
+  },
+  {
+    "id": "ep708-g24",
+    "courseId": "ep708",
+    "school": "Bon",
+    "termNe": "इन्द्रेणी देह ('जा-लुस्)",
+    "termRoman": "Rainbow Body ('Jalus)",
+    "termEn": "Highest Realization in Himalayan Bon",
+    "explanationNe": "हिमाली युङ्द्रुङ बोन परम्परा तथा जोङ्चेन साधनाको सर्वोच्च आध्यात्मिक र भौतिक-आध्यात्मिक उपलब्धि 'इन्द्रेणी देह' (तिब्बती: 'जा-लुस् / 'Ja'-lus) हो। बोन तत्त्वमीमांसा अनुसार मानव शरीर र सम्पूर्ण ब्रह्माण्ड पञ्चमहाभूतका सूक्ष्म रङ्गीन प्रकाश ('ओद्-लङ्गा' वा पञ्च-ज्योति) बाट निर्मित भएको मानिन्छ, जुन अविद्याका कारण स्थूल र कडा शरीरका रूपमा जमेको हुन्छ।\n\nजब कुनै उच्च कोटिको बोन साधकले जीवनभर जोङ्चेनका 'थ्रेक्चोद्' (मानसिक जडता काट्ने प्रयासहीन विश्रान्ति) र 'थोर्गल' (प्रत्यक्ष प्रकाश-साधना) अभ्यासद्वारा सम्पूर्ण अविद्या र कर्मवासना भस्म पार्दछ, तब मृत्युको समयमा उसको स्थूल भौतिक शरीर सात दिनभित्र सप्तरङ्गी ज्योतिमा रूपान्तरित भई आकाशमा विलीन हुन्छ। परम्परा अनुसार कपाल र नङ बाहेक स्थूल देहको अवशेष नरहनु नै महासन्धिको चरम विजय हो।",
+    "explanationEn": "The Rainbow Body ('Ja'-lus) represents the supreme culmination of realization in Himalayan Yungdrung Bon and its Dzogchen tradition. According to Bon cosmology, the physical body and cosmos are condensed manifestations of the five pure colored lights of primordial wisdom; through ignorance and dualistic grasping, this luminous energy solidifies into dense flesh and bone.\n\nWhen an accomplished Bon practitioner exhausts all karmic obscurations through lifelong mastery of Trekcho (effortless resting in pure awareness) and Thogal (direct visionary light practice), at the time of death the gross physical elements dissolve back into their original radiant essence. Within days, the body transforms into rainbow light—traditionally leaving behind only hair and nails—signifying total victory over material bondage.",
+    "exampleNe": "जसरी सूर्यको ताप पाएपछि कडा जमेको बरफ पग्लिएर स्वच्छ पानी बन्छ र अझ सूक्ष्म भएर आकाशको बाफ वा इन्द्रेणीको प्रकाशमा विलीन हुन्छ, त्यसैगरी थोर्गलको प्रज्ञा-प्रकाशले साधकको स्थूल देहको जडता पगालेर मूल पञ्च-ज्योतिमा रूपान्तरण गर्दछ।",
+    "exampleEn": "Just as solid ice melts into clear water under the warmth of the sun and then evaporates invisibly into luminous mist and rainbow light, the wisdom-radiance of Thogal dissolves the density of the practitioner's physical body back into pure, five-colored elemental light.",
+    "infographic": {
+      "etymologyOrFormulaNe": "थ्रेक्चोद् + थोर्गल साधना → स्थूल पञ्चभूतको पञ्च-ज्योति ('जा-लुस्) मा विलय",
+      "etymologyOrFormulaEn": "Trekcho + Thogal → Gross 5 Elements dissolve into 5 Pure Lights ('Ja-lus)",
+      "flowStepsNe": [
+        "थ्रेक्चोद्-थोर्गलद्वारा अविद्या क्षय",
+        "मृत्युकालमा स्थूल शरीर पग्लिनु",
+        "केवल कपाल-नङ शेष, ज्योति-विलय"
+      ],
+      "flowStepsEn": [
+        "Trekcho & Thogal clear obscurations",
+        "Gross body dissolves at death",
+        "Radiant light remains; nails/hair only"
+      ],
+      "contrastNe": "मृत्युपछि मात्र प्राप्त हुने अमूर्त विदेह-मुक्ति वा पञ्चतत्त्व-मृत्यु",
+      "contrastEn": "Ordinary physical decomposition or purely disembodied abstract liberation",
+      "memoryHookNe": "थ्रेक्चोद् + थोर्गलको शिखर = 'जा-लुस्' (कपाल र नङ बाहेक शरीरै सप्तरङ्गी प्रकाशमा विलीन)!",
+      "memoryHookEn": "Summit of Bon Dzogchen: Trekcho + Thogal turns the body into Rainbow Light ('Jalus)."
+    }
+  }
+]

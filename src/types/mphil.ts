@@ -231,3 +231,28 @@ export interface CourseCheatingCode {
   buzzwords: string[];
   neBuzzwords?: string[];
 }
+
+export interface GlossaryInfographic {
+  etymologyOrFormulaNe: string;
+  etymologyOrFormulaEn: string;
+  flowStepsNe: string[];
+  flowStepsEn: string[];
+  contrastNe: string;
+  contrastEn: string;
+  memoryHookNe: string;
+  memoryHookEn: string;
+}
+
+export interface GlossaryEntry {
+  id: string;
+  courseId: CourseId;
+  school: string;
+  termNe: string;
+  termRoman: string;
+  termEn: string;
+  explanationNe: string;
+  explanationEn: string;
+  exampleNe: string;
+  exampleEn: string;
+  infographic: GlossaryInfographic;
+}

@@ -1,0 +1,602 @@
+[
+  {
+    "id": "ep705-g01",
+    "courseId": "ep705",
+    "school": "Sankhya",
+    "termNe": "सत्कार्यवाद",
+    "termRoman": "Satkaryavada",
+    "termEn": "Theory of Pre-existent Effect",
+    "explanationNe": "सत्कार्यवाद साङ्ख्य दर्शनको आधारभूत कार्यकारण सिद्धान्त हो, जसअनुसार उत्पत्तिभन्दा पहिले नै कार्य आफ्नो उपादान कारणमा अव्यक्त वा सूक्ष्म रूपमा विद्यमान (सत्) रहन्छ। 'सत् + कार्य + वाद' बाट बनेको यस अवधारणाले शून्य वा असत् वस्तुबाट कुनै पनि नयाँ वस्तुको सृष्टि हुँदैन भन्ने स्पष्ट पार्दछ। आचार्य ईश्वरकृष्णले साङ्ख्यकारिकाको नवौँ कारिकामा पाँच तार्किक प्रमाणहरूमार्फत (असदकरण, उपादानग्रहण, सर्वसम्भवाभाव, शक्तस्य शक्यकरण र कारणभाव) सत्कार्यवादलाई स्थापित गर्नुभएको छ।\n\nयस सिद्धान्तले सम्पूर्ण सृष्टिप्रक्रियालाई आकस्मिक घटना नभई पूर्वनिहित शक्तिको क्रमिक अभिव्यक्तिका रूपमा व्याख्या गर्दछ। साङ्ख्यको विकासवाद, प्रकृतिको नित्यता तथा कर्मनियमको सुदृढ आधार सत्कार्यवादमै टिकेको छ, जसले गर्दा जगत्को उत्पत्ति र लय दुवैलाई तार्किक र सुसङ्गत रूप प्राप्त हुन्छ।",
+    "explanationEn": "Satkaryavada is the foundational theory of causation in Sankhya philosophy, asserting that an effect already exists in a latent or unmanifested form within its material cause prior to production. Derived from sat (existent), karya (effect), and vada (doctrine), it rejects the idea that something can arise out of absolute non-existence. In the ninth verse of the Samkhyakarika, Ishvarakrishna establishes this doctrine through five logical arguments: the impossibility of producing the non-existent, the need for an appropriate material cause, the impossibility of everything coming from anything, the capacity of a potent cause to produce only its proper effect, and the essential identity of cause and effect.\n\nThis doctrine interprets cosmic evolution not as arbitrary creation ex nihilo, but as the systematic manifestation of pre-existing potentiality. It provides the philosophical bedrock for Sankhya's realism, eternal Prakriti, and orderly moral causation.",
+    "exampleNe": "तिलको गेडामा तेल पहिले नै सूक्ष्म रूपमा विद्यमान हुन्छ र पेलिएपछि मात्र प्रकट हुन्छ; तर बालुवामा तेल नभएकोले जति पेले पनि बालुवाबाट तेल निस्कँदैन। आधुनिक विज्ञानको ऊर्जा संरक्षणको नियमजस्तै माटोबाट घडा बन्दा माटोको रूप मात्र बदलिन्छ, तर घडाको मूल द्रव्य माटोमै निहित रहन्छ।",
+    "exampleEn": "Oil already exists latently within sesame seeds and becomes manifest when pressed, whereas pressing sand yields no oil because oil is absent there. Much like the scientific conservation of matter and energy, shaping clay into a pot merely changes its form while the substance remains identical with the clay.",
+    "infographic": {
+      "etymologyOrFormulaNe": "सत् (विद्यमान) + कार्य + वाद | साङ्ख्यकारिका ९ (पञ्चहेतु)",
+      "etymologyOrFormulaEn": "Sat (Existent) + Karya (Effect) + Vada | Samkhyakarika 9",
+      "flowStepsNe": [
+        "कारणमा अव्यक्त कार्य",
+        "निमित्त र क्रियाको संयोग",
+        "कार्यको स्पष्ट अभिव्यक्ति"
+      ],
+      "flowStepsEn": [
+        "Effect latent in cause",
+        "Action of efficient cause",
+        "Manifestation of pre-existent effect"
+      ],
+      "contrastNe": "न्याय-वैशेषिकको असत्कार्यवाद (आरम्भवाद: कार्य पहिले असत् हुन्छ)",
+      "contrastEn": "Nyaya-Vaisheshika Asatkaryavada (Effect is newly created)",
+      "memoryHookNe": "शून्यबाट केही बन्दैन: तिलमा तेल जस्तै कार्य कारणमै लुकेको हुन्छ।",
+      "memoryHookEn": "Nothing comes from nothing: oil in sesame proves effect pre-exists."
+    }
+  },
+  {
+    "id": "ep705-g02",
+    "courseId": "ep705",
+    "school": "Sankhya",
+    "termNe": "परिणामवाद",
+    "termRoman": "Parinamavada",
+    "termEn": "Theory of Real Transformation",
+    "explanationNe": "परिणामवाद सत्कार्यवादकै विशिष्ट रूप हो, जसले कारण वास्तवमा नै कार्यका रूपमा रूपान्तरित हुन्छ भन्ने मान्यता राख्दछ। साङ्ख्य र योग दर्शनअनुसार जब उपादान कारणमा वास्तविक, तात्त्विक र संरचनात्मक परिवर्तन घटित हुन्छ र त्यसबाट यथार्थ कार्यको जन्म हुन्छ, तब त्यसलाई 'परिणाम' भनिन्छ। यसमा कारण र कार्य दुवै समान रूपले सत्य मानिन्छन्, अर्थात् कारणको सत्ता भ्रमपूर्ण नभई यथार्थपरक रूपान्तरण हो।\n\nसाङ्ख्य दर्शनमा त्रिगुणात्मिका प्रकृतिमा सत्व, रज र तम गुणहरूको सन्तुलन भङ्ग भई जब विषम परिणाम उत्पन्न हुन्छ, तब महत्, अहङ्कार आदि तेइस विकृतिहरूको वास्तविक विकास हुन्छ। व्यासभाष्यले योगसूत्र ३.१३ मा धर्म, लक्षण र अवस्था गरी तीन प्रकारको परिणामको उल्लेख गरेको छ। यसरी परिणामवादले भौतिक जगत् र मानसिक प्रक्रियाहरूको यथार्थता तथा गतिशीलतालाई वैज्ञानिक ढङ्गले पुष्टि गर्दछ।",
+    "explanationEn": "Parinamavada is the specific formulation of Satkaryavada upheld by Sankhya and Yoga, maintaining that a material cause undergoes a real, substantial transformation into its effect. In this view, causation is neither an illusion nor a mere mental projection; both the cause and the transformed effect possess genuine ontological reality. When the equilibrium of the three Gunas in Prakriti is disturbed, Prakriti genuinely transforms into the twenty-three evolutes beginning with Mahat.\n\nIn his commentary on Yoga Sutra 3.13, Vyasa analyzes this continuous change through three dimensions: transformation of property (dharma), temporal phase (lakshana), and intensity or condition (avastha). Consequently, Parinamavada upholds the empirical reality and dynamic intelligibility of both physical nature and psychological experience without reducing the cosmos to illusion.",
+    "exampleNe": "दूधमा जामन हालेपछि दूध वास्तविक रूपमै दहीमा रूपान्तरित हुन्छ, जहाँ दही कुनै दृष्टिभ्रम नभई दूधकै वास्तविक परिणाम हो। त्यसैगरी बीउ माटो र पानीको संयोगमा वास्तविक बिरुवा बन्छ, र अघिल्लो अवस्थाबाट नयाँ सत्य अवस्थामा रूपान्तरण हुन्छ।",
+    "exampleEn": "When cultured, milk undergoes a real chemical transformation into curd, which is neither a trick of perception nor an illusion of milk. Similarly, a seed genuinely transforms into a living sprout through soil and water, demonstrating real qualitative change.",
+    "infographic": {
+      "etymologyOrFormulaNe": "परिणाम = वास्तविक रूपान्तरण | प्रकृति-विकृति परिणामवाद",
+      "etymologyOrFormulaEn": "Parinama = Real Transformation | Prakriti-Vikriti Evolution",
+      "flowStepsNe": [
+        "समान सत्य उपादान कारण",
+        "वास्तविक संरचनात्मक रूपान्तरण",
+        "समान सत्य कार्यको उदय"
+      ],
+      "flowStepsEn": [
+        "Real material cause",
+        "Genuine structural transformation",
+        "Ontologically real effect"
+      ],
+      "contrastNe": "अद्वैत वेदान्तको विवर्तवाद (अध्यास वा मिथ्या आभास)",
+      "contrastEn": "Advaita Vedanta Vivartavada (Apparent / Illusory transformation)",
+      "memoryHookNe": "दूधबाट दही बन्नु सत्य परिणाम हो, रस्सीमा सर्प देखिनु विवर्त हो।",
+      "memoryHookEn": "Milk-to-curd is real Parinama; rope-to-snake is illusory Vivarta."
+    }
+  },
+  {
+    "id": "ep705-g03",
+    "courseId": "ep705",
+    "school": "Sankhya",
+    "termNe": "प्रकृति / प्रधान",
+    "termRoman": "Prakriti (Pradhana)",
+    "termEn": "Primordial Material Nature",
+    "explanationNe": "प्रकृति साङ्ख्य दर्शनका दुई परम तत्त्वमध्ये एक अचेतन, नित्य, सर्वव्यापी र त्रिगुणात्मक मूल कारण हो। सृष्टिको सम्पूर्ण दृश्य तथा अदृश्य भौतिक र मानसिक जगत्को आदि उपादान भएकाले यसलाई 'प्रधान' र अव्यक्त अवस्थामा रहने भएकाले 'अव्यक्त' पनि भनिन्छ। साङ्ख्यकारिकाका अनुसार प्रकृति स्वयं कसैको कार्य नभएकाले 'अविकृति' हो, तर समस्त विकारहरूको जननी भएकाले 'मूलप्रकृति' हो।\n\nप्रकृति सत्व, रज र तम नामक तीन गुणहरूको साम्यावस्था हो, जसमा सृष्टिपूर्व सबै कार्यहरू सूक्ष्म रूपमा निहित रहन्छन्। यद्यपि प्रकृति जड र अचेतन छ, तथापि पुरुषको सान्निध्य र पुरुषार्थका (भोग र अपवर्ग) निम्ति यो स्वतः सक्रिय भएर सृष्टिको विस्तार गर्दछ। अतः साङ्ख्यमा प्रकृति नै समग्र सृष्टि-लीलाको कर्मशील, परिवर्तनशील र जड आधार हो।",
+    "explanationEn": "Prakriti is one of the two ultimate realities in Sankhya dualism, representing the eternal, uncaused, unconscious, and all-pervading primordial material principle. Called Pradhana because all cosmic evolutes are founded upon it, and Avyakta when unmanifested, Prakriti is described in the Samkhyakarika as Mulaprakriti—the root source that is never an effect of anything else yet gives rise to the entire psychophysical universe.\n\nStructurally, Prakriti is the state of equilibrium among the three Gunas—Sattva, Rajas, and Tamas. Though insentient (achetana) and lacking independent consciousness, it is inherently dynamic (prasavadharmi) and spontaneously evolves in the proximity of Purusha to fulfill the twofold purpose of Purusha's worldly experience and final liberation.",
+    "exampleNe": "सुतेको सिपालु नर्तकीजस्तै प्रलयकालमा प्रकृति शान्त र अव्यक्त रहन्छ, तर पुरुषको दृष्टि वा सान्निध्य पर्नासाथ नाटकको मञ्चमा जस्तै अनेक रूप धारण गरेर सृष्टि रच्दछ। जसरी एउटै माटोबाट घट, सराई र मूर्ति बन्छन्, त्यसरी नै एउटै प्रकृतिबाट सम्पूर्ण दृश्य जगत् बन्दछ।",
+    "exampleEn": "Like a skilled dancer waiting backstage before a performance, Prakriti rests in unmanifest equilibrium during cosmic dissolution and begins unfolding diverse forms in the mere presence of Purusha. Just as one lump of clay takes shape as jars, bowls, and lamps, one Prakriti differentiates into the entire material and mental world.",
+    "infographic": {
+      "etymologyOrFormulaNe": "प्र + कृ + क्तिन् = मूल कारण | साम्यावस्था (सत्त्व=रज=तम)",
+      "etymologyOrFormulaEn": "Mulaprakriti / Avyakta = Equilibrium of 3 Gunas",
+      "flowStepsNe": [
+        "त्रिगुणको साम्यावस्था (अव्यक्त)",
+        "पुरुष-सान्निध्यले क्षोभ उत्पन्न",
+        "२३ तत्त्वको क्रमशः विकास"
+      ],
+      "flowStepsEn": [
+        "Equilibrium of three Gunas",
+        "Disturbance via Purusha proximity",
+        "Evolution of 23 cosmic principles"
+      ],
+      "contrastNe": "पुरुष (चेतन, निष्क्रिय, निर्गुण र साक्षी तत्त्व)",
+      "contrastEn": "Purusha (Conscious, inactive, attribute-less witness)",
+      "memoryHookNe": "प्रकृति जड तर सक्रिय मूलकारण हो; न प्रकृति कसैको कार्य हो, न यो चेतन हो।",
+      "memoryHookEn": "Prakriti is unconscious yet active root cause—ever evolving, never caused."
+    }
+  },
+  {
+    "id": "ep705-g04",
+    "courseId": "ep705",
+    "school": "Sankhya",
+    "termNe": "पुरुष",
+    "termRoman": "Purusha",
+    "termEn": "Pure Witness Consciousness",
+    "explanationNe": "पुरुष साङ्ख्य र योग दर्शनको परम चेतन, नित्य, निर्गुण, अकर्ता र शुद्ध साक्षी तत्त्व हो। प्रकृति जड र त्रिगुणात्मक भएजस्तै पुरुष पूर्णतः चेतन (ज्ञ) र त्रिगुणातीत छ। साङ्ख्यकारिकाको सत्रौँ र अठारौँ कारिकामा सङ्घातपरार्थत्व, त्रिगुणादिविपर्यय, अधिष्ठान, भोक्तृभाव र कैवल्यप्रवृत्ति गरी पाँच प्रमाणद्वारा पुरुषको अस्तित्व सिद्ध गरिएको छ, साथै जन्म-मरण तथा इन्द्रियहरूको भिन्नताका आधारमा 'पुरुषबहुत्व' अर्थात् अनेक पुरुषहरूको सत्ता स्वीकार गरिएको छ।\n\nपुरुष स्वयं कुनै कार्यको कर्ता वा विकारयुक्त हुँदैन, तर जसरी चुम्बकले फलामलाई आकर्षित गर्छ, त्यसरी नै पुरुषको केवल सन्निधिले प्रकृतिमा गति उत्पन्न हुन्छ। अज्ञानका कारण पुरुषले बुद्धिको वृत्तिलाई आफ्नै ठानेर बन्धन अनुभव गर्दछ, तर वास्तवमा ऊ सदा मुक्त, उदासीन र द्रष्टा स्वरूप छ।",
+    "explanationEn": "Purusha is the second ultimate reality in Sankhya-Yoga dualism, representing pure, eternal, unchanging, and attributeless witness consciousness. Unlike Prakriti, Purusha is completely beyond the three Gunas, devoid of activity (akarta), and neither a cause nor an effect. In Samkhyakarika 17 and 18, its existence is proved through five rational arguments—such as every composite object serving a conscious being and the yearning for liberation—while the multiplicity of Purushas (Purusha-bahutva) is inferred from the distinct births, deaths, and experiences of different individuals.\n\nAlthough Purusha performs no action, its sheer conscious presence sparks Prakriti into evolutionary motion, like a magnet drawing iron. Bondage occurs only when consciousness mistakenly identifies with the changing modifications of the intellect, forgetting its true nature as pure seer.",
+    "exampleNe": "सूर्य आकाशमा स्थिर र निर्लिप्त रहन्छ तर त्यसको प्रकाशमा पृथ्वीका सबै जीवहरूले आ-आफ्नो कर्म गर्छन्; त्यस्तै पुरुष अकर्ता भए पनि त्यसकै प्रकाशले प्रकृति र बुद्धि सक्रिय देखिन्छन्। स्फटिक मणि नजिक राखेको रातो फूलले मणि रातो देखिए पनि मणि भित्रबाट सेतो र शुद्ध नै रहन्छ।",
+    "exampleEn": "Just as the sun remains aloof in the sky while illuminating all worldly activities below, Purusha remains inactive while lending consciousness to the operations of mind and matter. Similarly, a clear crystal appears red near a hibiscus flower, yet remains intrinsically colorless and untouched.",
+    "infographic": {
+      "etymologyOrFormulaNe": "पुरु + शेते इति पुरुषः | साक्षी, कैवल्यं, माध्यस्थ्यं, द्रष्टृत्वम् (कारिका १९)",
+      "etymologyOrFormulaEn": "Pure Witness (Sakshi) | SK 17–19: Conscious, Unchanging, Plural",
+      "flowStepsNe": [
+        "शुद्ध, निर्गुण, अकर्ता चेतना",
+        "केवल सान्निध्यले सृष्टिको प्रेरणा",
+        "प्रकृतिबाट पृथक् साक्षी-बोध"
+      ],
+      "flowStepsEn": [
+        "Pure, non-acting consciousness",
+        "Catalyzes Prakriti by proximity",
+        "Realizes aloof witnesshood"
+      ],
+      "contrastNe": "प्रकृति (अचेतन, त्रिगुणात्मक र परिवर्तनशील मूलतत्त्व)",
+      "contrastEn": "Prakriti (Unconscious, dynamic, three-Guna material nature)",
+      "memoryHookNe": "पुरुष २५औँ तत्त्व हो—सदा साक्षी, अकर्ता र प्रत्येक शरीरमा भिन्न (बहुत्व)।",
+      "memoryHookEn": "Purusha is the silent witness—pure awareness, non-doer, and plural across beings."
+    }
+  },
+  {
+    "id": "ep705-g05",
+    "courseId": "ep705",
+    "school": "Sankhya",
+    "termNe": "त्रिगुण",
+    "termRoman": "Triguna",
+    "termEn": "Three Constituent Qualities (Sattva, Rajas, Tamas)",
+    "explanationNe": "साङ्ख्य दर्शनमा 'गुण' भन्नाले कुनै द्रव्यको साधारण विशेषण नभई प्रकृतिका तीन मूलभूत र अविभाज्य घटक तत्वहरूलाई बुझिन्छ, जसलाई सत्व, रज र तम भनिन्छ। साङ्ख्यकारिका बाह्रौँ र तेह्रौँ कारिकाअनुसार सत्व गुण प्रकाशक र सुखप्रद (प्रीति), रज गुण क्रियाशील र दुःखप्रद (अप्रीति) तथा तम गुण आवरक, स्थिर र मोहप्रद (विषाद) स्वभावको हुन्छ। यी तीन गुणहरू सदैव परस्पर सहकार्य र प्रतिद्वन्द्विता गर्दै एकसाथ रहन्छन्।\n\nप्रलयकालमा यी गुणहरू आपसमा सन्तुलित रहन्छन् तर सृष्टिकालमा यिनैको न्यूनाधिक प्रबलताले भौतिक पदार्थ, जीवहरूको स्वभाव र मानसिक प्रवृत्तिको विविधता उत्पन्न गर्दछ। सात्त्विकताबाट ज्ञान र शान्ति, राजसिकताबाट चञ्चलता र प्रयास तथा तामसिकताबाट जडता र अज्ञान प्रकट हुन्छ। मोक्षको अर्थ यिनै त्रिगुणको बन्धनबाट माथि उठ्नु हो।",
+    "explanationEn": "In Sankhya philosophy, Triguna does not refer to mere attributes inhering in a separate substance, but to the three fundamental, inseparable strands that constitute Prakriti itself: Sattva, Rajas, and Tamas. According to Samkhyakarika 12 and 13, Sattva is luminous, buoyant, and pleasant; Rajas is dynamic, stimulating, and fraught with restlessness; and Tamas is heavy, obscuring, and conducive to inertia and delusion. Though opposing in function, they cooperate intimately like the oil, wick, and flame of a lamp.\n\nIn dissolution, the three Gunas remain in mutual equilibrium; during creation, their shifting dominance produces all psychological temperaments and physical diversity. Spiritual progress involves cultivating Sattva over Rajas and Tamas, while final liberation means transcending all three Gunas.",
+    "exampleNe": "दियो बल्नका लागि तेल (तम), बत्ती (रज) र आगो (सत्व) तीनै विरोधी तत्वहरूको सहकार्य आवश्यक भएझैँ त्रिगुणले एकअर्काको सहयोगमा जगत्लाई प्रकाशित र गतिशील बनाउँछन्। मान्छेको मनमा कहिले शान्त विचार (सत्व), कहिले हतार र लोभ (रज) त कहिले आलस्य र निद्रा (तम) प्रबल हुनु यिनै त्रिगुणको खेल हो।",
+    "exampleEn": "Just as a lamp requires the cooperation of opposing elements—oil (Tamas), wick (Rajas), and flame (Sattva)—to produce light, the three Gunas work together to sustain cosmic experience. In daily life, the same person feels serene clarity (Sattva), restless ambition (Rajas), and heavy lethargy (Tamas) as their dominance shifts.",
+    "infographic": {
+      "etymologyOrFormulaNe": "सत्त्व (प्रकाश/सुख) + रजस् (क्रिया/दुःख) + तमस् (आवरण/मोह)",
+      "etymologyOrFormulaEn": "Sattva (Light) + Rajas (Activity) + Tamas (Inertia) | SK 12–13",
+      "flowStepsNe": [
+        "प्रकृतिका तीन अविभाज्य डोरी",
+        "परस्पर अभिभव र सहकार्य",
+        "विविध सृष्टि र चित्तवृत्ति निर्माण"
+      ],
+      "flowStepsEn": [
+        "Three inseparable strands of Prakriti",
+        "Constant mutual interplay and dominance",
+        "Shapes matter and mental states"
+      ],
+      "contrastNe": "त्रिगुणातीत शुद्ध पुरुष र निर्गुण ब्रह्म",
+      "contrastEn": "Attribute-less Purusha beyond the Gunas",
+      "memoryHookNe": "सत्त्व = बत्तीको प्रकाश, रज = गति/चञ्चलता, तम = भारीपन/रोकावट (दियोको उदाहरण)।",
+      "memoryHookEn": "Sattva illuminates, Rajas moves, Tamas veils—working together like an oil lamp."
+    }
+  },
+  {
+    "id": "ep705-g06",
+    "courseId": "ep705",
+    "school": "Sankhya",
+    "termNe": "महत् / बुद्धि",
+    "termRoman": "Mahat (Buddhi)",
+    "termEn": "Cosmic Intellect",
+    "explanationNe": "महत् वा बुद्धि प्रकृतिबाट उत्पन्न हुने प्रथम र सर्वोच्च विकृति (सृष्टिको पहिलो परिणाम) हो। साङ्ख्यकारिकाको तेइसौँ कारिकामा बुद्धिलाई 'अध्यवसायो बुद्धिः' अर्थात् निश्चयात्मक ज्ञान र निर्णय गर्ने तत्त्वका रूपमा परिभाषित गरिएको छ। समष्टि (ब्रह्माण्डीय) स्तरमा सर्वव्यापी र महान् भएकाले यसलाई 'महत्' तथा व्यष्टि (व्यक्तिगत) स्तरमा बोध र विवेकको केन्द्र भएकाले 'बुद्धि' भनिन्छ।\n\nबुद्धिमा सत्व गुणको आधिक्य हुने हुँदा यो पुरुषको चेतनालाई ऐनाजस्तै प्रतिबिम्बित गर्न सर्वाधिक सक्षम हुन्छ। धर्म, ज्ञान, वैराग्य र ऐश्वर्य बुद्धिका सात्त्विक रूप हुन् भने अधर्म, अज्ञान, अवैराग्य र अनैश्वर्य यसका तामसिक रूप हुन्। अन्ततः प्रकृति र पुरुषको भेद छुट्याउने 'विवेकख्याति' पनि बुद्धिमै उदय भई साधकलाई कैवल्यतर्फ डोऱ्याउँछ।",
+    "explanationEn": "Mahat, also known as Buddhi, is the very first cosmic evolute emerging from Prakriti when the equilibrium of the Gunas is disturbed. Defined in Samkhyakarika 23 as adhyavasaya—the faculty of decisive judgment and ascertainment—it is called Mahat ('the Great') in its cosmic, universal aspect and Buddhi ('Intellect') in its individual psychological aspect.\n\nBecause Sattva predominates in Buddhi, it acts like a crystal-clear mirror capable of reflecting the pure light of Purusha, thereby making conscious experience possible. When Sattva prevails, Buddhi manifests virtue, wisdom, detachment, and spiritual power; when Tamas clouds it, it produces vice, ignorance, and attachment. Crucially, the liberating discriminative knowledge between Purusha and Prakriti also dawns within purified Buddhi.",
+    "exampleNe": "टाढाको धमिलो आकृतिलाई आँखाले केवल देख्छ र मनले विचार गर्छ, तर 'यो मेरो मित्र नै हो' भनी अन्तिम निर्णय बुद्धिलै गर्दछ। जसरी मन्त्रीले राजालाई सबै विवरण बुझाएर उचित निर्णय सुनाउँछ, त्यसरी नै बुद्धिलै इन्द्रिय र मनका अनुभूतिहरूलाई पुरुषका सामुन्ने प्रस्तुत गर्दछ।",
+    "exampleEn": "While the eyes merely register a distant shape and the mind wonders about it, it is Buddhi that arrives at the firm verdict, 'This is indeed my friend.' Like a prime minister presenting organized reports to the sovereign, Buddhi filters sensory and mental inputs for the silent witness Purusha.",
+    "infographic": {
+      "etymologyOrFormulaNe": "प्रकृतेर्महान् (कारिका २२) | अध्यवसायो बुद्धिः (कारिका २३)",
+      "etymologyOrFormulaEn": "First Evolute of Prakriti | Adhyavasaya = Ascertainment (SK 23)",
+      "flowStepsNe": [
+        "प्रकृतिबाट प्रथम विकार",
+        "सात्त्विक र निश्चयात्मक निर्णय",
+        "अहङ्कारको उत्पत्ति र विवेकोदय"
+      ],
+      "flowStepsEn": [
+        "First evolute from Prakriti",
+        "Decisive judgment and discernment",
+        "Generates Ahankara and wisdom"
+      ],
+      "contrastNe": "मन (सङ्कल्प-विकल्पात्मक) र अव्यक्त मूलप्रकृति",
+      "contrastEn": "Manas (deliberating mind) and unmanifest Prakriti",
+      "memoryHookNe": "महत् प्रकृतिको पहिलो सन्तान हो—निर्णय गर्ने बुद्धि र विवेकको ऐना।",
+      "memoryHookEn": "Mahat is Prakriti's first evolute: the faculty of firm decision and discernment."
+    }
+  },
+  {
+    "id": "ep705-g07",
+    "courseId": "ep705",
+    "school": "Sankhya",
+    "termNe": "अहङ्कार",
+    "termRoman": "Ahankara",
+    "termEn": "Principle of Individuation / Ego",
+    "explanationNe": "अहङ्कार महत् वा बुद्धिबाट उत्पन्न हुने द्वितीय विकार हो, जसलाई साङ्ख्यकारिकाको चौबीसौँ कारिकामा 'अभिमानोऽहङ्कारः' अर्थात् 'म' (अहम्) र 'मेरो' (मम) भन्ने अभिमान वा वैयक्तिकीकरणको सिद्धान्त भनिएको छ। निर्वैयक्तिक ब्रह्माण्डीय बुद्धिमा जब 'म कर्ता हुँ, म भोक्ता हुँ' भन्ने आत्मकेन्द्रित भावना पलाउँछ, तब अहङ्कारको जन्म हुन्छ।\n\nसर्गप्रक्रियामा अहङ्कारबाट दुई समानान्तर धारा प्रवाहित हुन्छन्: सात्त्विक (वैकारिक) अहङ्कार र राजसिक (तैजस) अहङ्कारको संयोगबाट मन, पाँच ज्ञानेन्द्रिय र पाँच कर्मेन्द्रिय गरी एघार इन्द्रियहरूको सृष्टि हुन्छ; तथा तामसिक (भूतादि) अहङ्कार र राजसिक अहङ्कारको संयोगबाट पाँच तन्मात्राहरूको उत्पत्ति हुन्छ। यसरी अहङ्कार जीवको मानसिक र भौतिक दुवै संसारको विभाजन बिन्दु हो।",
+    "explanationEn": "Ahankara is the second cosmic evolute arising directly from Mahat (Buddhi), defined in Samkhyakarika 24 as abhimana—self-appropriation or the principle of individuation that generates the sense of 'I' and 'mine'. Before Ahankara, intellect functions impersonally; with Ahankara, experience is claimed as belonging to a separate, personal ego-center.\n\nFrom Ahankara, cosmic evolution bifurcates into subjective and objective streams through the interplay of the Gunas. Aided by active Rajas, Sattva-dominated Ahankara (Vaikarika) produces the eleven organs—mind, five sensory organs, and five organs of action—while Tamas-dominated Ahankara (Bhutadi) generates the five subtle elements (Tanmatras). Thus, Ahankara serves as the critical hinge linking internal psychology and the external material universe.",
+    "exampleNe": "बुद्धिले केवल 'पानी पर्दैछ' भन्ने तथ्य बोध गर्छ, तर अहङ्कारले 'म भिजेँ, मेरो लुगा बिग्रियो' भनी व्यक्तिगत स्वामित्व जोड्दछ। नाटकको कलाकारले मञ्चमा 'म राजा हुँ' भन्ने भूमिका आत्मसात् गरेझैँ अहङ्कारले शुद्ध चेतनामा 'म देह वा कर्ता हुँ' भन्ने भ्रामक अभिमान थपिदिन्छ।",
+    "exampleEn": "While Buddhi simply registers 'it is raining,' Ahankara claims ownership by thinking 'I am getting wet and my clothes are ruined.' Like an actor who forgets his off-stage identity and fully identifies with a royal costume, Ahankara attaches personal agency and possession to neutral experience.",
+    "infographic": {
+      "etymologyOrFormulaNe": "अभिमानोऽहङ्कारः (कारिका २४) | त्रैविध्य: वैकारिक-तैजस-भूतादि",
+      "etymologyOrFormulaEn": "Abhimana = Self-sense (SK 24) | Branches: Vaikarika, Taijasa, Bhutadi",
+      "flowStepsNe": [
+        "महत् तत्त्वबाट उद्भव",
+        "सात्त्विक धारबाट ११ इन्द्रिय",
+        "तामसिक धारबाट ५ तन्मात्रा"
+      ],
+      "flowStepsEn": [
+        "Emerges from Mahat",
+        "Sattvic stream yields 11 organs",
+        "Tamasic stream yields 5 Tanmatras"
+      ],
+      "contrastNe": "अद्वैतको निरहङ्कार आत्मबोध र पुरुषको निर्लिप्त साक्षित्व",
+      "contrastEn": "Egoless witnesshood of Purusha",
+      "memoryHookNe": "अहङ्कार = 'म र मेरो' अभिमान; यहीँबाट एकातिर ११ इन्द्रिय र अर्कातिर ५ तन्मात्रा फुट्छन्।",
+      "memoryHookEn": "Ahankara is the I-maker: Sattva yields 11 organs, Tamas yields 5 subtle elements."
+    }
+  },
+  {
+    "id": "ep705-g08",
+    "courseId": "ep705",
+    "school": "Sankhya",
+    "termNe": "तन्मात्रा र महाभूत",
+    "termRoman": "Tanmatra & Mahabhuta",
+    "termEn": "Subtle Elements & Gross Elements",
+    "explanationNe": "साङ्ख्य सृष्टिक्रममा भूतादि (तामसिक) अहङ्कारबाट उत्पन्न हुने पाँच सूक्ष्म र अविशेष तत्त्वहरूलाई 'तन्मात्रा' भनिन्छ, जसमा शब्द, स्पर्श, रूप, रस र गन्ध पर्दछन्। 'तन्मात्र' को अर्थ 'केवल त्यति मात्र' अर्थात् सुख-दुःख वा शान्त-घोर भेदविहीन शुद्ध सूक्ष्म सार हो। यिनलाई साधारण मानव इन्द्रियले प्रत्यक्ष देख्न नसकिने हुँदा यिनैबाट जीवको सूक्ष्म शरीर (लिङ्गशरीर) बन्दछ।\n\nतिनै पाँच तन्मात्राहरूको आपसी पञ्चीकरण वा संयोजनबाट आकाश, वायु, तेज, जल र पृथ्वी नामक पाँच स्थूल 'महाभूत' को जन्म हुन्छ। महाभूतहरू 'विशेष' तत्त्व हुन्, किनभने यिनमा शान्त, घोर र मूढ भेद स्पष्ट अनुभव हुन्छ र यिनैबाट स्थूल ब्रह्माण्ड तथा प्राणीहरूको पार्थिव शरीर निर्माण हुन्छ। यसरी सूक्ष्मबाट स्थूलतर्फको विकासक्रम साङ्ख्यको वैज्ञानिक विशेषता हो।",
+    "explanationEn": "In Sankhya cosmology, the five Tanmatras—sound, touch, form, taste, and smell—are the subtle, undifferentiated essences emerging from Tamasic Ahankara (Bhutadi). Literally meaning 'only that much,' Tanmatras are pure, non-specific sensory potentials devoid of gross pleasure or pain, imperceptible to ordinary human senses, and integral to the subtle body (linga-sharira).\n\nFrom the progressive combination of these five Tanmatras arise the five gross elements (Mahabhutas): space (akasha), air (vayu), fire (tejas), water (ap), and earth (prithivi). Unlike Tanmatras, Mahabhutas are 'specific' (vishesha) because they exhibit perceptible qualities—soothing, agitated, or dull—and form the tangible physical universe and biological bodies. Since Mahabhutas produce no further independent principles, they mark the final stage of the twenty-four material evolutes.",
+    "exampleNe": "हामीले सुन्ने चर्को वा मधुर ध्वनि (स्थूल) आकाश महाभूतको गुण हो, तर ध्वनिको अदृश्य तरङ्ग वा सूक्ष्म बीजरूप 'शब्द-तन्मात्रा' हो। जसरी अत्तरको सुगन्ध अदृश्य सूक्ष्म सार हो र माटोको डल्लो त्यसको स्थूल रूप हो, त्यसरी नै सूक्ष्म तन्मात्रा घनीभूत भएर स्थूल महाभूत बन्दछन्।",
+    "exampleEn": "A pleasant song or harsh noise is a gross quality experienced through physical space, whereas the pure, imperceptible vibratory potential of sound is Shabda-Tanmatra. Just as invisible fragrance condenses into tangible flowers and earth, subtle Tanmatras combine to form the solid, liquid, and gaseous Mahabhutas.",
+    "infographic": {
+      "etymologyOrFormulaNe": "तन्मात्रा (अविशेष सूक्ष्म) → पञ्चमहाभूत (विशेष स्थूल) | कारिका ३८",
+      "etymologyOrFormulaEn": "5 Subtle Essences (Avishesha) → 5 Gross Elements (Vishesha) | SK 38",
+      "flowStepsNe": [
+        "तामसिक अहङ्कारबाट ५ तन्मात्रा",
+        "शब्द-स्पर्श-रूप-रस-गन्ध सूक्ष्म सार",
+        "संयोजनबाट ५ स्थूल महाभूत"
+      ],
+      "flowStepsEn": [
+        "Tamasic ego yields 5 Tanmatras",
+        "Subtle potentials: sound to smell",
+        "Combine into 5 gross Mahabhutas"
+      ],
+      "contrastNe": "न्याय-वैशेषिकको नित्य परमाणुवाद (साङ्ख्यमा तत्त्व परिवर्तनशील छन्)",
+      "contrastEn": "Nyaya-Vaisheshika eternal Atomism (non-evolving atoms)",
+      "memoryHookNe": "तन्मात्रा सूक्ष्म बीउ (अविशेष) हुन् भने महाभूत तिनैबाट बनेका देखिने स्थूल तत्त्व (विशेष) हुन्।",
+      "memoryHookEn": "Tanmatras are subtle blueprints (5); Mahabhutas are gross physical elements (5)."
+    }
+  },
+  {
+    "id": "ep705-g09",
+    "courseId": "ep705",
+    "school": "Sankhya",
+    "termNe": "त्रिविध दुःख",
+    "termRoman": "Trividha Dukkha",
+    "termEn": "Threefold Human Suffering",
+    "explanationNe": "साङ्ख्यकारिकाको प्रथम कारिकामै 'दुःखत्रयाभिघाताज्जिज्ञासा तदपघातके हेतौ' भनी दार्शनिक चिन्तनको प्रस्थानबिन्दु 'त्रिविध दुःख' बाट आत्यन्तिक मुक्तिको खोजलाई मानिएको छ। साङ्ख्य दर्शनअनुसार मानव जीवनले भोग्नुपर्ने दुःख तीन प्रकारका हुन्छन्: आध्यात्मिक, आधिभौतिक र आधिदैविक। आध्यात्मिक दुःख स्वयं शरीर र मनभित्र उत्पन्न हुने रोग, शोक, चिन्ता र काम-क्रोधादिबाट हुन्छ। आधिभौतिक दुःख बाह्य प्राणी, मानव, सर्प वा शत्रु आदिबाट प्राप्त हुन्छ भने आधिदैविक दुःख बाढी, पहिरो, भूकम्प, अतिवृष्टि र अदृश्य दैवी प्रकोपबाट उत्पन्न हुन्छ।\n\nचिकित्सा विज्ञान वा भौतिक साधनहरूले यी दुःखहरूको केवल अस्थायी र आंशिक निवारण मात्र गर्न सक्छन्। अतः 'ऐकान्तिक' (निश्चित) र 'आत्यन्तिक' (सधैँका लागि) दुःख-निवृत्ति केवल प्रकृति-पुरुष विवेकज्ञानबाट मात्र सम्भव हुने साङ्ख्यको निष्कर्ष छ।",
+    "explanationEn": "The very opening verse of the Samkhyakarika anchors philosophical inquiry in the urgent need to eradicate the threefold human suffering (dukkha-traya). Sankhya classifies suffering into three categories: Adhyatmika (internal physical illness and mental anguish like grief, fear, and anger), Adhibhautika (external harm inflicted by other living beings, humans, animals, or objects), and Adhidaivika (suffering caused by natural calamities, extreme weather, earthquakes, or cosmic forces beyond human control).\n\nAccording to Ishvarakrishna, conventional remedies such as medicine, wealth, or Vedic rituals offer only temporary and incomplete relief because suffering inevitably recurs. True philosophy seeks an absolute (ekantika) and permanent (atyantika) cessation of all three forms of suffering, achievable solely through discriminative wisdom separating consciousness from nature.",
+    "exampleNe": "उच्च रक्तचाप वा मानसिक तनाव आध्यात्मिक दुःख हो; सर्पले टोक्नु वा कसैले ठगी गर्नु आधिभौतिक दुःख हो; र अकस्मात् भूकम्प वा बाढी आउनु आधिदैविक दुःख हो। औषधि खाँदा टाउको दुखाइ एकछिन निको भए पनि फेरि फर्किन्छ, तर विवेकज्ञानले दुःखको जरा नै काटिदिन्छ।",
+    "exampleEn": "Chronic anxiety or fever exemplifies Adhyatmika suffering; a snakebite or theft exemplifies Adhibhautika suffering; and a sudden flood or earthquake exemplifies Adhidaivika suffering. Taking painkillers brings temporary relief, whereas discriminative knowledge permanently uproots existential suffering.",
+    "infographic": {
+      "etymologyOrFormulaNe": "आध्यात्मिक + आधिभौतिक + आधिदैविक | साङ्ख्यकारिका १–२",
+      "etymologyOrFormulaEn": "Adhyatmika + Adhibhautika + Adhidaivika | SK 1–2",
+      "flowStepsNe": [
+        "त्रिविध दुःखको आघात अनुभूति",
+        "लौकिक र वैदिक उपायको अपूर्णता",
+        "तत्त्वज्ञानद्वारा आत्यन्तिक निवृत्ति"
+      ],
+      "flowStepsEn": [
+        "Impact of threefold suffering",
+        "Inadequacy of temporary remedies",
+        "Final cessation via Tattva-jnana"
+      ],
+      "contrastNe": "सांसारिक सुखवाद वा केवल लौकिक चिकित्साको अस्थायी उपचार",
+      "contrastEn": "Temporary worldly cures and hedonistic remedies",
+      "memoryHookNe": "आत्म (भित्रैको रोग/चिन्ता), भूत (अरू प्राणी/मान्छे), दैव (प्रकोप) — यी तीन दुःखको पूर्ण नाश नै दर्शन हो।",
+      "memoryHookEn": "Self (mind/body), Beings (external creatures), Fate (natural forces)—philosophy ends all three."
+    }
+  },
+  {
+    "id": "ep705-g10",
+    "courseId": "ep705",
+    "school": "Sankhya-Yoga",
+    "termNe": "विवेकख्याति",
+    "termRoman": "Vivekakhyati",
+    "termEn": "Discriminative Wisdom",
+    "explanationNe": "विवेकख्याति साङ्ख्य र योग दुवै दर्शनमा मोक्ष वा कैवल्य प्राप्तिको साक्षात् र अनिवार्य साधन हो। 'विवेक' भन्नाले प्रकृति र पुरुषबीचको सूक्ष्म र मौलिक भिन्नताको स्पष्ट पहिचान तथा 'ख्याति' भन्नाले निर्मल एवं अखण्ड ज्ञान वा साक्षात्कार बुझिन्छ। अज्ञान वा अविवेकका कारण जीवले जड प्रकृति, बुद्धि र चित्तवृत्तिको सुख-दुःखलाई नै आफ्नो स्वरूप ठान्दछ; तर साधना र अभ्यासद्वारा जब बुद्धि पूर्णतः सात्त्विक र निर्मल बन्छ, तब 'म प्रकृति होइन, म त शुद्ध असङ्ग पुरुष हुँ' भन्ने अपरोक्ष ज्ञान उदय हुन्छ।\n\nयोगसूत्र २.२६ मा महर्षि पतञ्जलिले 'विवेकख्यातिरविप्लवा हानोपायः' अर्थात् अखण्ड र निश्चल विवेकख्याति नै दुःखबाट मुक्त हुने उपाय हो भनी उद्घोष गर्नुभएको छ। यही ज्ञानले अविद्यारूपी बन्धनलाई पूर्णतः नष्ट गर्दछ।",
+    "explanationEn": "Vivekakhyati is the direct and indispensable means to liberation in both Sankhya and Yoga philosophy. Composed of viveka (discrimination) and khyati (clear cognition), it signifies the unbroken, intuitive realization of the absolute distinction between changing material nature (Prakriti/Buddhi) and pure witness consciousness (Purusha). Ordinary bondage persists because of aviveka—the confusion that attributes mental pleasure, pain, and agency to the pure self.\n\nIn Yoga Sutra 2.26, Patanjali declares that uninterrupted discriminative discernment (avipalava vivekakhyati) is the sole path to extinguishing suffering. Once purified Sattva enables the intellect to mirror Purusha without distortion, the false identification collapses, leading directly to the realization 'neither am I, nor is anything mine, nor is there an ego.'",
+    "exampleNe": "सपनामा आफूलाई सिंहले लखेटेको देखेर डराएको व्यक्ति ब्युँझनासाथ 'त्यो म होइन, केवल सपनाको दृश्य थियो' भनी छुट्याएर ढुक्क हुन्छ। त्यसैगरी पानीमा देखिएको सूर्यको हल्लिरहेको प्रतिबिम्ब र आकाशको अचल सूर्य फरक हुन् भनी स्पष्ट बुझ्नु नै विवेकख्याति हो।",
+    "exampleEn": "A sleeper terrified of being chased by a dream tiger wakes up and instantly separates the real self from the passing dream. Similarly, Vivekakhyati is like recognizing that ripples belong solely to the water's reflection and never disturb the stillness of the sky-high moon.",
+    "infographic": {
+      "etymologyOrFormulaNe": "विवेक (पृथक् बोध) + ख्याति (ज्ञान) | योगसूत्र २.२६ (हानोपायः)",
+      "etymologyOrFormulaEn": "Viveka (Distinction) + Khyati (Knowledge) | YS 2.26",
+      "flowStepsNe": [
+        "प्रकृति-पुरुष अभेद भ्रम (अविद्या)",
+        "निर्मल सत्व र ध्यान-साधना",
+        "अखण्ड 'अहं न प्रकृतिः' बोध"
+      ],
+      "flowStepsEn": [
+        "Confusion of Purusha with mind",
+        "Purification via ethical-meditative practice",
+        "Unbroken realization of pure self"
+      ],
+      "contrastNe": "अविद्या / अविवेक (प्रकृति र पुरुषलाई एउटै ठान्ने अज्ञान)",
+      "contrastEn": "Avidya / Aviveka (Mistaking the mind-body for the Self)",
+      "memoryHookNe": "हंसले दूध र पानी छुट्याएझैँ पुरुष र प्रकृतिलाई स्पष्ट छुट्याउने अखण्ड ज्ञान नै विवेकख्याति हो।",
+      "memoryHookEn": "Like a swan separating milk from water, Vivekakhyati separates Purusha from Prakriti."
+    }
+  },
+  {
+    "id": "ep705-g11",
+    "courseId": "ep705",
+    "school": "Sankhya-Yoga",
+    "termNe": "कैवल्य",
+    "termRoman": "Kaivalya",
+    "termEn": "Absolute Isolation / Liberation",
+    "explanationNe": "कैवल्य साङ्ख्य र योग दर्शनको परम पुरुषार्थ वा अन्तिम मोक्ष अवस्था हो। 'केवल' शब्दबाट बनेको 'कैवल्य' को अर्थ प्रकृतिको संसर्ग र त्रिगुणको बन्धनबाट पूर्णतः पृथक् भई पुरुष आफ्नो शुद्ध, एकाकी र स्वाभाविक स्वरूपमा प्रतिष्ठित हुनु हो। योगसूत्र ४.३४ मा पतञ्जलिले गुणहरू आफ्नो प्रयोजन समाप्त गरी प्रकृतिमै लीन हुनु (प्रतिप्रसव) वा चितिशक्ति आफ्नो स्वरूपमा स्थिर हुनुलाई कैवल्य भन्नुभएको छ।\n\nसाङ्ख्य दर्शनले जीवनमुक्त (शरीर रहँदै ज्ञानप्राप्त, चक्रभ्रमणवत् स्थिति) र विदेहमुक्त (मृत्युपछि पूर्ण कैवल्य) दुवै अवस्था स्वीकार गर्दछ। अद्वैत वेदान्तको जस्तो ब्रह्ममा विलीन भएर एकाकार हुने मोक्ष नभई, साङ्ख्य-योगको कैवल्यमा प्रत्येक मुक्त पुरुष आफ्नो असङ्ग, दुःखरहित र स्वतन्त्र चेतन सत्तामा सदाकालका लागि विराजमान रहन्छ।",
+    "explanationEn": "Kaivalya represents the ultimate goal of human existence—final liberation—in both Sankhya and Yoga. Derived from kevala ('alone' or 'isolated'), it denotes the state of absolute independence in which Purusha is completely disentangled from Prakriti and its three Gunas. In the concluding aphorism of the Yoga Sutras (4.34), Patanjali defines Kaivalya from two complementary perspectives: the involution of the Gunas back into Prakriti once their purpose of providing experience and liberation is fulfilled, and the abiding of pure consciousness (chitishakti) in its own innate splendor.\n\nUnlike Advaita Vedanta's non-dual merger into Brahman, Kaivalya preserves the irreducible individuality of the liberated witness, permanently free from rebirth and all threefold suffering.",
+    "exampleNe": "कुमालेले घुमाउन छोडेपछि पनि भाँडा बनाउने चक्का पहिलेको वेगले केही बेर घुमेजस्तै ज्ञानीको शरीर प्रारब्ध रहुन्जेल रहन्छ (जीवन्मुक्ति), तर वेग सकिएपछि चक्का अचल भएझैँ शरीरपातपछि विदेह-कैवल्य प्राप्त हुन्छ। दर्शकले नाटक हेरिसकेपछि नर्तकी मञ्चबाट बाहिरिएझैँ प्रकृति पुरुषबाट सदाका लागि विमुख हुन्छ।",
+    "exampleEn": "Just as a potter's wheel continues spinning briefly from prior momentum even after the potter withdraws his hand, the realized sage lives in the body (jivanmukti) until karmic momentum ends, attaining final Kaivalya at death. Like a dancer bowing and exiting once the spectator has seen the performance, Prakriti ceases to bind the liberated witness.",
+    "infographic": {
+      "etymologyOrFormulaNe": "केवलस्य भावः कैवल्यम् | स्वरूपप्रतिष्ठा चितिशक्तिः (योगसूत्र ४.३४)",
+      "etymologyOrFormulaEn": "State of Aloneness | Involution of Gunas & Pure Self-Abiding (YS 4.34)",
+      "flowStepsNe": [
+        "विवेकख्यातिद्वारा अविद्याको क्षय",
+        "त्रिगुणको प्रकृतिमा प्रतिप्रसव (लय)",
+        "पुरुषको स्वरूप-प्रतिष्ठा (कैवल्य)"
+      ],
+      "flowStepsEn": [
+        "Ignorance destroyed by discernment",
+        "Gunas resolve into Prakriti",
+        "Consciousness abides in itself"
+      ],
+      "contrastNe": "संसार-बन्धन वा वेदान्तको अद्वैत ब्रह्म-सायुज्य मोक्ष",
+      "contrastEn": "Samsaric bondage or Advaitic non-dual merger",
+      "memoryHookNe": "कैवल्य = पुरुषको केवल/पृथक् स्वतन्त्रता (न दुःख, न प्रकृतिको खेल—योगसूत्र ४.३४)।",
+      "memoryHookEn": "Kaivalya = Purusha's absolute isolation from Prakriti; pure consciousness resting in itself."
+    }
+  },
+  {
+    "id": "ep705-g12",
+    "courseId": "ep705",
+    "school": "Yoga",
+    "termNe": "चित्त र चित्तवृत्ति",
+    "termRoman": "Chitta & Chitta-Vritti",
+    "termEn": "Mind-Field & Mental Fluctuations",
+    "explanationNe": "योग दर्शनमा 'चित्त' भन्नाले साङ्ख्यको बुद्धि, अहङ्कार र मन सम्मिलित समग्र अन्तःकरणलाई बुझिन्छ, जो प्रकृतिनिर्मित, त्रिगुणात्मक र परिवर्तनशील हुन्छ। योगसूत्र १.२ मा महर्षि पतञ्जलिले 'योगश्चित्तवृत्तिनिरोधः' अर्थात् चित्तका वृत्तिहरूको पूर्ण निरोध नै योग हो भनी योगको सर्वमान्य परिभाषा दिनुभएको छ। 'चित्तवृत्ति' भन्नाले बाह्य वा आन्तरिक विषयहरूको आकार ग्रहण गर्दा चित्तमा उठ्ने तरङ्ग, संशोधन वा मानसिक हलचललाई बुझिन्छ।\n\nपतञ्जलिले योगसूत्र १.५–६ मा चित्तवृत्तिहरूलाई क्लिष्ट (दुःखदायी) र अक्लिष्ट (मुक्तिसहायक) गरी दुई वर्ग तथा प्रमाण, विपर्यय, विकल्प, निद्रा र स्मृति गरी पाँच प्रकारमा वर्गीकरण गर्नुभएको छ। चित्तवृत्तिको चञ्चलता शान्त भएपछि मात्र द्रष्टा (पुरुष) आफ्नो शुद्ध स्वरूपमा स्थिर रहन सक्दछ।",
+    "explanationEn": "In Patanjali's Yoga philosophy, Chitta denotes the entire psychophysical mind-field—encompassing what Sankhya distinguishes as Buddhi, Ahankara, and Manas. Being an evolute of Prakriti, Chitta is intrinsically insentient yet appears conscious because it reflects Purusha's light. Chitta-vritti refers to the cognitive modifications, ripples, or fluctuations that arise when the mind takes the shape of external objects or internal thoughts.\n\nIn the foundational Yoga Sutra 1.2, Patanjali defines Yoga precisely as the cessation of these mental fluctuations (yogash chitta-vritti-nirodhah). In Sutras 1.5–6, he classifies vrittis into five types—valid cognition (pramana), misconception (viparyaya), verbal imagination (vikalpa), sleep (nidra), and memory (smriti)—each either afflicted (klishta) or unafflicted (aklishta). Only when these waves subside does the seer abide in its true nature.",
+    "exampleNe": "सरोवरको पानीमा छाल उठिरहँदा पिँधको मोती र आकाशको चन्द्रमा स्पष्ट देखिँदैन; तर छाल शान्त र स्थिर हुनासाथ पिँध स्पष्ट देखिन्छ। त्यस्तै मोबाइलमा सयौँ सूचना (वृत्ति) बजिरहँदा ध्यान भङ्ग हुन्छ, र ती सबै तरङ्ग शान्त भएपछि मात्र चित्त स्थिर भएर आत्मस्वरूप झल्किन्छ।",
+    "exampleEn": "When wind agitates a lake's surface into ripples, neither the sky above nor the jewels at the bottom can be seen clearly; once the water grows still, everything reflects accurately. Similarly, when mental waves of worry, memory, and imagination subside, pure awareness shines undisturbed.",
+    "infographic": {
+      "etymologyOrFormulaNe": "योगश्चित्तवृत्तिनिरोधः (योगसूत्र १.२) | ५ वृत्ति: प्रमाण-विपर्यय-विकल्प-निद्रा-स्मृति",
+      "etymologyOrFormulaEn": "Yoga = Cessation of Mental Waves (YS 1.2) | 5 Vrittis (YS 1.6)",
+      "flowStepsNe": [
+        "विषयाकार चित्तवृत्तिको उदय",
+        "अभ्यास र वैराग्यद्वारा निरोध",
+        "द्रष्टाको स्वरूपमा अवस्थान"
+      ],
+      "flowStepsEn": [
+        "Mind assumes object-forms (Vrittis)",
+        "Restraint via practice and detachment",
+        "Seer rests in own nature"
+      ],
+      "contrastNe": "वृत्तिसारूप्य (चित्तवृत्तिसँग एकाकार भएर भड्कने संसारी अवस्था)",
+      "contrastEn": "Vritti-sarupya (Identification with passing mental waves)",
+      "memoryHookNe": "चित्त सरोवर हो र वृत्ति त्यसका ५ छाल हुन्; छाल रोक्नु नै योग (१.२) हो।",
+      "memoryHookEn": "Chitta is the lake, Vrittis are its 5 waves; calming the waves is Yoga (YS 1.2)."
+    }
+  },
+  {
+    "id": "ep705-g13",
+    "courseId": "ep705",
+    "school": "Yoga",
+    "termNe": "पञ्चचित्तभूमि",
+    "termRoman": "Pancha Chitta-Bhumi",
+    "termEn": "Five Planes of Mind",
+    "explanationNe": "चित्तमा सत्व, रज र तम गुणहरूको न्यूनाधिक प्रभावअनुसार उत्पन्न हुने पाँच मानसिक स्तर वा अवस्थाहरूलाई 'पञ्चचित्तभूमि' भनिन्छ, जसको व्याख्या महर्षि व्यासले योगसूत्र १.१ को भाष्यमा गर्नुभएको छ। ती पाँच भूमिहरू क्षिप्त, मूढ, विक्षिप्त, एकाग्र र निरुद्ध हुन्। क्षिप्त भूमि रजोगुणको प्रबलताले अत्यन्त चञ्चल र विषयमुखी हुन्छ भने मूढ भूमि तमोगुणका कारण आलस्य, निद्रा र मोहले ग्रस्त रहन्छ। विक्षिप्त भूमिमा कहिलेकाहीँ एकाग्रता भए पनि पुनः चञ्चलता हाबी हुन्छ।\n\nप्रथम तीन भूमिहरू योग-समाधिका लागि उपयुक्त हुँदैनन्। चतुर्थ 'एकाग्र' भूमिमा सत्वगुण प्रबल भई चित्त एउटै ध्येयमा स्थिर रहन्छ, जसले 'सम्प्रज्ञात समाधि' दिन्छ; र पञ्चम 'निरुद्ध' भूमिमा सबै वृत्तिहरूको निरोध भई 'असम्प्रज्ञात समाधि' र कैवल्य प्राप्त हुन्छ।",
+    "explanationEn": "Expounded by Vyasa in his commentary on Yoga Sutra 1.1, the Pancha Chitta-Bhumi are the five developmental planes or states of the mind resulting from the shifting interplay of Sattva, Rajas, and Tamas. The first three planes are unsuitable for deep Yoga: Kshipta (restless/agitated, dominated by Rajas, jumping between sensory objects), Mudha (dull/stupefied, dominated by Tamas, marked by lethargy, sleep, and delusion), and Vikshipta (distracted, where brief moments of focus are repeatedly overpowered by restlessness).\n\nTrue yogic discipline begins at the fourth plane, Ekagra (one-pointed), where purified Sattva sustains prolonged concentration and yields cognitive absorption (Samprajnata Samadhi). The fifth and highest plane, Niruddha (completely restrained), arrests all mental fluctuations, opening the door to seedless absorption and final liberation.",
+    "exampleNe": "परीक्षाको बेला सामाजिक सञ्जालमा भड्किने मन 'क्षिप्त' हो, पढ्दापढ्दै अल्छी र निद्राले झुल्ने मन 'मूढ' हो, र एकछिन पढेर फेरि मोबाइल हेर्ने मन 'विक्षिप्त' हो। घन्टौँ एउटै विषयमा डुब्नु 'एकाग्र' तथा सबै विचारहरू शान्त भई शून्य-निश्चल हुनु 'निरुद्ध' चित्तभूमि हो।",
+    "exampleEn": "A mind bouncing across social media notifications is Kshipta; a mind heavy with drowsiness and apathy is Mudha; a student focusing for five minutes before getting distracted again is Vikshipta. Sustained immersion in a single subject reflects Ekagra, while complete stillness beyond all thought marks Niruddha.",
+    "infographic": {
+      "etymologyOrFormulaNe": "व्यासभाष्य (योगसूत्र १.१): क्षिप्तं मूढं विक्षिप्तमेकाग्रं निरुद्धमिति",
+      "etymologyOrFormulaEn": "Vyasa on YS 1.1: Kshipta, Mudha, Vikshipta, Ekagra, Niruddha",
+      "flowStepsNe": [
+        "क्षिप्त-मूढ-विक्षिप्त (साधारण/अयोग्य)",
+        "एकाग्र (सत्त्वप्रधान, सम्प्रज्ञात योग)",
+        "निरुद्ध (सर्ववृत्तिनिरोध, असम्प्रज्ञात)"
+      ],
+      "flowStepsEn": [
+        "Restless, dull, distracted (non-yogic)",
+        "Ekagra: one-pointed Sattvic focus",
+        "Niruddha: total stillness of mind"
+      ],
+      "contrastNe": "प्रथम ३ तामस-राजस अयोग्य भूमि बनाम अन्तिम २ सात्त्विक योगभूमि",
+      "contrastEn": "Lower 3 agitated/dull states vs. higher 2 yogic states",
+      "memoryHookNe": "क्रम: क्षिप्त (चञ्चल) → मूढ (सुस्त) → विक्षिप्त (आधा स्थिर) → एकाग्र → निरुद्ध (समाधि)।",
+      "memoryHookEn": "Ladder: Kshipta (wild) → Mudha (dull) → Vikshipta (mixed) → Ekagra (focused) → Niruddha (still)."
+    }
+  },
+  {
+    "id": "ep705-g14",
+    "courseId": "ep705",
+    "school": "Yoga",
+    "termNe": "पञ्चक्लेश",
+    "termRoman": "Panchaklesha",
+    "termEn": "Five Root Afflictions",
+    "explanationNe": "योग दर्शनमा मानव जीवनका समस्त मानसिक सन्ताप, कर्मबन्धन र पुनर्जन्मका मूल कारणका रूपमा रहेका पाँच आधारभूत विकारहरूलाई 'पञ्चक्लेश' भनिन्छ। महर्षि पतञ्जलिले योगसूत्र २.३ मा 'अविद्यास्मितारागद्वेषाभिनिवेशाः क्लेशाः' भनी अविद्या, अस्मिता, राग, द्वेष र अभिनिवेशलाई पाँच क्लेशका रूपमा चिनाउनुभएको छ। सूत्र २.४ अनुसार 'अविद्या' अन्य चारै क्लेशहरूको मूल जननी वा प्रसवभूमि हो—अनित्यमा नित्य, अपवित्रमा पवित्र, दुःखमा सुख र अनात्मामा आत्मा ठान्नु नै अविद्या हो।\n\nअविद्याबाट द्रष्टा र बुद्धिलाई एउटै ठान्ने 'अस्मिता', सुखप्रद वस्तुप्रति आसक्ति 'राग', दुःखप्रद वस्तुप्रति घृणा 'द्वेष' र मृत्युको अकारण भय वा बाँच्ने अन्ध आशक्ति 'अभिनिवेश' उत्पन्न हुन्छन्। क्रियायोग र ध्यानद्वारा यिनलाई दग्धबीज बनाइन्छ।",
+    "explanationEn": "In Patanjali's Yoga Sutras, Panchaklesha refers to the five foundational psychological afflictions that generate suffering, drive karmic actions, and perpetuate rebirth. Listed in Yoga Sutra 2.3, they are Avidya (spiritual ignorance), Asmita (ego-sense), Raga (attachment), Dvesha (aversion), and Abhinivesha (clinging to bodily existence or fear of death). Sutra 2.4 establishes Avidya as the fertile field from which the remaining four spring—defined as mistaking the impermanent for eternal, the impure for pure, suffering for happiness, and the non-self for the true Self.\n\nFrom Avidya arise Asmita (conflating consciousness with the intellect), Raga (craving for pleasure), Dvesha (hatred toward pain), and Abhinivesha (instinctive fear of death). Yoga weakens these afflictions through Kriya Yoga and destroys their latent potency through meditation.",
+    "exampleNe": "आफ्नो शरीर र पदलाई नै शाश्वत ठान्नु 'अविद्या' हो; 'म श्रेष्ठ हुँ' भन्ने अहम् 'अस्मिता' हो; मीठो र प्रशंसाप्रतिको लोभ 'राग' हो; आलोचनाप्रतिको रिस 'द्वेष' हो; र ९० वर्षको वृद्धमा समेत मर्ने डर रहनु 'अभिनिवेश' हो। जसरी भुटेको बीउ उम्रँदैन, त्यसरी नै ध्यानको आगोले क्लेशको शक्ति समाप्त पार्दछ।",
+    "exampleEn": "Believing youth or status will last forever is Avidya; identifying completely with one's title is Asmita; craving praise is Raga; resenting criticism is Dvesha; and the instinctive terror of dying even in extreme old age is Abhinivesha. Just as roasted seeds cannot sprout, meditation renders these afflictions sterile.",
+    "infographic": {
+      "etymologyOrFormulaNe": "योगसूत्र २.३: अविद्या (मूल क्षेत्र) → अस्मिता + राग + द्वेष + अभिनिवेश",
+      "etymologyOrFormulaEn": "YS 2.3–2.4: Avidya (Root) → Asmita, Raga, Dvesha, Abhinivesha",
+      "flowStepsNe": [
+        "अविद्या (विपरीत मिथ्या ज्ञान)",
+        "अस्मिता, राग, द्वेष र मृत्युभय",
+        "क्रियायोग र ध्यानले दग्धबीजभाव"
+      ],
+      "flowStepsEn": [
+        "Avidya: root misconception",
+        "Spawns ego, craving, hate, death-fear",
+        "Weakened and burned by Yoga"
+      ],
+      "contrastNe": "अक्लिष्ट वृत्ति, विवेकख्याति र दग्धबीज क्लेशशून्यता",
+      "contrastEn": "Aklista states and liberated Klesha-free awareness",
+      "memoryHookNe": "क्लेशको रूख: जरा 'अविद्या', हाँगा 'अस्मिता-राग-द्वेष-अभिनिवेश' (यो.सू. २.३)।",
+      "memoryHookEn": "Tree of suffering: Avidya is the root; ego, attachment, aversion, fear of death are branches."
+    }
+  },
+  {
+    "id": "ep705-g15",
+    "courseId": "ep705",
+    "school": "Yoga",
+    "termNe": "क्रियायोग",
+    "termRoman": "Kriya Yoga",
+    "termEn": "Yoga of Practical Purification",
+    "explanationNe": "योगसूत्रको साधनपादको प्रथम सूत्र (२.१) मै पतञ्जलिले 'तपःस्वाध्यायेश्वरप्रणिधानानि क्रियायोगः' भनी तप, स्वाध्याय र ईश्वरप्रणिधानको संयुक्त अभ्यासलाई 'क्रियायोग' नाम दिनुभएको छ। उच्च स्तरको अष्टाङ्ग योग वा समाधिमा प्रवेश गर्नुअघि विक्षिप्त चित्त भएका सामान्य साधकहरूका लागि यो अत्यन्त व्यावहारिक प्रारम्भिक साधना-पद्धति हो। यसमा 'तप' ले शरीर र मनको सहनशीलता तथा इन्द्रिय-संयम, 'स्वाध्याय' ले मोक्षशास्त्रको अध्ययन वा मन्त्रजप र 'ईश्वरप्रणिधान' ले आफ्ना समस्त कर्मफल परम ईश्वरमा समर्पण गर्ने भावलाई जनाउँदछ।\n\nयोगसूत्र २.२ अनुसार क्रियायोगका दुई प्रमुख फल छन्: 'समाधिभावनार्थः' अर्थात् समाधिको अनुकूल भूमिका तयार पार्नु, र 'क्लेशतनूकरणार्थश्च' अर्थात् पञ्चक्लेशहरूको तीव्रतालाई क्षीण वा कमजोर तुल्याउनु।",
+    "explanationEn": "At the very beginning of the Sadhana Pada (Yoga Sutra 2.1), Patanjali introduces Kriya Yoga—literally the 'Yoga of Action'—comprising three integrated practices: Tapas (disciplined austerity and endurance), Svadhyaya (self-reflection and study of sacred scriptures or mantra), and Ishvara-Pranidhana (surrendering the fruits of all actions to Ishvara). Designed especially for active, householder, or distracted practitioners not yet ready for sustained absorption, it bridges everyday life and higher meditative contemplation.\n\nIn Sutra 2.2, Patanjali specifies its twofold purpose: cultivating the inner disposition for Samadhi (samadhi-bhavana) and progressively attenuating the five root afflictions (klesha-tanukarana). Thus, Kriya Yoga acts as the indispensable preparatory purifier that weakens mental impurities before deep meditation begins.",
+    "exampleNe": "ज्यादै हतार र तनावमा रहने व्यक्तिले दैनिक शारीरिक अनुशासन र धैर्य (तप), आत्मचिन्तन तथा दार्शनिक ग्रन्थको अध्ययन (स्वाध्याय) र कर्म गर्दै फलको चिन्ता ईश्वरमा समर्पण (ईश्वरप्रणिधान) गर्नु क्रियायोग हो। फोहोर कपडालाई धुलाइ गर्नुअघि भिजाएर मैलो खुकुलो पारेझैँ क्रियायोगले चित्तका क्लेश खुकुलो बनाउँछ।",
+    "exampleEn": "A busy professional practicing daily physical discipline and patience (Tapas), reflective reading of philosophical texts (Svadhyaya), and performing work without anxiety over outcomes (Ishvara-Pranidhana) is practicing Kriya Yoga. Like soaking stained clothes before scrubbing, it loosens deep-seated mental afflictions before intense meditation.",
+    "infographic": {
+      "etymologyOrFormulaNe": "तपः + स्वाध्याय + ईश्वरप्रणिधान = क्रियायोग (योगसूत्र २.१–२.२)",
+      "etymologyOrFormulaEn": "Tapas + Svadhyaya + Ishvara-Pranidhana = Kriya Yoga (YS 2.1–2.2)",
+      "flowStepsNe": [
+        "तप (अनुशासन), स्वाध्याय र समर्पण",
+        "पञ्चक्लेशको तीव्रता तनूकरण (कमजोर)",
+        "समाधि-भावनाको सुदृढ आधार निर्माण"
+      ],
+      "flowStepsEn": [
+        "Practice austerity, study, and surrender",
+        "Attenuates the five Kleshas",
+        "Prepares mind for Samadhi"
+      ],
+      "contrastNe": "कर्महीन आलस्य वा क्लेश नघटाई सिधै समाधिको प्रयास",
+      "contrastEn": "Passive inertia or attempting Samadhi without purification",
+      "memoryHookNe": "तप-स्वाध्याय-समर्पण नै क्रियायोग (२.१): यसले क्लेश घटाउँछ र समाधि जगाउँछ (२.२)।",
+      "memoryHookEn": "Kriya Yoga (3 steps: Tapas, Svadhyaya, Surrender) weakens Kleshas and builds Samadhi."
+    }
+  },
+  {
+    "id": "ep705-g16",
+    "courseId": "ep705",
+    "school": "Yoga",
+    "termNe": "अष्टाङ्ग योग",
+    "termRoman": "Ashtanga Yoga",
+    "termEn": "Eight-Limbed Path of Yoga",
+    "explanationNe": "अष्टाङ्ग योग महर्षि पतञ्जलिद्वारा योगसूत्र २.२९ मा प्रतिपादित योगसाधनाको पूर्ण, वैज्ञानिक र क्रमिक आठ-अङ्गीय प्रणाली हो, जसले साधकलाई नैतिक शुद्धताबाट चरम आत्मसाक्षात्कारसम्म पुऱ्याउँछ। यसका आठ अङ्गहरू यम (अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह), नियम (शौच, सन्तोष, तप, स्वाध्याय, ईश्वरप्रणिधान), आसन (स्थिरसुखमासनम्), प्राणायाम (श्वास-प्रश्वासको नियमन) र प्रत्याहार (इन्द्रियलाई विषयबाट अन्तर्मुखी बनाउनु) गरी पाँच 'बहिरङ्ग' साधन तथा धारणा, ध्यान र समाधि गरी तीन 'अन्तरङ्ग' साधनमा विभक्त छन्।\n\nयोगसूत्र २.२८ अनुसार योगाङ्गहरूको निरन्तर अनुष्ठानले चित्तको अशुद्धि नष्ट भई 'विवेकख्याति' सम्मको ज्ञानदीप्ति प्रकाशित हुन्छ। अतः अष्टाङ्ग योग शरीर, प्राण, नैतिकता र चेतनाको समग्र अनुशासन हो।",
+    "explanationEn": "Ashtanga Yoga, codified by Patanjali in Yoga Sutra 2.29, is the comprehensive eight-limbed practical pathway leading from ethical discipline to supreme realization. The first five limbs—Yama (universal ethical restraints: non-violence, truthfulness, non-stealing, continence, non-possessiveness), Niyama (personal observances: purity, contentment, austerity, self-study, surrender), Asana (steady, comfortable posture), Pranayama (breath regulation), and Pratyahara (sensory withdrawal)—are termed external aids (bahiranga). The final three—Dharana (concentration), Dhyana (meditation), and Samadhi (absorption)—constitute the internal aids (antaranga).\n\nAs stated in Sutra 2.28, sustained practice of these limbs burns away mental impurities, kindling the light of wisdom that culminates in discriminative discernment. Rather than mere physical exercise, Ashtanga Yoga harmonizes conduct, physiology, and consciousness.",
+    "exampleNe": "एउटा आठ तलाको पक्की भवन बनाउँदा पहिले जग (यम-नियम), त्यसपछि भित्ता र खम्बा (आसन-प्राणायाम-प्रत्याहार) र अन्तमा छत वा शिखर (धारणा-ध्यान-समाधि) बनाइन्छ। जस्तो अहिंसा र सत्यको नैतिक जगबिना केवल आसन वा प्राणायामले मात्र पूर्ण आध्यात्मिक शान्ति प्राप्त हुँदैन।",
+    "exampleEn": "Constructing an eight-story building requires laying a solid moral foundation (Yama and Niyama), erecting sturdy walls (Asana, Pranayama, Pratyahara), and finally completing the upper dome (Dharana, Dhyana, Samadhi). Performing physical postures without ethical integrity yields fitness, not spiritual liberation.",
+    "infographic": {
+      "etymologyOrFormulaNe": "योगसूत्र २.२९: बहिरङ्ग (यम-नियम-आसन-प्राणायाम-प्रत्याहार) + अन्तरङ्ग (धारणा-ध्यान-समाधि)",
+      "etymologyOrFormulaEn": "YS 2.29: 5 External (Yama to Pratyahara) + 3 Internal (Dharana to Samadhi)",
+      "flowStepsNe": [
+        "यम-नियम (नैतिक र वैयक्तिक शुद्धता)",
+        "आसन-प्राणायाम-प्रत्याहार (देह/इन्द्रिय नियमन)",
+        "धारणा-ध्यान-समाधि (संयम र विवेकोदय)"
+      ],
+      "flowStepsEn": [
+        "Ethics & discipline (Yama, Niyama)",
+        "Body, breath & sense withdrawal",
+        "Concentration, meditation & absorption"
+      ],
+      "contrastNe": "हठयोगको केवल शारीरिक क्रिया वा अनियन्त्रित तार्किक चिन्तन",
+      "contrastEn": "Purely physical fitness or unrestrained intellectualism",
+      "memoryHookNe": "५ बहिरङ्ग (यम-नियम-आसन-प्राणायाम-प्रत्याहार) + ३ अन्तरङ्ग (धारणा-ध्यान-समाधि) = अष्टाङ्ग योग।",
+      "memoryHookEn": "5 outer limbs prepare body and ethics; 3 inner limbs master consciousness."
+    }
+  },
+  {
+    "id": "ep705-g17",
+    "courseId": "ep705",
+    "school": "Yoga",
+    "termNe": "संयम",
+    "termRoman": "Samyama",
+    "termEn": "Integrated Concentration, Meditation & Absorption",
+    "explanationNe": "योग दर्शनको विभूतिपाद (योगसूत्र ३.४) मा महर्षि पतञ्जलिले 'त्रयमेकत्र संयमः' भनी धारणा, ध्यान र समाधि—यी तीनै अन्तरङ्ग अङ्गहरूको एउटै ध्येय वस्तुमा हुने एकीकृत अभ्यासलाई 'संयम' भन्नुभएको छ। देशबन्ध अर्थात् चित्तलाई कुनै एक बिन्दुमा बाँध्नु 'धारणा' (३.१), त्यहाँ प्रवाहित विचारको अटुट एकतानता 'ध्यान' (३.२) र ध्याता-ध्यानको भेद हराई केवल ध्येय मात्र स्फुरित हुनु 'समाधि' (३.३) हो। जब यी तीन अवस्था एउटै आलम्बनमा क्रमशः एकीकृत हुन्छन्, तब त्यसलाई संयम भनिन्छ।\n\nयोगसूत्र ३.५ अनुसार संयमको सिद्धिबाट 'प्रज्ञालोक' अर्थात् उच्च सूक्ष्म ज्ञानको प्रकाश प्राप्त हुन्छ। यद्यपि संयमका माध्यमबाट विभूति (सिद्धि) हरू प्राप्त भए तापनि ती निर्बीज समाधि वा कैवल्यको तुलनामा बहिरङ्ग नै मानिन्छन्।",
+    "explanationEn": "In the Vibhuti Pada (Yoga Sutra 3.4), Patanjali defines Samyama with the terse phrase 'trayam ekatra samyamah'—the unified application of the three internal limbs (Dharana, Dhyana, and Samadhi) upon a single object of contemplation. Dharana (3.1) binds attention to one locus; Dhyana (3.2) sustains an unbroken stream of cognition toward that object; and Samadhi (3.3) dissolves the subject-object split so that only the essence of the object shines forth. When these three unfold seamlessly in sequence on one target, they constitute Samyama.\n\nAccording to Sutra 3.5, mastering Samyama awakens prajnaloka, the radiant light of intuitive insight. Although Samyama yields extraordinary yogic powers (vibhutis) detailed in Chapter 3, Patanjali warns that these remain external obstacles relative to seedless liberation.",
+    "exampleNe": "घडामा पानी खन्याउँदा सुरुमा थोपा-थोपा खस्नु (धारणा), त्यसपछि नटुटी तेलको धाराजस्तै झर्नु (ध्यान) र अन्ततः भाँडो पानीमै विलीन भएझैँ देखिनु (समाधि) जस्तै एउटै लक्ष्यमा तीनै चरणको संयुक्त प्रवाह नै संयम हो। दीपको प्रकाशमा अँध्यारो कोठाको सूक्ष्म वस्तु देखिएझैँ संयमबाट गुप्त सत्य स्पष्ट हुन्छ।",
+    "exampleEn": "Pouring oil from one vessel to another begins with isolated drops (Dharana), settles into an unbroken golden stream (Dhyana), and finally blends into stillness within the receiving bowl (Samadhi)—all three converging on one focus is Samyama. Like shining a focused beam into a dark room, Samyama reveals hidden layers of any object.",
+    "infographic": {
+      "etymologyOrFormulaNe": "त्रयमेकत्र संयमः (योगसूत्र ३.४) = धारणा + ध्यान + समाधि (एउटै ध्येयमा)",
+      "etymologyOrFormulaEn": "Samyama = Dharana + Dhyana + Samadhi on one target (YS 3.4)",
+      "flowStepsNe": [
+        "धारणा: एक बिन्दुमा चित्त बाँध्नु",
+        "ध्यान: अटुट प्रवाहरूप एकतानता",
+        "समाधि: ध्येयमात्रको प्रकाश (प्रज्ञालोक)"
+      ],
+      "flowStepsEn": [
+        "Dharana: fixing mind on one point",
+        "Dhyana: unbroken stream of awareness",
+        "Samadhi: pure absorption & insight"
+      ],
+      "contrastNe": "पाँच बहिरङ्ग अङ्ग (यमदेखि प्रत्याहार) र निर्बीज असम्प्रज्ञात समाधि",
+      "contrastEn": "Five external limbs and ultimate objectless Nirbija Samadhi",
+      "memoryHookNe": "३.१ (धारणा) + ३.२ (ध्यान) + ३.३ (समाधि) एकै ठाउँमा मिल्नु = ३.४ संयम।",
+      "memoryHookEn": "3-in-1 formula (YS 3.4): Dharana + Dhyana + Samadhi on a single object = Samyama."
+    }
+  },
+  {
+    "id": "ep705-g18",
+    "courseId": "ep705",
+    "school": "Yoga",
+    "termNe": "सबीज र निर्बीज समाधि",
+    "termRoman": "Sabija & Nirbija Samadhi",
+    "termEn": "Seeded & Seedless Absorption",
+    "explanationNe": "योग दर्शनमा समाधिका दुई मुख्य स्तर—सबीज (सम्प्रज्ञात) र निर्बीज (असम्प्रज्ञात) समाधिको सूक्ष्म वर्णन गरिएको छ। योगसूत्र १.४६ मा पतञ्जलिले वितर्क, विचार, आनन्द र अस्मितानुगत समापत्तिहरूलाई 'सबीज समाधि' भन्नुभएको छ। यस अवस्थामा चित्त कुनै स्थूल वा सूक्ष्म आलम्बन (बीज) मा पूर्ण एकाग्र त रहन्छ, तर अज्ञान र कर्मसंस्कारका सूक्ष्म बीजहरू पूर्णतः नष्ट भइसकेका हुँदैनन्, जसले गर्दा पुनः व्युत्थान वा वृत्ति उठ्ने सम्भावना बाँकी रहन्छ।\n\nजब परवैराग्यको अभ्यासद्वारा यो सात्विक आलम्बन र ज्ञानको बीउसमेत निरोध हुन्छ (योगसूत्र १.५१: तस्यापि निरोधे सर्वनिरोधान्निर्बीजः समाधिः), तब 'निर्बीज समाधि' प्राप्त हुन्छ। यहाँ कुनै आलम्बन वा संस्कारको बीज बाँकी नरहने हुँदा यहीँबाट पुरुषको स्थायी कैवल्य सिद्ध हुन्छ।",
+    "explanationEn": "Patanjali distinguishes two culminating levels of yogic absorption in the Samadhi Pada: Sabija (seeded) and Nirbija (seedless) Samadhi. Defined in Yoga Sutra 1.46, Sabija Samadhi (aligned with Samprajnata) still rests upon an objective support or 'seed'—whether gross elements, subtle essences, bliss, or pure I-ness. Though deep meditative insight is achieved, latent karmic impressions (samskaras) remain unburned, leaving open the possibility of returning to ordinary distraction.\n\nWhen supreme detachment (para-vairagya) arrests even this finest cognitive support and burns away all remaining latent impressions, Nirbija Samadhi (Asamprajnata) dawns (Sutra 1.51). Completely devoid of object-seeds or mental ripples, this seedless absorption permanently extinguishes rebirth and secures absolute Kaivalya.",
+    "exampleNe": "सबीज समाधि खल्तीमा मकैको बीउ बोकेर सुतेजस्तै हो—बीउ सुरक्षित छ र अनुकूल पानी पाए फेरि उम्रन सक्छ। तर भुटिएको बीउ कहिल्यै नउम्रेझैँ निर्बीज समाधिमा अविद्या र कर्मका सम्पूर्ण संस्कार-बीज डढेर नष्ट हुन्छन्, जसले पुनर्जन्म वा चञ्चलता फेरि कहिल्यै फर्कन दिँदैन।",
+    "exampleEn": "Sabija Samadhi resembles storing viable corn seeds in a jar—they look quiet, yet can still sprout when conditions return. In contrast, Nirbija Samadhi resembles roasting those seeds in fire so they can never germinate again, permanently ending all latent mental impressions and future cycles of rebirth.",
+    "infographic": {
+      "etymologyOrFormulaNe": "सबीज (१.४६: आलम्बनसहित) → परवैराग्य → निर्बीज (१.५१: सर्वनिरोध)",
+      "etymologyOrFormulaEn": "Sabija (YS 1.46: with support) → Supreme Detachment → Nirbija (YS 1.51)",
+      "flowStepsNe": [
+        "सबीज: ध्येय आलम्बन र सूक्ष्म संस्कार",
+        "परवैराग्यद्वारा समाधि-वृत्तिको पनि त्याग",
+        "निर्बीज: सर्वसंस्कारक्षय र कैवल्य"
+      ],
+      "flowStepsEn": [
+        "Sabija: absorption on subtle object",
+        "Para-vairagya transcends cognitive support",
+        "Nirbija: all latent seeds dissolved"
+      ],
+      "contrastNe": "सबीज (संस्कार बाँकी/सापेक्ष) बनाम निर्बीज (संस्कारशून्य/निरपेक्ष)",
+      "contrastEn": "Sabija (object-dependent, latent seeds remain) vs. Nirbija (seedless, final)",
+      "memoryHookNe": "सबीजमा आलम्बन र संस्कारको 'बीउ' बाँकी रहन्छ (१.४६); निर्बीजमा त्यो बीउ पनि निरोध हुन्छ (१.५१)।",
+      "memoryHookEn": "Sabija still holds an object-seed (1.46); Nirbija burns every seed through total cessation (1.51)."
+    }
+  },
+  {
+    "id": "ep705-g19",
+    "courseId": "ep705",
+    "school": "Yoga",
+    "termNe": "ईश्वरप्रणिधान",
+    "termRoman": "Ishvara-Pranidhana",
+    "termEn": "Devotion to Special Purusha (26th Tattva)",
+    "explanationNe": "योग दर्शनमा 'ईश्वरप्रणिधान' केवल भावनात्मक पूजा नभई क्लेश, कर्म, विपाक र आशयबाट सदा अछुतो रहेका 'पुरुषविशेष' अर्थात् २६औँ तत्त्व ईश्वरप्रति विशेष भक्ति, ध्यान र कर्मफल-समर्पण हो। योगसूत्र १.२३ मा पतञ्जलिले समाधि प्राप्तिको प्रत्यक्ष वैकल्पिक मार्गका रूपमा 'ईश्वरप्रणिधानाद्वा' भनी यसको महिमा बताउनुभएको छ, र सूत्र १.२४ मा ईश्वरलाई अन्य बद्ध वा मुक्त पुरुषभन्दा भिन्न सर्वज्ञ, सृष्टिको आदिगुरु र 'प्रणव' (ॐ) वाचक परम चेतन तत्त्वका रूपमा परिभाषित गर्नुभएको छ।\n\nनिरीश्वरवादी साङ्ख्यको २५ तत्त्वको तुलनामा योगले ईश्वरलाई २६औँ तत्त्व मानेर 'सेश्वर साङ्ख्य' को स्वरूप ग्रहण गर्दछ। ईश्वरप्रणिधान क्रियायोग (२.१) र नियम (२.३२) दुवैमा समावेश भई साधकको अहङ्कार गलाउन र शीघ्र समाधि दिलाउन सहायक हुन्छ।",
+    "explanationEn": "In Yoga philosophy, Ishvara-Pranidhana denotes devout contemplation and complete surrender of one's actions to Ishvara—the 26th principle added by Patanjali to Sankhya's twenty-five Tattvas, earning Yoga the title Seshvara Sankhya (theistic Sankhya). Defined in Yoga Sutra 1.24, Ishvara is not a creator god out of nothing, but a unique, eternally free Purusha (Purusha-vishesha) untouched by afflictions, karma, karmic fruition, or latent impressions—the omniscient primordial teacher signified by the sacred syllable Om (Pranava).\n\nPresented in Sutra 1.23 as an immediate shortcut to Samadhi, and also included in both Kriya Yoga (2.1) and Niyama (2.32), Ishvara-Pranidhana dissolves personal ego and hastens mental stillness by removing the burden of anxious doership.",
+    "exampleNe": "एउटा अनुभवी नाविकले हावा र समुद्रको नियमअनुसार डुङ्गा खियाए पनि परिणामको चिन्ता नगरी यात्राको भार ईश्वरमा छोडेजस्तै, साधकले कर्तव्य निष्ठापूर्वक गरेर अहङ्कार त्याग्नु ईश्वरप्रणिधान हो। जसरी गहिरो अँध्यारोमा हिँड्दा सधैँ उज्यालोमा रहने मार्गदर्शकको सहारा लिइन्छ, त्यसरी नै अक्लिष्ट ईश्वरको ध्यानले समाधि सहज बनाउँछ।",
+    "exampleEn": "Like a skilled sailor rowing diligently while entrusting the ocean's storms to a higher order, a yogi performs duties sincerely while surrendering ego-driven anxiety to Ishvara. Guided by an eternally unclouded witness represented by Om, the practitioner attains mental clarity much faster than through solitary willpower alone.",
+    "infographic": {
+      "etymologyOrFormulaNe": "पुरुषविशेष ईश्वरः (योगसूत्र १.२४) | वाचकः प्रणवः (१.२७) | २६औँ तत्त्व",
+      "etymologyOrFormulaEn": "Ishvara = Special Purusha (YS 1.24) | Symbol: Om (1.27) | 26th Tattva",
+      "flowStepsNe": [
+        "क्लेश-कर्मरहित २६औँ तत्त्व ईश्वर",
+        "प्रणव (ॐ) जप र अर्थभावन",
+        "अहङ्कार लय भई समाधिलाभ (१.२३)"
+      ],
+      "flowStepsEn": [
+        "26th Tattva untouched by Klesha/Karma",
+        "Contemplation of Om and surrender",
+        "Dissolves ego, hastens Samadhi (1.23)"
+      ],
+      "contrastNe": "कपिलको निरीश्वरवादी साङ्ख्य (२५ तत्त्वमा सीमित)",
+      "contrastEn": "Classical non-theistic Sankhya (25 Tattvas without Ishvara)",
+      "memoryHookNe": "साङ्ख्य (२५ तत्त्व) + ईश्वर (२६औँ तत्त्व, यो.सू. १.२४) = सेश्वर साङ्ख्य (योग); माध्यम = प्रणव (ॐ)।",
+      "memoryHookEn": "Sankhya (25) + Ishvara (26th Tattva, YS 1.24) = Yoga; shortcut to Samadhi via Om."
+    }
+  },
+  {
+    "id": "ep705-g20",
+    "courseId": "ep705",
+    "school": "Comparative",
+    "termNe": "समानतन्त्र",
+    "termRoman": "Samanatantra",
+    "termEn": "Allied / Sister Philosophical Systems",
+    "explanationNe": "भारतीय आस्तिक षड्दर्शन परम्परामा दुई स्वतन्त्र तर समान तत्त्वमीमांसीय आधार, लक्ष्य र प्रमाणशास्त्रमा सहमत रहेका दर्शनयुगललाई 'समानतन्त्र' भनिन्छ, जसमा साङ्ख्य र योग सर्वाधिक प्रसिद्ध युगल हुन्। साङ्ख्यलाई सैद्धान्तिक पक्ष र योगलाई त्यसैको व्यावहारिक साधना-पक्ष मानिन्छ; त्यसैले योगदर्शनलाई 'साङ्ख्यप्रवचन' वा 'सेश्वर साङ्ख्य' पनि भनिन्छ। श्रीमद्भगवद्गीता (५.४–५) मा समेत 'एकं साङ्ख्यं च योगं च यः पश्यति स पश्यति' भनी दुवैको मूल उद्देश्य एकै भएको स्पष्ट पारिएको छ।\n\nसमानतन्त्र भए पनि यी दुईमा केही सूक्ष्म भिन्नता छन्: साङ्ख्य निरीश्वरवादी (२५ तत्त्व), ज्ञानमार्गप्रधान र एकीकृत अन्तःकरणभन्दा पृथक् २५ तत्त्वको विवेचन गर्दछ भने योग सेश्वरवादी (२६ तत्त्व), साधनामार्गप्रधान र चित्तवृत्तिको निरोधमा केन्द्रित रहन्छ।",
+    "explanationEn": "In classical Indian philosophy, Samanatantra refers to a pair of allied or sister philosophical systems that share a common metaphysical foundation, epistemology, and ultimate soteriological goal—most preeminently Sankhya and Yoga. Within this partnership, Sankhya provides the rational, theoretical ontology of twenty-five principles, while Yoga supplies the practical, psychological discipline for realizing that truth directly; hence Yoga is traditionally revered as Seshvara Sankhya or Sankhya-pravachana. Even the Bhagavad Gita (5.4–5) affirms that the wise see Sankhya and Yoga as essentially one.\n\nDespite their deep unity—accepting dualism of Prakriti and Purusha, Satkaryavada, and Kaivalya—they differ in emphasis: Sankhya is non-theistic (25 Tattvas) and prioritizes intellectual discernment, whereas Yoga introduces Ishvara as a 26th Tattva and prioritizes ethical-meditative mastery of Chitta.",
+    "exampleNe": "समानतन्त्र साङ्ख्य र योगको सम्बन्ध चिकित्साशास्त्रको सिद्धान्त (थ्योरी) र शल्यक्रिया वा उपचार विधि (प्र्याक्टिकल) जस्तै हो—एउटाले रोग र शरीरको बनोट बुझाउँछ भने अर्कोले औषधि र अभ्यासद्वारा निको पार्दछ। जसरी एउटै गाडीका दुई समानान्तर पाङ्ग्राहरू सँगै घुमेर गन्तव्यमा पुऱ्याउँछन्, त्यसरी नै साङ्ख्यको विवेक र योगको समाधिले साधकलाई कैवल्यमा पुऱ्याउँछन्।",
+    "exampleEn": "The Samanatantra relationship between Sankhya and Yoga resembles medical anatomy and clinical therapy: Sankhya maps the structure of consciousness and nature theoretically, while Yoga prescribes the disciplined regimen to heal suffering in practice. Like two parallel tracks guiding a single train, analytical discernment and meditative absorption converge on the same destination of Kaivalya.",
+    "infographic": {
+      "etymologyOrFormulaNe": "समान + तन्त्र = समान सिद्धान्त भएका युगल दर्शन (साङ्ख्य = सिद्धान्त, योग = व्यवहार)",
+      "etymologyOrFormulaEn": "Samanatantra = Sister Systems | Sankhya (Theory) + Yoga (Practice)",
+      "flowStepsNe": [
+        "साझा आधार: द्वैत, सत्कार्यवाद, कैवल्य",
+        "साङ्ख्य: २५ तत्त्व (निरीश्वर ज्ञानमार्ग)",
+        "योग: २६ तत्त्व (सेश्वर साधनामार्ग)"
+      ],
+      "flowStepsEn": [
+        "Shared base: dualism, Satkaryavada, Kaivalya",
+        "Sankhya: 25 Tattvas (rational analysis)",
+        "Yoga: 26 Tattvas (meditative practice)"
+      ],
+      "contrastNe": "परस्पर विरोधी दर्शन (जस्तै: अद्वैत वेदान्त र चार्वाक भौतिकवाद)",
+      "contrastEn": "Mutually opposed schools (e.g., Advaita Vedanta vs. Carvaka)",
+      "memoryHookNe": "साङ्ख्य र योग एउटै सिक्काका दुई पाटा (समानतन्त्र) हुन्: साङ्ख्य आँखा हो, योग खुट्टा (२५ vs २६ तत्त्व)।",
+      "memoryHookEn": "Sankhya and Yoga are Samanatantra twins: Sankhya is the eye (25 Tattvas), Yoga is the walk (26)."
+    }
+  }
+]

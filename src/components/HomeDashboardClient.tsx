@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import {
   ArrowRight,
+  BookA,
   BookOpen,
   CheckCircle2,
   Clock,
@@ -126,6 +127,13 @@ export function HomeDashboardClient({
             >
               <GraduationCap className="w-4 h-4" />{" "}
               {isEn ? "Flashcards & 180-Min Clock" : "फ्ल्याशकार्ड र १८०-मि. घडी"}
+            </Link>
+            <Link
+              href="/glossary"
+              className="px-4 py-2.5 rounded-xl bg-teal-400 hover:bg-teal-300 text-slate-950 font-extrabold text-xs sm:text-sm inline-flex items-center gap-1.5 shadow-sm transition-colors"
+            >
+              <BookA className="w-4 h-4" />{" "}
+              {isEn ? "Glossary (100 Terms)" : "पारिभाषिक शब्दकोश (१०० शब्द)"}
             </Link>
             <Link
               href="/shlokas"

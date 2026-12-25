@@ -19,6 +19,11 @@ import ep707SyllabusEnRaw from "@/data/en/syllabus/ep707.json";
 import ep708SyllabusEnRaw from "@/data/en/syllabus/ep708.json";
 import shlokasRaw from "@/data/shlokas.json";
 import shlokasMetaEnRaw from "@/data/en/shlokas_meta.json";
+import ep705GlossaryRaw from "@/data/glossary/ep705.json";
+import ep706GlossaryRaw from "@/data/glossary/ep706.json";
+import ep707GlossaryRaw from "@/data/glossary/ep707.json";
+import ep708GlossaryRaw from "@/data/glossary/ep708.json";
+import ep709GlossaryRaw from "@/data/glossary/ep709.json";
 import { CHEATING_CODES } from "@/data/cheating_codes";
 import { CHEATING_CODES_EN } from "@/data/en/cheating_codes_en";
 import type {
@@ -27,6 +32,7 @@ import type {
   CourseId,
   CourseSyllabusData,
   DatasetManifest,
+  GlossaryEntry,
   ShlokaEntry,
 } from "@/types/mphil";
 
@@ -139,9 +145,17 @@ export function getCheatingCodeEnById(id: string): CourseCheatingCode | undefine
   return undefined;
 }
 
+export const ALL_GLOSSARY: GlossaryEntry[] = [
+  ...(ep705GlossaryRaw as GlossaryEntry[]),
+  ...(ep706GlossaryRaw as GlossaryEntry[]),
+  ...(ep707GlossaryRaw as GlossaryEntry[]),
+  ...(ep708GlossaryRaw as GlossaryEntry[]),
+  ...(ep709GlossaryRaw as GlossaryEntry[]),
+];
+
 export interface SearchHit {
   id: string;
-  kind: "topic" | "shloka" | "syllabus" | "cheat";
+  kind: "topic" | "shloka" | "syllabus" | "cheat" | "glossary";
   courseId: CourseId;
   courseCode: string;
   title: string;
@@ -252,6 +266,19 @@ export function buildSearchIndex(): SearchHit[] {
       snippet: `${s.verse} • ${s.nepaliMeaning.slice(0, 110)}`,
       enSnippet: `${s.verse} • ${s.englishTranslation.slice(0, 110)}`,
       href: `/shlokas#${s.id}`,
+    });
+  }
+  for (const g of ALL_GLOSSARY) {
+    hits.push({
+      id: g.id,
+      kind: "glossary",
+      courseId: g.courseId,
+      courseCode: `${g.courseId.toUpperCase().replace("EP", "EP ")} • ${g.school}`,
+      title: `${g.termNe} (${g.termRoman})`,
+      enTitle: `${g.termRoman} — ${g.termEn} (${g.termNe})`,
+      snippet: `${g.infographic.memoryHookNe} • ${g.explanationNe.slice(0, 110)}`,
+      enSnippet: `${g.infographic.memoryHookEn} • ${g.explanationEn.slice(0, 110)}`,
+      href: `/glossary#${g.id}`,
     });
   }
   return hits;
