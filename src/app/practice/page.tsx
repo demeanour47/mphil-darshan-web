@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ALL_COURSES } from "@/lib/data";
+import { ALL_COURSES, ALL_COURSES_EN } from "@/lib/data";
 import { PracticeClient } from "@/components/PracticeClient";
 
 export const metadata: Metadata = {
@@ -9,5 +9,5 @@ export const metadata: Metadata = {
 };
 
 export default function PracticePage() {
-  return <PracticeClient courses={ALL_COURSES} />;
+  return <PracticeClient courses={ALL_COURSES} coursesEn={ALL_COURSES_EN} />;
 }

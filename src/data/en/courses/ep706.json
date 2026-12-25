@@ -1,0 +1,1311 @@
+{
+  "id": "ep706",
+  "code": "EP 706",
+  "codeNp": "प्रा. द. ७०६",
+  "titleEn": "Vaisheshika and Nyaya Philosophy",
+  "titleNp": "न्याय र वैशेषिक दर्शन",
+  "shortName": "Nyaya-Vaisheshika",
+  "subtitle": "Seven Categories (Sapta Padartha), Atomism (Paramanuvada), Pilupaka vs. Pindapaka, 16 Nyaya Categories, Five-Membered Syllogism (Panchavayava Anumana), and 2082 Question Bank",
+  "professor": "Central Department of Philosophy",
+  "credits": "3 Credits / 100 Full Marks (60 Final + 40 Internal)",
+  "hoursBreakdown": "Nyaya (18 hrs) + Vaisheshika (18 hrs) + Comparative (12 hrs) = 48 Hours",
+  "defaultLang": "en",
+  "accentColor": "emerald",
+  "badgeGradient": "from-emerald-500 to-teal-600",
+  "keyHighlights": [
+    "Vaisheshika's 7 Categories (6 Positive Categories / Bhava + 4 Non-existence / Abhava), 9 Substances (Dravya), and 24 Qualities (Guna)",
+    "Atomistic Creation Sequence (Paramanuvada) and the Pilupaka vs. Pindapaka Debate",
+    "Nyaya's 16 Categories (Padartha), 12 Objects of Knowledge (Prameya), Five-Membered Syllogism (Panchavayava Anumana), and 5 Fallacies (Hetvabhasa)",
+    "Classical vs. Navya-Nyaya and Allied Systems (Samanatantra) Analysis (30 Q&As)"
+  ],
+  "sections": [
+    {
+      "id": "ep706-sec-1",
+      "title": "Section 1: Specialized Questions and Answers on Vaisheshika Philosophy",
+      "kind": "professor_qa",
+      "topicIds": [
+        "ep706-t-1",
+        "ep706-t-2",
+        "ep706-t-3",
+        "ep706-t-4",
+        "ep706-t-5",
+        "ep706-t-6",
+        "ep706-t-7",
+        "ep706-t-8",
+        "ep706-t-9",
+        "ep706-t-10",
+        "ep706-t-11",
+        "ep706-t-12",
+        "ep706-t-13",
+        "ep706-t-14"
+      ]
+    },
+    {
+      "id": "ep706-sec-2",
+      "title": "Section 2: Comparative Discourse on Nyaya and Vaisheshika Philosophy",
+      "kind": "comparative",
+      "topicIds": [
+        "ep706-t-15",
+        "ep706-t-16",
+        "ep706-t-17"
+      ]
+    },
+    {
+      "id": "ep706-sec-3",
+      "title": "Section 3: Final Exam 2082: Answers Based on the Question Bank",
+      "kind": "question_bank_2082",
+      "topicIds": [
+        "ep706-t-18",
+        "ep706-t-19",
+        "ep706-t-20",
+        "ep706-t-21",
+        "ep706-t-22",
+        "ep706-t-23",
+        "ep706-t-24",
+        "ep706-t-25",
+        "ep706-t-26",
+        "ep706-t-27",
+        "ep706-t-28",
+        "ep706-t-29",
+        "ep706-t-30"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "ep706-t-1",
+      "courseId": "ep706",
+      "order": 1,
+      "sectionId": "ep706-sec-1",
+      "sectionTitle": "Section 1: Specialized Questions and Answers on Vaisheshika Philosophy",
+      "kind": "professor_qa",
+      "title": "Question 1: What are the methodological procedures (Pravrittis) propounded in Vaisheshika philosophy, and what are their distinctive features? Discuss with examples.",
+      "paragraphs": [
+        {
+          "text": "In the Eastern philosophical tradition, Vaisheshika philosophy is recognized as an ancient orthodox (Astika) system that offers a realist, objective, and scientific analysis of creation. Propounded by Sage Kanada, the primary aim of this philosophy is to conduct an ontological investigation of all known and knowable categories of reality (Padarthas) in the world and thereby liberate human life from suffering, attaining the highest good (Nihshreyasa). However, presenting any serious philosophical subject in a merely emotional or unsystematic manner can create confusion for the reader. Therefore, like its allied system (Samanatantra) Nyaya philosophy, Vaisheshika philosophy also adopts three main classical procedures (Pravrittis) or systematic stages to expound categories in an orderly, logical, and authoritative manner. Those three procedures are: Enumeration (Uddesha), Definition (Lakshana), and Critical Examination (Pariksha).",
+          "boldSegments": []
+        },
+        {
+          "text": "Among these three procedures, the first and foundational stage is Enumeration (Uddesha). According to Keshava Mishra's Tarkabhasha and Vatsyayana's Nyayabhashya, Uddesha is simply indicating or mentioning an object or category merely by its name (uddeshastu namamatrena vastusankirtanam). When introducing any treatise (Shastra), it is necessary first to provide the reader or student with a clear list of the subjects to be studied. For example, indicating at the very beginning of Vaisheshika philosophy that all knowable subjects in the world fall into seven categories (Padarthas)—Substance (Dravya), Quality (Guna), Action (Karma), Universal (Samanya), Particularity (Vishesha), Inherence (Samavaya), and Non-existence (Abhava)—is itself Uddesha. Similarly, naming the nine substances—Earth (Prithivi), Water (Jala), Fire (Tejas), Air (Vayu), Ether (Akasha), Time (Kala), Space (Dik), Self (Atman), and Mind (Manas)—is also Uddesha. If Uddesha is not carried out first, it remains uncertain which objects are to be defined and what is to be examined; therefore, the role of Uddesha is considered paramount in establishing a philosophical treatise.",
+          "boldSegments": []
+        },
+        {
+          "text": "Once names are specified through Uddesha, Definition (Lakshana) comes in the second stage. Merely naming something does not make clear its actual nature or how it differs from other things; for instance, simply saying 'Earth' does not clarify how it is distinct from water or ether. Therefore, Lakshana is stating the unique distinguishing property (Asadharana Dharma) or specific definition that separates the enumerated categories from other similar or dissimilar entities (asadharana-dharmavachanam lakshanam). For example, after enumerating Earth, identifying it as 'the substance possessed of odor' (gandhavati prithivi)—that is, the substance that serves as the inherent cause (Samavayi Karana) of the quality of odor—is its Lakshana. Likewise, defining Substance as 'that which possesses action and quality and is an inherent cause' (kriyagunavat samavayikaranamiti dravyalakshanam)—meaning the entity that serves as the substratum of qualities and actions and as the inherent cause of effects—is the Lakshana of Substance.",
+          "boldSegments": []
+        },
+        {
+          "text": "A major classical feature of Lakshana is that a valid definition must always be free from three logical defects (Doshas): Under-coverage (Avyapti), Over-coverage (Ativyapti), and Impossibility (Asambhava). If a given definition applies only to some instances of the target class (Lakshya) and fails to cover the rest, that is the defect of Under-coverage (Avyapti Dosha)—for example, saying 'that which is brown-red in color is a cow,' because this does not apply to white or black cows. If the definition extends beyond the target class to non-target entities (Alakshya), that is the defect of Over-coverage (Ativyapti Dosha)—for example, saying 'that which has horns is a cow,' because buffaloes and goats also have horns. And if the defining mark is never found in any instance of the target class, that is the defect of Impossibility (Asambhava Dosha)—for example, saying 'that which has a single undivided hoof is a cow.' Accordingly, the Vaisheshika masters exercised extreme care to avoid these three defects when formulating the definition of every category.",
+          "boldSegments": []
+        },
+        {
+          "text": "The third and final stage after this is Critical Examination (Pariksha). Pariksha is the rigorous investigation of the reality, logical consistency, and dialectical validity of the categories defined by Lakshana—examining whether the defined object actually conforms to its definition or not (lakshitasya yathalakshanamupapadyate na veti vicharah pariksha). In other words, Pariksha is a reasoned debate between the opponent's objection (Purvapaksha) and the proponent's resolution (Uttarapaksha) to test whether the definition given in the treatise stands up to the test of empirical experience and valid means of knowledge (Pramana). For example, after defining Earth as 'possessed of odor' (gandhavati prithivi), an opponent may raise the objection: 'No odor is directly perceived in a fresh stone, sand, or pure gold, so how can they be Earth?' Examining this objection, the Vaisheshika masters resolve it by explaining that odor exists in stones or metals in an unmanifest or subtle state, which can be perceived when they are heated or rubbed.",
+          "boldSegments": []
+        },
+        {
+          "text": "Taken as a whole, this threefold procedure (Trividha Pravritti) of Uddesha, Lakshana, and Pariksha has established Vaisheshika philosophy not as mere religious belief or speculative storytelling, but as a rigorous, scientific, and analytical system of knowledge. Uddesha determines the scope of the subject matter, Lakshana provides its specific identity, and Pariksha resolves doubts and establishes truth. Because of this scientific methodology, Vaisheshika philosophy is still regarded today as a foundational pillar of Eastern logic and physical science.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "studyBox": {
+        "rememberingCues": "Threefold Method (Trividha Pravritti = U-L-P): 1. Uddesha (Enumeration/Naming), 2. Lakshana (Definition: free from the three defects of Avyapti = Too-narrow, Ativyapti = Too-wide, and Asambhava = Impossible), 3. Pariksha (Critical Examination).",
+        "thingsToRemember": "The scientific investigation of any category takes place in three stages: first naming (Uddesha), next a defect-free definition through its unique property (Lakshana), and finally testing its truth through reasoning (Pariksha).",
+        "backgroundInfo": "The method 'This treatise has a threefold procedure' (trividha asya shastrasya pravrittih), propounded in Vatsyayana's Nyayabhashya (1.1.3) and Keshava Mishra's Tarkabhasha, was adopted as the authoritative research methodology by both Nyaya and Vaisheshika as allied systems (Samanatantra).",
+        "englishExplanation": "Nyaya-Vaisheshika employs a strict three-stage analytical method: Uddesha (mere enumeration/naming of topics), Lakshana (stating a precise differentiating definition free from the three logical fallacies of Avyapti/under-coverage, Ativyapti/over-coverage, and Asambhava/impossibility), and Pariksha (critical rational testing of whether the definition holds up under scrutiny)."
+      }
+    },
+    {
+      "id": "ep706-t-2",
+      "courseId": "ep706",
+      "order": 2,
+      "sectionId": "ep706-sec-1",
+      "sectionTitle": "Section 1: Specialized Questions and Answers on Vaisheshika Philosophy",
+      "kind": "professor_qa",
+      "title": "Question 2: How many categories (Padarthas) are accepted in Vaisheshika philosophy, and how can the 16 categories recognized in Nyaya be subsumed within them? Discuss.",
+      "paragraphs": [
+        {
+          "text": "Vaisheshika philosophy is fundamentally a realist system grounded in the investigation of categories of being, or Ontology (Padartha-Mimamsa). Etymologically, the term 'Padartha' means 'the referent of a word' (padasya arthah padarthah)—that is, whatever reality or meaning is conveyed by a word is called a Padartha ('being nameable' is the general definition of a category: abhidheyatvam padarthasamanyalakshanam). In his Vaisheshika Sutra, Sage Kanada explicitly propounded six positive categories (Bhava Padarthas)—Substance (Dravya), Quality (Guna), Action (Karma), Universal (Samanya), Particularity (Vishesha), and Inherence (Samavaya)—to encompass all knowable and existent things in the world. Later Vaisheshika masters such as Prashastapada, Shridharacharya, Udayanacharya, and Shivaditya recognized Non-existence (Abhava) as a seventh independent category, since the absence or 'non-being' of an object is also an object of direct experience. Thus, the doctrine of the Seven Categories (Saptapadartha) became universally accepted and established in Vaisheshika philosophy.",
+          "boldSegments": []
+        },
+        {
+          "text": "On the other hand, Nyaya philosophy, propounded by Sage Gautama, sets forth sixteen (16) categories: Means of Valid Knowledge (Pramana), Objects of Valid Knowledge (Prameya), Doubt (Samshaya), Purpose (Prayojana), Example (Drishtanta), Established Tenet (Siddhanta), Syllogistic Members (Avayava), Hypothetical Reasoning (Tarka), Ascertainment (Nirnaya), Truth-seeking Debate (Vada), Victory-seeking Debate (Jalpa), Destructive Cavil (Vitanda), Fallacious Reason (Hetvabhasa), Quibbling (Chhala), Futile Rejoinder (Jati), and Clincher or Point of Defeat (Nigrahasthana). Superficially, there appears to be a large numerical gap between Vaisheshika's 7 categories and Nyaya's 16 categories. However, because Nyaya and Vaisheshika are allied systems (Samanatantra—twin schools sharing the same metaphysical foundation), there is no fundamental contradiction between them; rather, upon careful philosophical analysis, all 16 Nyaya categories can be naturally and logically subsumed (Antarbhava) within Vaisheshika's 7 categories.",
+          "boldSegments": []
+        },
+        {
+          "text": "To understand this process of subsumption, it is necessary to examine the nature of Nyaya's 16 categories. The first category of Nyaya is Means of Valid Knowledge (Pramana: perception, inference, comparison, and verbal testimony). Considered from the Vaisheshika perspective, the valid cognition (Pramiti) resulting from a Pramana is included in Cognition (Buddhi) under the Vaisheshika category of Quality (Guna). Similarly, the instruments of cognition—such as the eye and other sense organs—are Substances (Dravya), and sense-object contact is the Quality of Conjunction (Samyoga). The entire second category of Nyaya, Objects of Valid Knowledge (Prameya)—which comprises twelve items: Self (Atman), Body (Sharira), Sense Organs (Indriya), Sense Objects (Artha), Cognition (Buddhi), Mind (Manas), Activity (Pravritti), Defects (Dosha), Rebirth (Pretyabhava), Fruit (Phala), Suffering (Duhkha), and Liberation (Apavarga)—is covered within Vaisheshika's Substance (Dravya), Quality (Guna), and Action (Karma). Specifically, Self, Body, Sense Organs, Sense Objects (the five great elements), and Mind are Substances; Cognition, Pleasure, Pain, and Defects (attachment and aversion) are Qualities; Activity and Rebirth are Actions and Conjunction-Disjunction; and Liberation (Apavarga/Moksha) is the absolute Non-existence (Abhava) of suffering.",
+          "boldSegments": []
+        },
+        {
+          "text": "Likewise, the third through ninth categories of Nyaya—Doubt (Samshaya), Purpose (Prayojana), Example (Drishtanta), Established Tenet (Siddhanta), Syllogistic Members (Avayava), Hypothetical Reasoning (Tarka), and Ascertainment (Nirnaya)—relate mainly to different states of cognition and logical processes. According to Vaisheshika philosophy, Doubt (uncertain cognition), Hypothetical Reasoning (suppositional deliberation), and Ascertainment (definite cognition) are all varieties of the Quality called Cognition (Buddhi) residing in the Self, and therefore all are subsumed under Quality (Guna). Purpose refers to the desire to attain pleasure or avoid pain, which is the Quality of Desire (Ichchha) belonging to the Self. Because Example and Established Tenet are objects of knowledge and verified facts, they fall within Substance, Quality, and Action. Since the five-membered syllogism (Pratijna, Hetu, Udaharana, Upanaya, and Nigamana) consists of a group of sentences, it is either the Quality of Sound (Shabda) or vocal activity.",
+          "boldSegments": []
+        },
+        {
+          "text": "The last seven categories of Nyaya—Vada, Jalpa, Vitanda, Hetvabhasa, Chhala, Jati, and Nigrahasthana—are methods and defects of philosophical debate or argumentation. Since Vada (civil debate aimed at discovering truth), Jalpa (debate aimed at victory), and Vitanda (destructive debate that merely refutes an opponent without establishing a thesis of one's own) all rely on speech and the use of words, they are subsumed under Vaisheshika's Quality of Sound (Shabda, residing in Ether) and Action (Karma, as movements of the lips and tongue). Fallacious Reason (Hetvabhasa—a defective inferential mark), Quibbling (Chhala—misleading an opponent by twisting the meaning of words), Futile Rejoinder (Jati—an irrelevant or self-defeating reply), and Clincher (Nigrahasthana—a ground for defeat), being defects of cognition or forms of ignorance, are covered under False Cognition (Avidya, a Quality) or the Non-existence (Abhava) of true knowledge.",
+          "boldSegments": []
+        },
+        {
+          "text": "In conclusion, the classification of Vaisheshika philosophy is metaphysical and ontological, dividing all entities and properties in the universe into 7 fundamental categories. On the other hand, the classification of Nyaya philosophy is practical, logical, and methodological, assigning 16 distinct names to the processes of cognition and debate in order to train students in reasoning, valid means of knowledge, and scholarly disputation. Therefore, the 16 categories of Nyaya do not oppose the 7 categories of Vaisheshika; rather, they are simply a practical elaboration subsumed within them.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "studyBox": {
+        "rememberingCues": "Vaisheshika = 7 Categories (Saptapadartha: 6 Positive [Bhava] + 1 Negative [Abhava]); Nyaya = 16 Logical Categories; Subsumption Rule (Antarbhava) = cognitive and logical categories map into Quality (Buddhi/Shabda), Action (Karma), Universal (Samanya), etc.",
+        "thingsToRemember": "Vaisheshika's classification is ontological and metaphysical, whereas Nyaya's is logical and epistemological; Nyaya's Prameya, Pramana, Samshaya, Vada-Jalpa, and the rest are all subsumed within Vaisheshika's seven categories.",
+        "backgroundInfo": "Prashastapada and Shridhara (Nyayakandali) subsumed Nyaya's 16 categories of debate and logic within Vaisheshika's Quality (especially Cognition = Buddhi, Effort = Prayatna, Sound = Shabda), thereby demonstrating the mutual complementarity of both systems.",
+        "englishExplanation": "Vaisheshika classifies all knowable reality ontologically into 7 Padarthas (Substance, Quality, Action, Universal, Particularity, Inherence, Non-existence), whereas Nyaya lists 16 methodological categories centered on reasoning and debate. Commentators show Nyaya's 16 categories (objects of knowledge, cognition, doubt, syllogistic members, fallacies) map neatly inside Vaisheshika's 7 categories, primarily Substance and Qualities like intellect and sound."
+      }
+    },
+    {
+      "id": "ep706-t-3",
+      "courseId": "ep706",
+      "order": 3,
+      "sectionId": "ep706-sec-1",
+      "sectionTitle": "Section 1: Specific Questions and Answers on Vaisheshika Philosophy",
+      "kind": "professor_qa",
+      "title": "Question No. 3: What kind of category (Padartha) is Substance (Dravya)? Of which categories is it the Inherent Cause (Samavayi-karana), and why?",
+      "paragraphs": [
+        {
+          "text": "Among the seven categories (Padarthas) propounded in Vaisheshika philosophy, Substance (Dravya) is the first, primary, and most foundational category. The existence of all effects, qualities, and actions in creation rests upon Substance. Providing a precise definition of Substance in the Vaisheshika Sutra, Sage Kanada states: 'क्रियागुणवत् समवायिकारणमिति द्रव्यलक्षणम्' (that which possesses action and quality and serves as the inherent cause is the definition of Substance). Put simply, in the world, no quality (such as white color, sweet taste, or pleasant fragrance) or action (such as walking, falling, or rotating) can exist unsupported in mid-air; they require a solid or subtle substratum to support them, and that substratum is Substance. Vaisheshika philosophy accepts nine Substances: Earth (Prithivi), Water (Jala), Fire (Tejas), Air (Vayu), Ether (Akasha), Time (Kala), Space (Dik), Self (Atman), and Mind (Manas).",
+          "boldSegments": []
+        },
+        {
+          "text": "The second and highly distinctive philosophical feature of Substance is its status as an Inherent Cause (Samavayi-karana). According to Vaisheshika causality, three types of causes are required for any effect to arise: Inherent Cause (Samavayi-karana), Non-inherent Cause (Asamavayi-karana), and Efficient Cause (Nimitta-karana). That in which the effect arises through the relation of Inherence (Samavaya—an inseparable, eternal relation between entities that cannot exist apart, or Ayutasiddha) is called the Inherent Cause ('यत्समवेतं कार्यमुत्पद्यते तत् समवायिकारणम्'). In the world, only Substance possesses the capacity to serve as an Inherent Cause; Quality (Guna), Action (Karma), Universal (Samanya), Particularity (Vishesha), Inherence (Samavaya), or Non-existence (Abhava) can never become an Inherent Cause.",
+          "boldSegments": []
+        },
+        {
+          "text": "The pertinent question now is: of which categories does Substance serve as the Inherent Cause? According to Vaisheshika doctrine, Substance primarily serves as the Inherent Cause for three positive categories: composite effect-substances (Avayavi Dravya), qualities, and actions. First, Substance serves as the Inherent Cause of composite effect-substances of its own kind. For example, thread (Tantu) is a Substance, and cloth (Pata) is also a composite effect-substance. When cloth is produced through the weaving process, that cloth arises in the threads through the relation of Inherence (inseparable from the threads). Therefore, the threads are the Inherent Cause of the cloth. Similarly, clay is the Inherent Cause of a pot, and at the beginning of creation, two atoms (Paramanus) serve as the Inherent Cause of the dyad (Dvyanuka) formed by their combination.",
+          "boldSegments": []
+        },
+        {
+          "text": "Second, Substance also serves as the Inherent Cause of all produced qualities (Gunas). The color, taste, form, number, conjunction, and disjunction that we perceive, as well as cognition, pleasure, pain, desire, and other qualities arising in the Self, cannot come into existence without Substance. For instance, the red color (a quality) produced in a baked pot arises within the pot (a Substance) itself through the relation of Inherence; without the pot, that red color cannot exist anywhere else. Likewise, the Self (a Substance) itself is the Inherent Cause of qualities such as cognition or pleasure arising in the Self.",
+          "boldSegments": []
+        },
+        {
+          "text": "Third, Substance is also the sole Inherent Cause of all actions (Karma—physical motion or activity). When a leaf falls from a tree or a ball rolls on the ground, that action of falling or rolling arises in the Substance—the leaf or the ball—through the relation of Inherence. Without the Substance in the form of the leaf or the ball, the action of falling or rolling cannot occur on its own. Thus, Substance is the primary foundation for the origination of all three positive produced categories: composite effect-substances, qualities, and actions.",
+          "boldSegments": []
+        },
+        {
+          "text": "However, a subtle exception and line of reasoning must be understood here: why is Substance not the Inherent Cause of Universal, Particularity, Inherence, Non-existence, or eternal Substances (such as Ether, the Self, and atoms)? The reason is that an Inherent Cause exists only for effects that are produced (have a beginning and are non-eternal). Because Ether, Time, Space, Self, Mind, and atoms, as well as Universal, Particularity, and Inherence, are themselves eternal and unproduced (without a cause), they have no Inherent Cause. Furthermore, since Non-existence (Abhava) is a negative category, the relation of Inherence does not apply to it at all. Therefore, Substance becomes the Inherent Cause only for non-eternal composite substances, non-eternal qualities, and actions, and this is its extraordinary distinguishing feature.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "studyBox": {
+        "rememberingCues": "Sutra: 'क्रियागुणवत् समवायिकारणमिति द्रव्यलक्षणम्' (Substratum of Action and Quality, and Inherent Cause); Inherent Cause (Samavayi-karana) applies to 3 entities = Composite Effect-Substance (Karya-dravya / Avayavi), Produced Quality (Guna), and Action (Karma).",
+        "thingsToRemember": "Substance is the substratum of qualities and actions; since an Inherent Cause applies only to produced (Janya) positive effects, Substance becomes the Inherent/Material Cause solely for composite wholes, non-eternal qualities, and actions.",
+        "backgroundInfo": "According to Sage Kanada's Vaisheshika Sutra (1.1.15), qualities and actions are supportless without Substance; eternal realities such as Ether (Akasha), Time (Kala), Space (Dik), and Self (Atman) are unproduced and therefore have no Inherent Cause.",
+        "englishExplanation": "Substance (Dravya) is defined by Kanada as the substratum of qualities and actions and the Inherent Cause (Samavayi-karana) of produced effects. It acts as the inherent material cause for three positive products: composite objects (like cloth from threads), non-eternal qualities (like red color arising in a baked pot), and physical motions, never for eternal or unproduced entities."
+      }
+    },
+    {
+      "id": "ep706-t-4",
+      "courseId": "ep706",
+      "order": 4,
+      "sectionId": "ep706-sec-1",
+      "sectionTitle": "Section 1: Specific Questions and Answers on Vaisheshika Philosophy",
+      "kind": "professor_qa",
+      "title": "Question No. 4: What are the bases for classifying Earth, Water, Fire, and Air as eternal (Nitya) and non-eternal (Anitya)? Analyze on the basis of Vaisheshika philosophy.",
+      "paragraphs": [
+        {
+          "text": "Among the nine Substances accepted by Vaisheshika philosophy, the first four—Earth (Prithivi), Water (Jala), Fire (Tejas), and Air (Vayu)—are called material elements (Bhuta-dravya) or corporeal substances (Murta-dravya). Because they possess the quality of touch and velocity (motion), all visible and gross objects of the physical world are constituted from these four Substances. A deeply profound and scientific feature of Vaisheshika philosophy is that it does not place all forms of these four Substances on a single level, but classifies each into two forms: eternal (Nitya, indestructible) and non-eternal (Anitya, perishable). Sage Kanada and Prashastapada clearly affirm: 'तत्र नित्यं परमाणु रूपम्, अनित्यं कार्यरूपम्' (therein, the eternal form is the atomic form, and the non-eternal form is the effect form).",
+          "boldSegments": []
+        },
+        {
+          "text": "The first and primary basis for classifying Earth, Water, Fire, and Air as eternal and non-eternal is the distinction between having parts and being partless (Avayava-Avayavi distinction). According to the rule of Vaisheshika philosophy, all objects in the world that are formed by joining smaller parts (Avayavas) together are composite (Savayava) and effect-substances (Karya-dravya). Whatever is made by assembling parts will inevitably break apart and perish over time or due to external impact. For example, a clay pot, river water, a flame of fire, or blowing wind all exist as part-bearing gross bodies, sense organs, and external objects. They originate and perish; therefore, Earth, Water, Fire, and Air in their effect form are non-eternal.",
+          "boldSegments": []
+        },
+        {
+          "text": "However, Vaisheshika philosophy presents a strong argument that this process of division or breaking down cannot continue infinitely. If one assumes that a stone or a drop of water can be divided endlessly into infinite parts, it leads to the fallacy of infinite regress (Anavastha Dosha), resulting in the absurd conclusion that a tiny mustard seed and a massive mountain both contain an equal (infinite) number of parts. Therefore, as we continue dividing any physical object, we must arrive at a subtlest, ultimate particle that cannot be cut into any smaller parts. Vaisheshika philosophy calls this partless (Niravayava), indivisible, and subtle particle an atom (Paramanu).",
+          "boldSegments": []
+        },
+        {
+          "text": "These atoms are not the effects of anything else; that is, they are not composed of any other objects. Whatever has no origination and no parts can never undergo destruction either. For this reason, Earth, Water, Fire, and Air in their atomic form are regarded as completely eternal (beginningless and endless). Vaisheshika philosophy considers atomic Earth, Water, Fire, and Air to be the ultimate material constituents (raw materials) of creation.",
+          "boldSegments": []
+        },
+        {
+          "text": "The second philosophical basis for this classification is the doctrine of Cosmic Creation and Dissolution (Srishti and Pralaya). According to Vaisheshika, during Cosmic Dissolution (Pralaya), all non-eternal effect-substances of the world (bodies, mountains, rivers, pots, and so on) break down and are destroyed, yet their fundamental atoms are never destroyed; they remain separate and intact. Again, at the time of creation, prompted by the will of God (Ishvara) and the unseen moral merit and demerit (Adrishta) of living beings, motion arises in those very eternal atoms. Two atoms combine to form a dyad (Dvyanuka), three dyads combine to form a triad (Tryasarenu), and in this sequence the non-eternal gross Earth, Water, Fire, and Air are produced once again.",
+          "boldSegments": []
+        },
+        {
+          "text": "In summary, non-eternal Earth, Water, Fire, and Air are further divided into three categories—body (Sharira), sense organ (Indriya), and object (Vishaya): for instance, Earth's body is the human or animal body, its sense organ is the olfactory organ (nose), and its objects are clay, stone, and the like; Water's sense organ is the gustatory organ (tongue); Fire's is the visual organ (eye); and Air's is the tactile organ (skin). Thus, being an effect, having parts, and perishability form the basis of non-eternity, whereas being uncaused, partlessness, and indestructibility form the basis of eternity.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "marks": 2,
+      "studyBox": {
+        "rememberingCues": "Four Corporeal Elements (Murta Bhutas): Eternal = partless atoms (Nitya Niravayava Paramanu); Non-eternal = composite effect-substances (Anitya Savayava Karya-dravya: Body = Sharira, Sense Organ = Indriya, Object = Vishaya); Key Bases = avoiding infinite regress (Anavastha-parihara) and Creation-Dissolution (Srishti-Pralaya).",
+        "thingsToRemember": "Earth, Water, Fire, and Air are eternal and indestructible in their partless atomic state, whereas in their composite state formed through dyads and triads (as bodies, sense organs, and external objects), they are non-eternal and perishable.",
+        "backgroundInfo": "To avoid the fallacy of infinite regress (Anavastha Dosha, where Mount Meru and a mustard seed would have equal infinite parts), Kanada posited the subtlest indivisible atom; during Cosmic Dissolution (Pralaya), only composite effects break down while eternal atoms remain preserved.",
+        "englishExplanation": "The first four physical substances—Earth, Water, Fire, and Air—exist in two forms: eternal (Nitya) as indivisible, partless atoms (Paramanus) postulated to prevent infinite regress in division, and non-eternal (Anitya) as perishable composite wholes constructed from atomic dyads and triads, categorized practically into organic bodies, sense organs, and external objects."
+      }
+    },
+    {
+      "id": "ep706-t-5",
+      "courseId": "ep706",
+      "order": 5,
+      "sectionId": "ep706-sec-1",
+      "sectionTitle": "Section 1: Specific Questions and Answers on Vaisheshika Philosophy",
+      "kind": "professor_qa",
+      "title": "Question No. 5: How are Ether (Akasha), Time (Kala), and Space (Dik) characterized in Vaisheshika philosophy? Discuss.",
+      "paragraphs": [
+        {
+          "text": "Alongside corporeal and atomic material elements such as Earth, Water, Fire, and Air, Vaisheshika philosophy accepts Ether (Akasha), Time (Kala), and Space (Dik) as independent, incorporeal, eternal, and all-pervasive (Vibhu) Substances. Although all three of these Substances are imperceptible to the senses—meaning they cannot be seen with the eyes or touched with the hands—explaining the sound, temporal sequence, and spatial distinctions experienced in the world is impossible without them; hence Vaisheshika teachers establish their real existence through inference (Anumana Pramana). Because they are singular, eternal, and all-pervasive, they have no atoms and possess no action (motion).",
+          "boldSegments": []
+        },
+        {
+          "text": "First, Vaisheshika philosophy characterizes Ether (Akasha) as 'शब्दगुणकमाकाशम्'—that is, the substratum or Inherent Cause of the quality of sound (Shabda). What we hear with our ears is sound, which is a quality. According to the Vaisheshika rule, a quality can never exist without a support; it requires some Substance as its substratum. However, sound is not a quality residing in Earth, Water, Fire, or Air (since those possess touch and sound is not a special quality belonging to all of them), nor can Time, Space, Self, or Mind be the substratum of sound. Therefore, Ether is established as the sole Inherent Cause of sound. Ether is singular, eternal, and all-pervasive. Even though in ordinary usage we distinguish between 'the space inside a pot' (Ghatakasha) and 'the space inside a room' (Mathakasha), those are merely divisions caused by limiting adjuncts (external enclosures); in reality, Ether is one and indivisible.",
+          "boldSegments": []
+        },
+        {
+          "text": "The second all-pervasive Substance is Time (Kala). Vaisheshika philosophy characterizes Time as the extraordinary Efficient Cause (Nimitta-karana) of temporal cognitions such as past, present, and future, as well as 'prior,' 'posterior,' 'quick,' 'slow,' and 'simultaneous' ('परत्वापरत्वव्यतिकरयुगपच्चिरक्षिप्रप्रत्ययलिङ्गः कालः'). For example, between a grandfather and a grandson standing in the same place, identifying the grandfather as 'older' (born earlier) and the grandson as 'younger' (born later) becomes possible only through Time in connection with motions such as the movement of the sun. Time is the Efficient Cause of the origination, sustenance, and destruction of all non-eternal effects in the world ('जन्यानां जनकः कालः जगतामाश्रयो मतः'—Time is the producer of all generated things and is regarded as the support of the world). Like Ether, Time is essentially one, eternal, and all-pervasive, though due to limiting conditions such as the rising and setting of the sun, it is divided into moments, hours, days, months, and years.",
+          "boldSegments": []
+        },
+        {
+          "text": "The third all-pervasive Substance is Space or Direction (Dik). Space is the extraordinary Efficient Cause of spatial and distance-related cognitions such as 'east, west, north, south, above, below, far, and near' ('इतः इदम् इति यतस्तद् दिशः'—that from which arises the cognition 'this is in this direction from here' is Space). Just as Time determines the temporal sequence of events, Space determines the spatial arrangement of physical objects. Ordinary usage that refers to one object as being in this or that direction relative to a city or a mountain is impossible without the Substance of Space.",
+          "boldSegments": []
+        },
+        {
+          "text": "Although Ether, Time, and Space are all singular, eternal, and all-pervasive, there are subtle distinctions among them. Ether is the Inherent Cause of 'sound,' whereas Time and Space are not the Inherent Cause of any quality, serving only as 'Efficient Causes.' Likewise, between Time and Space there is a distinction of fixedness versus relativity (Niyatatva and Aniyatatva): temporal usage follows an irreversible, uniform sequence—for instance, yesterday, which has become the past today, never becomes tomorrow; whereas directional usage changes relatively according to the observer's fixed position—for example, viewed from Jhapa, Kathmandu lies to the 'west,' while viewed from Pokhara, that same Kathmandu lies to the 'east.'",
+          "boldSegments": []
+        },
+        {
+          "text": "In this way, by presenting Ether as the basis of sound and spatial accommodation, Time as the regulator of the sequential flow of events, and Space as the basis of spatial relations, Vaisheshika philosophy provides a remarkably mature analysis of the fundamental dimensions of physical science and philosophy (Space and Time).",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "studyBox": {
+        "rememberingCues": "Three all-pervasive (Vibhu), eternal (Nitya), singular Substances: Ether (Akasha: Inherent Cause of sound), Time (Kala: Efficient Cause of past-present-future and older-younger), Space (Dik: Efficient Cause of east-west and far-near).",
+        "thingsToRemember": "Ether differs from Time and Space because it is the substratum (Inherent Cause) of Sound; Time and Space are not Inherent Causes, serving solely as extraordinary Efficient Causes of temporal and spatial usage.",
+        "backgroundInfo": "According to Prashastapada Bhashya, although Ether, Time, and Space are one and omnipresent, they appear distinct due to extrinsic limiting conditions (Upadhi-bheda); the sequence of generated objects depends on Time, while spatial arrangement rests on Space.",
+        "englishExplanation": "Akasha (Ether), Kala (Time), and Dik (Space) are all-pervasive (Vibhu), eternal, singular substances without atomic parts. Akasha uniquely serves as the inherent cause of the quality Sound, whereas Kala (accounting for past/present/future and older/younger) and Dik (accounting for directions like east/west and near/far) serve strictly as general efficient causes of temporal and spatial relations."
+      }
+    },
+    {
+      "id": "ep706-t-6",
+      "courseId": "ep706",
+      "order": 6,
+      "sectionId": "ep706-sec-1",
+      "sectionTitle": "Section 1: Specific Questions and Answers on Vaisheshika Philosophy",
+      "kind": "professor_qa",
+      "title": "Question 6: Examine the Self (Atman) and the Mind (Manas) based on Vaisheshika philosophy.",
+      "paragraphs": [
+        {
+          "text": "After presenting a detailed analysis of the seven unconscious (inert) substances of the physical world, Vaisheshika philosophy offers a profound philosophical and psychological examination of the Self (Atman), the locus of consciousness, and the Mind (Manas), the internal instrument of cognition. Because Vaisheshika is a pluralistic and realistic system, unlike Advaita Vedanta, it does not accept only a single Self; rather, it recognizes the real existence of a distinct Self in each body. According to Maharshi Kanada and Prashastapada, the Self is the substratum or inherent cause (Samavayi Karana) of mental qualities such as cognition, pleasure, pain, desire, aversion, effort, merit, demerit, and mental impressions ('ज्ञानाधिकरणमात्मा' — the Self is the substratum of cognition).",
+          "boldSegments": []
+        },
+        {
+          "text": "Vaisheshika philosophy divides the Self primarily into two classes: the Individual Self (Jivatman) and the Supreme Self or God (Paramatman / Ishvara). Individual Selves exist separately in the body of each living being. The proof for the plurality of Individual Selves is 'Vyavastha' (the diversity and orderly distribution of experience): that is, at the same time when Rama is happy, Shyama is unhappy, and when one person dies or attains liberation, all living beings in the world are not liberated. If the Self were only one, then one individual's pleasure, pain, and knowledge would have to occur to everyone simultaneously. Although the Individual Self is eternal, indestructible, and all-pervasive (Vibhu), due to its conjunction with the body, sense organs, and mind, it appears limited and experiences pleasure and pain according to its merit and demerit.",
+          "boldSegments": []
+        },
+        {
+          "text": "On the other hand, the Supreme Self (Paramatman / Ishvara) is one, omniscient, omnipotent, endowed with eternal knowledge, eternal desire, and eternal effort, and is the efficient cause (Nimitta Karana) of the creation, preservation, and dissolution of the entire universe. The main difference between the Individual Self and God is that in the Individual Self, cognition is adventitious (arising later through conjunction with the mind and sense organs) and limited, and the Individual Self is subject to unseen moral potency (Adrishta, the fruit of actions); whereas in God, knowledge is eternal and unlimited, and God is completely free from the fruits of action. The Individual Self is known through both perception (the mental awareness of 'I am', Aham-pratyaya) and inference, whereas God is established through inference and scriptural testimony (Agama).",
+          "boldSegments": []
+        },
+        {
+          "text": "Even though the Self is all-pervasive and conscious, for it to actually experience cognition, pleasure, or pain, it requires a subtle internal instrument, which Vaisheshika philosophy calls the ninth substance, the Mind (Manas). The Mind is called the 'internal sense organ' (Antarindriya), because while the five external sense organs grasp external objects such as color, taste, and so forth, the Mind brings about the direct perception of internal qualities such as pleasure, pain, and desire ('सुखाद्युपलब्धिसाधनमिन्द्रियं मनः' — the sense organ that is the instrument for apprehending pleasure and the like is the Mind).",
+          "boldSegments": []
+        },
+        {
+          "text": "To prove the existence and dimension of the Mind, Vaisheshika philosophy offers a remarkably insightful psychological proof: 'युगपज्ज्ञानानुत्पत्तिर्मनसो लिङ्गम्' (the non-simultaneity of cognitions is the inferential mark of the Mind). That is, we cannot simultaneously see with the eyes, hear with the ears, and taste with the tongue with full attention at the exact same instant. If the Self is all-pervasive and connected with all five sense organs at once, we would always have to cognize everything simultaneously. However, that does not happen; when the Mind connects with the eye, color is perceived, and when the Mind is absorbed in thought elsewhere, even with open eyes, a person standing in front is not noticed. From this it is established that the Mind is not all-pervasive (Vibhu), but is atomic (Anu, of infinitesimal atomic magnitude), and is an eternal substance existing singly for each Self.",
+          "boldSegments": []
+        },
+        {
+          "text": "Viewed critically, a distinctive philosophical position appears in the Vaisheshika theory of the Self and the Mind: Vaisheshika does not regard consciousness (cognition) as the essential nature of the Self, but rather as an adventitious quality (Agantuka Guna). That is, in the state of liberation (Moksha / Nihshreyasa), where the conjunction with the Mind and sense organs is severed, not only pleasure, but even cognition or consciousness does not remain in the Self. Although critics have objected to this as an 'inert liberation' (Jadavad Moksha), Vaisheshika's psychological insight in explaining the Mind as an active, atomic connecting instrument remains highly scientific and realistic.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "studyBox": {
+        "rememberingCues": "Self (Atman, 8th substance, Vibhu / All-pervasive) = 2 types (countless Individual Selves / Jivatmas + 1 Supreme Self / Paramatman or Ishvara); Mind (Manas / Internal Sense Organ, 9th substance, Anu / Atomic); Inferential Mark (Linga): 'युगपज्ज्ञानानुत्पत्तिर्मनसो लिङ्गम्' (Non-simultaneity of cognitions).",
+        "thingsToRemember": "The Self is the substratum of cognition, pleasure, and pain, yet consciousness is only an adventitious quality of the Self; the fact that multiple cognitions do not arise in the same instant proves the existence of the atomic-sized Mind (internal sense organ).",
+        "backgroundInfo": "Both the Nyaya Sutra (1.1.16) and the Vaisheshika Sutra (3.2.1) treat the non-simultaneous arising of multiple experiences as the proof of the Mind; in liberation (Moksha), when conjunction with the Mind and sense organs ceases, the Self remains inert-like (devoid of pain).",
+        "englishExplanation": "Vaisheshika views the Self (Atman) as an all-pervasive substance divided into countless individual Jivatmas and one omniscient Paramatma (God), treating consciousness as an acquired attribute rather than the Self's essence. Because humans cannot process two sensory impressions simultaneously, an atomic internal sense organ, Mind (Manas), is inferred as the attention-switching gate."
+      }
+    },
+    {
+      "id": "ep706-t-7",
+      "courseId": "ep706",
+      "order": 7,
+      "sectionId": "ep706-sec-1",
+      "sectionTitle": "Section 1: Specific Questions and Answers on Vaisheshika Philosophy",
+      "kind": "professor_qa",
+      "title": "Question 7: According to Vaisheshika philosophy, what kind of category (Padartha) is Quality (Guna)? How many qualities are there? Write with examples.",
+      "paragraphs": [
+        {
+          "text": "Among the seven categories (Padarthas) of Vaisheshika philosophy, Quality (Guna) is the second independent positive category after Substance (Dravya). Whatever objects we see or experience in the world, their identification occurs through the qualities residing in them. Giving the classical definition of Quality, Maharshi Kanada states: 'द्रव्याश्रय्यगुणवान् संयोगविभागेश्वकारणमनपेक्ष इति गुणलक्षणम्' (a quality is that which inheres in a substance, is itself devoid of qualities, and is an independent non-cause in conjunction and disjunction). Three main features are implicit in this definition: first, a quality always exists 'dependent on a substance' and cannot float independently in empty space; second, a quality is itself 'devoid of qualities,' meaning another quality does not reside in a quality (for instance, red color does not have another number or color in it); and third, a quality is 'inactive' (Nishkriya), meaning that unlike Action (Karma), it does not itself move about to produce conjunction or disjunction.",
+          "boldSegments": []
+        },
+        {
+          "text": "Regarding the number of qualities, a gradual development is found in the Vaisheshika tradition. In the original Vaisheshika Sutra, Maharshi Kanada explicitly named only 17 qualities. Later, the commentator Prashastapada, interpreting the word 'cha' ('and') in Kanada's sutra, added 7 more qualities—heaviness/gravity (Gurutva), fluidity (Dravatva), viscidity (Sneha), sound (Shabda), merit (Dharma), demerit (Adharma), and dispositional impression (Samskara)—to prepare the complete list of 24 qualities in total. Today, this classification of 24 qualities is universally accepted in both Nyaya and Vaisheshika philosophies.",
+          "boldSegments": []
+        },
+        {
+          "text": "To understand these 24 qualities easily, they can be examined in various groups with examples. The first group comprises the five specific physical qualities grasped by the external sense organs: (1) Color/Form (Rupa — color seen by the eye, such as white milk or blue sky), (2) Taste (Rasa — flavor perceived by the tongue, such as the sweetness of honey or bitterness of neem), (3) Smell (Gandha — odor perceived by the nose, such as the fragrance of a rose), (4) Touch (Sparsha — tactile quality felt by the skin, such as cold ice or hot fire), and (5) Sound (Shabda — sound of a musical instrument or speech heard by the ear).",
+          "boldSegments": []
+        },
+        {
+          "text": "The second group comprises general qualities related to magnitude, counting, and space-time: (6) Number (Samkhya — counting of objects, such as one, two, or three pots), (7) Magnitude/Dimension (Parimana — measure or size of an object: atomic, large, long, short), (8) Distinctness/Separateness (Prithaktva — one object being distinct from another, as a pot is distinct from cloth), (9) Conjunction (Samyoga — the coming together of two separate objects, such as the contact between a hand and a pen), (10) Disjunction (Vibhaga — the separation of conjoined objects, such as a bird flying off from a tree), (11) Remoteness/Priority (Paratva — being far in space or older in age), and (12) Proximity/Posteriority (Aparatva — being near in space or younger in age).",
+          "boldSegments": []
+        },
+        {
+          "text": "The third group comprises special qualities of physical substances: (13) Heaviness/Gravity (Gurutva — weight or downward pull causing an object to fall, such as a ripe fruit falling downward), (14) Fluidity (Dravatva — the quality of being liquid and flowing, such as the natural fluidity of water and the conditional fluidity of ghee melted by fire), and (15) Viscidity/Oiliness (Sneha — smoothness or the binding quality that holds particles together, such as oil or water kneading flour together).",
+          "boldSegments": []
+        },
+        {
+          "text": "The fourth group comprises qualities primarily related to the Self and the Mind: (16) Cognition/Intellect (Buddhi — knowledge, such as the cognition of a pot), (17) Pleasure (Sukha — agreeable experience), (18) Pain (Duhkha — disagreeable suffering), (19) Desire (Iccha — longing to obtain an object), (20) Aversion (Dvesha — anger or hatred), (21) Effort/Volition (Prayatna — bodily or mental exertion), (22) Merit (Dharma — virtuous impression residing in the Self from scripturally enjoined good actions), (23) Demerit (Adharma — sinful impression arising from prohibited actions), and (24) Dispositional Impression/Momentum (Samskara — comprising velocity/vega, memory-trace/bhavana, and elasticity/sthitisthapaka, such as the speed of an arrow, past memory, and a stretched rubber band returning to its original shape). Thus, the 24 qualities encompass all attributes ranging from physics to psychology and ethics.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "studyBox": {
+        "rememberingCues": "Definition of Quality (Guna): Substance-dependent, quality-less, and inactive; Kanada = 17 qualities + Prashastapada's 7 (Gravity/Gurutva, Fluidity/Dravatva, Viscidity/Sneha, Sound/Shabda, Merit/Dharma, Demerit/Adharma, Impression-Momentum/Samskara) = 24 qualities.",
+        "thingsToRemember": "Quality is an inactive attribute residing in a substance through the relation of Inherence (Samavaya); the 24 qualities include 5 external sense qualities (color, taste, smell, touch, sound), general qualities starting with number, physical qualities, 6 Self-Mind qualities, and merit, demerit, and Samskara.",
+        "backgroundInfo": "Although only 17 qualities are explicitly enumerated in Kanada's Vaisheshika Sutra (1.1.6), Prashastapada added the other 7 qualities indicated by the word 'cha' ('and') in his Padarthadharmasamgraha, establishing the standard tradition of 24 qualities.",
+        "englishExplanation": "Quality (Guna) is an inactive, attribute-less feature inherent strictly in substances. While Kanada originally enumerated 17 qualities in the Vaisheshika Sutra, commentator Prashastapada explicitly unpacked 7 implied qualities (gravity, fluidity, viscidity, sound, moral merit, demerit, and mental/kinetic tendency or Samskara) to standardize the classical list of 24 qualities."
+      }
+    },
+    {
+      "id": "ep706-t-8",
+      "courseId": "ep706",
+      "order": 8,
+      "sectionId": "ep706-sec-1",
+      "sectionTitle": "Section 1: Specific Questions and Answers on Vaisheshika Philosophy",
+      "kind": "professor_qa",
+      "title": "Question 8: In what form has Vaisheshika philosophy presented Action (Karma)? Examine it.",
+      "paragraphs": [
+        {
+          "text": "In Vaisheshika philosophy, Action (Karma) is the third independent positive category after Substance (Dravya) and Quality (Guna). In ordinary speech and in systems like Mimamsa or the Bhagavad Gita, 'karma' refers to the moral actions performed by human beings (virtue, sin, or duty), whereas Vaisheshika philosophy presents Karma in a strictly physical and scientific sense as 'motion' or 'movement' (Physical Motion). According to Maharshi Kanada, 'एकद्रव्यमगुणं संयोगविभागेश्वनपेक्षकारणमिति कर्मलक्षणम्' (Action is that which resides in a single substance, is devoid of qualities, and is the direct, independent cause of conjunction and disjunction).",
+          "boldSegments": []
+        },
+        {
+          "text": "To clarify the nature of Action, it is useful to compare it with Quality. Both Quality and Action depend on a substance and both are devoid of qualities (attribute-less). However, the key difference is that Quality is 'inactive' and relatively enduring (for example, the red color of a pot persists as long as the pot exists), whereas Action is 'dynamic' and extremely momentary. When action (motion) arises in an object, it immediately produces disjunction from the previous location and conjunction with the new location, and perishes within a few moments.",
+          "boldSegments": []
+        },
+        {
+          "text": "Vaisheshika philosophy establishes a clear scientific rule regarding the substratum of Action (where Action resides): Action resides only in 'corporeal/limited substances' (Murta Dravyas — earth, water, fire, air, and mind). Action never occurs in all-pervasive (Vibhu — omnipresent and infinite) substances such as ether (Akasha), time (Kala), space (Dik), and the Self (Atman), because whatever is already everywhere cannot move or shift from one place to another. When we say 'my soul went,' that is actually the movement of the body and the mind, not of the Self.",
+          "boldSegments": []
+        },
+        {
+          "text": "Vaisheshika philosophy divides all physical motions occurring in the world into five (5) distinct classes: upward motion (Utkshepana), downward motion (Avakshepana), contraction (Akunchana), expansion (Prasarana), and general locomotion (Gamana). The first type, 'upward motion' (Utkshepana), refers to throwing or lifting an object from below toward a higher region, such as throwing a ball toward the sky or lifting a pestle upward. The second type, 'downward motion' (Avakshepana), refers to dropping or bringing an object down from above, such as a fruit falling from a tree onto the ground.",
+          "boldSegments": []
+        },
+        {
+          "text": "The third type, 'contraction' (Akunchana), refers to the act of bending or drawing together an extended object, such as bending a straight arm at the elbow or folding cloth. The fourth type, 'expansion' (Prasarana), refers to the act of spreading out or stretching a contracted object, such as opening a closed fist or stretching out arms and legs. The fifth and final type, 'general locomotion' (Gamana), is very broad; apart from the four directions above, all other crooked, rotating, flowing, vibrating, or gliding motions—such as a river flowing, leaves trembling, a chariot rolling, or fire blazing upward—fall under Gamana.",
+          "boldSegments": []
+        },
+        {
+          "text": "Here an interesting question arises: does Vaisheshika philosophy not accept moral karma (merit and demerit)? It does accept it, yet Vaisheshika does not place the results of moral action (merit and demerit) under the category of 'Karma' (Action), placing them instead under the category of 'Guna' (Quality) as 'Dharma' (merit) and 'Adharma' (demerit / Adrishta). In this way, by treating physical motion as 'Action' (Karma) and moral impressions as 'Quality' (Guna), Vaisheshika philosophy draws a remarkably clear boundary between physical science and ethics.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "studyBox": {
+        "rememberingCues": "Action (Karma) = Substance-dependent cause of conjunction and disjunction; Substratum = Only Corporeal/Finite Substances (5 Murta Dravyas); 5 Types = Utkshepana (Upward), Avakshepana (Downward), Akunchana (Contraction), Prasarana (Expansion), Gamana (Locomotion).",
+        "thingsToRemember": "Whereas Quality is a static attribute, Action is a dynamic and momentary activity; because motion is impossible in all-pervasive substances (ether, time, space, Self), Action resides exclusively in earth, water, fire, air, and mind.",
+        "backgroundInfo": "Vaisheshika does not classify moral merit and demerit under the category of 'Karma,' placing them instead under the qualities of the Self named 'Dharma' (Merit) and 'Adharma' (Demerit); here 'Karma' is strictly the technical term for physical motion.",
+        "englishExplanation": "Unlike moral karma in ethics (which Vaisheshika classifies under Qualities as Dharma and Adharma), Karma as the third ontological category means strictly physical motion belonging only to finite corporeal substances (four atomic elements plus Mind). It causes conjunction and disjunction through five movements: upward throwing, downward dropping, contraction, expansion, and general locomotion."
+      }
+    },
+    {
+      "id": "ep706-t-9",
+      "courseId": "ep706",
+      "order": 9,
+      "sectionId": "ep706-sec-1",
+      "sectionTitle": "Section 1: Specialized Questions and Answers on Vaisheshika Philosophy",
+      "kind": "professor_qa",
+      "title": "Question No. 9: According to the Vaisheshika theory, what kinds of categories (Padartha) are Universal (Samanya) and Particularity (Vishesha)? What are the differences between them?",
+      "paragraphs": [
+        {
+          "text": "When we observe objects in the world, we have two kinds of experiences simultaneously: on one hand, similarity is seen across many separate objects (for example, the same 'cowness' in many cows), while on the other hand, each object also appears completely distinct and unique from all others. To provide a realistic explanation of this similarity and distinctness, Vaisheshika philosophy accepts Universal (Samanya) and Particularity (Vishesha) as the fourth and fifth independent, eternal categories (Padartha), respectively. Although Buddhist philosophy regards universals merely as mental constructs (Apoha), Vaisheshika accepts the real external existence of both Universal and Particularity.",
+          "boldSegments": []
+        },
+        {
+          "text": "According to the Vaisheshika definition, Universal (Samanya or Jati) is that which is eternal, one, and inherent in many particulars (nityam ekam anekanugatam samanyam) through the relation of inherence (Samavaya). For example, there are millions of black, white, small, and large cows in the world that are born and die, yet in all those cows there resides the same shared nature, 'cowness' (Gotva). Even when a cow dies, 'cowness' does not perish. On the basis of extent of pervasion, Universal is of three kinds: Higher Universal (Para Samanya)—the widest, such as 'Existence' or 'Being' (Satta), which resides in substance, quality, and action alike; Lower Universal (Apara Samanya)—the narrowest, such as 'potness' (Ghatatva) or 'cowness' (Gotva); and Intermediate Universal (Parapara Samanya)—the middle level, such as 'substanceness' (Dravyatva), which is narrower than Existence but wider than potness.",
+          "boldSegments": []
+        },
+        {
+          "text": "On the other hand, Particularity (Vishesha) refers to that subtle, ultimate differentiating principle residing in eternal substances which completely separates one eternal substance from another similar eternal substance (nityadravyavrittayo vyavartaka visheshah). For example, a gross pot and a table can easily be distinguished on the basis of their shape, color, or parts; however, two subtle atoms (Paramanu) of earth (or two individual souls, Jivatman) have the same form, qualities, and size. In such a case, the category of Particularity answers the question of how one earth-atom is distinct from another earth-atom. Because this philosophy deeply reflects upon this very principle of particularity residing in every eternal substance, it came to be named 'Vaisheshika'.",
+          "boldSegments": []
+        },
+        {
+          "text": "Although both Universal and Particularity are eternal, supersensible categories residing in substances and other entities through inherence (Samavaya), there are fundamental philosophical differences between them. The first difference lies in their primary function and the cognition they produce. The function of Universal is to unite many separate objects into a single class and generate inclusive cognition (Anuvritti Buddhi)—the knowledge of similarity, such as 'this is a cow, and that too is a cow.' Directly opposite to this, the function of Particularity is to distinguish eternal substances of the same class from one another and generate exclusive cognition (Vyavritti Buddhi)—the knowledge of distinctness, such as 'this atom is different from that atom.'",
+          "boldSegments": []
+        },
+        {
+          "text": "The second difference lies in their number and substratum (Ashraya). A Universal is 'one' for an entire class (for instance, the same single cowness resides in all cows throughout the world) and pervades many entities (all three: substance, quality, and action). Particularities, however, are 'infinite' in number, and a separate single particularity resides in each eternal substance alone (among the nine substances: the atoms of earth, water, fire, and air, as well as ether, time, space, soul, and mind). Universal also resides in non-eternal effect-objects (such as pots and cloth), whereas Particularity never resides in non-eternal effect-substances, qualities, or actions.",
+          "boldSegments": []
+        },
+        {
+          "text": "The third difference lies in their ontological status and behavior. Another universal does not reside in a Universal (otherwise the fallacy of infinite regress, Anavastha Dosha, would arise), whereas Particularities are mutually independent and self-differentiating (Svatah Vyavartaka). In this way, Universal provides the basis for unity, classification, and order in the universe, while Particularity safeguards plurality, individual identity, and uniqueness.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "studyBox": {
+        "rememberingCues": "Universal (Samanya) = 'eternal, one, and inherent in many' (Para = Highest, Apara = Lowest, Parapara = Intermediate); Particularity (Vishesha) = 'differentiators residing in eternal substances'; Key contrast = Unity vs. Plurality.",
+        "thingsToRemember": "Universal indicates a shared class-essence residing in many individuals (such as Cowness/Gotva) and unites them, whereas Particularity establishes subtle ultimate individuality among eternal substances (such as two atoms or two souls).",
+        "backgroundInfo": "The substrata of Universal are all three—substance, quality, and action—and Being/Existence (Satta) is the Highest Universal (Para Samanya); however, Particularity depends solely on the 9 eternal substances (4 kinds of atoms + 5 non-material eternal substances) and is self-differentiating.",
+        "englishExplanation": "Universal (Samanya) is one eternal common nature unifying many particulars (like 'humanness' in humans or 'Being' as the highest genus), inherent across substances, qualities, and actions. Particularity (Vishesha), the namesake category of Vaisheshika, consists of infinitely many eternal, self-differentiating individuators residing solely in eternal substances (atoms, souls, minds) to keep identical atoms distinct."
+      }
+    },
+    {
+      "id": "ep706-t-10",
+      "courseId": "ep706",
+      "order": 10,
+      "sectionId": "ep706-sec-1",
+      "sectionTitle": "Section 1: Specialized Questions and Answers on Vaisheshika Philosophy",
+      "kind": "professor_qa",
+      "title": "Question No. 10: Why has Non-existence (Abhava) been accepted as a category (Padartha), and how many types does it have? Explain on the basis of Vaisheshika philosophy.",
+      "paragraphs": [
+        {
+          "text": "In the world, just as the presence of an object (existence, Bhava) is real and a matter of experience, the absence of an object (non-being or non-existence, Abhava) is equally real and a matter of practical experience. Although Sage Kanada systematically enumerated only the six positive categories (Bhava Padartha) from Substance to Inherence in the original Vaisheshika Sutras (and discussed non-existence only contextually), later Vaisheshika masters (such as Shridhara, Udayana, and Annambhatta) explicitly assigned 'Non-existence' (Abhava) a place as the seventh independent category.",
+          "boldSegments": []
+        },
+        {
+          "text": "There is a strong epistemological and logical reason for accepting Non-existence as an independent category. If the real existence of non-existence is not accepted, what is the object of our everyday perceptual knowledge when we say, 'there is no pot on the table' (bhutale ghatabhavah) or 'there is no lamp in the dark'? Prabhakara Mimamsakas do not accept non-existence as a separate category, claiming it is merely the empty locus (Adhikarana). However, Vaisheshika masters refute this by arguing that the table exists both when the pot is present and when it is absent; if 'the absence of the pot' were nothing more than the table itself, then even when a pot is placed on the table, one would have to perceive 'there is no pot here.' Therefore, it is necessary to accept the independent existence of 'Non-existence' as distinct from the empty locus, which is known through perception via the qualifier-qualified contact (Visheshanata Sannikarsha) and through inference.",
+          "boldSegments": []
+        },
+        {
+          "text": "Vaisheshika philosophy classifies Non-existence primarily into two divisions: Relational Non-existence (Samsargabhava)—the absence of a relation of one object in another—and Mutual Non-existence (Anyonyabhava)—one object not being another object. When Relational Non-existence is further subdivided into three types, there are four kinds of Non-existence in total: Prior Non-existence (Pragabhava), Posterior Non-existence or Destruction (Pradhvamsabhava), Absolute Non-existence (Atyantabhava), and Mutual Non-existence (Anyonyabhava).",
+          "boldSegments": []
+        },
+        {
+          "text": "The first type is Prior Non-existence (Pragabhava)—absence prior to production. The non-existence of any effect in its material cause before it is produced is Prior Non-existence; for example, the absence of a pot in clay before the potter makes it (anadih santah pragabhavah). This non-existence is beginningless (it never had a start), but when the pot is made, it comes to an end (Santa). Vaisheshika's Theory of Non-pre-existent Effect (Asatkaryavada) rests on this concept of Prior Non-existence. The second type is Posterior Non-existence or Destruction (Pradhvamsabhava)—absence after destruction. The non-existence of an object that occurs after it has been produced and then destroyed is Posterior Non-existence; for example, the absence of a pot after a finished pot is smashed with a stick (sadir anantah pradhvamsah). Because it begins after the pot breaks, it has a beginning (Sadi), and because that very broken pot can never be produced again, it is endless (Ananta).",
+          "boldSegments": []
+        },
+        {
+          "text": "The third type is Absolute Non-existence (Atyantabhava)—non-existence across all three times. The absence of relation of one object with another object or locus in all three times—past, present, and future—is Absolute Non-existence (traikalika-samsargabhavah). Examples include 'the absence of color in air,' 'the absence of coldness in fire,' or 'the absence of horns on a hare's head.' This non-existence is both beginningless and endless. The fourth type is Mutual Non-existence (Anyonyabhava)—mutual difference or absence of identity (Tadatmyabhava). The cognition that one object is not another object is Mutual Non-existence, such as 'a pot is not a cloth' (ghatah pato na) or 'clay is not water.'",
+          "boldSegments": []
+        },
+        {
+          "text": "In brief, accepting Non-existence as a category demonstrates the realist courage of Vaisheshika philosophy. Prior Non-existence points to the possibility of future creation, Posterior Non-existence explains the reality of destruction, Absolute Non-existence clarifies impossible laws in nature, and Mutual Non-existence preserves the distinctness and identity among objects in the world. For this reason, the place of Non-existence among the seven categories (Saptapadartha) is considered indispensable.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "studyBox": {
+        "rememberingCues": "7th Category = Non-existence (Abhava); 2 main divisions = Relational Non-existence (Samsargabhava: Pragabhava = Prior, Pradhvamsabhava = Destruction, Atyantabhava = Absolute) and Mutual Non-existence (Anyonyabhava = Difference) = 4 types.",
+        "thingsToRemember": "Because absence is just as much an experiential reality as the presence of an object, Non-existence was added to the seven categories; Prior (beginningless with an end), Destruction (with a beginning and endless), Absolute (absent in all three times), and Mutual Non-existence are its main types.",
+        "backgroundInfo": "Although Prabhakara Mimamsa rejects Non-existence, Shivaditya's 'Saptapadarthi', Udayanacharya, and Annambhatta's 'Tarkasamgraha' added 'Non-existence' (Abhava) to Kanada's 6 positive categories to establish the Theory of Seven Categories (Saptapadartha).",
+        "englishExplanation": "Later Vaisheshika scholars (like Shivaditya and Annambhatta) added Non-existence (Abhava) as the seventh category because negative facts ('there is no pot on the floor') are as real in experience as positive objects. Abhava divides into Relational Non-existence, prior (before creation), posterior (after destruction), and absolute (across all time, e.g., colorlessness in air), and Mutual Difference (A is not B)."
+      }
+    },
+    {
+      "id": "ep706-t-11",
+      "courseId": "ep706",
+      "order": 11,
+      "sectionId": "ep706-sec-1",
+      "sectionTitle": "Section 1: Specialized Questions and Answers on Vaisheshika Philosophy",
+      "kind": "professor_qa",
+      "title": "Question No. 11: What are the views of Nyaya and Vaisheshika philosophy regarding causality? Compare them.",
+      "paragraphs": [
+        {
+          "text": "In the history of Eastern philosophy, two opposing theories have primarily prevailed regarding the relation between cause and effect: the Theory of Pre-existent Effect (Satkaryavada) of Samkhya and Vedanta, and the Theory of Non-pre-existent Effect (Asatkaryavada, or Theory of New Beginning / Arambhavada) of Nyaya and Vaisheshika. Because Nyaya and Vaisheshika are allied systems (Samanatantra), complete agreement is found between them on the fundamental theory of causality. Rejecting the Satkaryavada of Samkhya, both systems hold that before an effect is produced, it does not exist in its cause (it is non-existent, Asat); rather, through a specific conjunction of causes, an entirely new effect 'begins' (is produced). For example, cloth is not already hidden inside threads; if it were, the threads themselves would be called cloth and the labor of weaving would be pointless. Therefore, cloth is an entirely new object initiated from threads.",
+          "boldSegments": []
+        },
+        {
+          "text": "Nyaya and Vaisheshika are also completely united on the definition and classification of a cause. According to both, a cause is that which invariably and unconditionally precedes an effect (karyaniyatapurvavritti karanam)—that is, an element that necessarily and regularly exists immediately before the production of the effect and is not irrelevant or dispensable (Anyathasiddha). For instance, clay, the potter's wheel, and the potter necessarily exist before a pot is made. However, a donkey walking on the road or the color of the sky at the time the pot is being made, though present before the effect, are not necessary and are superfluous to causation, so they are considered 'dispensable antecedents' (Anyathasiddha), not causes.",
+          "boldSegments": []
+        },
+        {
+          "text": "Both systems classify causes into three types: (1) Inherent Cause (Samavayi Karana)—that in which the effect arises through the relation of inherence, such as clay for a pot or threads for cloth; (2) Non-inherent Cause (Asamavayi Karana)—that which resides in the inherent cause and assists in producing the effect, such as the mutual conjunction of threads for cloth; and (3) Efficient Cause (Nimitta Karana)—that which, apart from the inherent and non-inherent causes, assists in producing the effect, such as the potter, the wheel, the stick, and God (Ishvara). Only through the combination of all three causes is an effect brought about.",
+          "boldSegments": []
+        },
+        {
+          "text": "Although the fundamental theory is the same, some interesting comparative differences appear between Nyaya and Vaisheshika in application, emphasis, and subtle explanation. Because Nyaya philosophy is primarily focused on epistemology (Pramanashastra) and logic (Tarkashastra), it uses the theory of causality as a principal instrument in establishing Inference (Anumana Pramana)—especially 'a priori' (Purvavat) and 'a posteriori' (Sheshavat) inference—and in proving the existence of God. To protect the law of cause and effect from logical fallacy, Nyaya presents a detailed logical analysis of the five types of dispensable antecedents (Anyathasiddhi Panchaka).",
+          "boldSegments": []
+        },
+        {
+          "text": "On the other hand, because Vaisheshika philosophy is primarily focused on metaphysics of categories (Padarthamimamsa) and physical atomism, it applies causality to explain the cosmic creation process and chemical changes in physical substances. In particular, Vaisheshika classifies Substance as the inherent cause, Quality and Action as non-inherent causes, and God, Unseen Moral Merit/Demerit (Adrishta), Time, and Space as efficient causes in an extremely subtle manner.",
+          "boldSegments": []
+        },
+        {
+          "text": "In addition, regarding the causality of color change when an unbaked clay pot is fired, Nyaya accepts the Theory of Baking of the Whole Lump (Pindapakavada)—the entire pot bakes inside and out without breaking apart—whereas Vaisheshika accepts the Theory of Baking of Atoms (Pilupakavada)—under the heat of fire, the pot breaks down into atoms and the color change occurs in the individual atoms themselves. Apart from these minor technical differences, Nyaya and Vaisheshika are completely identical in the core structure of Asatkaryavada, Arambhavada, and the threefold classification of causes, like two wheels of the same chariot.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "studyBox": {
+        "rememberingCues": "Shared theory = Asatkaryavada / Arambhavada (Theory of New Creation); Formula = 'invariable antecedent of an effect' (karyaniyatapurvavritti karanam); 3 causes = Inherent (Samavayi), Non-inherent (Asamavayi), Efficient (Nimitta); Difference = Pindapakavada vs. Pilupakavada.",
+        "thingsToRemember": "Both hold that the effect does not pre-exist in the cause but has a new beginning (Arambhavada) and accept three types of causes; Nyaya places special emphasis on fallacies of reason and logical rules, while Vaisheshika focuses on atomic and chemical processes.",
+        "backgroundInfo": "In contrast to Satkaryavada (Samkhya-Vedanta), the Asatkaryavada of Nyaya-Vaisheshika accepts the birth of a new reality in every effect; in the process of baking (Pakaja-prakriya), Nyaya upholds Pindapakavada while Vaisheshika upholds Pilupakavada.",
+        "englishExplanation": "Both Nyaya and Vaisheshika champion Asatkaryavada (Arambhavada): the effect is a brand-new creation that did not exist before its causes combined. Defining cause as an invariable, unconditional antecedent, both classify causes as Inherent (material substratum), Non-inherent (relational quality/conjunction inside the material), and Efficient (agent/tools), differing mainly over atomic vs. whole baking."
+      }
+    },
+    {
+      "id": "ep706-t-12",
+      "courseId": "ep706",
+      "order": 12,
+      "sectionId": "ep706-sec-1",
+      "sectionTitle": "Section 1: Specialized Questions and Answers on Vaisheshika Philosophy",
+      "kind": "professor_qa",
+      "title": "Question No. 12: Analyze the Vaisheshika views on intellect (Buddhi) or cognition (Jnana) and means of valid knowledge (Pramana).",
+      "paragraphs": [
+        {
+          "text": "In Vaisheshika philosophy, the nature of 'intellect' or 'cognition' (Buddhi) is completely different from that in Sankhya and Vedanta. Whereas Sankhya regards Buddhi as the first insentient evolute (Mahat) of Primal Matter (Prakriti), Vedanta considers knowledge to be the eternal essence of the Self (Atman). According to Vaisheshika, however, 'Buddhi'—that is, cognition—is not the intrinsic nature of the Self; rather, it is one of the twenty-four qualities (Gunas), an adventitious (temporary) quality that arises in the Self through the contact of the mind (Manas), the senses (Indriya), and objects (Vishaya) ('सर्वव्यवहारहेतुर्गुणो बुद्धिर्ज्ञानम्' — \"Cognition/intellect is the quality that serves as the cause of all practical usage\"). Just as a room becomes illuminated when a lamp is lit, objects are apprehended when the quality called cognition arises in the Self.",
+          "boldSegments": []
+        },
+        {
+          "text": "Vaisheshika philosophy classifies cognition mainly into two categories: 'valid knowledge' (Vidya or Prama) and 'invalid knowledge' (Avidya or Aprama). Cognition that corresponds to the actual nature of an object and is definite is Vidya. Vidya has four subdivisions: perception (Pratyaksha, born of sense-object contact), inference (Laingika, born of a logical mark), memory (Smriti, born of mental impressions/Samskara), and intuitive knowledge of sages (Arsha, extraordinary knowledge attained by seers through austerity). On the other hand, Avidya is also held to have four subdivisions: doubt (Samshaya, uncertainty such as wondering whether an object is a tree stump or a person), error/illusion (Viparyaya, mistaking a rope for a snake), indecision (Anadhyavasaya, remaining uncertain as to what something is), and dream (Svapna).",
+          "boldSegments": []
+        },
+        {
+          "text": "With regard to the number of means of valid knowledge, or 'Pramanas', Vaisheshika philosophy is extremely parsimonious (Laghavavadi). Even though Charvaka accepts 1 (Perception), Nyaya accepts 4, Sankhya accepts 3, Prabhakara Mimamsa accepts 5, and Bhatta Mimamsa and Vedanta accept 6 Pramanas, Vaisheshika admits only two independent Pramanas: 'Perception' (Pratyaksha) and 'Inference' (Anumana). Vaisheshika masters firmly hold that other means such as verbal testimony (Shabda/Agama), comparison (Upamana), postulation (Arthapatti), probability (Sambhava), and non-apprehension (Anupalabdhi) are not independent, but are subsumed under Perception and Inference.",
+          "boldSegments": []
+        },
+        {
+          "text": "The first Pramana is 'Perception' (Pratyaksha). Unerring (Avyabhichari) and definite cognition arising from the successive contact (Sannikarsha) of the Self, mind, sense organ, and object is perceptual knowledge. Alongside ordinary perception (Laukika Pratyaksha, occurring through the five external senses and the internal mind), Vaisheshika also accepts the 'yogic perception' (Yogaja Pratyaksha) of yogis and the 'intuitive perception' (Arsha Pratyaksha) of sages. The gross color, taste, smell, and touch of earth, water, and fire, as well as the experience of the Self as \"I\", are known through perception; however, atoms (Paramanu), ether (Akasha), merit (Dharma), and demerit (Adharma) are not objects of ordinary human perception.",
+          "boldSegments": []
+        },
+        {
+          "text": "The second independent Pramana is 'Inference' (Anumana), which Vaisheshika also calls 'cognition through a mark' (Laingika Jnana). Inference is the cognition arising from the direct perception of a mark or reason (Linga or Hetu, such as smoke) and the recollection of the invariable concomitance (Avinabhava relation or Vyapti) between the mark and the thing to be inferred (Lingi or Sadhya, such as fire). For example, seeing smoke rising on a distant hill and concluding with certainty that fire is present there on the basis of prior experience that \"wherever there is smoke, there is fire\" constitutes inferential knowledge.",
+          "boldSegments": []
+        },
+        {
+          "text": "The reasoning behind why Vaisheshika includes verbal testimony (Aptavachana) and comparison (Upamana) within inference is also logical. When we hear the words of a trustworthy person or the Vedas, we infer the meaning on the basis of the invariable relation (Vyapti) that \"because this person is trustworthy (Apta), their statement must be true.\" Similarly, comparison—such as knowing that \"a wild ox (Gavaya) is like a cow\"—is also an inference based on similarity. Likewise, since the cognition of absence (Abhava) occurs through the perception or inference of the non-presence of its counterpositive (Pratiyogi), no separate Pramana called non-apprehension (Anupalabdhi) is needed. Thus, Vaisheshika epistemology is highly logical, realistic, and free from unnecessary complexity.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "studyBox": {
+        "rememberingCues": "Buddhi (Cognition/Intellect) = adventitious quality of the Self; 2 types = Vidya (Prama / Valid Knowledge) and Avidya (Aprama / Invalid Knowledge); Vaisheshika Pramanas = only 2 (Pratyaksha / Perception and Anumana or Laingika Jnana / Inference).",
+        "thingsToRemember": "Vaisheshika does not treat consciousness as the essence of the Self, but as a quality arising from sense-mind contact; by the principle of parsimony (Laghava), Comparison (Upamana) and Verbal Testimony (Shabda) are subsumed under inference grounded in invariable concomitance (Vyapti).",
+        "backgroundInfo": "In the Prashastapadabhashya, Vidya is classified into 4 types (Pratyaksha/Perception, Laingika/Inference, Smriti/Memory, and Arsha-jnana/Yogic Intuition) and Avidya into 4 types (Samshaya/Doubt, Viparyaya/Error, Anadhyavasaya/Indecision, and Svapna/Dream).",
+        "englishExplanation": "For Vaisheshika, cognition (Buddhi) is not the Self's essence or a separate cosmic matter (as in Sankhya), but a temporary quality arising in the Self upon contact with Mind, senses, and objects. Guided by parsimony, Vaisheshika admits only two independent Pramanas, Perception and Inference (Laingika-jnana), reducing Verbal Testimony and Comparison into forms of inference."
+      }
+    },
+    {
+      "id": "ep706-t-13",
+      "courseId": "ep706",
+      "order": 13,
+      "sectionId": "ep706-sec-1",
+      "sectionTitle": "Section 1: Specialized Questions and Answers on Vaisheshika Philosophy",
+      "kind": "professor_qa",
+      "title": "Question No. 13: Why is Vaisheshika philosophy called atomistic (Paramanuvadi)?",
+      "paragraphs": [
+        {
+          "text": "In the history of Eastern philosophy, in answer to the question of how the physical structure of the universe is formed and how creation occurs, Vaisheshika philosophy propounded a highly systematic scientific theory—'Atomism' (Paramanuvada)—instead of metaphysical speculation. Because Sage Kanada demonstrated that all gross material objects in the universe are produced not out of nothingness nor from the body of a single God, but through the mutual combination of the subtlest, indivisible, and eternal particles, Vaisheshika philosophy is called an 'atomistic philosophy' (Paramanuvadi Darshana). Kanada presented this idea thousands of years before the atomic-molecular theory of modern science.",
+          "boldSegments": []
+        },
+        {
+          "text": "Vaisheshika philosophy presents a very strong logical proof to establish the existence of the atom (Paramanu). All visible material objects in the world (mountains, trees, pots, etc.) are composed of parts (Avayava). If we keep dividing a single object into smaller pieces, where does that process of division stop? If no final limit to division is accepted, the fallacy of 'infinite regress' (Anavastha Dosha) arises, leading to the absurd conclusion that both a tiny mustard seed and the vast Mount Sumeru contain an equal (infinite) number of parts. Therefore, as the ultimate limit of division, one must accept a partless and indivisible particle that cannot be divided any further. That ultimate particle is the 'atom' (Paramanu). Vaisheshika defines the magnitude of an atom as one-sixth of a tiny dust mote (Tryasarenu) seen dancing in a beam of sunlight entering through a window slit.",
+          "boldSegments": []
+        },
+        {
+          "text": "According to Vaisheshika atomism, all atoms are not of a single kind; rather, from a qualitative standpoint, they are of four types: earth atoms (Parthiva), water atoms (Jaliya), fire atoms (Taijasa), and air atoms (Vayavya). All four types of atoms are perfectly spherical in dimension (Parimandalya), eternal, indestructible, and supersensible (invisible to the eye). Color, taste, smell, and touch inhere eternally in earth atoms; color, taste, and touch in water atoms; color and touch in fire atoms; and only touch in air atoms. The category called 'particularity' (Vishesha) residing in them distinguishes one atom from another.",
+          "boldSegments": []
+        },
+        {
+          "text": "Because atoms are themselves insentient (Jada), they remain inactive and scattered during the state of cosmic dissolution (Pralaya). At the beginning of creation, when the 'unseen moral force' (Adrishta, the karmic fruits of merit and demerit) of living beings matures and God (Ishvara), the controller of the universe, wills to create, the first vibration or motion arises in these atoms. From the combination of atoms thus set in motion, the systematic order of creation begins: first, two atoms of the same kind combine to form a 'dyad' (Dvyanuka). Thereafter, three dyads (that is, six atoms) combine to form a 'triad' (Tryasarenu), which is the smallest particle visible to the naked eye.",
+          "boldSegments": []
+        },
+        {
+          "text": "In the same sequence, four triads combine to form a 'tetrad' (Chaturanuka), and in this progressive manner the gross elements (Mahabhutas), mountains, rivers, bodies, and the entire physical universe are constructed. At the time of cosmic dissolution, in the exact reverse of this process, gross objects break down through tetrads, triads, and dyads until they finally dissolve back into the state of indestructible atoms.",
+          "boldSegments": []
+        },
+        {
+          "text": "An important philosophical point to note here is that while the atomism of the ancient Greek philosopher Democritus was strictly materialistic and mechanistic (without God), Vaisheshika atomism is a 'theistic atomism guided by God and moral law (Adrishta)'. Because the explanation of the entire physical basis of creation, qualitative transformation, and dissolution centers on the atom, Vaisheshika philosophy is rightly called atomistic philosophy.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "studyBox": {
+        "rememberingCues": "4 eternal atoms = Earth, Water, Fire, Air (spherical/minute magnitude or Parimandalya); sequence = Atom (Paramanu) -> Dyad (Dvyanuka) -> Triad (Tryasarenu) -> Tetrad (Chaturanuka) -> Gross Elements (Mahabhuta); driving force = God and Adrishta (God & Unseen Moral Law).",
+        "thingsToRemember": "Because composite objects of creation cannot be infinitely divided, the indivisible 'atom' (Paramanu) is established; prompted by God's will and the Adrishta (unseen merit/demerit) of beings, those atoms combine to form the universe.",
+        "backgroundInfo": "Unlike the mechanistic atomism of Democritus, Kanada's atomism integrates qualitative diversity (smell, taste, color, touch), spherical atomic magnitude (Parimandalya), and the moral-theistic law of Adrishta.",
+        "englishExplanation": "Vaisheshika is called Atomism (Paramanuvada) because it explains all physical bodies as combinations of four qualitatively distinct classes of eternal, indivisible, spherical atoms (Earth, Water, Fire, Air) rather than random infinite division. Unlike Greek mechanistic atomism, initial atomic motion producing dyads, triads (visible dust specks), and worlds is guided by God's will and karmic Adrishta."
+      }
+    },
+    {
+      "id": "ep706-t-14",
+      "courseId": "ep706",
+      "order": 14,
+      "sectionId": "ep706-sec-1",
+      "sectionTitle": "Section 1: Specialized Questions and Answers on Vaisheshika Philosophy",
+      "kind": "professor_qa",
+      "title": "Question No. 14: What are the characteristics of the Vaisheshika theory of heat-induced chemical transformation (Pakaja-prakriya)?",
+      "paragraphs": [
+        {
+          "text": "In the fields of physics and chemistry, one of the most subtle and original contributions of Vaisheshika philosophy is its theory of 'heat-induced transformation' (Pakaja-prakriya), known in classical terminology as 'Pilupakavada' (theory of the baking of atoms). The word 'Paka' means contact with fire or heat (Tejas), and 'Pakaja' refers to the qualitative and chemical changes in color, taste, smell, and touch produced in a substance through contact with fire. For instance, when a potter makes an unbaked black clay pot and fires it in a kiln, the pot becomes red, hard, and durable; similarly, a raw green mango becomes yellow and sweet when kept in warmth. To explain how this change occurs, Vaisheshika formulated 'Pilupakavada', where 'Pilu' means atom (Paramanu).",
+          "boldSegments": []
+        },
+        {
+          "text": "The first and most important characteristic of Vaisheshika's Pilupakavada is that it holds that qualitative change occurs not in the gross pot as a whole, but at the level of the subtle 'atom' (Paramanu). Vaisheshika philosophers argue that an unbaked pot is a solid composite whole (Avayavi); particles of fire cannot directly penetrate into its interior. If fire baked it only from the outside, the outer surface of the pot would turn red while the inside would remain black, yet in actual experience the pot becomes completely red both inside and out. Therefore, for baking to reach the interior, the heat of the fire first breaks down the conjunction between the constituent parts (dyads, triads) of the unbaked pot, disintegrating the pot into subtle atoms.",
+          "boldSegments": []
+        },
+        {
+          "text": "The second characteristic of this theory is 'the destruction of old qualities and the production of new qualities'. When the force and heat of the fire break the pot down into atoms, direct contact with fire (Paka) occurs in those separated earth atoms. Due to this heating, the previous black color and soft touch residing in the atom are destroyed, and a new 'red color' and hardness are produced in that very atom.",
+          "boldSegments": []
+        },
+        {
+          "text": "The third characteristic is 'recombination and the formation of a new pot'. Once red color has been produced in the atoms, motion is again generated in those red atoms by God's will and the impetus of Adrishta, and they join together through dyads and triads to construct a red pot. That is to say, according to Vaisheshika, the black pot before baking and the red pot after baking are not numerically the same pot; rather, the old pot is destroyed and a new red pot is produced.",
+          "boldSegments": []
+        },
+        {
+          "text": "The fourth characteristic is its 'extreme speed and momentariness'. Ordinary readers may doubt: if the pot breaks down into atoms and forms again inside the kiln, why do we not see the pot breaking apart and shattering? In reply, Vaisheshika explains that this entire process of the pot's disintegration, baking, and recombination takes place at such subtle and rapid speed (within roughly 9, 10, or 11 moments/Kshanas) that the human physical eye cannot perceive the intermediate state; the eye sees only the black pot having turned red.",
+          "boldSegments": []
+        },
+        {
+          "text": "The fifth characteristic is its 'logical consistency'. The allied Nyaya philosophy accepts 'Pitharapakavada' (also called Pindapakavada, molar baking theory), holding that without the pot breaking apart, fire enters through pores and bakes the whole pot. However, Vaisheshika chose the difficult yet scientific path of Pilupakavada in order to keep intact its rule of atomism—namely, that before any quality can arise in a composite whole (Avayavi), that quality must first be produced in its causal atoms. The Vaisheshika theory of Pilupakavada aligns remarkably well with modern chemistry's process of breaking chemical bonds between atoms and molecules and forming new bonds.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "studyBox": {
+        "rememberingCues": "Vaisheshika view = Pilupakavada (Atomic Baking Theory: 'Pilu' = atom/Paramanu); process = in the kiln the raw pot breaks into atoms -> color change through heat contact -> recombination into dyads, triads, etc.",
+        "thingsToRemember": "Because the composite pot is solid, disintegration into atoms is necessary for fire to penetrate inside; the old black color is destroyed, red color arises in the atoms themselves, and a new pot is reconstructed at extreme speed.",
+        "backgroundInfo": "Nyaya's Pindapakavada (Molar Baking Theory) states that heat enters through pores without the pot disintegrating; however, Vaisheshika established Pilupakavada to preserve the causal rule that dependent qualities cannot change without the destruction of their inherent cause (Samavayi-karana).",
+        "englishExplanation": "Pilupakavada ('baking of atoms') explains chemical and color changes under heat (like a black clay pot turning red in a kiln). Vaisheshika argues that because a composite whole (Avayavi) is solid and qualities depend on their inherent cause, intense heat disintegrates the pot down to atoms, changes each atom's color, and instantaneously reassembles the baked pot."
+      }
+    },
+    {
+      "id": "ep706-t-15",
+      "courseId": "ep706",
+      "order": 15,
+      "sectionId": "ep706-sec-2",
+      "sectionTitle": "Section 2: Comparative Discourse on Nyaya and Vaisheshika Philosophy",
+      "kind": "comparative",
+      "title": "Question No. 15: What are the similarities and differences between the epistemologies of Nyaya philosophy and Vaisheshika philosophy? Examine.",
+      "paragraphs": [
+        {
+          "text": "Because Nyaya and Vaisheshika philosophies are regarded as 'Allied Systems' (Samanatantra) in the Eastern philosophical tradition, deep and fundamental similarities exist in their epistemology. The very first similarity is that both philosophies are 'Realistic' and 'Objectivist'; that is, both hold that the object of knowledge (such as a pot or a tree) exists independently outside our mind, and knowledge reveals that real object just as it is. The second similarity lies in the 'nature of knowledge': according to both, knowledge (cognition or Buddhi) is not the eternal essence of the Self (Atman), but rather an adventitious quality (Agantuka Guna) that arises in the Self through the conjunction of the mind and the sense organs.",
+          "boldSegments": []
+        },
+        {
+          "text": "The third similarity is seen in the 'Theory of Validity (Pramanyavada) and Theory of Error (Khyativada).' On the question of how the truth or validity of knowledge is established, both Nyaya and Vaisheshika accept 'Extrinsic Validity' (Paratah-pramanyavada): that is, the truth of knowledge is proven not by the knowledge itself, but by successful external practical activity (Pravritti-samarthya)—for example, the cognition of water is proven true only after drinking it and quenching one's thirst. Likewise, in explaining error (illusion), both accept 'Misapprehension' (Anyathakhyativada), according to which what is seen in an illusion is not a non-existent object; rather, erroneous knowledge occurs when the memory of a real object existing elsewhere (such as a snake) is superimposed upon a rope.",
+          "boldSegments": []
+        },
+        {
+          "text": "Although the foundational base is the same, a subtle analysis also reveals important differences between the epistemologies of Nyaya and Vaisheshika. The first and most well-known difference is in the 'number of valid means of knowledge (Pramanas).' Nyaya philosophy accepts four (4) independent Pramanas: Perception (Pratyaksha), Inference (Anumana), Comparison (Upamana), and Verbal Testimony (Shabda). In particular, to establish logic, philosophical debate, and the authority of Vedic and worldly language, Nyaya maintains that Verbal Testimony and Comparison must be accepted as independent Pramanas.",
+          "boldSegments": []
+        },
+        {
+          "text": "In sharp contrast to this, Vaisheshika philosophy adopts the principle of parsimony in means of knowledge (Pramana-laghava) and accepts only two (2) independent Pramanas: 'Perception' (Pratyaksha) and 'Inference' (Anumana). According to Vaisheshika, 'Comparison' (knowledge by similarity) and 'Verbal Testimony' (statement of a trustworthy person), which Nyaya accepts, are not independent Pramanas, but rather special forms of Inference alone. This is because when one hears words and understands their meaning, one infers the reliability of the speaker and the invariable relation (Vyapti) between word and meaning.",
+          "boldSegments": []
+        },
+        {
+          "text": "The second difference lies in the 'explanation of sensory contact (Sannikarsha) in perception and extraordinary perception (Alaukika Pratyaksha).' Nyaya philosophy provides a detailed exposition of the sixfold sensory contact (Shat-sannikarsha) of ordinary perception—such as conjunction (Samyoga), inherence in the conjoined (Samyukta-samavaya), and so on—along with a subtle logical explanation of three types of extraordinary perception: perception characterized by universal (Samanyalakshana), perception characterized by prior cognition (Jnanalakshana), and yogic perception (Yogaja). On the other hand, in extraordinary perception, Vaisheshika philosophy focuses primarily on 'seers' intuition' (Arsha) and 'yogic perception' (Yogaja), which occur to sages and yogis.",
+          "boldSegments": []
+        },
+        {
+          "text": "The third difference is found in the 'classification and priority of knowledge.' Nyaya divides knowledge into valid cognition (Prama) and non-valid cognition (Aprama) and builds a vast apparatus of logical defects such as fallacies (Hetvabhasa), quibbling (Chhala), futile rejoinders (Jati), and grounds of defeat (Nigrahasthana), whereas Vaisheshika is content with a simple classification into true knowledge (Vidya) and false knowledge (Avidya). In conclusion, because the primary aim of Nyaya philosophy is to develop logic and epistemology (Pramana-shastra), its epistemology is more detailed and technical, whereas because the primary aim of Vaisheshika is the exposition of categories (Padartha-nirupana), its epistemology is concise and practical.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "studyBox": {
+        "rememberingCues": "Similarities = Realism, adventitious cognition (Agantuka Jnana), Extrinsic Validity (Paratah-pramanyavada), Misapprehension Theory of Error (Anyathakhyati); Differences = Pramanas (4 vs. 2), Sixfold Sensory Contact (Shat-sannikarsha) and Extraordinary Perception (Alaukika Pratyaksha: elaborated in Nyaya).",
+        "thingsToRemember": "Both accept Extrinsic Validity (Paratah-pramanyavada), where the truth of knowledge is proven by practical testing (Fruitful Activity / Pravritti-samarthya), and Anyathakhyati for error; however, Nyaya has 4 Pramanas and 3 extraordinary perceptions, whereas Vaisheshika accepts only 2 Pramanas.",
+        "backgroundInfo": "After Gangesha's Tattvachintamani, Neo-Logic (Navya-Nyaya) refined the theory of Pramanas and the independence of Verbal Testimony and Comparison; nevertheless, many Navya-Nyaya texts accepted the seven categories (Padarthas) of Vaisheshika as the objects of valid knowledge (Prameya).",
+        "englishExplanation": "Nyaya and Vaisheshika agree epistemologically on realism, adventitious cognition, Extrinsic Validity (Paratah-pramanya, truth verified by practical success), and Anyathakhyati (error as misattributing a real elsewhere property, e.g., snake on rope). They diverge chiefly on Pramana count (Nyaya: 4; Vaisheshika: 2) and Nyaya's elaborated six sensory contacts plus three extraordinary perceptions."
+      }
+    },
+    {
+      "id": "ep706-t-16",
+      "courseId": "ep706",
+      "order": 16,
+      "sectionId": "ep706-sec-2",
+      "sectionTitle": "Section 2: Comparative Discourse on Nyaya and Vaisheshika Philosophy",
+      "kind": "comparative",
+      "title": "Question No. 16: Make a comparative review of the ethics of Nyaya philosophy and Vaisheshika philosophy.",
+      "paragraphs": [
+        {
+          "text": "Like other orthodox (Astika) schools of Eastern philosophy, Nyaya and Vaisheshika are not confined merely to intellectual curiosity or physical analysis; rather, the supreme purpose of both is to free human life from suffering. A very deep similarity exists between these two philosophies regarding ethics (Achara-mimamsa) and the concept of liberation (Moksha). Both systems regard the supreme goal of life as 'Supreme Good' (Nihshreyasa) or 'Liberation' (Apavarga), which means the absolute and permanent cessation of all suffering (आत्यन्तिकी दुःखनिवृत्तिर्मोक्षः).",
+          "boldSegments": []
+        },
+        {
+          "text": "There is complete agreement between both philosophies regarding the cause of bondage and the means to liberation as well. According to both, 'false knowledge' (Mithya-jnana or ignorance) is the root cause of bondage. Due to false knowledge, defects (Doshas) named attachment (Raga), aversion (Dvesha), and delusion (Moha) arise in a human being, which drive one into karmic activity (Pravritti) consisting of merit and demerit (Dharma-adharma) and keep one revolving in the endless cycle of birth and death (Samsara). When an aspirant attains knowledge of reality (Tattva-jnana), false knowledge is destroyed, and consequently defects, activity, birth, and suffering come to an end in sequence, and Apavarga is attained.",
+          "boldSegments": []
+        },
+        {
+          "text": "On the side of ethical conduct, both philosophies regard Vedic duties, sacrificial and ritual observances, non-violence (Ahimsa), truthfulness (Satya), non-stealing (Asteya), celibacy (Brahmacharya), non-possession (Aparigraha), and the observance of Yoga's moral restraints and observances (Yama and Niyama) as mandatory. Accepting the existence of God (Ishvara), both state that devotion to God and desireless action purify the mind, leading to self-realization through hearing (Shravana), reflection (Manana), and deep meditation (Nididhyasana). Thus, both systems regard a balanced synthesis of knowledge and ethical conduct (action) as the path to liberation.",
+          "boldSegments": []
+        },
+        {
+          "text": "Although the ultimate goal and means are the same, some subtle differences appear between Nyaya and Vaisheshika in emphasis and style of presentation regarding ethics. In its ethics, Vaisheshika philosophy makes a clear distinction between 'worldly prosperity' (Abhyudaya—worldly happiness and attainment of heaven) and 'supreme good' (Nihshreyasa—ultimate liberation), giving the famous definition of Dharma: 'That from which both worldly prosperity and the supreme good are accomplished is Dharma' (यतोऽभ्युदयनिःश्रेयससिद्धिः स धर्मः). That is, Vaisheshika treats not only liberation, but also the moral duties that yield a dignified life in society and worldly advancement as an integral part of Dharma, placing special emphasis on social and Vedic discipline.",
+          "boldSegments": []
+        },
+        {
+          "text": "On the other hand, Nyaya philosophy places greater emphasis on intellectual reasoning and 'knowledge of reality' (Tattva-jnana) in its ethics. The very first aphorism of the Nyaya Sutra states that the supreme good (Nihshreyasa) is attained through the true knowledge of the sixteen categories (Padarthas). Nyaya gives primary importance to the process of removing false knowledge through the resolution of doubt, reasoning, and valid means of knowledge (Pramana). Furthermore, rather than elaborating on optional (Kamya) and daily (Nitya) rituals, Vaisheshika emphasizes knowing the similarities and dissimilarities (Sadharmya-vaidharmya) of the seven categories.",
+          "boldSegments": []
+        },
+        {
+          "text": "Viewed critically, a common philosophical weakness is also pointed out in the liberation ethics of both Nyaya and Vaisheshika. Advaita Vedanta regards liberation as 'Existence-Consciousness-Bliss' (Satchidananda, the experience of supreme bliss); however, because both Nyaya and Vaisheshika consider knowledge and pleasure to be adventitious qualities of the Self, they state that in the state of liberation neither pleasure nor knowledge remains in the Self (there is only the absence of suffering). For this reason, critics have remarked that the liberation of Nyaya-Vaisheshika is a 'stone-like state devoid of consciousness.' Nevertheless, the contribution of both systems to practical morality, adherence to duty, and the removal of ignorance is exceedingly high.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "studyBox": {
+        "rememberingCues": "Shared chain = False Knowledge (Mithya-jnana) -> Defects (Doshas: attachment, aversion, delusion) -> Activity (Pravritti) -> Rebirth (Janma) -> Suffering (Duhkha); Goal = Supreme Good / Liberation (Nihshreyasa / Apavarga); Distinct feature = Prosperity (Abhyudaya) + Supreme Good (Nihshreyasa) in Vaisheshika.",
+        "thingsToRemember": "Both philosophies regard false knowledge as the cause of bondage and Knowledge of Reality (Tattva-jnana) as the means to Apavarga (Absolute Cessation of Pain); Vaisheshika presents the Dharma scheme of Abhyudaya and Nihshreyasa, while Nyaya emphasizes true knowledge of the 16 categories.",
+        "backgroundInfo": "Vaisheshika Sutra (1.1.2) defines Dharma as 'यतोऽभ्युदयनिःश्रेयससिद्धिः स धर्मः' (that from which prosperity and the supreme good are achieved), and Nyaya Sutra (1.1.2) states that Apavarga occurs through the sequential destruction of suffering, birth, activity, defects, and false knowledge; the absence of bliss in liberation is a shared criticism of both.",
+        "englishExplanation": "Ethically, both systems trace bondage back to false knowledge (Mithya-jnana), producing emotional defects (attachment, aversion, delusion), karmic action, rebirth, and suffering; true philosophical knowledge reverses this chain to yield Apavarga (absolute cessation of pain, though criticized by Vedantins as devoid of positive bliss). Vaisheshika explicitly pairs worldly prosperity (Abhyudaya) with liberation (Nihshreyasa)."
+      }
+    },
+    {
+      "id": "ep706-t-17",
+      "courseId": "ep706",
+      "order": 17,
+      "sectionId": "ep706-sec-2",
+      "sectionTitle": "Section 2: Comparative Discourse on Nyaya and Vaisheshika Philosophy",
+      "kind": "comparative",
+      "title": "Question No. 17: Present the grounds for calling Nyaya and Vaisheshika philosophy Allied Systems (Samanatantra).",
+      "paragraphs": [
+        {
+          "text": "In the history of Eastern philosophy, Nyaya and Vaisheshika philosophies are honored as 'Allied Systems' (Samanatantra, or twin philosophies). Although Sage Gautama independently founded Nyaya and Sage Kanada independently founded Vaisheshika in ancient times, over the course of time these two philosophies came so close to each other that later they transformed into a single combined stream (the Nyaya-Vaisheshika synthesis). Authoritative texts such as Annambhatta's Tarkasangraha, Vishvanatha's Bhashaparichheda, and Keshava Mishra's Tarkabhasha have bound the doctrines of both systems together into a single thread. Behind calling them Allied Systems lie solid metaphysical, epistemological, ethical, and historical grounds.",
+          "boldSegments": []
+        },
+        {
+          "text": "The first ground is 'unity of worldview and metaphysics.' Both Nyaya and Vaisheshika philosophies are pluralistic and realistic. Both regard the external world as real and true rather than an illusion or Maya. Both accept the independent existence of God (Ishvara), multiple individual selves (Jivatmans), eternal atoms (Paramanus) of earth, water, fire, and air, ether (Akasha), time (Kala), space (Dik), and mind (Manas). Both accept 'Non-pre-existent Effect Theory' (Asatkaryavada) or 'Doctrine of New Creation' (Arambhavada) in explaining the cause-effect relationship, and both consider God the efficient cause (Nimitta-karana) and atoms the material cause (Upadana-karana) of creation. Even more importantly, the sixteen categories (Padarthas) of Nyaya can be completely subsumed within the seven categories of Vaisheshika.",
+          "boldSegments": []
+        },
+        {
+          "text": "The second ground is 'mutually complementary methodology.' To know truth in philosophy, two aspects are needed: one is 'Pramana' (the method of knowing, or logic) and the other is 'Prameya or Padartha' (the subject matter to be known, or metaphysics). Nyaya philosophy is primarily a 'science of valid knowledge' (Pramana-shastra—Logic and Epistemology), which formulated subtle rules of perception, inference, reasoning, and logical marks (Hetu); whereas Vaisheshika philosophy is primarily a 'science of categories' (Padartha-shastra—Metaphysics and Physics), which gave a detailed account of the seven categories of the world and atomism. Nyaya provided the logical instruments to prove Vaisheshika's categories, while Vaisheshika supplied solid content for Nyaya to reflect upon. Thus, because each is incomplete without the other, the two are mutually complementary.",
+          "boldSegments": []
+        },
+        {
+          "text": "The third ground is 'epistemological similarity and similarity regarding the Self.' Both philosophies regard the Self (Atman) as all-pervading (Vibhu), eternal, and multiple; both consider knowledge not as the natural essence of the Self but as an adventitious quality arising from the conjunction of mind and sense organs; both hold the mind (Manas) to be atomic in dimension (Anu-parimana); and both accept 'Extrinsic Validity' (Paratah-pramanyavada) and 'Misapprehension Theory of Error' (Anyathakhyativada).",
+          "boldSegments": []
+        },
+        {
+          "text": "The fourth ground is 'commonality in ethics and the goal of liberation.' Both philosophies accept the authority of the Vedas as composed by God. According to both, ignorance is the cause of bondage, knowledge of reality (Tattva-jnana) is the means to liberation, and the absolute cessation of all suffering is 'Apavarga' or 'Nihshreyasa.' Both equally accept moral conduct, the unseen moral force (Adrishta, consisting of Dharma and Adharma), and the law of rebirth.",
+          "boldSegments": []
+        },
+        {
+          "text": "In conclusion, although differences of opinion exist between the two on a few minor technical matters such as the number of Pramanas (4 in Nyaya, 2 in Vaisheshika) and the process of baking/chemical transformation (Pakaja-prakriya: Pindapaka vs. Pilupaka), those differences are not fundamental but merely explanatory. Because they are completely unified and mutually complementary in worldview, method of reasoning, metaphysics, and the goal of life, Nyaya and Vaisheshika philosophies are called 'Allied Systems' (Samanatantra).",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "studyBox": {
+        "rememberingCues": "4 shared grounds = Pluralistic Realism, Complementary Methodology (Science of Valid Knowledge / Logic + Science of Categories / Ontology), Adventitious Consciousness / Misapprehension Theory of Error, and Unity of Vedas, God, and Liberation (Apavarga).",
+        "thingsToRemember": "Nyaya is primarily epistemology and logical methodology, whereas Vaisheshika is metaphysics and exposition of categories; because both hold identical views on God, multiple selves, atoms, and liberation, they are called Allied Twin Systems (Samanatantra).",
+        "backgroundInfo": "In the medieval period, through Shivaditya's Saptapadarthi, Keshava Mishra's Tarkabhasha, and Annambhatta's Tarkasangraha, these two independent streams formally merged into unified 'Nyaya-Vaisheshika' manuals.",
+        "englishExplanation": "Nyaya and Vaisheshika are termed Samanatantra ('allied/sister systems') because they share pluralistic realism, atomic physics, multiple selves with adventitious consciousness, Extrinsic Validity, Theism (God as efficient cause), and liberation as complete pain cessation. Methodologically complementary, Nyaya supplying formal logic/epistemology and Vaisheshika ontology, they merged seamlessly in medieval syncretic manuals like Tarkasangraha."
+      }
+    },
+    {
+      "id": "ep706-t-18",
+      "courseId": "ep706",
+      "order": 18,
+      "sectionId": "ep706-sec-3",
+      "sectionTitle": "Section 3: Final Exam 2082: Question Bank-Based Answers",
+      "kind": "question_bank_2082",
+      "title": "Question No. 18 (Question Bank 1 - 12 Marks): Tracing the etymology and meaning of the term 'Nyaya' in the context of philosophy, discuss its schools and characteristics. [12 Marks]",
+      "paragraphs": [
+        {
+          "text": "Within the tradition of the six orthodox Indian philosophical systems (Shad-Darshana), Nyaya Philosophy, founded by Sage Gautama (Akshapada), is regarded as a foundational pillar of logic, epistemology (Pramana-Mimamsa), and realistic metaphysics. Although in everyday speech the word 'Nyaya' denotes courtroom justice or social justice, in a philosophical context its meaning is deeply profound and scientific. Etymologically, the word 'Nyaya' is formed from the verbal root 'ni' with the suffix 'ghanj' (or 'ni + i + ghanj'), whose literal sense is expressed as \"Niyate anena iti nyayah\" (that by which one is led to a conclusion or truth is Nyaya).",
+          "boldSegments": []
+        },
+        {
+          "text": "In his classical definition in the Nyaya Bhashya, Vatsyayana states: \"Pramanairarthaparikshanam nyayah\" — that is, the careful examination of any subject or object of knowledge (Prameya) on the basis of valid means of knowledge (Pramanas) such as perception, inference, comparison, and verbal testimony is Nyaya. For this reason, Nyaya Philosophy is also known by prestigious names such as 'Anvikshiki' (the discipline of critically re-examining through reasoning what is known by perception and scripture), 'Tarka-vidya' (science of reasoning), 'Hetu-vidya' (science of inference), and 'Pramana-shastra' (science of valid knowledge). Searching for truth on the touchstone of reason and evidence without getting entangled in mere belief or blind faith is the core essence of the word 'Nyaya'.",
+          "boldSegments": []
+        },
+        {
+          "text": "From the perspective of historical development, Nyaya Philosophy evolved mainly by dividing into two major streams: 'Ancient Nyaya' (Prachina Nyaya) and 'Neo-Nyaya' (Navya Nyaya). The first stream, 'Ancient Nyaya', began in the pre-Common Era period with Sage Gautama's 'Nyaya Sutra'. Gautama propounded sixteen categories (Padarthas), ranging from valid means of knowledge (Pramana) and objects of knowledge (Prameya) up to points of defeat (Nigrahasthana). This stream was enriched by Vatsyayana's 'Nyaya Bhashya', Uddyotakara's 'Nyaya Varttika', Vachaspati Mishra's 'Nyayavarttikatatparyatika', Jayanta Bhatta's 'Nyayamanjari', and Udayanacharya's 'Nyayakusumanjali'. Ancient Nyaya focused primarily on the exposition of the sixteen categories, the proof of God's existence, and the attainment of liberation.",
+          "boldSegments": []
+        },
+        {
+          "text": "The second stream, 'Neo-Nyaya' (Navya Nyaya), emerged in the twelfth and thirteenth centuries through the timeless treatise 'Tattvachintamani' by the great philosopher of Mithila, Gangesha Upadhyaya. Setting aside the elaboration of the sixteen categories of Ancient Nyaya, Navya Nyaya concentrated its entire energy on the subtle logical analysis of only the four 'Pramanas' (especially inference and invariable concomitance, Vyapti). After Gangesha, Vasudeva Sarvabhauma, Raghunatha Shiromani, Mathuranatha, Jagadisha, and Gadadhara Bhattacharya made Navya Nyaya highly refined. In this very stream, Nyaya was synthesized with the seven categories of Vaisheshika, producing syncretic texts such as Annambhatta's 'Tarkasangraha' and Vishvanatha's 'Bhashaparichcheda'.",
+          "boldSegments": []
+        },
+        {
+          "text": "Looking at the major philosophical characteristics of Nyaya Philosophy, its 'Realism and Pluralism' stands out first. Nyaya Philosophy does not regard the world as illusion (Maya) or error; rather, it accepts the real existence of external objects, numerous individual souls (Jivatmas), the eternal atoms (Paramanus) of earth, water, fire, and air, and God (Ishvara). Its second characteristic is the 'primacy of epistemology (Pramana-shastra)'. Nyaya developed a scientific system of four independent valid means of knowledge — perception (Pratyaksha), inference (Anumana), comparison (Upamana), and verbal testimony (Shabda) — which other Eastern philosophies later adopted as well for logical debate.",
+          "boldSegments": []
+        },
+        {
+          "text": "The third characteristic of Nyaya is its 'theistic outlook and Creationism (Arambhavada)'. Nyaya Philosophy regards God as the efficient cause (Nimitta-karana) of creation and the author of the Vedas. Regarding cause and effect, Nyaya accepts the 'Theory of Non-preexistent Effect' (Asatkaryavada) or 'Theory of New Beginning' (Arambhavada), according to which an entirely new effect begins from the conjunction of causes. The fourth characteristic is 'Extrinsic Validity of Knowledge (Paratah Pramanyavada) and Theory of Misplaced Reality in Error (Anyathakhyativada)': that is, the truth of knowledge is established through practical verification and external evidence, and in perceptual error a real object located elsewhere is superimposed upon another locus.",
+          "boldSegments": []
+        },
+        {
+          "text": "The fifth and significant characteristic of Nyaya is its 'Five-Membered Syllogism (Panchavayava Anumana) and Method of Philosophical Debate (Shastrartha)'. Nyaya provided a five-part inferential proposition system comprising Proposition (Pratijna), Reason (Hetu), Example (Udaharana), Application (Upanaya), and Conclusion (Nigamana), which encompasses both deductive and inductive reasoning. Furthermore, its rules of dialogue — such as honest debate (Vada), disputation for victory (Jalpa), and destructive cavil (Vitanda) — established a tradition of healthy debate in Eastern intellectual culture.",
+          "boldSegments": []
+        },
+        {
+          "text": "The sixth characteristic is its 'liberation-oriented ethics (Moksha-oriented Achara-Mimamsa)'. Although Nyaya is a highly logic-centered philosophy, its ultimate goal is not merely dry argumentation, but rather destroying false knowledge, attachment and aversion, and the bondage of birth and death through true knowledge of the sixteen categories, thereby attaining the absolute cessation of all suffering — namely, 'Apavarga' (liberation). Thus, Nyaya Philosophy is a remarkable synthesis of logic, science, and spirituality.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "marks": 12,
+      "studyBox": {
+        "rememberingCues": "Bhashya definition: 'Pramanairarthaparikshanam nyayah' (Examination via Valid Means); 2 streams = Ancient Nyaya (Prachina Nyaya: Gautama) and Neo-Nyaya (Navya Nyaya: Gangesha); Core features = Realism, Theism, Five-Membered Syllogism (Panchavayava Anumana), Liberation (Apavarga).",
+        "thingsToRemember": "Nyaya is the faultless examination of an object through logical reasoning and valid means of knowledge (Pramanas); Gautama's Ancient Nyaya focuses on 16 categories and liberation, whereas Gangesha's Navya-Nyaya is grounded in 4 Pramanas and the precise style of limitors (Avachchedakata).",
+        "backgroundInfo": "In the Nyaya Sutra, the five-membered inference — Proposition (Pratijna), Reason (Hetu), Example (Udaharana), Application (Upanaya), and Conclusion (Nigamana) — integrates both induction and deduction; traditionally, Nyaya is called 'Anvikshiki' (Science of Critical Inquiry).",
+        "englishExplanation": "Derived from 'ni + aya' (leading to an intended conclusion via valid inquiry), Nyaya is defined by Vatsyayana as critical examination of objects through Pramanas. Spanning Ancient Nyaya (Gautama's 16 categories and 5-membered syllogism uniting deduction and induction) and Navya-Nyaya (Gangesha's rigorous epistemic logic), it champions pluralistic realism, theism, and liberation via truth-knowledge."
+      }
+    },
+    {
+      "id": "ep706-t-19",
+      "courseId": "ep706",
+      "order": 19,
+      "sectionId": "ep706-sec-3",
+      "sectionTitle": "Section 3: Final Exam 2082: Question Bank-Based Answers",
+      "kind": "question_bank_2082",
+      "title": "Question No. 19 (Question Bank 1 Or - 12 Marks): Examining the differing views on the naming of Vaisheshika Philosophy, discuss how categories (Padarthas) are expounded in this system. [12 Marks]",
+      "paragraphs": [
+        {
+          "text": "'Vaisheshika Philosophy', founded by Sage Kanada, is the oldest realistic and physical-scientific stream of thought in Eastern philosophy. Numerous interesting differing views are found among ancient teachers and modern historians regarding how this philosophy came to be named 'Vaisheshika'. A deep study of these differing views clarifies the original character and historical background of this philosophy.",
+          "boldSegments": []
+        },
+        {
+          "text": "The first and most widely accepted classical view regarding its naming is based on the 'exposition of the category of Particularity (Vishesha)'. Unlike other systems, Vaisheshika Philosophy accepts an independent eternal category called 'Vishesha' (ultimate particularity), which resides in eternal substances such as the atoms of earth, water, fire, and air, as well as ether (Akasha), time, space, soul, and mind, and distinguishes one eternal substance from another similar eternal substance (\"Visheshakhyapadarthamadhikritya kritam shastram vaisheshikam\" — the treatise composed centering on the category named Vishesha is Vaisheshika). Because it placed special emphasis on this category of Vishesha, it came to be named 'Vaisheshika'.",
+          "boldSegments": []
+        },
+        {
+          "text": "The second view is linked to the 'analysis of qualities and distinctive characteristics'. According to commentators, this system was called Vaisheshika because it did not merely examine the common properties of substances, but carefully classified the 'specific' (Vaisheshika — extraordinary or distinctive) qualities of each substance, quality, and action. The third view relates to its 'distinctive method of reasoning and Kanada's epithet'. According to some scholars, this name became prevalent because Sage Kanada (who was also called Uluka) analyzed categories through a special method distinct from Nyaya, and specifically established 'Vishesha' as a distinct logical category compared to other philosophies.",
+          "boldSegments": []
+        },
+        {
+          "text": "A fourth, historical view holds that emphasis was placed on 'Vishesha' to highlight its difference from Buddhist and Jaina philosophies. On the other hand, some commentators on the Nyaya Sutra note that although Kanada's system was also called 'Aulukya' or 'Kanada' philosophy after the names 'Uluka' and 'Kanabhaksha' (one who practiced austerity living on grains of rice or atoms), the name 'Vaisheshika' became universally accepted due to the prominence of its central doctrine.",
+          "boldSegments": []
+        },
+        {
+          "text": "After this account of its naming, how 'categories (Padarthas)' are expounded in Vaisheshika Philosophy is an exceedingly important subject. 'Padartha' refers to all existent and knowable objects signified by a word (Pada) (\"Abhidheyatvam prameyatvam padarthasamanyalakshanam\" — nameability and knowability constitute the general definition of a category). To expound categories, Vaisheshika Philosophy adopts three sequential classical steps: Enumeration (Uddesha — merely mentioning the name), Definition (Lakshana — defining through an uncommon characteristic), and Examination (Pariksha — testing through reasoning and valid evidence).",
+          "boldSegments": []
+        },
+        {
+          "text": "In the original 'Vaisheshika Sutra', Sage Kanada expounded six (6) positive categories (Bhava Padarthas): Substance (Dravya), Quality (Guna), Action (Karma), Universal (Samanya), Particularity (Vishesha), and Inherence (Samavaya). Later, when subsequent teachers such as Prashastapada, Shridhara, Udayana, and Shivaditya recognized 'Non-existence' (Abhava) as an object of direct experience and added it as the seventh independent category, the system of 'Seven Categories' (Saptapadartha) became universally accepted in Vaisheshika.",
+          "boldSegments": []
+        },
+        {
+          "text": "The exposition of these seven categories is highly scientific and systematic. The first category is 'Substance' (Dravya), which is the substratum of qualities and actions and the inherent cause (Samavayi-karana) of effects; it includes 9 substances: earth, water, fire, air, ether (Akasha), time, space, soul, and mind. The second category is 'Quality' (Guna), which depends on substance, is devoid of qualities itself, and is inactive; 24 qualities are accepted, from color and taste to merit-demerit (Dharma-Adharma) and latent impression (Samskara). The third category is 'Action' (Karma), which is active motion residing in corporeal substances and is of 5 types: upward throwing (Utkshepana), downward throwing (Avakshepana), contraction (Akunchana), expansion (Prasarana), and locomotion (Gamana).",
+          "boldSegments": []
+        },
+        {
+          "text": "The fourth category is 'Universal' (Samanya or Jati), which is eternal, one, and resides in many particulars (classified as higher/Para, lower/Apara, and intermediate/Parapara). The fifth category is 'Particularity' (Vishesha), which is the differentiating principle residing in eternal substances. The sixth category is 'Inherence' (Samavaya), which is the eternal relation between inseparably connected pairs (Ayutasiddha — whole and part, quality and substance, action and agent, universal and particular, and particularity and eternal substance). And the seventh category is 'Non-existence' (Abhava), which is of 4 types: prior non-existence (Pragabhava), posterior non-existence (Pradhvamsabhava), absolute non-existence (Atyantabhava), and mutual non-existence (Anyonyabhava). Encompassing the entire physical, mental, and spiritual universe within these seven categories is the unique contribution of Vaisheshika Philosophy.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "marks": 12,
+      "studyBox": {
+        "rememberingCues": "Basis of naming = Category of Particularity ('Vishesha'; also known as Aulukya/Kanada system); Number of categories = Kanada's 6 Positive Categories (Bhava Padarthas) -> Later scholars + Non-existence (Abhava) = 7 Categories (Saptapadartha).",
+        "thingsToRemember": "It received the name Vaisheshika because of its original discovery of the category 'Vishesha' residing in eternal substances such as atoms, or due to its exposition of specific qualities; it has 7 categories: Substance (9), Quality (24), Action (5), Universal, Particularity, Inherence, and Non-existence.",
+        "backgroundInfo": "'Abhidheyatvam prameyatvam padarthasamanyalakshanam' (Knowability & Nameability) means whatever is capable of being named by a word and known through a valid means of knowledge is a Padartha; from Prashastapada through Tarkasangraha, Abhava is also accepted as the seventh category.",
+        "englishExplanation": "Vaisheshika derives its name either from its unique category 'Vishesha' (ultimate particularity differentiating eternal atoms and souls) or from analyzing specific differentiating attributes (also called Aulukya/Kanada's system). Treating anything nameable and knowable as a Padartha, it systematically organizes the entire universe into 6 positive categories plus 1 negative category (Abhava)."
+      }
+    },
+    {
+      "id": "ep706-t-20",
+      "courseId": "ep706",
+      "order": 20,
+      "sectionId": "ep706-sec-3",
+      "sectionTitle": "Section 3: Final Exam 2082: Question Bank-Based Answers",
+      "kind": "question_bank_2082",
+      "title": "Question No. 20 (Question Bank 2A - 8 Marks): Why are Nyaya Philosophy and Vaisheshika Philosophy called allied systems (Samanatantra)? Discuss with examples. [8 Marks]",
+      "paragraphs": [
+        {
+          "text": "In the history of Eastern philosophy, Nyaya and Vaisheshika Philosophy are known as 'Samanatantra' (Allied Systems or twin philosophies). Although in ancient times Sage Gautama independently founded Nyaya and Sage Kanada independently founded Vaisheshika, in the later period these two philosophies developed as a single combined system in texts such as Annambhatta's 'Tarkasangraha' and Vishvanatha's 'Bhashaparichcheda'. Behind calling them allied systems lie deep doctrinal, methodological, and practical foundations.",
+          "boldSegments": []
+        },
+        {
+          "text": "The first foundation is 'unity of worldview and metaphysics'. Both philosophies are realistic and pluralistic. Both accept the external world as real and recognize the existence of God, numerous individual souls (Jivatmas), eternal atoms of earth, water, fire, and air, ether (Akasha), time, space, and an atomic-sized mind (Manas). For example, in explaining how a clay pot is made, both philosophies accept the 'Theory of Non-preexistent Effect' (Asatkaryavada / Arambhavada): that is, the pot did not exist beforehand in the clay; a new pot originates from the conjunction of the potter (efficient cause), the wheel, and the clay (inherent cause).",
+          "boldSegments": []
+        },
+        {
+          "text": "The second foundation is their 'mutually complementary relationship'. Nyaya is primarily a 'science of valid knowledge' (Pramana-shastra — Logic and Epistemology), which teaches the method and reasoning of how to know truth; whereas Vaisheshika is primarily a 'science of categories' (Padartha-shastra — Metaphysics), which tells us what elements exist in the world. For example, Vaisheshika enumerated the categories by stating that 'soul and atoms exist', while Nyaya logically proved the existence of those categories through five-membered inference and valid means of knowledge. Moreover, the 16 categories of Nyaya are easily subsumed within the 7 categories of Vaisheshika.",
+          "boldSegments": []
+        },
+        {
+          "text": "The third foundation is 'epistemological similarity'. Neither system regards knowledge (Buddhi) as the intrinsic essence of the soul; instead, both consider it an adventitious quality arising from the conjunction of mind and sense organs. For example, both explain the illusion of seeing a snake in a rope through the 'Theory of Misplaced Reality' (Anyathakhyativada) and accept the 'Theory of Extrinsic Validity' (Paratah Pramanyavada), whereby the truth of knowledge is established through practical verification.",
+          "boldSegments": []
+        },
+        {
+          "text": "The fourth foundation is their 'shared ethics and goal of liberation'. Both philosophies regard ignorance as the cause of bondage, true knowledge of reality (Tattvajnana) as the means to liberation, and the absolute cessation of all suffering as 'Apavarga' or 'Nihshreyasa'. Both equally accept the authority of the Vedas and the law of merit and demerit (Dharma-Adharma / Adrishta).",
+          "boldSegments": []
+        },
+        {
+          "text": "In conclusion, although there are a few minor technical differences — such as the number of Pramanas (4 in Nyaya, 2 in Vaisheshika) and the process of baking/chemical transformation (Pindapaka in Nyaya and Pilupaka in Vaisheshika) — Nyaya and Vaisheshika are called allied systems (Samanatantra) because they complement each other like two wheels of the same chariot in terms of purpose, metaphysics, and worldview.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "marks": 8,
+      "studyBox": {
+        "rememberingCues": "Nyaya = Science of Valid Knowledge (Logic & Epistemology); Vaisheshika = Science of Categories (Ontology & Physics); Shared pillars = Realism, plurality of souls, Theory of Misplaced Reality (Anyathakhyati), Liberation (Apavarga).",
+        "thingsToRemember": "Because Nyaya and Vaisheshika share a pluralistic worldview, Extrinsic Validity (Paratah Pramanya), God and Adrishta, and the goal of liberation, and complement each other, they are called 'Samanatantra' (Allied Systems); only minor technical differences exist, such as 2 vs. 4 Pramanas and Pilupaka vs. Pindapaka.",
+        "backgroundInfo": "Right from Prashastapada and Uddyotakara onward, the 'Principle of Non-opposition' (Avirodha-nyaya) was established — whereby one system accepted the doctrines of the other without dispute — leading later Navya-Nyaya and Vaisheshika to merge into a single curriculum.",
+        "englishExplanation": "For an 8-mark answer, emphasize four unifying pillars that make Nyaya and Vaisheshika twin allied systems (Samanatantra): shared pluralistic realism, mutual methodological supplementation (epistemology + metaphysics), identical doctrines of adventitious soul-cognition and Extrinsic Validity, and shared goal of Apavarga, showing why technical differences like 2 vs. 4 Pramanas or Pilupaka vs. Pindapaka are secondary."
+      }
+    },
+    {
+      "id": "ep706-t-21",
+      "courseId": "ep706",
+      "order": 21,
+      "sectionId": "ep706-sec-3",
+      "sectionTitle": "Section 3: Final Examination 2082: Question-Bank-Based Answers",
+      "kind": "question_bank_2082",
+      "title": "Question No. 21 (Question Bank 2 Kha - 8 Marks): Define Prameya (Objects of Valid Knowledge) according to Nyaya Philosophy and discuss its types. [8 Marks]",
+      "paragraphs": [
+        {
+          "text": "Among the sixteen categories (Padarthas) propounded in Nyaya philosophy by Sage Gautama, 'Prameya' (Object of Valid Knowledge) is the second and most important category after 'Pramana' (Means of Valid Knowledge). Etymologically, 'Pramiyate iti prameyam' means that whatever is validly known through the means of knowledge—namely perception (Pratyaksha), inference (Anumana), comparison (Upamana), and verbal testimony (Shabda)—is called Prameya. Although all objects in the world can be objects of knowledge and thus Prameyas could be countless, the primary goal of Nyaya philosophy is to attain 'liberation' (Moksha or Apavarga); therefore, Sage Gautama defined and enumerated only twelve (12) specific elements directly connected with liberation as 'Prameya'.",
+          "boldSegments": []
+        },
+        {
+          "text": "In the Nyayasutra (1.1.9), Sage Gautama provides a clear list of the twelve Prameyas: 'Atma-sharirendriyartha-buddhi-manah-pravritti-dosha-pretyabhava-phala-duhkha-apavargastu prameyam.' Among these twelve Prameyas, the first is the 'Self' (Atman), which is the substratum of knowledge, pleasure, pain, desire, aversion, and effort; it is eternal, all-pervasive (Vibhu), and distinct in each body. The second is the 'Body' (Sharira), which serves as the seat of the Self's experiences (enjoyment and suffering) as well as the locus of activity, sense organs, and objects.",
+          "boldSegments": []
+        },
+        {
+          "text": "The third Prameya is the 'Sense Organs' (Indriya), which consist of the five physical instruments of knowledge: smell (Ghrana / nose), taste (Rasana / tongue), sight (Chakshu / eye), touch (Tvak / skin), and hearing (Shrotra / ear). The fourth Prameya is 'Objects' (Artha), which includes the qualities of the five gross elements (Panchamahabhutas)—odour, taste, colour/form, touch, and sound. The fifth Prameya is 'Cognition' (Buddhi, also called Jnana or Upalabdhi), through which objects are apprehended. The sixth Prameya is the 'Mind' (Manas), which is an atomic-sized internal sense organ responsible for the direct experience of pleasure and pain.",
+          "boldSegments": []
+        },
+        {
+          "text": "The seventh Prameya is 'Activity' (Pravritti), which refers to virtuous or non-virtuous actions (efforts) performed through speech, intellect, and body. The eighth Prameya is 'Moral Defects' (Dosha), which include attachment (Raga), aversion (Dvesha), and delusion/ignorance (Moha); these impel human beings into action. The ninth Prameya is 'Rebirth' (Pretyabhava), which means taking on a new body after death, that is, transmigration.",
+          "boldSegments": []
+        },
+        {
+          "text": "The tenth Prameya is 'Karmic Fruit' (Phala), which is the experience of pleasure or pain produced by activity and moral defects. The eleventh Prameya is 'Suffering' (Duhkha), which causes the experience of pain and obstruction; according to Nyaya, even worldly pleasure is ultimately mixed with suffering and should therefore be renounced. The twelfth and final Prameya is 'Liberation' (Apavarga or Moksha), which means the absolute and permanent cessation of all suffering.",
+          "boldSegments": []
+        },
+        {
+          "text": "Thus, the twelve Prameyas of Nyaya philosophy comprehensively encompass the entire cycle of human life—from the nature of the Self to the body, sense organs, action, rebirth, suffering, and finally the psychological and spiritual journey toward liberation.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "marks": 8,
+      "studyBox": {
+        "rememberingCues": "Prameya Sutra (Nyayasutra 1.1.9) = Self (Atman), Body (Sharira), Senses (Indriya), Objects (Artha), Cognition (Buddhi), Mind (Manas), Activity (Pravritti), Defects (Dosha), Rebirth (Pretyabhava), Fruit (Phala), Suffering (Duhkha), Liberation (Apavarga) = 12 Prameyas.",
+        "thingsToRemember": "'Pramiyate iti prameyam' means that the spiritual-moral reality knowable through valid means of knowledge is Prameya (Objects of Valid Knowledge); these 12 Prameyas map the cycle of liberation from the Self, body, and senses through action and rebirth to suffering and final liberation (Apavarga).",
+        "backgroundInfo": "Although worldly objects are infinite, the purpose of specifying only 12 elements as Prameya in Nyayasutra 1.1.9 is to prioritize Self-centered knowledge that is useful for human bondage and liberation (Vatsyayana).",
+        "englishExplanation": "Prameya ('that which is validly known') is Nyaya's second category. Though worldly objects are infinite, Gautama (Nyayasutra 1.1.9) specifies twelve spiritually relevant Prameyas, Atman, body, senses, objects, cognition, mind, activity, moral defects, rebirth, karmic fruit, suffering, and liberation, tracing the complete psychological-karmic cycle from bondage to freedom."
+      }
+    },
+    {
+      "id": "ep706-t-22",
+      "courseId": "ep706",
+      "order": 22,
+      "sectionId": "ep706-sec-3",
+      "sectionTitle": "Section 3: Final Examination 2082: Question-Bank-Based Answers",
+      "kind": "question_bank_2082",
+      "title": "Question No. 22 (Question Bank 2 Ga - 8 Marks): What kinds of categories are Doubt (Samshaya), Purpose (Prayojana), and Example (Drishtanta) propounded in Nyaya Philosophy, and why are they regarded as the prerequisites of logic (Nyaya-Purvanga)? Clarify. [8 Marks]",
+      "paragraphs": [
+        {
+          "text": "Among the sixteen categories (Padarthas) propounded in Nyaya philosophy, the third, fourth, and fifth categories following Pramana (Means of Knowledge) and Prameya (Objects of Knowledge) are 'Doubt' (Samshaya), 'Purpose' (Prayojana), and 'Example' (Drishtanta). Commentators such as Vatsyayana have called them the 'prerequisites' (Purvanga) of Nyaya philosophy or logical inquiry (Nyaya-prakriya), because without them no intellectual debate, philosophical investigation, or five-membered syllogism (Panchavayava Anumana) can proceed at all.",
+          "boldSegments": []
+        },
+        {
+          "text": "The third category is 'Doubt' (Samshaya). Having simultaneous cognition of multiple mutually contradictory attributes in the same locus, or remaining in an undecided state of 'is it this or is it that?', is called doubt ('Ekasmin dharmini viruddha-nana-dharma-vaishishtyavagahi jnanam'). For example, seeing an object standing at a distance in the dim light of dusk and wondering, 'Is this a human being or a tree stump?' is doubt. Doubt arises from perceiving common features, perceiving uncommon features, or encountering conflicting opinions (Vipratipatti).",
+          "boldSegments": []
+        },
+        {
+          "text": "The fourth category is 'Purpose' (Prayojana). That objective or result—either to be attained or to be avoided—seeing which an intelligent person engages in any action or inquiry is called purpose ('Yamarthamadhikritya pravartate tatprayojanam'). Purpose is primarily of two kinds: attaining pleasure and avoiding pain. For instance, behind a potter's effort to make a pot lies the purpose of holding water; and behind studying logic lies the purpose of attaining true knowledge and liberation.",
+          "boldSegments": []
+        },
+        {
+          "text": "The fifth category is 'Example' (Drishtanta). That unanimously accepted illustration regarding which both an ordinary layperson (Laukika) and a rigorous scholar/examiner (Parikshaka) hold identical understanding and agreement is called an example ('Laukika-parikshakanam yasminnarthe buddhisamyam sa drishtantah'). For instance, 'Wherever there is smoke, there is fire, as in a kitchen (Mahanasa).' Here, 'the kitchen' is the example accepted by everyone.",
+          "boldSegments": []
+        },
+        {
+          "text": "Now the question arises: why are these three categories called the 'prerequisites of logic' (Nyaya-Purvanga)? Its logical reason is clear: any philosophical investigation or logical reasoning (Nyaya) begins only when there is first 'doubt' (curiosity) regarding a subject. If a subject is completely settled (determined) or totally unknown, no reasoning or debate takes place there at all. Furthermore, even if doubt exists, if there is no 'purpose' (benefit or goal) in knowing that subject, no sensible person engages in reasoning ('Prayojanamanuddishya na mando'pi pravartate').",
+          "boldSegments": []
+        },
+        {
+          "text": "Similarly, once debate or inquiry begins with doubt and purpose, to prove one's thesis and convince the opponent, there must be a shared 'example' (Drishtanta) accepted by both sides, on the basis of which the invariable concomitance (Vyapti) of inference is established. Thus, doubt opens the door to inquiry, purpose gives direction and motivation, and example provides the ground for proof—this is why they are regarded as indispensable prerequisites of Nyaya.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "marks": 8,
+      "studyBox": {
+        "rememberingCues": "Categories 3-4-5 out of 16 = Doubt (Samshaya: state of uncertainty), Purpose (Prayojana: goal/motive), Example (Drishtanta: universally accepted instance); Logic Prerequisites (Purvanga): reasoning cannot operate without doubt and purpose.",
+        "thingsToRemember": "Uncertain cognition of contradictory attributes in one object is Doubt (Samshaya); the motivating result of action is Purpose (Prayojana); and an illustration accepted by both layperson and expert (Laukika and Parikshaka) is Example (Drishtanta). For logical inquiry to begin, curiosity (doubt), motivation (purpose), and a shared basis (example) are required.",
+        "backgroundInfo": "In Nyayabhashya (1.1.1 and 1.1.23-25), Vatsyayana states 'Nanupalabdhe na nirnite'rthe nyayah pravartate kintu samshayite,' establishing doubt and purpose as the essential prerequisites (Purvanga) of all philosophical discourse.",
+        "englishExplanation": "Samshaya (doubt between contradictory possibilities), Prayojana (motivating purpose), and Drishtanta (an undisputed empirical example agreed upon by both common people and scholars) are categories 3-5 of Nyaya. Vatsyayana calls them prerequisites (Purvanga) of logic because inquiry never starts on settled or wholly unknown matters, nor proceeds without a purpose or shared corroborative instance."
+      }
+    },
+    {
+      "id": "ep706-t-23",
+      "courseId": "ep706",
+      "order": 23,
+      "sectionId": "ep706-sec-3",
+      "sectionTitle": "Section 3: Final Examination 2082: Question-Bank-Based Answers",
+      "kind": "question_bank_2082",
+      "title": "Question No. 23 (Question Bank 2 Gha - 8 Marks): What is Atomism (Paramanuvada)? Elucidate it on the basis of Vaisheshika Philosophy. [8 Marks]",
+      "paragraphs": [
+        {
+          "text": "The scientific theory propounded by Sage Kanada in Vaisheshika philosophy to explain the physical origin and structure of creation is called 'Atomism' (Paramanuvada). According to Atomism, the entire gross material world we perceive is neither created out of nothingness nor an illusory appearance (Vivarta) of a single Brahman; rather, it is constructed through the mutual conjunction of the subtlest, indivisible, eternal, and independent particles (Paramanus / atoms). 'Parama + Anu' means that smaller than which no other part exists—that is an atom (Paramanu).",
+          "boldSegments": []
+        },
+        {
+          "text": "Vaisheshika philosophy offers the logical proof of the 'fallacy of infinite regress' (Anavastha Dosha) to establish the existence of atoms. If we keep dividing all composite (part-possessing) objects of the world, that process of division cannot continue infinitely; otherwise, the absurd conclusion would follow that both a tiny mustard seed and the massive Mount Sumeru contain an equal (infinite) number of particles. Therefore, it is mandatory to accept the 'atom' (Paramanu) as the ultimate, partless (Niravayava) limit of division. One-sixth of the fine dust particle visible in a beam of sunlight entering through a window (Tryasarenu) is regarded as an atom.",
+          "boldSegments": []
+        },
+        {
+          "text": "According to Vaisheshika philosophy, atoms are of four types: Earth (Parthiva), Water (Jaliya), Fire (Taijasa), and Air (Vayavya). Because Ether (Akasha), Time (Kala), Space (Dik), Self (Atman), and Mind (Manas) are either all-pervasive or unitary, they do not have atoms. All four types of atoms are perfectly spherical (Parimandalya) in dimension, eternal, indestructible, and supersensible (imperceptible to the senses). Each retains the specific quality of its respective class eternally, and the category called 'Particularity' (Vishesha) distinguishes one atom from another.",
+          "boldSegments": []
+        },
+        {
+          "text": "Because atoms are inert by themselves, they remain inactive during the state of cosmic dissolution (Pralaya). At the beginning of creation, when the 'Unseen Moral Potency' (Adrishta, the cumulative karmic merit and demerit) of living beings matures, the first vibration (motion) arises in the atoms by the will of God (Ishvara). Thereafter, the scientific sequence of creation begins: first, two similar atoms combine to form a 'Dyad' (Dvyanuka). Then, three dyads (six atoms) combine to form a 'Triad' (Tryasarenu), which is the subtlest directly visible particle.",
+          "boldSegments": []
+        },
+        {
+          "text": "In that same sequence, four triads combine to form a 'Tetrad' (Chaturanuka), and thus gradually the gross Earth, Water, Fire, and Air—along with all bodies, sense organs, and objects of the universe—are constructed. At the time of cosmic dissolution, in the exact reverse order, these composite substances break down and merge back into indestructible atoms.",
+          "boldSegments": []
+        },
+        {
+          "text": "A distinctive feature is that Vaisheshika atomism is not purely mechanical and atheistic like that of the ancient Greek philosopher Democritus; rather, it is a theistic atomism guided by God (Ishvara) and moral karmic law (Adrishta). It brings to light the profound scientific and philosophical thought of ancient India.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "marks": 8,
+      "studyBox": {
+        "rememberingCues": "Atomism (Paramanuvada) = creation from indivisible eternal particles; 4 classes = Earth (Parthiva), Water (Jaliya), Fire (Taijasa), Air (Vayavya); Dimension = Infinitesimal Spherical (Parimandalya); Sequence = 2 Atoms -> Dyad (Dvyanuka) -> Triad (Tryasarenu / 3 Dyads).",
+        "thingsToRemember": "Because infinite division of composite objects leads to the fallacy of infinite regress (Anavastha Dosha), the subtlest indivisible 'atom' (Paramanu) is established; propelled by Adrishta and God's will, atoms form dyads and triads to build the gross universe, and return to atoms at dissolution.",
+        "backgroundInfo": "According to Vaisheshika (Prashastapada and Vishvanatha), the 'Tryasarenu' (consisting of 3 dyads, i.e., 6 atoms) is considered the smallest directly visible particle, like a dust mote floating in a sunbeam through a window.",
+        "englishExplanation": "Kanada's Atomism grounds physical reality in indivisible, eternal, infinitesimal spherical particles (Paramanus) of Earth, Water, Fire, and Air, avoiding infinite regress in division. Moved initially by God's will and karmic Adrishta, two atoms form an invisible Dyad (Dvyanuka), and three dyads form a Triad (Tryasarenu), the smallest visible particle like a dust mote in sunlight, building the cosmos."
+      }
+    },
+    {
+      "id": "ep706-t-24",
+      "courseId": "ep706",
+      "order": 24,
+      "sectionId": "ep706-sec-3",
+      "sectionTitle": "Section 3: Final Examination 2082: Question-Bank-Based Answers",
+      "kind": "question_bank_2082",
+      "title": "Question No. 24 (Question Bank 2 Nga - 8 Marks): Present the definition and types of Substance (Dravya) according to Vaisheshika Philosophy, and discuss what kind of substance Air (Vayu) is. [8 Marks]",
+      "paragraphs": [
+        {
+          "text": "Among the seven categories (Padarthas) of Vaisheshika philosophy, the first and most fundamental category is 'Substance' (Dravya). According to Sage Kanada, 'Kriyagunavat samavayikaranamiti dravyalakshanam'—meaning that in which qualities (Guna) and actions/motions (Karma) inhere as their substratum, and which serves as the inherent cause (Samavayikarana) of all composite substances, qualities, and actions, is called Substance. In simple terms, no colour, taste, or motion can exist unsupported in thin air; the foundational substratum required for them to rest upon is Substance.",
+          "boldSegments": []
+        },
+        {
+          "text": "Vaisheshika philosophy accepts exactly nine (9) substances ('Prithivyaptejo-vayvakashakaladigatmamanansi navaiva'). They are: (1) Earth (Prithivi, possessing odour), (2) Water (Ap, possessing cool touch), (3) Fire (Tejas, possessing hot touch), (4) Air (Vayu, possessing temperate—neither hot nor cold—touch), (5) Ether (Akasha, possessing sound), (6) Time (Kala, the basis of temporal notions), (7) Space (Dik, the basis of spatial directions), (8) Self (Atman, the substratum of consciousness), and (9) Mind (Manas, the internal sense organ). Among these, the first five are the five gross elements (Panchamahabhutas): the first four exist as both eternal (atomic form) and non-eternal (composite effect form), whereas Ether, Time, Space, and Self are unitary, eternal, and all-pervasive (Vibhu), and Mind is atomic and eternal.",
+          "boldSegments": []
+        },
+        {
+          "text": "Among these nine substances, the fourth elemental substance is 'Air' (Vayu). According to the Vaisheshika definition, 'Ruparahitah sparshavan vayuh'—meaning that which has no colour/form (Rupa) but possesses only the quality of touch (specifically temperate touch, neither hot nor cold) is called Air. Even though we cannot see air with our eyes, we experience its existence both through direct perception—by feeling it with our skin—and through inference—by observing leaves rustling and dust blowing.",
+          "boldSegments": []
+        },
+        {
+          "text": "In the substance Air, there reside a total of nine qualities: touch (Sparsha), number (Sankhya), dimension (Parimana), separateness (Prithaktva), conjunction (Samyoga), disjunction (Vibhaga), remoteness (Paratva), proximity (Aparatva), and velocity/impetus (Vega, a Samskara). Like other elemental substances, Air is also of two kinds: 'Eternal Air' (in the form of indestructible aerial atoms) and 'Non-eternal Air' (in the form of perishable composite air).",
+          "boldSegments": []
+        },
+        {
+          "text": "Non-eternal or composite Air is further classified into four (or three) divisions: (1) 'Body' (Sharira, such as the bodies of beings dwelling in the aerial realm), (2) 'Sense Organ' (Indriya, namely the tactile sense organ located in the skin that perceives touch), (3) 'Object' (Vishaya, external wind that shakes trees), and (4) 'Vital Air' (Prana, the internal air residing within the body that sustains life and digestion, which is divided by function into five forms: Prana, Apana, Samana, Udana, and Vyana).",
+          "boldSegments": []
+        },
+        {
+          "text": "Thus, Vaisheshika philosophy regards Substance as the foundational basis of all creation and presents Air in a highly scientific manner as a colourless, touch-possessing, mobile, and life-sustaining elemental substance.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "marks": 8,
+      "studyBox": {
+        "rememberingCues": "9 Substances (Dravyas) = Earth, Water, Fire, Air, Ether, Time, Space, Self, Mind; Definition of Air (Vayu) = 'Ruparahitah sparshavan vayuh' (Colourless, possessing temperate neither-hot-nor-cold touch + 9 qualities).",
+        "thingsToRemember": "The substratum of qualities and actions and their inherent cause is Substance (Dravya), which has 9 kinds; Air is the fourth elemental substance—colourless and possessing temperate touch—having eternal atomic and non-eternal (body, skin-sense organ, external wind, and five vital airs / Prana) forms.",
+        "backgroundInfo": "According to Tarkasangraha, out of the five sense-qualities (colour, etc.), Air possesses only touch, along with number, dimension, separateness, conjunction, disjunction, remoteness, proximity, and velocity—9 qualities in total; its existence is inferred from signs like the shaking of leaves.",
+        "englishExplanation": "Dravya (Substance), the inherent cause and substratum of qualities and motion, comprises exactly nine irreducible kinds: four atomic elements (Earth, Water, Fire, Air), three infinite media (Ether, Time, Space), plus Self and Mind. Air (Vayu) is colorless, possesses temperate touch and nine total qualities, and functions both as eternal atoms and non-eternal wind, skin-sense, and vital breaths."
+      }
+    },
+    {
+      "id": "ep706-t-25",
+      "courseId": "ep706",
+      "order": 25,
+      "sectionId": "ep706-sec-3",
+      "sectionTitle": "Section 3: Final Examination 2082: Question Bank-Based Answers",
+      "kind": "question_bank_2082",
+      "title": "Question No. 25 (Question Bank 2f - 8 Marks): Examine the differences between Ancient Nyaya (Prachina Nyaya) and Neo-Nyaya (Navya Nyaya). [8 Marks]",
+      "paragraphs": [
+        {
+          "text": "In the history of Eastern logic and epistemology (Pramana-mimamsa), the Nyaya school has passed through two major eras and streams: 'Ancient Nyaya' (Prachina Nyaya), beginning with Maharshi Gautama's Nyayasutra, and 'Neo-Nyaya' (Navya Nyaya), beginning in the twelfth and thirteenth centuries with Gangesha Upadhyaya's Tattvachintamani in Mithila. Although the fundamental philosophical foundation of both streams is realism, significant differences exist between them in terms of subject matter, style, language, and priorities.",
+          "boldSegments": []
+        },
+        {
+          "text": "The first difference lies in their 'primary subject matter and central focus.' Ancient Nyaya was primarily centered on the sixteen 'categories' (Padarthas—from Pramana and Prameya through Samshaya up to Nigrahasthana) and especially on metaphysical and spiritual themes such as liberation (Apavarga), the self (Atman), and the proof of God (Ishvara-siddhi). In this phase, an overarching philosophical outlook on life was primary.",
+          "boldSegments": []
+        },
+        {
+          "text": "In contrast, Neo-Nyaya set aside the elaboration of the sixteen categories and liberation, focusing its entire attention solely on epistemology (Pramana-mimamsa)—specifically the four valid means of knowledge (Perception [Pratyaksha], Inference [Anumana], Comparison [Upamana], and Verbal Testimony [Shabda]), and within that, on the subtle, rigorous, and deep logical analysis of 'inference' (Anumana) and 'invariable concomitance' (Vyapti). Neo-Nyaya developed as pure logic and epistemology.",
+          "boldSegments": []
+        },
+        {
+          "text": "The second difference lies in 'language and style of expression.' The language of Ancient Nyaya (such as Vatsyayana's Bhashya and Jayanta Bhatta's Nyayamanjari) was very simple, literary, flowing, and easily intelligible. However, the language of Neo-Nyaya is filled with exceedingly subtle, complex, and technical terms such as 'limitor-ness' (Avacchedakata), 'counter-positive-ness' (Pratiyogita), 'subjunct-ness' (Anuyogita), 'qualifier-ness' (Prakarata), and 'qualificand-ness' (Visheshyata). To avoid logical defects such as under-extension (Avyapti) and over-extension (Ativyapti), Neo-Nyaya invented an extremely precise yet difficult terminology akin to modern symbolic logic.",
+          "boldSegments": []
+        },
+        {
+          "text": "The third difference lies in 'its relationship with Vaisheshika and classification.' In Ancient Nyaya, the sixteen categories of Nyaya and the seven categories of Vaisheshika were taught separately. During the Neo-Nyaya period, however, thinkers such as Raghunatha Shiromani and Annambhatta integrated the seven ontological categories (Sapta-padartha) of Vaisheshika and the four means of knowledge (Chatur-pramana) of Nyaya into a single unified system.",
+          "boldSegments": []
+        },
+        {
+          "text": "The fourth difference lies in 'practical influence.' While Ancient Nyaya was useful for pursuing liberation and general philosophical debate, the subtle logical methodology of Neo-Nyaya later became the universally accepted instrument of classical debate across grammar (Vyakarana), jurisprudence (Dharmashastra), poetics (Sahityashastra), and even Advaita Vedanta (such as Madhusudana Sarasvati's Advaitasiddhi). Thus, Ancient Nyaya serves as the philosophical foundation, whereas Neo-Nyaya is the pinnacle of subtle logic built upon it.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "marks": 8,
+      "studyBox": {
+        "rememberingCues": "Ancient Nyaya (Gautama) = 16 categories (Padarthas), liberation (Apavarga), simple commentary style; Neo-Nyaya (Gangesha, 'Tattvachintamani') = 4 Pramanas, invariable concomitance (Vyapti), technical terminology of limitor and counter-positive (Avacchedakata-Pratiyogita).",
+        "thingsToRemember": "Ancient Nyaya is metaphysical and liberation-oriented with simple language; Neo-Nyaya focuses exclusively on epistemology (especially inference and verbal comprehension) and precise analysis through ultra-subtle technical terminology.",
+        "backgroundInfo": "In the 13th and 14th centuries, Gangesha Upadhyaya in Mithila, and later Raghunatha Shiromani, Mathuranatha, Jagadisha, and Gadadhara in Navadvipa (Bengal), developed the Neo-Nyaya technique and transformed the entire tradition of Eastern classical discourse.",
+        "englishExplanation": "Ancient Nyaya (founded by Gautama and Vatsyayana) focuses broadly on 16 categories, spiritual liberation, and clear prose debate. Navya-Nyaya (initiated by Mithila logician Gangesha Upadhyaya's Tattvachintamani in the 12th-13th century) narrows sharply to epistemic rigor across four Pramanas, especially Vyapti in inference, and invents an ultra-precise formal vocabulary (Avacchedakata, Pratiyogita) still used across Indian philosophy."
+      }
+    },
+    {
+      "id": "ep706-t-26",
+      "courseId": "ep706",
+      "order": 26,
+      "sectionId": "ep706-sec-3",
+      "sectionTitle": "Section 3: Final Examination 2082: Question Bank-Based Answers",
+      "kind": "question_bank_2082",
+      "title": "Question No. 26 (Question Bank 3 - 8 Marks): What theories are propounded in Nyaya and Vaisheshika philosophy regarding the process of baking/chemical change (Pakaja-prakriya), and what utility can they have in contemporary society from a physical-science perspective? Analyze. [8 Marks]",
+      "paragraphs": [
+        {
+          "text": "In Nyaya-Vaisheshika philosophy, qualitative and chemical changes in color, taste, smell, and touch occurring in physical objects through contact with fire or heat (Tejas) are called 'heat-induced transformation' (Pakaja-prakriya). For example, when an unbaked black clay pot is fired, it becomes red and hard; or when an unripe green mango ripens under heat, it turns yellow and sweet. Regarding how this process occurs, two famous and distinct theories are propounded between Vaisheshika and Nyaya: Vaisheshika's 'atomic baking theory' (Pilupakavada) and Nyaya's 'whole-body baking theory' (Pindapakavada).",
+          "boldSegments": []
+        },
+        {
+          "text": "According to Vaisheshika's theory of 'Pilupakavada' (where 'Pilu' means atom or Paramanu), because an unbaked pot is a solid composite whole (Avayavi), fire's heat cannot directly penetrate inside it. Therefore, when placed in a kiln, the heat of fire first breaks down the conjunction of the pot's parts and disintegrates the pot down to the level of subtle 'atoms' (Paramanu). Then, contact with fire (Paka) occurs in those independent atoms, destroying the old black color and producing a new red color. Finally, those red atoms recombine through dyads (Dvyanuka) and triads (Tryasarenu) to form a red pot. Because this entire process is completed rapidly within a few moments, the eye does not perceive the disintegration.",
+          "boldSegments": []
+        },
+        {
+          "text": "In contrast, according to Nyaya's theory of 'Pindapakavada' (where 'Pinda' means the whole composite object), the pot does not need to break down into atoms when fired. According to Nyaya, however solid a pot may appear, it contains minute pores through which subtle particles of fire enter inside and simultaneously transform the color and hardness inside and outside the entire pot (Pinda). Here, the black pot is not destroyed; rather, the very same pot is considered to have turned red.",
+          "boldSegments": []
+        },
+        {
+          "text": "Viewed from the perspective of modern physics and chemistry, both of these ancient theories appear to have deep relevance and utility in contemporary society and science. Vaisheshika's 'Pilupakavada' remarkably aligns with the fundamental concept of today's atomic and chemical reaction theory. Modern chemistry also explains that when a substance is heated or cooked, the old chemical bonds between atoms and molecules break, atoms rearrange, and a new compound with new properties is formed.",
+          "boldSegments": []
+        },
+        {
+          "text": "Similarly, Nyaya's 'Pindapakavada' corresponds closely to modern principles of thermodynamics and heat conduction or diffusion through pores, where heat spreads inward through pores and particles without breaking the macro-structure of the object, thereby altering its physical properties.",
+          "boldSegments": []
+        },
+        {
+          "text": "In contemporary society, the historical thought of Pilupakavada and Pindapakavada proves highly inspiring and useful for understanding the effect of heat on the microstructure of matter in the ceramics industry (making clayware), metallurgy, food processing, pharmaceutical manufacturing, and nanotechnology.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "marks": 8,
+      "studyBox": {
+        "rememberingCues": "Pilupakavada (Vaisheshika = Atomic Baking) = atomic disintegration and recombination; Pindapakavada (Nyaya = Whole-Body Baking) = heat penetrating the whole body through pores; Modern applications = chemistry, metallurgy, ceramics, nanotechnology.",
+        "thingsToRemember": "Vaisheshika's Pilupakavada states that an unbaked pot breaks down into atoms for chemical transformation, whereas Nyaya's Pindapakavada holds that thermal diffusion occurs in the whole object; both are useful in modern atomic chemistry, thermodynamics, and materials engineering.",
+        "backgroundInfo": "B. N. Seal ('The Positive Sciences of the Ancient Hindus') and Prafulla Chandra Ray analyzed Vaisheshika's Pilupakavada and atomic combination as an ancient scientific model of chemical transformation.",
+        "englishExplanation": "Pakaja-prakriya (heat-induced qualitative change) divides into Vaisheshika's Pilupakavada (disintegration and transformation at the atomic level) and Nyaya's Pindapakavada (heat penetrating porous whole objects without destroying whole structure). In modern science and industry, Pilupakavada parallels molecular/chemical recombination (nanotechnology, ceramics), while Pindapakavada resembles thermal diffusion and heat conduction."
+      }
+    },
+    {
+      "id": "ep706-t-27",
+      "courseId": "ep706",
+      "order": 27,
+      "sectionId": "ep706-sec-3",
+      "sectionTitle": "Section 3: Final Examination 2082: Question Bank-Based Answers",
+      "kind": "question_bank_2082",
+      "title": "Question No. 27 (Question Bank 4a - 2 Marks): Define all five types of action (Karma): upward motion (Utkshepana), downward motion (Apakshepana), contraction (Akunchana), expansion (Prasarana), and general locomotion (Gamana). [2 Marks]",
+      "paragraphs": [
+        {
+          "text": "According to Vaisheshika philosophy, active motion residing in a corporeal substance (Murta Dravya) is called 'action' (Karma), which is divided into five types: (1) 'Upward throwing' (Utkshepana) refers to the action of lifting or throwing an object from below to above (for example, throwing a ball upward). (2) 'Downward throwing' (Avakshepana or Apakshepana) refers to the action of dropping or bringing an object down from above (for example, a fruit falling from a tree).",
+          "boldSegments": []
+        },
+        {
+          "text": "(3) 'Contraction' (Akunchana) refers to the action of shrinking or folding a spread-out object (for example, bending a straight arm). (4) 'Expansion' (Prasarana) refers to the action of stretching or unfolding a contracted object (for example, opening a fist or extending an arm). (5) 'General locomotion' (Gamana) refers to all other motions such as walking, flowing, rotating, or moving aside from the four above (for example, a river flowing or a person walking).",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "marks": 2,
+      "studyBox": {
+        "rememberingCues": "Formula for Karma = 5 Motions: Utkshepana (Upward), Avakshepana/Apakshepana (Downward), Akunchana (Contraction), Prasarana (Expansion), Gamana (General Locomotion).",
+        "thingsToRemember": "Active motion residing in corporeal substances is of five types: throwing upward is Utkshepana, dropping downward is Avakshepana (Apakshepana), contracting is Akunchana, expanding is Prasarana, and walking, flowing, rotating, and the like fall under general Gamana.",
+        "backgroundInfo": "Prashastapada and the Tarkasangraha subsume motions such as rotation (Bhramana), evacuation (Rechana), vibration (Spandana), upward flaming (Urdhvajvalana), and oblique motion (Tiryaggamana) within the fifth division, Gamana.",
+        "englishExplanation": "Physical action (Karma) in Vaisheshika consists of five exact types of motion occurring in corporeal substances: Utkshipana (throwing upward), Avakshepana/Apakshepana (dropping downward), Akunchana (contraction, e.g., bending an arm), Prasarana (expansion, e.g., unfolding fingers), and Gamana (all remaining locomotion such as walking, flowing, or rotation)."
+      }
+    },
+    {
+      "id": "ep706-t-28",
+      "courseId": "ep706",
+      "order": 28,
+      "sectionId": "ep706-sec-3",
+      "sectionTitle": "Section 3: Final Examination 2082: Question Bank-Based Answers",
+      "kind": "question_bank_2082",
+      "title": "Question No. 28 (Question Bank 4b - 2 Marks): According to Vaisheshika philosophy, what are the differences between a womb-born body (Yonija Sharira) and a non-womb-born body (Ayonija Sharira)? Write with examples. [2 Marks]",
+      "paragraphs": [
+        {
+          "text": "In Vaisheshika philosophy, an earthy composite body (Parthiva Karya-sharira) is divided on the basis of origin into two types: 'womb-born' (Yonija) and 'non-womb-born' (Ayonija). A body produced from sperm and ovum (Shukra and Shonita, i.e., parental union or conception) is called a 'womb-born body' (Yonija Sharira)—for example, human beings, cows, and tigers (viviparous/Jarayuja), as well as birds and snakes (oviparous/Andaja).",
+          "boldSegments": []
+        },
+        {
+          "text": "In contrast, a body produced spontaneously through the conjunction of atoms solely under the influence of 'unseen karmic force' (Adrishta, consisting of merit and demerit) without parental union is called a 'non-womb-born body' (Ayonija Sharira)—for example, the celestial bodies of deities and sages, as well as tiny insects and creatures generated from sweat and soil (sweat-born/Svedaja and sprout-born/Udbhijja).",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "marks": 2,
+      "studyBox": {
+        "rememberingCues": "Yonija Sharira (Sexual/Womb-born Body) = from parental union of sperm and ovum (Shukra-Shonita; humans, animals); Ayonija Sharira (Non-sexual/Spontaneous Body) = solely from atoms driven by unseen merit/demerit (Adrishta; deities, sages, sweat-born organisms).",
+        "thingsToRemember": "A body born through fertilization of sperm and ovum is Yonija, whereas a body born through the direct conjunction of atoms due to unseen merit and demerit (Dharma-Adharma / Adrishta) is an Ayonija (asexual/non-uterine) body.",
+        "backgroundInfo": "According to the Tarkasangraha and Nyayamanjari, viviparous (Jarayuja, e.g., humans) and oviparous (Andaja, e.g., birds and snakes) organisms are Yonija bodies, whereas the bodies of deities and hell-beings as well as certain sweat-born (Svedaja) and plant/soil-born (Udbhijja) classes are considered Ayonija by the texts.",
+        "englishExplanation": "Organic earthly bodies (Sharira) divide by origin into two types: Yonija (sexually generated from parental gametes, including viviparous mammals and oviparous birds/reptiles) and Ayonija (spontaneously formed directly from elemental atoms driven by karmic merit or demerit without parental reproduction, such as celestial bodies of deities and sages or sweat/moisture-born organisms)."
+      }
+    },
+    {
+      "id": "ep706-t-29",
+      "courseId": "ep706",
+      "order": 29,
+      "sectionId": "ep706-sec-3",
+      "sectionTitle": "Section 3: Final Examination 2082: Question Bank-Based Answers",
+      "kind": "question_bank_2082",
+      "title": "Question No. 29 (Question Bank 4c - 2 Marks): According to Nyaya philosophy, how many types of causes (Karana) are there, and what are their separate definitions? [2 Marks]",
+      "paragraphs": [
+        {
+          "text": "According to Nyaya philosophy, the factor that invariably precedes the production of an effect is a cause (Karana), which is of three types: (1) 'Inherent cause' (Samavayi-karana), that in which the effect arises through the relation of inherence (inseparably)—for example, clay for a pot or threads for cloth. (2) 'Non-inherent cause' (Asamavayi-karana), that which subsists in the inherent cause and helps produce the effect—for example, the mutual conjunction of threads for cloth.",
+          "boldSegments": []
+        },
+        {
+          "text": "(3) 'Efficient cause' (Nimitta-karana), that which remains distinct from both the inherent and non-inherent causes and assists in producing the effect—for example, the potter, potter's wheel, stick, and God for making a pot.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "marks": 2,
+      "studyBox": {
+        "rememberingCues": "3 Causes: 1. Inherent/Material Cause (Samavayi-karana: clay/threads), 2. Non-inherent Cause (Asamavayi-karana: thread-conjunction/color), 3. Efficient Cause (Nimitta-karana: potter/weaver/wheel).",
+        "thingsToRemember": "The substratum in which the effect arises by inherence is Samavayi-karana; the quality or conjunction residing in the inherent cause that produces the effect is Asamavayi-karana; and the auxiliary agent and tools remaining external to both that produce the effect constitute Nimitta-karana.",
+        "backgroundInfo": "In the Tarkasangraha, causality and the threefold classification of causes are formulated on the basis of antecedent existence as 'anyathasiddhi-shunyasya niyata-purva-vrittitvam karanatvam' (being an invariable, unconditional antecedent); the extraordinary efficient cause is called the 'instrument' (Karana).",
+        "englishExplanation": "Nyaya defines a cause as an invariable, unconditional antecedent of an effect and classifies causes into three kinds: Samavayi-karana (inherent material substratum, e.g., threads for cloth), Asamavayi-karana (quality/conjunction inhering in the material, e.g., conjunction of threads), and Nimitta-karana (external efficient agents and tools, e.g., weaver and loom)."
+      }
+    },
+    {
+      "id": "ep706-t-30",
+      "courseId": "ep706",
+      "order": 30,
+      "sectionId": "ep706-sec-3",
+      "sectionTitle": "Section 3: Final Examination 2082: Question Bank-Based Answers",
+      "kind": "question_bank_2082",
+      "title": "Question No. 30 (Question Bank 4d - 2 Marks): Define conjunction (Samyoga) and inherence (Samavaya), and briefly state the difference between them. [2 Marks]",
+      "paragraphs": [
+        {
+          "text": "In Nyaya-Vaisheshika philosophy, the two main types of relations existing between two objects are 'conjunction' (Samyoga) and 'inherence' (Samavaya). The joining together of two entities capable of existing separately (Yutasiddha) is the relation of 'conjunction' (Samyoga)—for example, a hand and a pen, or a table and a book. On the other hand, the eternal and internal relation between two entities that can never exist separately (Ayutasiddha, such as part and whole, or quality and substance) is 'inherence' (Samavaya)—for example, threads and cloth, or a rose and its red color.",
+          "boldSegments": []
+        },
+        {
+          "text": "The main difference between them is that conjunction is a 'non-eternal quality' (Anitya Guna) in which the joined objects can later separate again; whereas inherence is an 'eternal independent category' (Nitya Svatantra Padartha) in which the dependent entities (such as quality and substance) can never be separated until destruction.",
+          "boldSegments": []
+        }
+      ],
+      "tables": [],
+      "marks": 2,
+      "studyBox": {
+        "rememberingCues": "Conjunction (Samyoga) = non-eternal quality-form joining of 2 separable (Yutasiddha) entities (table-book); Inherence (Samavaya) = eternal independent category-form unity between 5 inseparable (Ayutasiddha) pairs (quality-substance / part-whole).",
+        "thingsToRemember": "A temporary union between separable objects is conjunction (a quality/Guna), whereas a permanent relation between inseparable pairs (such as color and cloth) that can never be parted is inherence (an eternal category/Nitya Padartha).",
+        "backgroundInfo": "According to the Vaisheshika tradition, conjunction is produced by motion (Karma) and destroyed by disjunction (Vibhaga), making it non-eternal; whereas inherence permanently abides in five inseparable pairs (part-whole, quality-substance, action-agent, universal-particular, and particularity-eternal substance).",
+        "englishExplanation": "Samyoga (Conjunction) and Samavaya (Inherence) are the two primary Nyaya-Vaisheshika relations. Samyoga is an external, temporary quality linking two separable entities (book on table) created by motion and ended by separation, whereas Samavaya is an eternal, independent category permanently uniting five inseparable pairs (whole-parts, substance-quality, action-agent, universal-particular, particularity-eternal substance)."
+      }
+    }
+  ],
+  "references": [
+    "The following major authoritative texts were used as foundational and reference materials in preparing this syllabus and Q&A study material:",
+    "Major Reference Texts (APA 7th Edition)",
+    "Upadhyaya, B. (2018). Bhartiya Darshan [Indian Philosophy] (Sharada Mandir ed.). Varanasi: Chaukhamba Orientalia.",
+    "Sharma, C. D. (2016). Bhartiya Darshan: Alochan aur Anushilan [Indian Philosophy: Criticism and Survey]. Delhi: Motilal Banarsidass.",
+    "Radhakrishnan, S. (1999). Bhartiya Darshan [Indian Philosophy] (Vols. 1–2; N. K. Devaraja, Trans.). New Delhi: Rajkamal Prakashan.",
+    "Hiriyanna, M. (1993). Outlines of Indian Philosophy. Delhi: Motilal Banarsidass.",
+    "Chatterjee, S., & Datta, D. (2016). An Introduction to Indian Philosophy (Reprint ed.). Delhi: Motilal Banarsidass."
+  ]
+}

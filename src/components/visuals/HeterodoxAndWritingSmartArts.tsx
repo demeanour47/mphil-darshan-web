@@ -3,68 +3,86 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Globe2 } from "lucide-react";
+import { useSiteLanguage } from "@/lib/storage";
 
 const SYADVADA_PETALS = [
-  { id: 1, sanskrit: "१. स्यादस्ति", meaning: "कुनै अपेक्षाबाट वस्तु 'छ' (जस्तै वर्तमान घडा माटोको रूपमा छ)।" },
-  { id: 2, sanskrit: "२. स्यान्नास्ति", meaning: "अर्को अपेक्षाबाट 'छैन' (सुन वा अरू पदार्थको रूपमा छैन)।" },
-  { id: 3, sanskrit: "३. स्यादस्ति च नास्ति च", meaning: "क्रमशः छ पनि र छैन पनि (आफ्नै द्रव्यबाट छ, पर-द्रव्यबाट छैन)।" },
-  { id: 4, sanskrit: "४. स्यादवक्तव्यम्", meaning: "छ र छैन दुवै एकै क्षणमा शब्दले भन्न नसकिने (अकथनीय)।" },
-  { id: 5, sanskrit: "५. स्यादस्ति च अवक्तव्यम्", meaning: "अपेक्षातः छ, र दुवै एकसाथ भन्न नसकिने।" },
-  { id: 6, sanskrit: "६. स्यान्नास्ति च अवक्तव्यम्", meaning: "अपेक्षातः छैन, र एकसाथ अकथनीय।" },
-  { id: 7, sanskrit: "७. स्यादस्ति च नास्ति च अवक्तव्यम्", meaning: "अपेक्षातः छ, छैन र एकसाथ भन्न नसकिने — पूर्ण बौद्धिक सहिष्णुता र अनेकान्तवाद!" },
+  { id: 1, sanskritNe: "१. स्यादस्ति", sanskritEn: "1. Syad-asti (Maybe Is)", meaningNe: "कुनै अपेक्षाबाट वस्तु 'छ' (जस्तै वर्तमान घडा माटोको रूपमा छ)।", meaningEn: "Relatively exists from a certain standpoint (e.g., present pot exists as earthen clay)." },
+  { id: 2, sanskritNe: "२. स्यान्नास्ति", sanskritEn: "2. Syan-nasti (Maybe Is Not)", meaningNe: "अर्को अपेक्षाबाट 'छैन' (सुन वा अरू पदार्थको रूपमा छैन)।", meaningEn: "Relatively does not exist from another standpoint (pot does not exist as gold or other matter)." },
+  { id: 3, sanskritNe: "३. स्यादस्ति च नास्ति च", sanskritEn: "3. Is & Is Not (Successive)", meaningNe: "क्रमशः छ पनि र छैन पनि (आफ्नै द्रव्यबाट छ, पर-द्रव्यबाट छैन)।", meaningEn: "Exists from its own substance and does not exist from others, asserted in turn." },
+  { id: 4, sanskritNe: "४. स्यादवक्तव्यम्", sanskritEn: "4. Inexpressible (Avaktavyam)", meaningNe: "छ र छैन दुवै एकै क्षणमा शब्दले भन्न नसकिने (अकथनीय)।", meaningEn: "Both existence and non-existence simultaneously cannot be uttered in one word." },
+  { id: 5, sanskritNe: "५. स्यादस्ति च अवक्तव्यम्", sanskritEn: "5. Is & Inexpressible", meaningNe: "अपेक्षातः छ, र दुवै एकसाथ भन्न नसकिने।", meaningEn: "Exists from one viewpoint and is simultaneously inexpressible." },
+  { id: 6, sanskritNe: "६. स्यान्नास्ति च अवक्तव्यम्", sanskritEn: "6. Is Not & Inexpressible", meaningNe: "अपेक्षातः छैन, र एकसाथ अकथनीय।", meaningEn: "Does not exist from another viewpoint and is simultaneously inexpressible." },
+  { id: 7, sanskritNe: "७. स्यादस्ति च नास्ति च अवक्तव्यम्", sanskritEn: "7. Is, Is Not & Inexpressible", meaningNe: "अपेक्षातः छ, छैन र एकसाथ भन्न नसकिने — पूर्ण बौद्धिक सहिष्णुता र अनेकान्तवाद!", meaningEn: "Is, is not, and is inexpressible — completes intellectual humility & Non-absolutism (Anekantavada)!" },
 ];
 
 const NIDANA_LINKS = [
-  { num: "१", name: "अविद्या", era: "अतीत कारण", desc: "चार आर्यसत्यको अज्ञान — भवचक्रको आदिमूल।" },
-  { num: "२", name: "संस्कार", era: "अतीत कारण", desc: "अविद्याजनित पूर्वजन्मका कर्मप्रवृत्तिहरू।" },
-  { num: "३", name: "विज्ञान", era: "वर्तमान फल", desc: "गर्भमा प्रवेश गर्ने पुनर्जन्म-चेतना।" },
-  { num: "४", name: "नाम-रूप", era: "वर्तमान फल", desc: "गर्भस्थ मन (नाम) र भौतिक शरीर (रूप)।" },
-  { num: "५", name: "षडायतन", era: "वर्तमान फल", desc: "छ इन्द्रिय (पाँच ज्ञानेन्द्रिय + मन) को विकास।" },
-  { num: "६", name: "स्पर्श", era: "वर्तमान फल", desc: "इन्द्रिय र बाह्य विषयको प्रत्यक्ष सम्पर्क।" },
-  { num: "७", name: "वेदना", era: "वर्तमान फल", desc: "सुख, दुःख वा उपेक्षाको संवेदन अनुभूति।" },
-  { num: "८", name: "तृष्णा", era: "वर्तमान कारण", desc: "सुख भोग्ने लोभ र दुःख टार्ने लालसा (मुख्य बन्धन!)।" },
-  { num: "९", name: "उपादान", era: "वर्तमान कारण", desc: "तृष्णाबाट विषयप्रति प्रबल आसक्ति र समात्ने भाव।" },
-  { num: "१०", name: "भव", era: "वर्तमान कारण", desc: "भावी जन्म निम्त्याउने सक्रिय कर्मप्रवृत्ति।" },
-  { num: "११", name: "जाति", era: "भविष्य फल", desc: "पुनः नयाँ जन्म धारण गर्नु।" },
-  { num: "१२", name: "जरामरण", era: "भविष्य फल", desc: "जन्मसँगै आउने बुढ्यौली, शोक, रोग र मृत्यु!" },
+  { numNe: "१", numEn: "1", nameNe: "अविद्या", nameEn: "Ignorance (Avidya)", eraNe: "अतीत कारण", eraEn: "Past Cause", descNe: "चार आर्यसत्यको अज्ञान — भवचक्रको आदिमूल।", descEn: "Ignorance of the Four Noble Truths — root of the Wheel of Becoming." },
+  { numNe: "२", numEn: "2", nameNe: "संस्कार", nameEn: "Volitions (Samskara)", eraNe: "अतीत कारण", eraEn: "Past Cause", descNe: "अविद्याजनित पूर्वजन्मका कर्मप्रवृत्तिहरू।", descEn: "Karmic impulses & conditioning driven by ignorance." },
+  { numNe: "३", numEn: "3", nameNe: "विज्ञान", nameEn: "Consciousness (Vijnana)", eraNe: "वर्तमान फल", eraEn: "Present Effect", descNe: "गर्भमा प्रवेश गर्ने पुनर्जन्म-चेतना।", descEn: "Relinking consciousness descending into the new womb." },
+  { numNe: "४", numEn: "4", nameNe: "नाम-रूप", nameEn: "Mind-Body (Nama-Rupa)", eraNe: "वर्तमान फल", eraEn: "Present Effect", descNe: "गर्भस्थ मन (नाम) र भौतिक शरीर (रूप)।", descEn: "Embryonic psychophysical organism." },
+  { numNe: "५", numEn: "5", nameNe: "षडायतन", nameEn: "6 Senses (Shadayatana)", eraNe: "वर्तमान फल", eraEn: "Present Effect", descNe: "छ इन्द्रिय (पाँच ज्ञानेन्द्रिय + मन) को विकास।", descEn: "Formation of the six sense bases (five senses + mind)." },
+  { numNe: "६", numEn: "6", nameNe: "स्पर्श", nameEn: "Contact (Sparsha)", eraNe: "वर्तमान फल", eraEn: "Present Effect", descNe: "इन्द्रिय र बाह्य विषयको प्रत्यक्ष सम्पर्क।", descEn: "Sensory contact between organs, objects, and consciousness." },
+  { numNe: "७", numEn: "7", nameNe: "वेदना", nameEn: "Feeling (Vedana)", eraNe: "वर्तमान फल", eraEn: "Present Effect", descNe: "सुख, दुःख वा उपेक्षाको संवेदन अनुभूति।", descEn: "Pleasant, painful, or neutral hedonic feeling." },
+  { numNe: "८", numEn: "8", nameNe: "तृष्णा", nameEn: "Craving (Trishna)", eraNe: "वर्तमान कारण", eraEn: "Present Cause", descNe: "सुख भोग्ने लोभ र दुःख टार्ने लालसा (मुख्य बन्धन!)।", descEn: "Thirst for sensual pleasure and avoidance of pain (primary bond!)." },
+  { numNe: "९", numEn: "9", nameNe: "उपादान", nameEn: "Clinging (Upadana)", eraNe: "वर्तमान कारण", eraEn: "Present Cause", descNe: "तृष्णाबाट विषयप्रति प्रबल आसक्ति र समात्ने भाव।", descEn: "Intense grasping and attachment born from craving." },
+  { numNe: "१०", numEn: "10", nameNe: "भव", nameEn: "Becoming (Bhava)", eraNe: "वर्तमान कारण", eraEn: "Present Cause", descNe: "भावी जन्म निम्त्याउने सक्रिय कर्मप्रवृत्ति।", descEn: "Active karmic existence conditioning the next birth." },
+  { numNe: "११", numEn: "11", nameNe: "जाति", nameEn: "Rebirth (Jati)", eraNe: "भविष्य फल", eraEn: "Future Effect", descNe: "पुनः नयाँ जन्म धारण गर्नु।", descEn: "Rebirth into a new round of conditioned existence." },
+  { numNe: "१२", numEn: "12", nameNe: "जरामरण", nameEn: "Decay & Death", eraNe: "भविष्य फल", eraEn: "Future Effect", descNe: "जन्मसँगै आउने बुढ्यौली, शोक, रोग र मृत्यु!", descEn: "Aging, sorrow, sickness, and death inevitably following birth!" },
 ];
 
 const BAUDDHA_SCHOOLS = [
   {
     id: "vaibhashika",
-    name: "१. वैभाषिक (सर्वास्तिवाद / बाह्यप्रत्यक्षवाद)",
-    yana: "हीनयान यथार्थवाद",
-    masters: "कात्यायनीपुत्र, वसुबन्धु (अभिधर्मकोश)",
-    core: "७५ धर्म (७२ संस्कृत + ३ असंस्कृत : आकाश, प्रतिसंख्या-अप्रतिसंख्या निरोध)। भूत-वर्तमान-भविष्य तीनै कालमा धर्म सत्य; बाह्य वस्तु आँखाले सिधै प्रत्यक्ष देखिन्छ।",
+    nameNe: "१. वैभाषिक (सर्वास्तिवाद / बाह्यप्रत्यक्षवाद)",
+    nameEn: "1. Vaibhashika (Sarvastivada / Direct Realism)",
+    yanaNe: "हीनयान यथार्थवाद",
+    yanaEn: "Hinayana Direct Realism",
+    mastersNe: "कात्यायनीपुत्र, वसुबन्धु (अभिधर्मकोश)",
+    mastersEn: "Katyayaniputra, Vasubandhu (Abhidharmakosha)",
+    coreNe: "७५ धर्म (७२ संस्कृत + ३ असंस्कृत : आकाश, प्रतिसंख्या-अप्रतिसंख्या निरोध)। भूत-वर्तमान-भविष्य तीनै कालमा धर्म सत्य; बाह्य वस्तु आँखाले सिधै प्रत्यक्ष देखिन्छ।",
+    coreEn: "75 Dharmas (72 conditioned + 3 unconditioned: space & two cessations). Past, present, future dharmas exist; external objects are directly perceived.",
     href: "/courses/ep708#ep708-t-24",
   },
   {
     id: "sautrantika",
-    name: "२. सौत्रान्तिक (बाह्यानुमेयवाद) [२०८२ प्र. १क]",
-    yana: "हीनयान तार्किक",
-    masters: "कुमारलात, श्रीलात, दिङ्नाग, धर्मकीर्ति (प्रमाणवार्तिक)",
-    core: "अभिधर्म त्यागी सुत्तपिटक मान्ने; धर्म घटाई ४३ संस्कृत धर्म मात्र। वस्तु क्षणिक हुनाले नष्ट भइसक्छ — चित्तको आकृतिबाट बाह्य वस्तु 'अनुमान' गरिन्छ (अर्थक्रियाकारित्व)।",
+    nameNe: "२. सौत्रान्तिक (बाह्यानुमेयवाद) [२०८२ प्र. १क]",
+    nameEn: "2. Sautrantika (Representationalism) [2082 Q1a]",
+    yanaNe: "हीनयान तार्किक",
+    yanaEn: "Hinayana Critical Realism",
+    mastersNe: "कुमारलात, श्रीलात, दिङ्नाग, धर्मकीर्ति (प्रमाणवार्तिक)",
+    mastersEn: "Kumaralata, Shrilata, Dignaga, Dharmakirti (Pramanavarttika)",
+    coreNe: "अभिधर्म त्यागी सुत्तपिटक मान्ने; धर्म घटाई ४३ संस्कृत धर्म मात्र। वस्तु क्षणिक हुनाले नष्ट भइसक्छ — चित्तको आकृतिबाट बाह्य वस्तु 'अनुमान' गरिन्छ (अर्थक्रियाकारित्व)।",
+    coreEn: "Relies strictly on Sutta-pitaka; reduces dharmas to 43 conditioned elements. Objects perish every moment — external objects are inferred via mental impressions!",
     href: "/courses/ep708#ep708-t-25",
   },
   {
     id: "yogacara",
-    name: "३. योगाचार (विज्ञानवाद / चित्तमात्रवाद)",
-    yana: "महायान आत्मनिष्ठ प्रत्ययवाद",
-    masters: "मैत्रेयनाथ, असङ्ग, वसुबन्धु (विंशिका-त्रिंशिका)",
-    core: "विज्ञप्तिमात्रता : बाह्य जड वस्तु छैन, सब चित्तका विवर्त! ८ विज्ञानमध्ये 'आलयविज्ञान' कर्म-वासनाको भण्डार (समुद्र-तरङ्ग उपमा); ३ सत्ता (परिकल्पित, परतन्त्र, परिनिष्पन्न)।",
+    nameNe: "३. योगाचार (विज्ञानवाद / चित्तमात्रवाद)",
+    nameEn: "3. Yogacara (Idealism / Mind-Only)",
+    yanaNe: "महायान आत्मनिष्ठ प्रत्ययवाद",
+    yanaEn: "Mahayana Idealism",
+    mastersNe: "मैत्रेयनाथ, असङ्ग, वसुबन्धु (विंशिका-त्रिंशिका)",
+    mastersEn: "Maitreyanatha, Asanga, Vasubandhu (Vimsatika-Trimsika)",
+    coreNe: "विज्ञप्तिमात्रता : बाह्य जड वस्तु छैन, सब चित्तका विवर्त! ८ विज्ञानमध्ये 'आलयविज्ञान' कर्म-वासनाको भण्डार (समुद्र-तरङ्ग उपमा); ३ सत्ता (परिकल्पित, परतन्त्र, परिनिष्पन्न)।",
+    coreEn: "Vijnaptimatrata (Mind-Only): no external inert matter exists; Alaya-vijnana stores karmic seeds like an ocean with waves; 3 Natures (imagined, dependent, perfected).",
     href: "/courses/ep708#ep708-t-26",
   },
   {
     id: "madhyamika",
-    name: "४. माध्यमिक (शून्यवाद) [२०८२ प्र. १ख]",
-    yana: "महायान शिखर (नागार्जुन)",
-    masters: "नागार्जुन (मूलमध्यमककारिका), आर्यदेव, चन्द्रकीर्ति",
-    core: "शून्यता = निःस्वभावता र सापेक्षता ('यः प्रतीत्यसमुत्पादः शून्यतां तां प्रचक्ष्महे' २४.१८)। चतुष्कोटि विनिर्मित (न सत्, न असत्, न उभय, न अनुभय) + द्विसत्य (संवृति र परमार्थ)।",
+    nameNe: "४. माध्यमिक (शून्यवाद) [२०८२ प्र. १ख]",
+    nameEn: "4. Madhyamika (Shunyavada / Emptiness) [2082 Q1b]",
+    yanaNe: "महायान शिखर (नागार्जुन)",
+    yanaEn: "Mahayana Summit (Nagarjuna)",
+    mastersNe: "नागार्जुन (मूलमध्यमककारिका), आर्यदेव, चन्द्रकीर्ति",
+    mastersEn: "Nagarjuna (Mulamadhyamakakarika), Aryadeva, Chandrakirti",
+    coreNe: "शून्यता = निःस्वभावता र सापेक्षता ('यः प्रतीत्यसमुत्पादः शून्यतां तां प्रचक्ष्महे' २४.१८)। चतुष्कोटि विनिर्मित (न सत्, न असत्, न उभय, न अनुभय) + द्विसत्य (संवृति र परमार्थ)।",
+    coreEn: "Emptiness (Shunyata) equals interdependence ('Pratityasamutpada itself is Shunyata', MMK 24.18). Beyond the 4 extremes (Catuskoti) + Two Truths!",
     href: "/courses/ep708#ep708-t-27",
   },
 ];
 
 export function Ep708SmartArts() {
+  const { isEn } = useSiteLanguage();
   const [petalIdx, setPetalIdx] = useState(0);
   const [nidanaIdx, setNidanaIdx] = useState(7); // Trishna default
   const [bSchoolIdx, setBSchoolIdx] = useState(1); // Sautrantika 2082 Q1A
@@ -79,14 +97,18 @@ export function Ep708SmartArts() {
           <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
             <div>
               <h3 className="text-base font-bold text-slate-900 dark:text-white">
-                EP 708 : प्रतीत्यसमुत्पाद (द्वादश निदानचक्र / भवचक्र) [२०८२ प्र. ३]
+                {isEn
+                  ? "EP 708: Dependent Origination (12 Links / Bhavachakra) [2082 Q3]"
+                  : "EP 708 : प्रतीत्यसमुत्पाद (द्वादश निदानचक्र / भवचक्र) [२०८२ प्र. ३]"}
               </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400">
-                त्रिकालचक्र : २ अतीत + ८ वर्तमान + २ भविष्य — कुनै पनि कडीमा क्लिक गर्नुहोस् :
+                {isEn
+                  ? "Three-Lifetime Wheel: 2 Past + 8 Present + 2 Future — Click any link:"
+                  : "त्रिकालचक्र : २ अतीत + ८ वर्तमान + २ भविष्य — कुनै पनि कडीमा क्लिक गर्नुहोस् :"}
               </p>
             </div>
             <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-teal-100 text-teal-800 dark:bg-teal-500/20 dark:text-teal-300">
-              अविद्या नाश -&gt; जरामरण नाश = निर्वाण
+              {isEn ? "End Avidya -> End Death = Nirvana" : "अविद्या नाश -> जरामरण नाश = निर्वाण"}
             </span>
           </div>
 
@@ -101,7 +123,7 @@ export function Ep708SmartArts() {
                   : "border-purple-300 dark:border-purple-800";
               return (
                 <button
-                  key={n.num}
+                  key={n.numEn}
                   type="button"
                   onClick={() => setNidanaIdx(i)}
                   className={`p-2 rounded-xl border text-left transition-all ${
@@ -111,10 +133,10 @@ export function Ep708SmartArts() {
                   }`}
                 >
                   <div className="text-[11px] font-extrabold">
-                    {n.num}. {n.name}
+                    {isEn ? `${n.numEn}. ${n.nameEn}` : `${n.numNe}. ${n.nameNe}`}
                   </div>
                   <div className={`text-[9.5px] ${active ? "text-teal-100" : "text-slate-500 dark:text-slate-400"}`}>
-                    {n.era}
+                    {isEn ? n.eraEn : n.eraNe}
                   </div>
                 </button>
               );
@@ -123,10 +145,14 @@ export function Ep708SmartArts() {
 
           <div className="mt-3 rounded-xl border-l-4 border-teal-600 bg-teal-50/80 dark:bg-teal-950/40 p-3 text-xs sm:text-sm">
             <div className="font-bold text-teal-900 dark:text-teal-200">
-              कडी {NIDANA_LINKS[nidanaIdx].num} : {NIDANA_LINKS[nidanaIdx].name} ({NIDANA_LINKS[nidanaIdx].era})
+              {isEn
+                ? `Link ${NIDANA_LINKS[nidanaIdx].numEn}: ${NIDANA_LINKS[nidanaIdx].nameEn} (${NIDANA_LINKS[nidanaIdx].eraEn})`
+                : `कडी ${NIDANA_LINKS[nidanaIdx].numNe} : ${NIDANA_LINKS[nidanaIdx].nameNe} (${NIDANA_LINKS[nidanaIdx].eraNe})`}
             </div>
             <p className="text-slate-800 dark:text-slate-200 mt-0.5">
-              {NIDANA_LINKS[nidanaIdx].desc} &ldquo;अस्मिन् सति इदं भवति&rdquo; नियमअनुसार क्लेश-शृङ्खला तोड्नासाथ दुःख-निरोध सम्भव हुन्छ।
+              {isEn
+                ? `${NIDANA_LINKS[nidanaIdx].descEn} By breaking ignorance/craving under "This being, that arises", the entire chain of suffering ceases.`
+                : `${NIDANA_LINKS[nidanaIdx].descNe} “अस्मिन् सति इदं भवति” नियमअनुसार क्लेश-शृङ्खला तोड्नासाथ दुःख-निरोध सम्भव हुन्छ।`}
             </p>
           </div>
         </div>
@@ -135,10 +161,14 @@ export function Ep708SmartArts() {
         <div className="lg:col-span-5 rounded-2xl border border-amber-200 dark:border-amber-900/50 bg-white dark:bg-slate-900 p-4 sm:p-5 shadow-sm flex flex-col justify-between">
           <div>
             <h3 className="text-base font-bold text-slate-900 dark:text-white mb-1">
-              जैन सप्तभङ्गी स्याद्वाद र कर्म-डुङ्गा प्रवाह [२०८२ प्र. २ग, ४ख]
+              {isEn
+                ? "Jaina 7-Fold Syadvada & Karma-Boat Path [2082 Q2c, 4b]"
+                : "जैन सप्तभङ्गी स्याद्वाद र कर्म-डुङ्गा प्रवाह [२०८२ प्र. २ग, ४ख]"}
             </h3>
             <p className="text-xs text-slate-500 dark:text-slate-400 mb-2">
-              ७ सापेक्ष कथन (सप्तभङ्गी नय) मध्ये कुनैमा क्लिक गर्नुहोस् :
+              {isEn
+                ? "Click any of the 7 conditional judgments (Saptabhangi Naya):"
+                : "७ सापेक्ष कथन (सप्तभङ्गी नय) मध्ये कुनैमा क्लिक गर्नुहोस् :"}
             </p>
 
             <div className="flex flex-wrap gap-1.5 mb-2.5">
@@ -153,25 +183,27 @@ export function Ep708SmartArts() {
                       : "bg-amber-50 dark:bg-amber-950/30 text-amber-900 dark:text-amber-300 border border-amber-200 dark:border-amber-800"
                   }`}
                 >
-                  {p.sanskrit}
+                  {isEn ? p.sanskritEn : p.sanskritNe}
                 </button>
               ))}
             </div>
 
             <div className="rounded-xl bg-amber-50/80 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 p-3 text-xs text-slate-800 dark:text-slate-200">
               <div className="font-bold text-amber-900 dark:text-amber-200">
-                {SYADVADA_PETALS[petalIdx].sanskrit}
+                {isEn ? SYADVADA_PETALS[petalIdx].sanskritEn : SYADVADA_PETALS[petalIdx].sanskritNe}
               </div>
-              <p className="mt-1">{SYADVADA_PETALS[petalIdx].meaning}</p>
+              <p className="mt-1">{isEn ? SYADVADA_PETALS[petalIdx].meaningEn : SYADVADA_PETALS[petalIdx].meaningNe}</p>
             </div>
           </div>
 
           <div className="mt-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 p-3 text-[11px] text-slate-700 dark:text-slate-300">
             <div className="font-bold text-slate-900 dark:text-white mb-1">
-              ७ जैन तत्त्व (डुङ्गा उपमा) : जी-अ-आ-ब-सं-नि-मो
+              {isEn ? "7 Jaina Tattvas (Boat Analogy):" : "७ जैन तत्त्व (डुङ्गा उपमा) : जी-अ-आ-ब-सं-नि-मो"}
             </div>
             <div>
-              आस्रव (प्वाल) -&gt; बन्ध (कषाय-कर्म टाँसिनु) -&gt; संवर (प्वाल टाल्नु) -&gt; निर्जरा (पानी फ्याँक्नु) -&gt; मोक्ष (अनन्त चतुष्टय + त्रिरत्न)!
+              {isEn
+                ? "Asrava (leak) -> Bandha (mud/water sticks) -> Samvara (plug leak via Three Jewels) -> Nirjara (bail out karma) -> Moksha (Infinite Fourfold perfection)!"
+                : "आस्रव (प्वाल) -> बन्ध (कषाय-कर्म टाँसिनु) -> संवर (प्वाल टाल्नु) -> निर्जरा (पानी फ्याँक्नु) -> मोक्ष (अनन्त चतुष्टय + त्रिरत्न)!"}
             </div>
           </div>
         </div>
@@ -181,10 +213,14 @@ export function Ep708SmartArts() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
         <div className="lg:col-span-7 rounded-2xl border border-violet-200 dark:border-violet-900/50 bg-white dark:bg-slate-900 p-4 sm:p-5 shadow-sm">
           <h3 className="text-base font-bold text-slate-900 dark:text-white mb-1">
-            बौद्ध ४ दार्शनिक सम्प्रदाय र ३ यान (Interactive 2x2 Quadrant)
+            {isEn
+              ? "Four Buddhist Philosophical Schools & 3 Yanas (Interactive 2x2)"
+              : "बौद्ध ४ दार्शनिक सम्प्रदाय र ३ यान (Interactive 2x2 Quadrant)"}
           </h3>
           <p className="text-xs text-slate-500 dark:text-slate-400 mb-3">
-            हीनयानदेखि महायान (शून्यवाद) सम्मका ४ सम्प्रदायमा क्लिक गर्नुहोस् :
+            {isEn
+              ? "Click any school from Hinayana realism to Mahayana Emptiness:"
+              : "हीनयानदेखि महायान (शून्यवाद) सम्मका ४ सम्प्रदायमा क्लिक गर्नुहोस् :"}
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
             {BAUDDHA_SCHOOLS.map((sc, i) => (
@@ -198,9 +234,9 @@ export function Ep708SmartArts() {
                     : "bg-slate-50 dark:bg-slate-800/70 border-slate-200 dark:border-slate-700 hover:bg-violet-50 dark:hover:bg-violet-950/30"
                 }`}
               >
-                <div className="text-xs font-extrabold">{sc.name}</div>
+                <div className="text-xs font-extrabold">{isEn ? sc.nameEn : sc.nameNe}</div>
                 <div className={`text-[10.5px] mt-0.5 ${bSchoolIdx === i ? "text-violet-100" : "text-slate-500"}`}>
-                  {sc.yana}
+                  {isEn ? sc.yanaEn : sc.yanaNe}
                 </div>
               </button>
             ))}
@@ -208,23 +244,26 @@ export function Ep708SmartArts() {
           <div className="mt-3 rounded-xl border-l-4 border-violet-600 bg-violet-50/80 dark:bg-violet-950/40 p-3.5 text-xs space-y-1">
             <div className="flex flex-wrap justify-between gap-2">
               <span className="font-bold text-sm text-violet-950 dark:text-violet-200">
-                {BAUDDHA_SCHOOLS[bSchoolIdx].name}
+                {isEn ? BAUDDHA_SCHOOLS[bSchoolIdx].nameEn : BAUDDHA_SCHOOLS[bSchoolIdx].nameNe}
               </span>
               <Link
                 href={BAUDDHA_SCHOOLS[bSchoolIdx].href}
                 className="font-bold text-violet-700 dark:text-violet-300 hover:underline inline-flex items-center gap-1"
               >
-                विस्तृत उत्तर <ArrowRight className="w-3 h-3" />
+                {isEn ? "Full Answer" : "विस्तृत उत्तर"} <ArrowRight className="w-3 h-3" />
               </Link>
             </div>
             <div className="text-slate-700 dark:text-slate-300">
-              <b>प्रमुख आचार्य :</b> {BAUDDHA_SCHOOLS[bSchoolIdx].masters}
+              <b>{isEn ? "Key Masters:" : "प्रमुख आचार्य :"}</b>{" "}
+              {isEn ? BAUDDHA_SCHOOLS[bSchoolIdx].mastersEn : BAUDDHA_SCHOOLS[bSchoolIdx].mastersNe}
             </div>
             <p className="text-slate-800 dark:text-slate-200 leading-relaxed">
-              {BAUDDHA_SCHOOLS[bSchoolIdx].core}
+              {isEn ? BAUDDHA_SCHOOLS[bSchoolIdx].coreEn : BAUDDHA_SCHOOLS[bSchoolIdx].coreNe}
             </p>
             <div className="pt-1.5 text-[11px] font-semibold text-violet-800 dark:text-violet-300">
-              ३ यान : हीनयान (अर्हत्/पाली) -&gt; महायान (बोधिसत्त्व/पारमिता/त्रिकाय) -&gt; वज्रयान (युगनद्ध/तन्त्र)
+              {isEn
+                ? "3 Yanas: Hinayana (Arhat / Pali) -> Mahayana (Bodhisattva / Paramitas / Trikaya) -> Vajrayana (Union / Tantra)"
+                : "३ यान : हीनयान (अर्हत्/पाली) -> महायान (बोधिसत्त्व/पारमिता/त्रिकाय) -> वज्रयान (युगनद्ध/तन्त्र)"}
             </div>
           </div>
         </div>
@@ -232,35 +271,43 @@ export function Ep708SmartArts() {
         {/* Shaiva 36 Tattvas + Shakta + Bon */}
         <div className="lg:col-span-5 rounded-2xl border border-indigo-200 dark:border-indigo-900/50 bg-white dark:bg-slate-900 p-4 sm:p-5 shadow-sm">
           <h3 className="text-base font-bold text-slate-900 dark:text-white mb-1">
-            शैव-शाक्त ३६ तत्त्व स्तम्भ र बोन दर्शन
+            {isEn
+              ? "Shaiva-Shakta 36 Principles (Tattvas) & Bon Philosophy"
+              : "शैव-शाक्त ३६ तत्त्व स्तम्भ र बोन दर्शन"}
           </h3>
           <p className="text-xs text-slate-500 dark:text-slate-400 mb-3">
-            तत्त्वका तीन अध्व (तह) मा क्लिक गरी विभाजन हेर्नुहोस् :
+            {isEn ? "Click each of the three courses (Adhvas) to inspect:" : "तत्त्वका तीन अध्व (तह) मा क्लिक गरी विभाजन हेर्नुहोस् :"}
           </p>
 
           <div className="space-y-2">
             {[
               {
-                title: "१. शुद्ध अध्व (५ तत्त्व : अभेद स्तर)",
-                sub: "शिव (प्रकाश) • शक्ति (विमर्श) • सदाशिव • ईश्वर • सद्विद्या",
-                detail: "काश्मीर शैव प्रत्यभिज्ञा (वसुगुप्त-अभिनवगुप्त) : प्रकाश र विमर्शको अद्वैत सामरस्य + ४ उपाय (अनुपाय, शाम्भव, शाक्त, आणव)।",
+                title: isEn ? "1. Pure Course / Shuddha Adhva (5 Tattvas)" : "१. शुद्ध अध्व (५ तत्त्व : अभेद स्तर)",
+                sub: isEn ? "Shiva (Light) • Shakti (Awareness) • Sadashiva • Ishvara • Sadvidya" : "शिव (प्रकाश) • शक्ति (विमर्श) • सदाशिव • ईश्वर • सद्विद्या",
+                detail: isEn
+                  ? "Kashmiri Shaiva Pratyabhijna (Vasugupta, Abhinavagupta): non-dual union of Light (Prakasha) & Reflective Awareness (Vimarsha) + 4 Ways (Anupaya, Shambhava, Shakta, Anava)."
+                  : "काश्मीर शैव प्रत्यभिज्ञा (वसुगुप्त-अभिनवगुप्त) : प्रकाश र विमर्शको अद्वैत सामरस्य + ४ उपाय (अनुपाय, शाम्भव, शाक्त, आणव)।",
                 tone: "bg-indigo-600 text-white",
               },
               {
-                title: "२. शुद्धाशुद्ध अध्व (७ तत्त्व : माया + ५ कञ्चुक + पुरुष)",
-                sub: "माया + पञ्चकञ्चुक (कला, विद्या, राग, काल, नियति) + पशु/पुरुष",
-                detail: "पञ्चकञ्चुकले असीम शिवचेतनालाई सीमित जीव (पशु) बनाउँछन्; ३ मल = आणव, मायीय र कार्म मल।",
+                title: isEn ? "2. Pure-Impure Course (7 Tattvas: Maya + 5 Kancukas + Purusha)" : "२. शुद्धाशुद्ध अध्व (७ तत्त्व : माया + ५ कञ्चुक + पुरुष)",
+                sub: isEn ? "Maya + 5 Contractions (Kala, Vidya, Raga, Kala, Niyati) + Limited Self" : "माया + पञ्चकञ्चुक (कला, विद्या, राग, काल, नियति) + पशु/पुरुष",
+                detail: isEn
+                  ? "The 5 sheaths contract infinite Shiva-consciousness into finite individual (Pashu); 3 impurities = Anava, Mayiya, Karma Mala."
+                  : "पञ्चकञ्चुकले असीम शिवचेतनालाई सीमित जीव (पशु) बनाउँछन्; ३ मल = आणव, मायीय र कार्म मल।",
                 tone: "bg-orange-600 text-white",
               },
               {
-                title: "३. अशुद्ध अध्व (२४ तत्त्व : प्रकृतिदेखि पृथ्वी)",
-                sub: "प्रकृति -> बुद्धि-अहङ्कार-मन -> १० इन्द्रिय -> ५ तन्मात्रा -> ५ महाभूत",
-                detail: "साङ्ख्यका २४ जड तत्त्व यहाँ अशुद्ध अध्वमा अटाउँछन्। शाक्त मतमा आद्यशक्तिले शक्तिपरिणामवाद र श्रीविद्या (मन्त्र-यन्त्र-तन्त्र) द्वारा सृष्टि-मोक्ष दिन्छिन्।",
+                title: isEn ? "3. Impure Course / Ashuddha Adhva (24 Tattvas: Prakriti to Earth)" : "३. अशुद्ध अध्व (२४ तत्त्व : प्रकृतिदेखि पृथ्वी)",
+                sub: isEn ? "Prakriti -> Buddhi-Ahamkara-Manas -> 10 Organs -> 5 Tanmatras -> 5 Elements" : "प्रकृति -> बुद्धि-अहङ्कार-मन -> १० इन्द्रिय -> ५ तन्मात्रा -> ५ महाभूत",
+                detail: isEn
+                  ? "Sankhya's 24 material principles fit inside this lower tier. Shakta holds Primordial Shakti creates & liberates via Shakti-Parinamavada and Shri-Vidya (Mantra-Yantra-Tantra)."
+                  : "साङ्ख्यका २४ जड तत्त्व यहाँ अशुद्ध अध्वमा अटाउँछन्। शाक्त मतमा आद्यशक्तिले शक्तिपरिणामवाद र श्रीविद्या (मन्त्र-यन्त्र-तन्त्र) द्वारा सृष्टि-मोक्ष दिन्छिन्।",
                 tone: "bg-rose-600 text-white",
               },
             ].map((tier, idx) => (
               <button
-                key={tier.title}
+                key={idx}
                 type="button"
                 onClick={() => setTierIdx(idx as 0 | 1 | 2)}
                 className={`w-full text-left p-2.5 rounded-xl border transition-all ${
@@ -284,10 +331,20 @@ export function Ep708SmartArts() {
 
           <div className="mt-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800 p-3 text-xs text-slate-800 dark:text-slate-200">
             <div className="font-bold text-emerald-900 dark:text-emerald-300">
-              बोन दर्शन (तिब्बत-शाङ्शुङ् र हिमाली नेपाल) [२०८२ प्र. ४घ]
+              {isEn
+                ? "Bon Philosophy (Tibet-Zhangzhung & Himalayan Nepal) [2082 Q4d]"
+                : "बोन दर्शन (तिब्बत-शाङ्शुङ् र हिमाली नेपाल) [२०८२ प्र. ४घ]"}
             </div>
             <p className="mt-0.5 text-[11px]">
-              आदिगुरु <b>तोन्पा शेनराब</b>, परमसत्ता <b>कुन्तु जाङ्पो</b>, ९ यान र सर्वोच्च <b>जोङ्चेन</b> (क दग् = आदिम विशुद्धि, ल्हुन् ग्रुब् = स्वतःस्फूर्त प्रकाश, ऋग्पा = शुद्ध बोध)। पर्यावरण रक्षा (ल्हा-न्येन-क्लु) र सर्वोच्च मोक्ष <b>&apos;जा-लुस् (इन्द्रेणी देह / Rainbow Body)</b>!
+              {isEn ? (
+                <>
+                  Founder <b>Tonpa Shenrab</b>, Ultimate <b>Kuntu Zangpo</b>, 9 Vehicles &amp; supreme <b>Dzogchen</b> (Ka-dag = primordial purity, Lhun-drub = spontaneous clarity, Rigpa = pure awareness). Environmental ethics (Lha-Nyen-Klu) and ultimate <b>&apos;Jalus (Rainbow Body)</b>!
+                </>
+              ) : (
+                <>
+                  आदिगुरु <b>तोन्पा शेनराब</b>, परमसत्ता <b>कुन्तु जाङ्पो</b>, ९ यान र सर्वोच्च <b>जोङ्चेन</b> (क दग् = आदिम विशुद्धि, ल्हुन् ग्रुब् = स्वतःस्फूर्त प्रकाश, ऋग्पा = शुद्ध बोध)। पर्यावरण रक्षा (ल्हा-न्येन-क्लु) र सर्वोच्च मोक्ष <b>&apos;जा-लुस् (इन्द्रेणी देह / Rainbow Body)</b>!
+                </>
+              )}
             </p>
           </div>
         </div>
@@ -340,7 +397,9 @@ const BIB_METRICS = [
 ];
 
 export function Ep709SmartArts() {
-  const [lang, setLang] = useState<"en" | "ne">("en");
+  const { lang: siteLang } = useSiteLanguage();
+  const [langOverride, setLangOverride] = useState<"en" | "ne" | null>(null);
+  const lang = langOverride ?? siteLang;
   const [craapKey, setCraapKey] = useState(0);
   const [metricIdx, setMetricIdx] = useState(1);
 
@@ -368,14 +427,14 @@ export function Ep709SmartArts() {
           <div className="flex rounded-xl bg-slate-100 dark:bg-slate-800 p-1 text-xs font-bold">
             <button
               type="button"
-              onClick={() => setLang("en")}
+              onClick={() => setLangOverride("en")}
               className={`px-3 py-1 rounded-lg ${lang === "en" ? "bg-sky-600 text-white" : "text-slate-600 dark:text-slate-300"}`}
             >
               English Mode
             </button>
             <button
               type="button"
-              onClick={() => setLang("ne")}
+              onClick={() => setLangOverride("ne")}
               className={`px-3 py-1 rounded-lg ${lang === "ne" ? "bg-sky-600 text-white" : "text-slate-600 dark:text-slate-300"}`}
             >
               नेपाली मोड

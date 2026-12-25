@@ -3,6 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { ArrowUpRight, CheckCircle2, Layers } from "lucide-react";
+import { useSiteLanguage } from "@/lib/storage";
 
 export interface SyllabusMapItem {
   label: string;
@@ -28,6 +29,7 @@ export function SyllabusCoverageStrip({
   units: SyllabusUnitMap[];
   tone?: "amber" | "emerald" | "rose" | "violet" | "sky" | "indigo";
 }) {
+  const { isEn } = useSiteLanguage();
   const toneCls: Record<string, string> = {
     amber: "border-amber-300 dark:border-amber-800/70 bg-gradient-to-br from-amber-50/90 via-white to-orange-50/70 dark:from-amber-950/35 dark:via-slate-900 dark:to-slate-900",
     emerald: "border-emerald-300 dark:border-emerald-800/70 bg-gradient-to-br from-emerald-50/90 via-white to-teal-50/70 dark:from-emerald-950/35 dark:via-slate-900 dark:to-slate-900",
@@ -69,13 +71,13 @@ export function SyllabusCoverageStrip({
             href={`/courses/${courseId}`}
             className="px-3 py-1.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-800 dark:text-slate-100 hover:bg-slate-100 inline-flex items-center gap-1"
           >
-            Side-by-Side Notes <ArrowUpRight className="w-3.5 h-3.5" />
+            {isEn ? "Side-by-Side Notes" : "Side-by-Side नोट्स"} <ArrowUpRight className="w-3.5 h-3.5" />
           </Link>
           <Link
             href={`/cheating-codes#${courseId}`}
             className="px-3 py-1.5 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-950 text-xs font-bold inline-flex items-center gap-1"
           >
-            Cheating Code
+            {isEn ? "Cheat Code" : "Cheating Code"}
           </Link>
         </div>
       </div>

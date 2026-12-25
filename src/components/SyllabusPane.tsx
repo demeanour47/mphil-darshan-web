@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import type { CourseSyllabusData, SyllabusCalloutBlock } from "@/types/mphil";
 import { RichTextInline } from "@/components/RichTextInline";
+import { useSiteLanguage } from "@/lib/storage";
 
 type Ep709Lang = "en" | "dual" | "ne";
 
@@ -70,6 +71,8 @@ export function SyllabusPane({
   ep709Lang?: Ep709Lang;
 }) {
   const isEp709 = syllabus.courseId === "ep709";
+  const { isEn: globalEn } = useSiteLanguage();
+  const showEnChrome = isEp709 ? ep709Lang === "en" : globalEn;
   const [collapsedChaps, setCollapsedChaps] = useState<Record<string, boolean>>({});
 
   const visibleUnits = useMemo(() => {
@@ -114,12 +117,14 @@ export function SyllabusPane({
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-teal-800 dark:text-teal-300">
             <BookMarked className="w-4 h-4 text-teal-600" />
-            {isEp709 && ep709Lang === "en"
+            {showEnChrome
               ? "Official Syllabus Main Notes (Unit-Aligned)"
               : "पाठ्यक्रमानुसार मुख्य अध्ययन (Syllabus-Aligned Main Notes)"}
           </div>
           <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-teal-600 text-white">
-            {syllabus.totalChapters} अध्याय • {syllabus.totalTopics} उपविषय
+            {showEnChrome
+              ? `${syllabus.totalChapters} Chapters • ${syllabus.totalTopics} Subtopics`
+              : `${syllabus.totalChapters} अध्याय • ${syllabus.totalTopics} उपविषय`}
           </span>
         </div>
 
@@ -140,7 +145,7 @@ export function SyllabusPane({
                 : "bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700"
             }`}
           >
-            {isEp709 && ep709Lang === "en" ? "All Units" : "सबै एकाइ"}
+            {showEnChrome ? "All Units" : "सबै एकाइ"}
           </button>
           {syllabus.units.map((u) => (
             <button
@@ -153,9 +158,7 @@ export function SyllabusPane({
                   : "bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700"
               }`}
             >
-              {isEp709 && ep709Lang === "en"
-                ? `Unit ${u.unitNumber}`
-                : `एकाइ ${u.unitNumber}`}
+              {showEnChrome ? `Unit ${u.unitNumber}` : `एकाइ ${u.unitNumber}`}
             </button>
           ))}
         </div>
@@ -164,7 +167,9 @@ export function SyllabusPane({
       {/* Units & Official Syllabus Checklists */}
       {visibleUnits.length === 0 ? (
         <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-8 text-center text-sm text-slate-500">
-          मुख्य पाठ्यक्रम नोट्समा खोजिएको शब्द फेला परेन।
+          {showEnChrome
+            ? "No matching keyword found inside main syllabus notes."
+            : "मुख्य पाठ्यक्रम नोट्समा खोजिएको शब्द फेला परेन।"}
         </div>
       ) : (
         visibleUnits.map((unit) => {
@@ -202,7 +207,7 @@ export function SyllabusPane({
                 <div className="mt-2.5 pt-2.5 border-t border-slate-100 dark:border-slate-800">
                   <div className="text-[11px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5 flex items-center gap-1">
                     <CheckSquare className="w-3.5 h-3.5 text-teal-600" />
-                    {isEp709 && ep709Lang === "en"
+                    {showEnChrome
                       ? "Official Syllabus Topics Covered:"
                       : "आधिकारिक पाठ्यक्रम अनुसार समेटिएका विषयहरू :"}
                   </div>
@@ -250,7 +255,7 @@ export function SyllabusPane({
                     >
                       <div className="min-w-0">
                         <span className="text-[10px] font-extrabold uppercase tracking-wider text-teal-700 dark:text-teal-300 mr-2">
-                          अध्याय {cIdx + 1}
+                          {showEnChrome ? `Chapter ${cIdx + 1}` : `अध्याय ${cIdx + 1}`}
                         </span>
                         <span className="text-sm font-extrabold text-slate-900 dark:text-white">
                           {chapTitle}
@@ -301,7 +306,7 @@ export function SyllabusPane({
                                 </div>
                                 {su.meaning && (
                                   <div className="font-normal text-xs sm:text-[13px] text-slate-700 dark:text-slate-200 leading-relaxed">
-                                    <strong>भावार्थ :</strong>{" "}
+                                    <strong>{showEnChrome ? "Meaning: " : "भावार्थ : "}</strong>
                                     <RichTextInline text={su.meaning} />
                                   </div>
                                 )}
@@ -363,18 +368,24 @@ export function SyllabusPane({
                             )}
 
                             {/* Bullet Lists */}
-                            {topic.bullets.length > 0 && (
-                              <ul className="space-y-1 pl-3 border-l-2 border-teal-200 dark:border-teal-800">
-                                {topic.bullets.map((b, bi) => (
-                                  <li
-                                    key={bi}
-                                    className="text-xs sm:text-[13.5px] text-slate-700 dark:text-slate-200 leading-relaxed"
-                                  >
-                                    • <RichTextInline text={b} />
-                                  </li>
-                                ))}
-                              </ul>
-                            )}
+                            {(() => {
+                              const activeBullets =
+                                isEp709 && ep709Lang === "ne" && topic.neBullets?.length
+                                  ? topic.neBullets
+                                  : topic.bullets;
+                              return activeBullets.length > 0 ? (
+                                <ul className="space-y-1 pl-3 border-l-2 border-teal-200 dark:border-teal-800">
+                                  {activeBullets.map((b, bi) => (
+                                    <li
+                                      key={bi}
+                                      className="text-xs sm:text-[13.5px] text-slate-700 dark:text-slate-200 leading-relaxed"
+                                    >
+                                      • <RichTextInline text={b} />
+                                    </li>
+                                  ))}
+                                </ul>
+                              ) : null;
+                            })()}
 
                             {/* Callouts */}
                             {topic.callouts.map((c, ci) => (

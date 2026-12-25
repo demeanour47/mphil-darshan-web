@@ -3,16 +3,30 @@
 import React, { useMemo, useState } from "react";
 import { Check, Copy, Flame, Search, Volume2 } from "lucide-react";
 import type { ShlokaEntry } from "@/types/mphil";
+import { useSiteLanguage } from "@/lib/storage";
+import shlokasMetaEnRaw from "@/data/en/shlokas_meta.json";
+
+interface ShlokaMetaEn {
+  school: string;
+  title: string;
+  source: string;
+  meter?: string;
+  pronunciationNotes?: string;
+  philosophicalImport?: string;
+}
+
+const SHLOKA_META_EN = shlokasMetaEnRaw as Record<string, ShlokaMetaEn>;
 
 const COURSE_FILTERS = [
-  { id: "all", label: "सबै श्लोक (१२३)" },
-  { id: "ep705", label: "EP 705 : साङ्ख्य-योग (४१)" },
-  { id: "ep706", label: "EP 706 : न्याय-वैशेषिक (८)" },
-  { id: "ep707", label: "EP 707 : मीमांसा-वेदान्त (३८)" },
-  { id: "ep708", label: "EP 708 : चार्वाक-जैन-बौद्ध-शैव-बोन (३६)" },
+  { id: "all", labelNe: "सबै श्लोक (१२३)", labelEn: "All Shlokas (123)" },
+  { id: "ep705", labelNe: "EP 705 : साङ्ख्य-योग (४१)", labelEn: "EP 705: Sankhya-Yoga (41)" },
+  { id: "ep706", labelNe: "EP 706 : न्याय-वैशेषिक (८)", labelEn: "EP 706: Nyaya-Vaisheshika (8)" },
+  { id: "ep707", labelNe: "EP 707 : मीमांसा-वेदान्त (३८)", labelEn: "EP 707: Mimamsa-Vedanta (38)" },
+  { id: "ep708", labelNe: "EP 708 : चार्वाक-जैन-बौद्ध-शैव-बोन (३६)", labelEn: "EP 708: Carvaka-Jaina-Buddha-Shaiva-Bon (36)" },
 ] as const;
 
 export function ShlokaVaultClient({ shlokas }: { shlokas: ShlokaEntry[] }) {
+  const { isEn } = useSiteLanguage();
   const [courseFilter, setCourseFilter] = useState<string>("all");
   const [query, setQuery] = useState("");
   const [copiedId, setCopiedId] = useState<string | null>(null);
@@ -23,7 +37,8 @@ export function ShlokaVaultClient({ shlokas }: { shlokas: ShlokaEntry[] }) {
     return shlokas.filter((s) => {
       if (courseFilter !== "all" && s.courseId !== courseFilter) return false;
       if (q) {
-        const hay = `${s.title} ${s.school} ${s.source} ${s.verse} ${s.nepaliMeaning} ${s.englishTranslation}`.toLowerCase();
+        const enM = SHLOKA_META_EN[s.id];
+        const hay = `${s.title} ${enM?.title || ""} ${s.school} ${enM?.school || ""} ${s.source} ${s.verse} ${s.nepaliMeaning} ${s.englishTranslation}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -56,10 +71,14 @@ export function ShlokaVaultClient({ shlokas }: { shlokas: ShlokaEntry[] }) {
           <Flame className="w-4 h-4" /> Canonical Verse &amp; Pronunciation Vault
         </div>
         <h1 className="text-xl sm:text-2xl font-extrabold">
-          मास्टर संस्कृत श्लोक, सूत्र र उच्चारण भण्डार ({shlokas.length} शास्त्रीय पाठ)
+          {isEn
+            ? `Master Sanskrit Shloka, Sutra & Pronunciation Vault (${shlokas.length} Canonical Verses)`
+            : `मास्टर संस्कृत श्लोक, सूत्र र उच्चारण भण्डार (${shlokas.length} शास्त्रीय पाठ)`}
         </h1>
         <p className="text-xs sm:text-sm text-amber-50 mt-1">
-          चार स्तम्भ : (१) मूल श्लोक र स्रोत, (२) पदच्छेद र ध्वन्यात्मक उच्चारण, (३) नेपाली भावार्थ र तात्पर्य, (४) English Translation र भाष्य।
+          {isEn
+            ? "Four Pillars per Verse: (1) Original Verse & Source, (2) Word Split (Padachchheda) & Phonetics, (3) English Translation & Commentary, (4) Nepali Meaning & Philosophical Import."
+            : "चार स्तम्भ : (१) मूल श्लोक र स्रोत, (२) पदच्छेद र ध्वन्यात्मक उच्चारण, (३) नेपाली भावार्थ र तात्पर्य, (४) English Translation र भाष्य।"}
         </p>
 
         <div className="flex flex-wrap gap-1.5 mt-4">
@@ -74,7 +93,7 @@ export function ShlokaVaultClient({ shlokas }: { shlokas: ShlokaEntry[] }) {
                   : "bg-white/15 text-white hover:bg-white/25"
               }`}
             >
-              {c.label}
+              {isEn ? c.labelEn : c.labelNe}
             </button>
           ))}
         </div>
@@ -88,7 +107,11 @@ export function ShlokaVaultClient({ shlokas }: { shlokas: ShlokaEntry[] }) {
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="श्लोक, सूत्र, स्रोत वा अर्थ खोज्नुहोस् (उदा. सत्कार्यवाद, अथातो, चोदना, प्रतीत्य)..."
+            placeholder={
+              isEn
+                ? "Search shloka, sutra, source, or meaning (e.g. Satkaryavada, Athato, Pratitya)..."
+                : "श्लोक, सूत्र, स्रोत वा अर्थ खोज्नुहोस् (उदा. सत्कार्यवाद, अथातो, चोदना, प्रतीत्य)..."
+            }
             className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-xs sm:text-sm text-slate-900 dark:text-white"
           />
         </div>
@@ -102,17 +125,32 @@ export function ShlokaVaultClient({ shlokas }: { shlokas: ShlokaEntry[] }) {
                 : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
             }`}
           >
-            {showPhonetics ? "उच्चारण निर्देश लुकाउनुहोस्" : "उच्चारण र पदच्छेद देखाउनुहोस्"}
+            {isEn
+              ? showPhonetics
+                ? "Hide Phonetics Guide"
+                : "Show Phonetics & Word Split"
+              : showPhonetics
+                ? "उच्चारण निर्देश लुकाउनुहोस्"
+                : "उच्चारण र पदच्छेद देखाउनुहोस्"}
           </button>
           <span className="font-bold text-slate-500 px-2">
-            {filtered.length} श्लोक
+            {isEn ? `${filtered.length} Verses` : `${filtered.length} श्लोक`}
           </span>
         </div>
       </div>
 
       {/* Shloka Cards */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-        {filtered.map((s) => (
+        {filtered.map((s) => {
+          const enM = SHLOKA_META_EN[s.id];
+          const cardTitle = isEn && enM ? enM.title : s.title;
+          const cardSchool = isEn && enM ? enM.school : s.school;
+          const cardSource = isEn && enM ? enM.source : s.source;
+          const cardMeter = isEn && enM ? enM.meter || s.meter : s.meter;
+          const cardPron = isEn && enM ? enM.pronunciationNotes || s.pronunciationNotes : s.pronunciationNotes;
+          const cardImport = isEn && enM ? enM.philosophicalImport || s.philosophicalImport : s.philosophicalImport;
+
+          return (
           <article
             key={s.id}
             id={s.id}
@@ -125,19 +163,19 @@ export function ShlokaVaultClient({ shlokas }: { shlokas: ShlokaEntry[] }) {
                     {s.courseId.toUpperCase()}
                   </span>
                   <span className="px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
-                    {s.school}
+                    {cardSchool}
                   </span>
-                  {s.meter && (
+                  {cardMeter && (
                     <span className="text-slate-500 dark:text-slate-400">
-                      • {s.meter}
+                      • {cardMeter}
                     </span>
                   )}
                 </div>
                 <h2 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white">
-                  {s.title}
+                  {cardTitle}
                 </h2>
                 <div className="text-[11px] text-slate-500 dark:text-slate-400">
-                  स्रोत : {s.source}
+                  {isEn ? `Source: ${cardSource}` : `स्रोत : ${cardSource}`}
                 </div>
               </div>
 
@@ -146,7 +184,7 @@ export function ShlokaVaultClient({ shlokas }: { shlokas: ShlokaEntry[] }) {
                   type="button"
                   onClick={() => speakVerse(s.verse)}
                   className="p-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-amber-50 dark:hover:bg-amber-950/30 text-slate-600 dark:text-slate-300"
-                  title="सुन्नुहोस् (Voice Recitation)"
+                  title={isEn ? "Voice Recitation" : "सुन्नुहोस् (Voice Recitation)"}
                   aria-label="Listen to verse"
                 >
                   <Volume2 className="w-4 h-4" />
@@ -155,7 +193,7 @@ export function ShlokaVaultClient({ shlokas }: { shlokas: ShlokaEntry[] }) {
                   type="button"
                   onClick={() => copyVerse(s.id, s.verse)}
                   className="p-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300"
-                  title="श्लोक कपी गर्नुहोस्"
+                  title={isEn ? "Copy verse" : "श्लोक कपी गर्नुहोस्"}
                   aria-label="Copy verse"
                 >
                   {copiedId === s.id ? (
@@ -173,60 +211,99 @@ export function ShlokaVaultClient({ shlokas }: { shlokas: ShlokaEntry[] }) {
             </div>
 
             {/* Pillar 2: Padachchheda + Phonetics */}
-            {showPhonetics && (s.padachchheda || s.phonetics || s.pronunciationNotes) && (
+            {showPhonetics && (s.padachchheda || s.phonetics || cardPron) && (
               <div className="rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 p-3 text-xs space-y-1">
                 {s.padachchheda && (
                   <div className="text-slate-800 dark:text-slate-200">
-                    <span className="font-bold text-indigo-700 dark:text-indigo-300">पदच्छेद : </span>
+                    <span className="font-bold text-indigo-700 dark:text-indigo-300">
+                      {isEn ? "Word Split (Padachchheda): " : "पदच्छेद : "}
+                    </span>
                     {s.padachchheda}
                   </div>
                 )}
                 {s.phonetics && (
                   <div className="font-mono text-[11px] text-slate-600 dark:text-slate-400">
-                    <span className="font-sans font-bold text-slate-700 dark:text-slate-300">ध्वनि : </span>
+                    <span className="font-sans font-bold text-slate-700 dark:text-slate-300">
+                      {isEn ? "Syllabic Pronunciation: " : "ध्वनि : "}
+                    </span>
                     {s.phonetics}
                   </div>
                 )}
-                {s.pronunciationNotes && (
+                {cardPron && (
                   <div className="text-slate-600 dark:text-slate-400">
-                    {s.pronunciationNotes}
+                    {cardPron}
                   </div>
                 )}
               </div>
             )}
 
-            {/* Pillar 3 & 4: Nepali + English */}
+            {/* Pillar 3 & 4: Meaning & Philosophical Import */}
             <div className="space-y-2 text-xs sm:text-[13px]">
-              <div className="rounded-xl bg-emerald-50/70 dark:bg-emerald-950/25 border border-emerald-200 dark:border-emerald-900/50 p-3">
-                <div className="font-bold text-emerald-900 dark:text-emerald-300 mb-0.5">
-                  नेपाली भावार्थ र तात्पर्य :
-                </div>
-                <p className="text-slate-800 dark:text-slate-200 leading-relaxed">
-                  {s.nepaliMeaning}
-                </p>
-                {s.philosophicalImport && (
-                  <p className="text-slate-600 dark:text-slate-300 mt-1 text-xs">
-                    {s.philosophicalImport}
-                  </p>
-                )}
-              </div>
+              {isEn ? (
+                <>
+                  <div className="rounded-xl bg-sky-50/60 dark:bg-sky-950/25 border border-sky-200 dark:border-sky-900/50 p-3">
+                    <div className="font-bold text-sky-900 dark:text-sky-300 mb-0.5">
+                      English Translation &amp; Philosophical Significance:
+                    </div>
+                    <p className="text-slate-800 dark:text-slate-200 leading-relaxed">
+                      &ldquo;{s.englishTranslation}&rdquo;
+                    </p>
+                    {cardImport && (
+                      <p className="text-slate-700 dark:text-slate-300 mt-1.5 text-xs">
+                        <strong>Exam Relevance:</strong> {cardImport}
+                      </p>
+                    )}
+                    {s.scholarlyCommentary && (
+                      <p className="text-slate-600 dark:text-slate-300 mt-1 text-xs italic">
+                        {s.scholarlyCommentary}
+                      </p>
+                    )}
+                  </div>
 
-              <div className="rounded-xl bg-sky-50/60 dark:bg-sky-950/25 border border-sky-200 dark:border-sky-900/50 p-3">
-                <div className="font-bold text-sky-900 dark:text-sky-300 mb-0.5">
-                  English Translation &amp; Commentary:
-                </div>
-                <p className="text-slate-800 dark:text-slate-200 italic leading-relaxed">
-                  &ldquo;{s.englishTranslation}&rdquo;
-                </p>
-                {s.scholarlyCommentary && (
-                  <p className="text-slate-600 dark:text-slate-300 mt-1 text-xs">
-                    {s.scholarlyCommentary}
-                  </p>
-                )}
-              </div>
+                  <div className="rounded-xl bg-emerald-50/50 dark:bg-emerald-950/20 border border-emerald-200/70 dark:border-emerald-900/40 p-2.5 text-xs">
+                    <div className="font-bold text-emerald-900 dark:text-emerald-300 mb-0.5">
+                      नेपाली भावार्थ (Nepali Meaning):
+                    </div>
+                    <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
+                      {s.nepaliMeaning}
+                    </p>
+                  </div>
+                </>
+              ) : (
+                <>
+                  <div className="rounded-xl bg-emerald-50/70 dark:bg-emerald-950/25 border border-emerald-200 dark:border-emerald-900/50 p-3">
+                    <div className="font-bold text-emerald-900 dark:text-emerald-300 mb-0.5">
+                      नेपाली भावार्थ र तात्पर्य :
+                    </div>
+                    <p className="text-slate-800 dark:text-slate-200 leading-relaxed">
+                      {s.nepaliMeaning}
+                    </p>
+                    {s.philosophicalImport && (
+                      <p className="text-slate-600 dark:text-slate-300 mt-1 text-xs">
+                        {s.philosophicalImport}
+                      </p>
+                    )}
+                  </div>
+
+                  <div className="rounded-xl bg-sky-50/60 dark:bg-sky-950/25 border border-sky-200 dark:border-sky-900/50 p-3">
+                    <div className="font-bold text-sky-900 dark:text-sky-300 mb-0.5">
+                      English Translation &amp; Commentary:
+                    </div>
+                    <p className="text-slate-800 dark:text-slate-200 italic leading-relaxed">
+                      &ldquo;{s.englishTranslation}&rdquo;
+                    </p>
+                    {s.scholarlyCommentary && (
+                      <p className="text-slate-600 dark:text-slate-300 mt-1 text-xs">
+                        {s.scholarlyCommentary}
+                      </p>
+                    )}
+                  </div>
+                </>
+              )}
             </div>
           </article>
-        ))}
+          );
+        })}
       </div>
     </div>
   );

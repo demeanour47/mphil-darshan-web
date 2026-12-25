@@ -10,6 +10,9 @@ export interface StudyProgressState {
 
 const PROGRESS_KEY = "mphil_darshan_progress_v1";
 const THEME_KEY = "mphil_darshan_theme_v1";
+const LANG_KEY = "mphil_darshan_lang_v1";
+
+export type SiteLang = "ne" | "en";
 
 const DEFAULT_PROGRESS: StudyProgressState = {
   masteredIds: [],
@@ -182,4 +185,44 @@ export function useThemeMode() {
   }, []);
 
   return { dark, toggleTheme };
+}
+
+function getLangSnapshot(): SiteLang {
+  if (typeof window === "undefined") return "ne";
+  const saved = window.localStorage.getItem(LANG_KEY);
+  return saved === "en" ? "en" : "ne";
+}
+
+function subscribeLang(onStoreChange: () => void): () => void {
+  if (typeof window === "undefined") return () => {};
+  window.addEventListener("mphil-lang-sync", onStoreChange);
+  window.addEventListener("storage", onStoreChange);
+  return () => {
+    window.removeEventListener("mphil-lang-sync", onStoreChange);
+    window.removeEventListener("storage", onStoreChange);
+  };
+}
+
+export function useSiteLanguage() {
+  const lang = useSyncExternalStore(
+    subscribeLang,
+    getLangSnapshot,
+    () => "ne" as SiteLang
+  );
+
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
+
+  const setLang = useCallback((next: SiteLang) => {
+    if (typeof window === "undefined") return;
+    window.localStorage.setItem(LANG_KEY, next);
+    window.dispatchEvent(new Event("mphil-lang-sync"));
+  }, []);
+
+  const toggleLang = useCallback(() => {
+    setLang(getLangSnapshot() === "en" ? "ne" : "en");
+  }, [setLang]);
+
+  return { lang, isEn: lang === "en", setLang, toggleLang };
 }

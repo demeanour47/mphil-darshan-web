@@ -1,0 +1,174 @@
+{
+  "ep705": {
+    "id": "ep705",
+    "shortName": "Sankhya-Yoga",
+    "subtitle": "25 Principles (Tattvas), Theory of Pre-existent Effect (Satkaryavada), Three Gunas (Triguna), Eightfold Yoga (Ashtanga Yoga), Seven Chakras (Saptachakra), Samadhi, and 2082 Question Bank (55 Q&As)",
+    "professor": "Central Department of Philosophy",
+    "credits": "3 Credits / 100 Full Marks (60 Final + 40 Internal)",
+    "hoursBreakdown": "Sankhya (20 hrs) + Yoga (20 hrs) + Comparative (8 hrs) = 48 Hours",
+    "keyHighlights": [
+      "Evolutionary sequence of Sankhya's 25 Principles (Tattvas) and Theory of Pre-existent Effect (Satkaryavada, 5 Proofs)",
+      "Cooperation of Three Gunas (Triguna, like a lamp / Pradipavat), Threefold Suffering (Trividha Dukkha), and Non-theism (Anishvaravada)",
+      "Eightfold Yoga (Ashtanga Yoga), Seven Chakras (Saptachakra), Five Afflictions (Panchaklesha), Samadhi, and Liberation (Kaivalya)",
+      "55 Complete Questions and Answers (including 2082 Question Bank)"
+    ],
+    "sections": [
+      {
+        "id": "ep705-sec-1",
+        "title": "Section 1: Specialized Questions and Answers on Sankhya Philosophy"
+      },
+      {
+        "id": "ep705-sec-2",
+        "title": "Section 2: Specialized Questions and Answers on Yoga Philosophy"
+      },
+      {
+        "id": "ep705-sec-3",
+        "title": "Section 3: Comparative Philosophical Discourse"
+      },
+      {
+        "id": "ep705-sec-4",
+        "title": "Section 4: Final Exam 2082: Answers Based on the Question Bank"
+      }
+    ],
+    "references": [
+      "The following major authoritative texts were used as foundational and reference materials in preparing this syllabus and Q&A study material:",
+      "Major Reference Texts (APA 7th Edition)",
+      "Upadhyaya, B. (2018). Bhartiya Darshan [Indian Philosophy] (Sharada Mandir ed.). Varanasi: Chaukhamba Orientalia.",
+      "Sharma, C. D. (2016). Bhartiya Darshan: Alochan aur Anushilan [Indian Philosophy: Criticism and Survey]. Delhi: Motilal Banarsidass.",
+      "Radhakrishnan, S. (1999). Bhartiya Darshan [Indian Philosophy] (Vols. 1–2; N. K. Devaraja, Trans.). New Delhi: Rajkamal Prakashan.",
+      "Hiriyanna, M. (1993). Outlines of Indian Philosophy. Delhi: Motilal Banarsidass.",
+      "Chatterjee, S., & Datta, D. (2016). An Introduction to Indian Philosophy (Reprint ed.). Delhi: Motilal Banarsidass."
+    ]
+  },
+  "ep706": {
+    "id": "ep706",
+    "shortName": "Nyaya-Vaisheshika",
+    "subtitle": "Seven Categories (Sapta Padartha), Atomism (Paramanuvada), Pilupaka vs. Pindapaka, 16 Nyaya Categories, Five-Membered Syllogism (Panchavayava Anumana), and 2082 Question Bank",
+    "professor": "Central Department of Philosophy",
+    "credits": "3 Credits / 100 Full Marks (60 Final + 40 Internal)",
+    "hoursBreakdown": "Nyaya (18 hrs) + Vaisheshika (18 hrs) + Comparative (12 hrs) = 48 Hours",
+    "keyHighlights": [
+      "Vaisheshika's 7 Categories (6 Positive Categories / Bhava + 4 Non-existence / Abhava), 9 Substances (Dravya), and 24 Qualities (Guna)",
+      "Atomistic Creation Sequence (Paramanuvada) and the Pilupaka vs. Pindapaka Debate",
+      "Nyaya's 16 Categories (Padartha), 12 Objects of Knowledge (Prameya), Five-Membered Syllogism (Panchavayava Anumana), and 5 Fallacies (Hetvabhasa)",
+      "Classical vs. Navya-Nyaya and Allied Systems (Samanatantra) Analysis (30 Q&As)"
+    ],
+    "sections": [
+      {
+        "id": "ep706-sec-1",
+        "title": "Section 1: Specialized Questions and Answers on Vaisheshika Philosophy"
+      },
+      {
+        "id": "ep706-sec-2",
+        "title": "Section 2: Comparative Discourse on Nyaya and Vaisheshika Philosophy"
+      },
+      {
+        "id": "ep706-sec-3",
+        "title": "Section 3: Final Exam 2082: Answers Based on the Question Bank"
+      }
+    ],
+    "references": [
+      "The following major authoritative texts were used as foundational and reference materials in preparing this syllabus and Q&A study material:",
+      "Major Reference Texts (APA 7th Edition)",
+      "Upadhyaya, B. (2018). Bhartiya Darshan [Indian Philosophy] (Sharada Mandir ed.). Varanasi: Chaukhamba Orientalia.",
+      "Sharma, C. D. (2016). Bhartiya Darshan: Alochan aur Anushilan [Indian Philosophy: Criticism and Survey]. Delhi: Motilal Banarsidass.",
+      "Radhakrishnan, S. (1999). Bhartiya Darshan [Indian Philosophy] (Vols. 1–2; N. K. Devaraja, Trans.). New Delhi: Rajkamal Prakashan.",
+      "Hiriyanna, M. (1993). Outlines of Indian Philosophy. Delhi: Motilal Banarsidass.",
+      "Chatterjee, S., & Datta, D. (2016). An Introduction to Indian Philosophy (Reprint ed.). Delhi: Motilal Banarsidass."
+    ]
+  },
+  "ep707": {
+    "id": "ep707",
+    "shortName": "Mimamsa-Vedanta",
+    "subtitle": "Bhatta vs. Prabhakara, Intrinsic Validity (Svatah-Pramanya), 5 Vedanta Schools, Three Levels of Reality (Trisatta), Quintuplication (Panchikarana), and 2082 Question Bank",
+    "professor": "Prof. Dr. Keshav Sharan Aryal",
+    "credits": "3 Credits / 100 Full Marks (60 Final + 40 Internal)",
+    "hoursBreakdown": "Purva Mimamsa (20 hrs) + Vedanta (20 hrs) + Comparative (8 hrs) = 48 Hours",
+    "keyHighlights": [
+      "Bhatta (5/6 Categories, 11 Substances, 6 Means of Knowledge) vs. Prabhakara (8 Categories, Shakti, 5 Means of Knowledge)",
+      "Postulation (Arthapatti), Non-apprehension (Anupalabdhi), Unseen Potency (Apurva, 4 Levels), Air (Vayu), and Verbal Testimony (Shabda Pramana) Debates",
+      "Comparison of Advaita, Vishishtadvaita, Dvaitadvaita, Dvaita, and Shuddhadvaita",
+      "Three Levels of Reality (Trisatta), Superimposition and Apparent Transformation (Adhyasa-Vivarta), Quintuplication (Panchikarana) + Complete 33+13 Q&As"
+    ],
+    "sections": [
+      {
+        "id": "ep707-sec-3",
+        "title": "Section 1: Specialized Questions and Answers on Purva Mimamsa Philosophy"
+      },
+      {
+        "id": "ep707-sec-4",
+        "title": "Section 2: Specialized Questions and Answers on Vedanta Philosophy"
+      },
+      {
+        "id": "ep707-sec-2082-qb",
+        "title": "Section 3: Final Exam 2082: Complete Solutions Based on the Question Bank"
+      }
+    ],
+    "references": [
+      "Jaimini. (1987). Mimamsasutra with Shabarabhashya (Vols. 1–3; G. Jha, Trans.). Oriental Institute, Baroda.",
+      "Kumarila Bhatta. (1978). Shlokavartika with Nyayaratnakara (G. Jha, Trans.). Sri Satguru Publications.",
+      "Narayana Bhatta. (1975). Manameyodaya: An Elementary Treatise on Mimamsa (C. Kunhan Raja & S. S. Suryanarayana Sastri, Trans.). Adyar Library.",
+      "Laugakshi Bhaskara. (1998). Arthasamgraha (D. V. Shastri, Ed.). Chaukhamba Surabharati Prakashan.",
+      "Sadananda Yogendra. (2064 BS). Vedantasara (B. Shukla, Commentator). Varanasi: Motilal Banarsidass.",
+      "Vidyaranya Muni. (2063 BS). Panchadashi. Gorakhpur: Gita Press.",
+      "Dharmaraja Adhvarindra. Vedantaparibhasha. Varanasi: Chaukhamba Sanskrit Series.",
+      "Hiriyanna, M. (1993). Outlines of Indian Philosophy. Delhi: Motilal Banarsidass.",
+      "Dasgupta, S. (1922). A History of Indian Philosophy (Vols. 1–2). Cambridge University Press.",
+      "Sharma, B. N. K. (2000). A History of the Dvaita School of Vedanta and Its Literature. Delhi: Motilal Banarsidass."
+    ]
+  },
+  "ep708": {
+    "id": "ep708",
+    "shortName": "Special Philosophies",
+    "subtitle": "Detailed Study of 6 Traditions + Complete Solutions for Final Exam 2082 (46 Topics)",
+    "professor": "Prof. Dr. Ved Raj Gyawali",
+    "credits": "3 Credits / 100 Full Marks (60 Final + 40 Internal)",
+    "hoursBreakdown": "Carvaka (5 hrs) + Jaina (8 hrs) + Bauddha (25 hrs) + Shaiva-Shakta-Bon (10 hrs) = 48 Hours",
+    "keyHighlights": [
+      "Carvaka (4 Elements, Materialist Self / Dehatmavada, Hedonism / Sukhavada) and Jaina (7 Realities / Tattvas, Karmic Bondage, Theory of Relativity of Judgment / Syadvada)",
+      "Buddhist Dependent Origination (Pratityasamutpada, 12 Links / Nidanas), Momentariness (Kshanikavada), Non-Self (Anatmavada), 4 Schools, and 3 Vehicles (Yanas)",
+      "Shaiva 36 Principles (Recognition / Pratyabhijna), Shakta Srividya-Shaktiparinama, and Bon Dzogchen",
+      "Complete Solutions for Final Exam 2082 (12+32+8+8 = 60 Marks)"
+    ],
+    "sections": [
+      {
+        "id": "ep708-sec-1",
+        "title": "Section 1: Carvaka Philosophy (Unit 1)"
+      },
+      {
+        "id": "ep708-sec-2",
+        "title": "Section 2: Jaina Philosophy (Unit 2)"
+      },
+      {
+        "id": "ep708-sec-3",
+        "title": "Section 3: Bauddha Philosophy (Unit 3)"
+      },
+      {
+        "id": "ep708-sec-4",
+        "title": "Section 4: Shaiva, Shakta & Bon Philosophy (Unit 4)"
+      },
+      {
+        "id": "ep708-sec-5",
+        "title": "Section 5: Final Exam 2082: Detailed Solved Paper"
+      }
+    ],
+    "references": [
+      "The following authoritative primary texts and research reference materials were used as the foundation for preparing this course study material and the Final Exam 2082 solutions:",
+      "Major Reference Texts (APA 7th Edition)",
+      "Upadhyaya, B. (2018). Bhartiya Darshan [Indian Philosophy] (Sharada Mandir ed.). Varanasi: Chaukhamba Orientalia.",
+      "Sharma, C. D. (2016). Bhartiya Darshan: Alochan aur Anushilan [Indian Philosophy: Criticism and Survey]. Delhi: Motilal Banarsidass.",
+      "Radhakrishnan, S. (1999). Bhartiya Darshan [Indian Philosophy] (Vols. 1–2; N. K. Devaraja, Trans.). New Delhi: Rajkamal Prakashan.",
+      "Umasvati. (2010). Tattvarthasutra (S. Sanghavi, Comm.). Varanasi: Parshvanath Vidyapeeth.",
+      "Madhavacharya. (1998). Sarvadarshanasamgraha (U. S. Sharma 'Rishi', Trans.). Varanasi: Chaukhamba Vidyabhawan.",
+      "Chatterjee, S., & Datta, D. (2016). An Introduction to Indian Philosophy (Reprint ed.). Delhi: Motilal Banarsidass.",
+      "Chattopadhyaya, D. (1959). Lokayata: A Study in Ancient Indian Materialism. New Delhi: People's Publishing House.",
+      "Hiriyanna, M. (1993). Outlines of Indian Philosophy. Delhi: Motilal Banarsidass.",
+      "Jaini, P. S. (1979). The Jaina Path of Purification. Berkeley: University of California Press.",
+      "Kværne, P. (1995). The Bon Religion of Tibet: The Iconography of a Living Tradition. London: Serindia Publications.",
+      "Murti, T. R. V. (1955). The Central Philosophy of Buddhism: A Study of the Madhyamika System. London: George Allen & Unwin.",
+      "Singh, J. (1982). Pratyabhijnahridayam: The Secret of Self-recognition (4th ed.). Delhi: Motilal Banarsidass.",
+      "Wangyal, T. (1993). Wonders of the Natural Mind: The Essence of Dzogchen in the Native Bon Tradition of Tibet. Ithaca, NY: Snow Lion Publications.",
+      "Woodroffe, J. (1918). Shakti and Shakta: Essays and Addresses on the Shakta Tantrashastra. Madras: Ganesh & Co."
+    ]
+  }
+}

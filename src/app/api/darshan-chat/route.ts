@@ -152,6 +152,7 @@ export async function POST(req: NextRequest) {
   const rawScope = typeof payload.courseScope === "string" ? payload.courseScope : "all";
   const courseScope = (ALLOWED_COURSES.has(rawScope) ? rawScope : "all") as CourseId | "all";
   const mode = payload.mode === "exam_answer" ? "exam_answer" : "study";
+  const preferredLang = payload.preferredLang === "en" ? "en" : "ne";
 
   const history: ChatTurnInput[] = Array.isArray(payload.history)
     ? payload.history
@@ -170,15 +171,21 @@ export async function POST(req: NextRequest) {
         }))
     : [];
 
-  const { contextText, sources } = retrieveCourseContext(rawMessage, courseScope, 7);
-  const isEp709Query =
-    courseScope === "ep709" || /^[a-zA-Z0-9\s.,?'"()-]+$/.test(rawMessage);
+  const { contextText, sources } = retrieveCourseContext(
+    rawMessage,
+    courseScope,
+    7
+  );
+  const preferEnglish =
+    preferredLang === "en" ||
+    courseScope === "ep709" ||
+    /^[a-zA-Z0-9\s.,?'"()-]+$/.test(rawMessage);
 
   // If server key is not configured yet, return seamless local grounded excerpts without revealing internals
   if (!isGeminiConfigured()) {
     return NextResponse.json(
       {
-        reply: buildLocalFallbackReply(rawMessage, sources, isEp709Query),
+        reply: buildLocalFallbackReply(rawMessage, sources, preferEnglish),
         sources,
         engine: "grounded-index",
       },
@@ -193,6 +200,7 @@ export async function POST(req: NextRequest) {
       contextText,
       courseLabel: COURSE_LABELS[courseScope] || COURSE_LABELS.all,
       mode,
+      preferredLang,
     });
 
     return NextResponse.json(
@@ -205,10 +213,14 @@ export async function POST(req: NextRequest) {
     );
   } catch {
     // Graceful fallback if free-tier quota temporarily exhausts — never expose upstream errors or keys!
-    const fallback = buildLocalFallbackReply(rawMessage, sources, isEp709Query);
+    const fallback = buildLocalFallbackReply(rawMessage, sources, preferEnglish);
     return NextResponse.json(
       {
-        reply: `${fallback}\n\n*(नोट: AI सर्भर अहिले अत्यधिक व्यस्त भएकाले पाठ्यक्रम भण्डारबाट सिधा प्रमाणित उत्तर देखाइएको छ।)*`,
+        reply: `${fallback}\n\n*(${
+          preferEnglish
+            ? "Note: AI tutor capacity is busy, so verified excerpts from the course index are shown directly."
+            : "नोट: AI सर्भर अहिले अत्यधिक व्यस्त भएकाले पाठ्यक्रम भण्डारबाट सिधा प्रमाणित उत्तर देखाइएको छ।"
+        })*`,
         sources,
         engine: "grounded-fallback",
       },

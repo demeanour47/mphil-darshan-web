@@ -27,7 +27,7 @@ import type {
   TopicItem,
   TopicKind,
 } from "@/types/mphil";
-import { useStudyProgress } from "@/lib/storage";
+import { useSiteLanguage, useStudyProgress } from "@/lib/storage";
 import { SyllabusPane } from "@/components/SyllabusPane";
 import { CheatingCodeView } from "@/components/CheatingCodeView";
 
@@ -155,15 +155,27 @@ function StudyBoxCard({
 type ViewMode = "side-by-side" | "syllabus" | "last-hour" | "cheat";
 
 export function CourseReader({
-  course,
-  syllabus,
-  cheatingCode,
+  course: neCourse,
+  courseEn,
+  syllabus: neSyllabus,
+  syllabusEn,
+  cheatingCode: neCheatingCode,
+  cheatingCodeEn,
 }: {
   course: CourseData;
+  courseEn: CourseData;
   syllabus: CourseSyllabusData;
+  syllabusEn: CourseSyllabusData;
   cheatingCode: CourseCheatingCode;
+  cheatingCodeEn: CourseCheatingCode;
 }) {
+  const { isEn } = useSiteLanguage();
   const { progress, toggleMastered, toggleBookmark } = useStudyProgress();
+
+  const isEp709 = neCourse.id === "ep709";
+  const course = isEn && !isEp709 ? courseEn : neCourse;
+  const syllabus = isEn && !isEp709 ? syllabusEn : neSyllabus;
+  const cheatingCode = isEn && !isEp709 ? cheatingCodeEn : neCheatingCode;
 
   const [viewMode, setViewMode] = useState<ViewMode>("side-by-side");
   const [selectedUnit, setSelectedUnit] = useState<number | "all">("all");
@@ -178,9 +190,11 @@ export function CourseReader({
   const [onlyBookmarked, setOnlyBookmarked] = useState(false);
   const [localSearch, setLocalSearch] = useState("");
   const [collapsedIds, setCollapsedIds] = useState<Record<string, boolean>>({});
-  const [ep709Lang, setEp709Lang] = useState<"en" | "ne" | "dual">("en");
+  const [ep709Override, setEp709Override] = useState<"en" | "ne" | "dual" | null>(null);
+  const ep709Lang: "en" | "ne" | "dual" = ep709Override ?? (isEn ? "en" : "en");
+  const setEp709Lang = (mode: "en" | "ne" | "dual") => setEp709Override(mode);
 
-  const isEp709 = course.id === "ep709";
+  const showEnChrome = isEn || (isEp709 && ep709Lang === "en");
 
   const syncedSectionIds = useMemo(() => {
     if (!syncUnitFilter || selectedUnit === "all") return null;
@@ -236,12 +250,12 @@ export function CourseReader({
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-amber-900 dark:text-amber-300">
               <Eye className="w-4 h-4 text-amber-600" />
-              {isEp709 && ep709Lang === "en"
+              {showEnChrome
                 ? "Exam Last-Hour Reading & 2082 Solved Bank"
                 : "परीक्षा अन्तिम घण्टा (Q&A + Study Boxes + २०८२ हल)"}
             </div>
             <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-600 text-white">
-              {filteredTopics.length} शीर्षक / प्रश्न
+              {filteredTopics.length} {showEnChrome ? "Topics / Q&As" : "शीर्षक / प्रश्न"}
             </span>
           </div>
           {isEp709 && (
@@ -256,7 +270,9 @@ export function CourseReader({
 
       {filteredTopics.length === 0 ? (
         <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-10 text-center text-sm text-slate-500">
-          चयन गरिएको फिल्टरमा कुनै विषय फेला परेन।
+          {showEnChrome
+            ? "No topics match the selected filters."
+            : "चयन गरिएको फिल्टरमा कुनै विषय फेला परेन।"}
         </div>
       ) : (
         filteredTopics.map((topic) => {
@@ -294,12 +310,12 @@ export function CourseReader({
                     </span>
                     {topic.marks && (
                       <span className="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 dark:bg-amber-500/20 dark:text-amber-300">
-                        {topic.marks} अङ्क
+                        {topic.marks} {showEnChrome ? "Marks" : "अङ्क"}
                       </span>
                     )}
                     {topic.kind === "question_bank_2082" && (
                       <span className="px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-800 dark:bg-indigo-500/20 dark:text-indigo-300">
-                        २०८२ प्रश्नबैंक
+                        {showEnChrome ? "2082 Question Bank" : "२०८२ प्रश्नबैंक"}
                       </span>
                     )}
                   </div>
@@ -327,14 +343,16 @@ export function CourseReader({
                         ? "bg-emerald-600 text-white border-emerald-600"
                         : "bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-emerald-50"
                     }`}
-                    title="पढेँ / Mastered भनी चिन्ह लगाउनुहोस्"
+                    title={showEnChrome ? "Mark as Mastered" : "पढेँ / Mastered भनी चिन्ह लगाउनुहोस्"}
                   >
                     {isDone ? (
                       <CheckCircle2 className="w-3.5 h-3.5" />
                     ) : (
                       <Circle className="w-3.5 h-3.5" />
                     )}
-                    <span className="hidden xl:inline">{isDone ? "पढियो" : "चिन्ह"}</span>
+                    <span className="hidden xl:inline">
+                      {showEnChrome ? (isDone ? "Done" : "Mark") : isDone ? "पढियो" : "चिन्ह"}
+                    </span>
                   </button>
 
                   <button
@@ -374,7 +392,7 @@ export function CourseReader({
 
               {/* Study Box Always Visible */}
               {topic.studyBox && (!isEp709 || ep709Lang !== "ne") && (
-                <StudyBoxCard box={topic.studyBox} isEnglishDefault={isEp709} />
+                <StudyBoxCard box={topic.studyBox} isEnglishDefault={showEnChrome} />
               )}
 
               {isEp709 &&
@@ -473,7 +491,9 @@ export function CourseReader({
                   onClick={() => setCollapsedIds((prev) => ({ ...prev, [topic.id]: false }))}
                   className="mt-2 text-xs font-bold text-sky-700 dark:text-sky-300 hover:underline"
                 >
-                  + पूर्ण व्याख्या पनि यहीँ खोल्नुहोस् (बायाँपट्टि पाठ्यक्रम नोट्स छ)
+                  {showEnChrome
+                    ? "+ Expand full explanation here (Syllabus notes are on the left)"
+                    : "+ पूर्ण व्याख्या पनि यहीँ खोल्नुहोस् (बायाँपट्टि पाठ्यक्रम नोट्स छ)"}
                 </button>
               )}
             </article>
@@ -485,7 +505,7 @@ export function CourseReader({
       {course.references.length > 0 && (
         <section className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-2xs">
           <h2 className="text-base font-extrabold text-slate-900 dark:text-white mb-3">
-            {isEp709
+            {showEnChrome
               ? "References (APA 7th Edition)"
               : "प्रमुख सन्दर्भ ग्रन्थसूची (References - APA 7th)"}
           </h2>
@@ -517,14 +537,20 @@ export function CourseReader({
                 {course.credits}
               </span>
               <span className="px-2.5 py-0.5 rounded-full bg-black/20">
-                पाठ्यक्रम मुख्य: {syllabus.totalTopics} उपविषय
+                {showEnChrome
+                  ? `Syllabus Notes: ${syllabus.totalTopics} Subtopics`
+                  : `पाठ्यक्रम मुख्य: ${syllabus.totalTopics} उपविषय`}
               </span>
               <span className="px-2.5 py-0.5 rounded-full bg-black/20">
-                अन्तिम घण्टा: {course.topics.length} प्रश्न-शीर्षक
+                {showEnChrome
+                  ? `Last-Hour: ${course.topics.length} Q&As`
+                  : `अन्तिम घण्टा: ${course.topics.length} प्रश्न-शीर्षक`}
               </span>
             </div>
             <h1 className="text-xl sm:text-2xl font-extrabold leading-snug">
-              {course.titleNp} — {course.titleEn}
+              {showEnChrome
+                ? `${course.titleEn} (${course.titleNp})`
+                : `${course.titleNp} — ${course.titleEn}`}
             </h1>
             <p className="text-xs sm:text-sm text-white/90">{course.subtitle}</p>
             <div className="text-[11px] sm:text-xs text-white/80">
@@ -535,7 +561,7 @@ export function CourseReader({
           {/* Progress Box */}
           <div className="bg-black/25 backdrop-blur-xs rounded-2xl p-3.5 min-w-[165px] text-center">
             <div className="text-[11px] font-semibold uppercase tracking-wider text-white/80">
-              अध्ययन प्रगति (Mastery)
+              {showEnChrome ? "Study Mastery" : "अध्ययन प्रगति (Mastery)"}
             </div>
             <div className="text-2xl font-black mt-0.5">
               {masteredInCourse} / {course.topics.length}
@@ -546,7 +572,9 @@ export function CourseReader({
                 style={{ width: `${pct}%` }}
               />
             </div>
-            <div className="text-[10px] mt-1 text-amber-200 font-bold">{pct}% सम्पन्न</div>
+            <div className="text-[10px] mt-1 text-amber-200 font-bold">
+              {pct}% {showEnChrome ? "Completed" : "सम्पन्न"}
+            </div>
           </div>
         </div>
       </div>
@@ -561,25 +589,33 @@ export function CourseReader({
                 {
                   id: "side-by-side",
                   icon: <Columns2 className="w-3.5 h-3.5" />,
-                  label: "Side-by-Side (मुख्य + अन्तिम घण्टा)",
+                  label: showEnChrome
+                    ? "Side-by-Side (Main + Last-Hour)"
+                    : "Side-by-Side (मुख्य + अन्तिम घण्टा)",
                   activeCls: "bg-indigo-600 text-white shadow-sm",
                 },
                 {
                   id: "syllabus",
                   icon: <BookMarked className="w-3.5 h-3.5" />,
-                  label: `पाठ्यक्रम मुख्य नोट्स (${syllabus.totalTopics})`,
+                  label: showEnChrome
+                    ? `Syllabus Main Notes (${syllabus.totalTopics})`
+                    : `पाठ्यक्रम मुख्य नोट्स (${syllabus.totalTopics})`,
                   activeCls: "bg-teal-700 text-white shadow-sm",
                 },
                 {
                   id: "last-hour",
                   icon: <Eye className="w-3.5 h-3.5" />,
-                  label: `परीक्षा अन्तिम घण्टा (${course.topics.length})`,
+                  label: showEnChrome
+                    ? `Exam Last-Hour (${course.topics.length})`
+                    : `परीक्षा अन्तिम घण्टा (${course.topics.length})`,
                   activeCls: "bg-amber-600 text-white shadow-sm",
                 },
                 {
                   id: "cheat",
                   icon: <Flame className="w-3.5 h-3.5" />,
-                  label: "🔥 Cheating Code (चिटिङ कोड)",
+                  label: showEnChrome
+                    ? "🔥 Cheating Code (Exam Hacks)"
+                    : "🔥 Cheating Code (चिटिङ कोड)",
                   activeCls: "bg-gradient-to-r from-orange-600 to-rose-600 text-white shadow-sm",
                 },
               ] as const
@@ -644,7 +680,11 @@ export function CourseReader({
                     }`}
                   >
                     <Eye className="w-3 h-3" />
-                    {cramMode ? "पूर्ण उत्तर देखाउनुहोस्" : "Study Boxes Only"}
+                    {cramMode
+                      ? showEnChrome
+                        ? "Show Full Answers"
+                        : "पूर्ण उत्तर देखाउनुहोस्"
+                      : "Study Boxes Only"}
                   </button>
 
                   <button
@@ -656,7 +696,7 @@ export function CourseReader({
                         : "bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700"
                     }`}
                   >
-                    पढ्न बाँकी
+                    {showEnChrome ? "Unmastered" : "पढ्न बाँकी"}
                   </button>
 
                   <button
@@ -668,7 +708,7 @@ export function CourseReader({
                         : "bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700"
                     }`}
                   >
-                    <Bookmark className="w-3 h-3" /> बुकमार्क
+                    <Bookmark className="w-3 h-3" /> {showEnChrome ? "Bookmarks" : "बुकमार्क"}
                   </button>
 
                   <button
@@ -682,7 +722,7 @@ export function CourseReader({
                         : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300"
                     }`}
                   >
-                    २०८२ प्रश्नबैंक
+                    {showEnChrome ? "2082 Question Bank" : "२०८२ प्रश्नबैंक"}
                   </button>
 
                   {([12, 8, 2] as const).map((m) => (
@@ -696,7 +736,7 @@ export function CourseReader({
                           : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300"
                       }`}
                     >
-                      {m} अङ्क
+                      {m} {showEnChrome ? "Marks" : "अङ्क"}
                     </button>
                   ))}
                 </>
@@ -713,7 +753,13 @@ export function CourseReader({
                         : "bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700"
                     }`}
                   >
-                    {syncUnitFilter ? "🔗 एकाइ सिङ्क ON" : "एकाइ सिङ्क OFF"}
+                    {syncUnitFilter
+                      ? showEnChrome
+                        ? "🔗 Unit Sync ON"
+                        : "🔗 एकाइ सिङ्क ON"
+                      : showEnChrome
+                        ? "Unit Sync OFF"
+                        : "एकाइ सिङ्क OFF"}
                   </button>
                   <button
                     type="button"
@@ -734,7 +780,11 @@ export function CourseReader({
                   aria-label="Filter Last-Hour Section"
                   className="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-2.5 py-1.5 text-xs font-semibold text-slate-800 dark:text-slate-100 max-w-[210px]"
                 >
-                  <option value="all">सबै खण्ड ({course.topics.length})</option>
+                  <option value="all">
+                    {showEnChrome
+                      ? `All Sections (${course.topics.length})`
+                      : `सबै खण्ड (${course.topics.length})`}
+                  </option>
                   {course.sections.map((s) => (
                     <option key={s.id} value={s.id}>
                       {s.title} ({s.topicIds.length})
@@ -747,7 +797,7 @@ export function CourseReader({
                 type="text"
                 value={localSearch}
                 onChange={(e) => setLocalSearch(e.target.value)}
-                placeholder="दुवै प्यानमा खोज्नुहोस्..."
+                placeholder={showEnChrome ? "Search both panes..." : "दुवै प्यानमा खोज्नुहोस्..."}
                 className="flex-1 sm:w-52 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-3 py-1.5 text-xs text-slate-900 dark:text-white placeholder:text-slate-400"
               />
 
@@ -767,7 +817,7 @@ export function CourseReader({
       {viewMode === "cheat" && (
         <CheatingCodeView
           data={cheatingCode}
-          langMode={isEp709 ? ep709Lang : "ne"}
+          langMode={isEp709 ? ep709Lang : isEn ? "en" : "ne"}
         />
       )}
 
@@ -775,12 +825,16 @@ export function CourseReader({
         <div className="space-y-4">
           {/* Mobile Quick Switch Notice & Jump Anchor */}
           <div className="lg:hidden flex items-center justify-between gap-2 rounded-xl bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800 px-3 py-2 text-xs font-bold text-indigo-900 dark:text-indigo-200">
-            <span>📘 पाठ्यक्रम नोट्स तल, अन्तिम घण्टा त्यसपछि:</span>
+            <span>
+              {showEnChrome
+                ? "📘 Syllabus notes below, Last-Hour Q&As follow:"
+                : "📘 पाठ्यक्रम नोट्स तल, अन्तिम घण्टा त्यसपछि:"}
+            </span>
             <a
               href="#exam-last-hour-pane"
               className="px-2.5 py-1 rounded-lg bg-indigo-600 text-white shrink-0"
             >
-              ⚡ अन्तिम घण्टा ↓
+              {showEnChrome ? "⚡ Last-Hour ↓" : "⚡ अन्तिम घण्टा ↓"}
             </a>
           </div>
 
@@ -833,7 +887,10 @@ export function CourseReader({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           <aside className="no-print hidden lg:block lg:col-span-3 sticky top-48 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 max-h-[72vh] overflow-y-auto thin-scroll">
             <div className="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-2 flex items-center gap-1.5">
-              <BookOpen className="w-3.5 h-3.5" /> अन्तिम घण्टा विषयसूची ({filteredTopics.length})
+              <BookOpen className="w-3.5 h-3.5" />{" "}
+              {showEnChrome
+                ? `Last-Hour Contents (${filteredTopics.length})`
+                : `अन्तिम घण्टा विषयसूची (${filteredTopics.length})`}
             </div>
             <div className="space-y-2.5">
               {course.sections.map((sec) => (
@@ -877,19 +934,22 @@ export function CourseReader({
                 onClick={() => setViewMode("cheat")}
                 className="w-full py-2 px-3 rounded-xl bg-gradient-to-r from-orange-600 to-rose-600 text-white text-xs font-bold flex items-center justify-center gap-1.5"
               >
-                <Flame className="w-3.5 h-3.5" /> Cheating Code हेर्नुहोस्
+                <Flame className="w-3.5 h-3.5" />{" "}
+                {showEnChrome ? "Open Cheating Code" : "Cheating Code हेर्नुहोस्"}
               </button>
               <Link
                 href={`/visuals#${course.id}`}
                 className="w-full py-2 px-3 rounded-xl bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 text-xs font-bold flex items-center justify-center gap-1.5"
               >
-                <Sparkles className="w-3.5 h-3.5" /> सचित्र स्मार्ट-आर्ट
+                <Sparkles className="w-3.5 h-3.5" />{" "}
+                {showEnChrome ? "Interactive SmartArt" : "सचित्र स्मार्ट-आर्ट"}
               </Link>
               <Link
                 href="/practice"
                 className="w-full py-2 px-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 text-xs font-bold flex items-center justify-center gap-1.5"
               >
-                <HelpCircle className="w-3.5 h-3.5" /> फ्ल्याशकार्ड र अभ्यास
+                <HelpCircle className="w-3.5 h-3.5" />{" "}
+                {showEnChrome ? "Flashcards & Practice" : "फ्ल्याशकार्ड र अभ्यास"}
               </Link>
             </div>
           </aside>

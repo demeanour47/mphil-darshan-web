@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import type { CourseId } from "@/types/mphil";
 import { RichTextInline } from "@/components/RichTextInline";
+import { useSiteLanguage } from "@/lib/storage";
 
 interface ChatSourcePill {
   id: string;
@@ -35,7 +36,7 @@ interface ChatMessage {
   engine?: string;
 }
 
-const STARTER_PROMPTS: Record<CourseId | "all", string[]> = {
+const STARTER_PROMPTS_NE: Record<CourseId | "all", string[]> = {
   all: [
     "सत्कार्यवाद र असत्कार्यवादको मुख्य अन्तर बुझाइदिनुहोस्",
     "प्रतीत्यसमुत्पाद (१२ निदान) १२ अङ्कमा कसरी लेख्ने?",
@@ -68,6 +69,42 @@ const STARTER_PROMPTS: Record<CourseId | "all", string[]> = {
     "How do Impact Factor (JIF), SJR, AIS, and H-Index differ?",
     "Write a complete Question 3 Seminar Brochure checklist",
     "प्रुफरिडिङ र साहित्यिक चोरी (Plagiarism) बाट बच्ने उपाय बताउनुहोस्",
+  ],
+};
+
+const STARTER_PROMPTS_EN: Record<CourseId | "all", string[]> = {
+  all: [
+    "Explain the key difference between Satkaryavada and Asatkaryavada",
+    "How to structure a 12-mark answer on Dependent Origination (Pratityasamutpada)?",
+    "What is the difference between a Review Article and a Research Article?",
+    "List 5 major differences between Bhatta and Prabhakara Mimamsa",
+  ],
+  ep705: [
+    "Explain the 5 arguments of Satkaryavada (Sankhya Karika 9) in simple words",
+    "How do Sankhya's 25 Tattvas connect with Yoga's 26 Tattvas?",
+    "Explain the 5 Kleshas and social relevance of Ashtanga Yoga",
+  ],
+  ep706: [
+    "What is the difference between Pilupaka and Pindapaka (Pitharapaka)?",
+    "Explain a valid reason (Sadhetu) vs 5 fallacies (Hetvabhasas) with examples",
+    "How are Vaisheshika's 7 Padarthas and Nyaya's 16 Padarthas reconciled?",
+  ],
+  ep707: [
+    "Distinguish Abhihitanvayavada from Anvitabhidhanavada in simple terms",
+    "Explain Advaita's Panchikarana (1/2 + 4 x 1/8) and Adhyasa",
+    "Summarize Ramanuja's Sapta-vidha Anupapatti and Vishishtadvaita",
+  ],
+  ep708: [
+    "Why are Carvaka's Bhutachaitanyavada and refutation of Anumana significant?",
+    "Explain Jaina 7-fold Syadvada (Saptabhangi) with the clay-pot example",
+    "Compare the 4 Buddhist schools: Vaibhashika, Sautrantika, Yogacara, Madhyamika",
+    "Introduce Kashmiri Shaiva 36 Tattvas and Bon Dzogchen philosophy",
+  ],
+  ep709: [
+    "Explain IMRaD structure for a 12-mark manuscript answer",
+    "How do Impact Factor (JIF), SJR, AIS, and H-Index differ?",
+    "Write a complete Question 3 Seminar Brochure checklist",
+    "How do proofreading and ethical paraphrasing prevent plagiarism?",
   ],
 };
 
@@ -113,6 +150,7 @@ function FormattedReplyBody({ text }: { text: string }) {
 export function DarshanChatbot() {
   const pathname = usePathname();
   const inferredScope = inferCourseFromPath(pathname);
+  const { lang, isEn } = useSiteLanguage();
 
   const [open, setOpen] = useState(false);
   const [overrideScope, setOverrideScope] = useState<CourseId | "all" | null>(null);
@@ -163,6 +201,7 @@ export function DarshanChatbot() {
           message: q,
           courseScope: activeScope,
           mode,
+          preferredLang: lang,
           history: messages.slice(-6).map((m) => ({
             role: m.role,
             content: m.text,
@@ -180,14 +219,19 @@ export function DarshanChatbot() {
 
       if (res.status === 401 && data.pinRequired) {
         setPinRequired(true);
-        setErrorMsg("प्रवेश पासकोड (Access PIN) आवश्यक छ।");
+        setErrorMsg(isEn ? "Access PIN required." : "प्रवेश पासकोड (Access PIN) आवश्यक छ।");
         setMessages((prev) => prev.slice(0, -1));
         setInput(q);
         return;
       }
 
       if (!res.ok || !data.reply) {
-        setErrorMsg(data.error || "अहिले उत्तर प्राप्त गर्न सकिएन। कृपया पुनः प्रयास गर्नुहोस्।");
+        setErrorMsg(
+          data.error ||
+            (isEn
+              ? "Unable to fetch answer right now. Please try again."
+              : "अहिले उत्तर प्राप्त गर्न सकिएन। कृपया पुनः प्रयास गर्नुहोस्।")
+        );
         return;
       }
 
@@ -203,7 +247,11 @@ export function DarshanChatbot() {
       setMessages((prev) => [...prev, botMsg]);
       setTimeout(() => endRef.current?.scrollIntoView({ behavior: "smooth" }), 60);
     } catch {
-      setErrorMsg("नेटवर्क सम्पर्क विच्छेद भयो। कृपया इन्टरनेट जाँचेर पुनः प्रयास गर्नुहोस्।");
+      setErrorMsg(
+        isEn
+          ? "Network connection interrupted. Please check internet and retry."
+          : "नेटवर्क सम्पर्क विच्छेद भयो। कृपया इन्टरनेट जाँचेर पुनः प्रयास गर्नुहोस्।"
+      );
     } finally {
       setLoading(false);
     }
@@ -228,7 +276,7 @@ export function DarshanChatbot() {
           aria-label="Open Darshan AI Assistant"
         >
           <Sparkles className="w-4 h-4 text-amber-300" />
-          <span>दर्शन AI सहायक</span>
+          <span>{isEn ? "Darshan AI Tutor" : "दर्शन AI सहायक"}</span>
         </button>
       )}
 
@@ -248,10 +296,12 @@ export function DarshanChatbot() {
                 </span>
                 <div className="min-w-0">
                   <div className="text-sm font-extrabold truncate">
-                    दर्शन AI गुरु (EP 705–709)
+                    {isEn ? "Darshan AI Tutor (EP 705–709)" : "दर्शन AI गुरु (EP 705–709)"}
                   </div>
                   <div className="text-[10.5px] text-slate-300 truncate">
-                    पाठ्यक्रम, श्लोक र २०८२ प्रश्नबैंकमा आधारित सहायक
+                    {isEn
+                      ? "Grounded in syllabus, shlokas & 2082 question bank"
+                      : "पाठ्यक्रम, श्लोक र २०८२ प्रश्नबैंकमा आधारित सहायक"}
                   </div>
                 </div>
               </div>
@@ -265,7 +315,7 @@ export function DarshanChatbot() {
                       setErrorMsg(null);
                     }}
                     className="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-slate-200"
-                    title="नयाँ संवाद थाल्नुहोस्"
+                    title={isEn ? "New conversation" : "नयाँ संवाद थाल्नुहोस्"}
                   >
                     <RotateCcw className="w-3.5 h-3.5" />
                   </button>
@@ -289,11 +339,21 @@ export function DarshanChatbot() {
                 aria-label="Select course scope"
                 className="rounded-xl bg-white/15 border border-white/20 px-2.5 py-1 text-white font-bold outline-none"
               >
-                <option value="all" className="text-slate-900">सबै विषय (EP 705–709)</option>
-                <option value="ep705" className="text-slate-900">EP 705 (साङ्ख्य–योग)</option>
-                <option value="ep706" className="text-slate-900">EP 706 (न्याय–वैशेषिक)</option>
-                <option value="ep707" className="text-slate-900">EP 707 (मीमांसा–वेदान्त)</option>
-                <option value="ep708" className="text-slate-900">EP 708 (चार्वाक–जैन–बौद्ध–शैव)</option>
+                <option value="all" className="text-slate-900">
+                  {isEn ? "All Papers (EP 705–709)" : "सबै विषय (EP 705–709)"}
+                </option>
+                <option value="ep705" className="text-slate-900">
+                  {isEn ? "EP 705 (Sankhya–Yoga)" : "EP 705 (साङ्ख्य–योग)"}
+                </option>
+                <option value="ep706" className="text-slate-900">
+                  {isEn ? "EP 706 (Nyaya–Vaisheshika)" : "EP 706 (न्याय–वैशेषिक)"}
+                </option>
+                <option value="ep707" className="text-slate-900">
+                  {isEn ? "EP 707 (Mimamsa–Vedanta)" : "EP 707 (मीमांसा–वेदान्त)"}
+                </option>
+                <option value="ep708" className="text-slate-900">
+                  {isEn ? "EP 708 (Carvaka–Jaina–Bauddha–Shaiva)" : "EP 708 (चार्वाक–जैन–बौद्ध–शैव)"}
+                </option>
                 <option value="ep709" className="text-slate-900">EP 709 (Writing &amp; Pub.)</option>
               </select>
 
@@ -305,7 +365,7 @@ export function DarshanChatbot() {
                     mode === "study" ? "bg-amber-400 text-slate-950" : "text-slate-200"
                   }`}
                 >
-                  <BookOpen className="w-3 h-3" /> सरल व्याख्या
+                  <BookOpen className="w-3 h-3" /> {isEn ? "Simple Explain" : "सरल व्याख्या"}
                 </button>
                 <button
                   type="button"
@@ -314,7 +374,7 @@ export function DarshanChatbot() {
                     mode === "exam_answer" ? "bg-emerald-400 text-slate-950" : "text-slate-200"
                   }`}
                 >
-                  <FileText className="w-3 h-3" /> परीक्षा ढाँचा
+                  <FileText className="w-3 h-3" /> {isEn ? "Exam Format" : "परीक्षा ढाँचा"}
                 </button>
               </div>
             </div>
@@ -325,16 +385,24 @@ export function DarshanChatbot() {
             {messages.length === 0 ? (
               <div className="space-y-3">
                 <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-3.5 text-xs text-slate-700 dark:text-slate-200 leading-relaxed">
-                  🙏 नमस्ते! म <b>RJU M.Phil. Semester II (EP 705–709)</b> को सम्पूर्ण पाठ्यक्रम,
-                  संस्कृत श्लोक, २०८२ प्रश्नबैंक र चिटिङ कोडमा आधारित सहायक हुँ। नेपाली वा English
-                  जुनसुकै भाषामा प्रश्न सोध्नुहोस् :
+                  {isEn ? (
+                    <>
+                      🙏 Namaste! I am your grounded study assistant for <b>RJU M.Phil. Semester II (EP 705–709)</b>, trained on the full syllabus, Sanskrit shlokas, 2082 Question Bank, and Cheating Codes. Ask anything in Simple English or Nepali:
+                    </>
+                  ) : (
+                    <>
+                      🙏 नमस्ते! म <b>RJU M.Phil. Semester II (EP 705–709)</b> को सम्पूर्ण पाठ्यक्रम,
+                      संस्कृत श्लोक, २०८२ प्रश्नबैंक र चिटिङ कोडमा आधारित सहायक हुँ। नेपाली वा English
+                      जुनसुकै भाषामा प्रश्न सोध्नुहोस् :
+                    </>
+                  )}
                 </div>
 
                 <div className="space-y-1.5">
                   <div className="text-[11px] font-bold uppercase tracking-wider text-slate-500 px-1">
-                    त्वरित प्रश्न उदाहरण (Tap to ask):
+                    {isEn ? "Quick Sample Questions (Tap to ask):" : "त्वरित प्रश्न उदाहरण (Tap to ask):"}
                   </div>
-                  {STARTER_PROMPTS[activeScope].map((prompt) => (
+                  {(isEn ? STARTER_PROMPTS_EN : STARTER_PROMPTS_NE)[activeScope].map((prompt) => (
                     <button
                       key={prompt}
                       type="button"
@@ -369,8 +437,12 @@ export function DarshanChatbot() {
                         <div className="flex items-center justify-between gap-2 pb-1 border-b border-slate-100 dark:border-slate-800">
                           <span className="text-[10.5px] font-extrabold text-indigo-700 dark:text-indigo-300">
                             {m.engine === "ai-tutor"
-                              ? "✨ AI गुरु व्याख्या"
-                              : "📘 पाठ्यक्रम प्रमाणित सन्दर्भ"}
+                              ? isEn
+                                ? "✨ AI Tutor Explanation"
+                                : "✨ AI गुरु व्याख्या"
+                              : isEn
+                                ? "📘 Verified Course Excerpts"
+                                : "📘 पाठ्यक्रम प्रमाणित सन्दर्भ"}
                           </span>
                           <button
                             type="button"
@@ -391,7 +463,7 @@ export function DarshanChatbot() {
                         {m.sources && m.sources.length > 0 && (
                           <div className="pt-2 border-t border-slate-100 dark:border-slate-800 space-y-1">
                             <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
-                              सम्बन्धित पाठ / श्लोक सन्दर्भ :
+                              {isEn ? "Related Lesson / Shloka Sources:" : "सम्बन्धित पाठ / श्लोक सन्दर्भ :"}
                             </div>
                             <div className="flex flex-wrap gap-1">
                               {m.sources.map((src) => (
@@ -420,7 +492,11 @@ export function DarshanChatbot() {
             {loading && (
               <div className="flex items-center gap-2 text-xs font-semibold text-indigo-700 dark:text-indigo-300 px-2 py-1">
                 <span className="w-2 h-2 rounded-full bg-indigo-500 animate-bounce" />
-                <span>पाठ्यक्रम र मूल ग्रन्थ खोजी उत्तर तयार पार्दै छ...</span>
+                <span>
+                  {isEn
+                    ? "Searching syllabus & canonical texts to craft reply..."
+                    : "पाठ्यक्रम र मूल ग्रन्थ खोजी उत्तर तयार पार्दै छ..."}
+                </span>
               </div>
             )}
 
@@ -433,7 +509,7 @@ export function DarshanChatbot() {
             {pinRequired && (
               <div className="rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-300 dark:border-amber-700 p-2.5 space-y-1.5">
                 <div className="text-[11px] font-bold text-amber-900 dark:text-amber-200 flex items-center gap-1">
-                  <KeyRound className="w-3.5 h-3.5" /> Access PIN राख्नुहोस् :
+                  <KeyRound className="w-3.5 h-3.5" /> {isEn ? "Enter Access PIN:" : "Access PIN राख्नुहोस् :"}
                 </div>
                 <input
                   type="password"
@@ -461,7 +537,11 @@ export function DarshanChatbot() {
               value={input}
               onChange={(e) => setInput(e.target.value)}
               maxLength={1200}
-              placeholder="कुनै दर्शन, श्लोक वा EP 709 प्रश्न सोध्नुहोस्..."
+              placeholder={
+                isEn
+                  ? "Ask any Darshan, Shloka, or EP 709 question..."
+                  : "कुनै दर्शन, श्लोक वा EP 709 प्रश्न सोध्नुहोस्..."
+              }
               className="flex-1 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-3 py-2 text-xs sm:text-sm text-slate-900 dark:text-white placeholder:text-slate-400 outline-none focus:border-indigo-500"
             />
             <button

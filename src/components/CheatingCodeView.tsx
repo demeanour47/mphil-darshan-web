@@ -31,8 +31,9 @@ export function CheatingCodeView({
   >("all");
 
   const isEp709 = data.courseId === "ep709";
-  const showEn = !isEp709 ? false : langMode === "en" || langMode === "dual";
-  const showNe = !isEp709 ? true : langMode === "ne" || langMode === "dual";
+  const showEn = langMode === "en" || (isEp709 && langMode === "dual");
+  const showNe = langMode === "ne" || (isEp709 && langMode === "dual");
+  const uiEn = langMode === "en";
 
   const copyText = (key: string, text: string) => {
     if (typeof navigator !== "undefined" && navigator.clipboard) {
@@ -62,7 +63,7 @@ export function CheatingCodeView({
         <div className="mt-4 rounded-2xl bg-amber-500/15 border border-amber-400/30 p-3.5 text-xs sm:text-sm text-amber-100 leading-relaxed">
           <span className="font-extrabold text-amber-300 inline-flex items-center gap-1.5 mr-1.5">
             <Zap className="w-4 h-4" />
-            {isEp709 && langMode === "en" ? "Examiner Secret Strategy:" : "परीक्षक रणनीति (Golden Rule):"}
+            {uiEn ? "Examiner Secret Strategy:" : "परीक्षक रणनीति (Golden Rule):"}
           </span>
           {showEn && data.examStrategyNote}
           {showEn && showNe && data.neExamStrategyNote && (
@@ -74,12 +75,12 @@ export function CheatingCodeView({
         {/* Sub-filter Pills */}
         <div className="mt-4 flex flex-wrap gap-1.5">
           {[
-            { id: "all", label: isEp709 && langMode === "en" ? "All Cheat Sections" : "सबै कोडहरू" },
-            { id: "acronyms", label: isEp709 && langMode === "en" ? "1. Acronyms" : "१. स्मृति–कोड" },
-            { id: "numbers", label: isEp709 && langMode === "en" ? "2. Numbers Matrix" : "२. अङ्क–जाल" },
-            { id: "traps", label: isEp709 && langMode === "en" ? "3. Trap Breakers" : "३. झुक्किने जोडी" },
-            { id: "quotes", label: isEp709 && langMode === "en" ? "4. Drop-In Quotes" : "४. तुरूप सूत्र" },
-            { id: "blueprints", label: isEp709 && langMode === "en" ? "5. Answer Blueprints" : "५. लेखन ब्लुप्रिन्ट" },
+            { id: "all", label: uiEn ? "All Cheat Sections" : "सबै कोडहरू" },
+            { id: "acronyms", label: uiEn ? "1. Acronyms" : "१. स्मृति–कोड" },
+            { id: "numbers", label: uiEn ? "2. Numbers Matrix" : "२. अङ्क–जाल" },
+            { id: "traps", label: uiEn ? "3. Trap Breakers" : "३. झुक्किने जोडी" },
+            { id: "quotes", label: uiEn ? "4. Drop-In Quotes" : "४. तुरूप सूत्र" },
+            { id: "blueprints", label: uiEn ? "5. Answer Blueprints" : "५. लेखन ब्लुप्रिन्ट" },
           ].map((tab) => (
             <button
               key={tab.id}
@@ -102,7 +103,7 @@ export function CheatingCodeView({
         <section className="space-y-3">
           <div className="flex items-center gap-2 text-base font-extrabold text-slate-900 dark:text-white">
             <KeyRound className="w-5 h-5 text-amber-600" />
-            {isEp709 && langMode === "en"
+            {uiEn
               ? "1. Phonetic Mnemonics & Cheat Strings"
               : "१. गोप्य अक्षर–सूत्र र स्मृति कोड (Acronyms & Hacks)"}
           </div>
@@ -162,7 +163,7 @@ export function CheatingCodeView({
         <section className="space-y-3">
           <div className="flex items-center gap-2 text-base font-extrabold text-slate-900 dark:text-white">
             <Hash className="w-5 h-5 text-indigo-600" />
-            {isEp709 && langMode === "en"
+            {uiEn
               ? '2. The "One-Number" Cheat Table'
               : "२. अङ्क–सङ्केत जाल (सङ्ख्या कहिल्यै नबिर्सिने तालिका)"}
           </div>
@@ -203,7 +204,7 @@ export function CheatingCodeView({
         <section className="space-y-3">
           <div className="flex items-center gap-2 text-base font-extrabold text-slate-900 dark:text-white">
             <AlertTriangle className="w-5 h-5 text-rose-600" />
-            {isEp709 && langMode === "en"
+            {uiEn
               ? "3. Twin-Concept Trap Breakers (Never Confuse These)"
               : "३. झुक्किने जोडीहरू — गल्ती नहुने अचूक मन्त्र (Trap Breakers)"}
           </div>
@@ -248,7 +249,7 @@ export function CheatingCodeView({
         <section className="space-y-3">
           <div className="flex items-center gap-2 text-base font-extrabold text-slate-900 dark:text-white">
             <Quote className="w-5 h-5 text-emerald-600" />
-            {isEp709 && langMode === "en"
+            {uiEn
               ? "4. Drop-In Power Quotes & Trigger Phrases"
               : "४. प्रश्न देख्नेबित्तिकै पहिलो अनुच्छेदमा हाल्ने 'तुरूप' सूत्र र वाक्य"}
           </div>
@@ -285,7 +286,7 @@ export function CheatingCodeView({
         <section className="space-y-3">
           <div className="flex items-center gap-2 text-base font-extrabold text-slate-900 dark:text-white">
             <LayoutTemplate className="w-5 h-5 text-sky-600" />
-            {isEp709 && langMode === "en"
+            {uiEn
               ? "5. RJU 60-Mark Exam Architecture & Diagram Recipes"
               : "५. १२, ८ र २ अङ्कमा पूरा नम्बर तान्ने उत्तर–ब्लुप्रिन्ट र आरेख ट्रिक"}
           </div>
@@ -325,7 +326,7 @@ export function CheatingCodeView({
       <section className="rounded-2xl border border-purple-200 dark:border-purple-800/60 bg-gradient-to-r from-purple-50 via-white to-pink-50 dark:from-slate-900 dark:via-slate-900 dark:to-purple-950/20 p-4 sm:p-5">
         <div className="flex items-center gap-2 text-sm font-extrabold text-purple-900 dark:text-purple-200">
           <Award className="w-4 h-4 text-purple-600" />
-          {isEp709 && langMode === "en"
+          {uiEn
             ? "6. Examiner Buzzword Radar (Must-Underline Terms)"
             : "६. उत्तरपुस्तिकामा अनिवार्य अन्डरलाइन गर्नुपर्ने 'सुपर किवर्ड्स'"}
         </div>

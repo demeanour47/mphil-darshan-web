@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { AlertTriangle, CheckCircle2, FileText, Globe2, Users } from "lucide-react";
+import { useSiteLanguage } from "@/lib/storage";
 
 const SEMINAR_STAGES = [
   {
@@ -118,7 +119,9 @@ const INDEXING_DBS = [
 ];
 
 export function Ep709ExtendedStudio() {
-  const [lang, setLang] = useState<"en" | "ne">("en");
+  const { lang: siteLang } = useSiteLanguage();
+  const [langOverride, setLangOverride] = useState<"en" | "ne" | null>(null);
+  const lang = langOverride ?? siteLang;
   const [semIdx, setSemIdx] = useState(0);
   const [genreIdx, setGenreIdx] = useState(0);
   const [errIdx, setErrIdx] = useState(0);
@@ -160,14 +163,14 @@ export function Ep709ExtendedStudio() {
           <div className="flex rounded-xl bg-slate-100 dark:bg-slate-800 p-1 text-xs font-bold">
             <button
               type="button"
-              onClick={() => setLang("en")}
+              onClick={() => setLangOverride("en")}
               className={`px-2.5 py-1 rounded-lg flex items-center gap-1 ${lang === "en" ? "bg-sky-600 text-white" : "text-slate-600 dark:text-slate-300"}`}
             >
               <Globe2 className="w-3 h-3" /> EN
             </button>
             <button
               type="button"
-              onClick={() => setLang("ne")}
+              onClick={() => setLangOverride("ne")}
               className={`px-2.5 py-1 rounded-lg ${lang === "ne" ? "bg-sky-600 text-white" : "text-slate-600 dark:text-slate-300"}`}
             >
               नेपाली

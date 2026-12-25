@@ -18,15 +18,15 @@ import {
   Zap,
 } from "lucide-react";
 import type { SearchHit } from "@/lib/data";
-import { useStudyProgress, useThemeMode } from "@/lib/storage";
+import { useSiteLanguage, useStudyProgress, useThemeMode } from "@/lib/storage";
 import { DarshanChatbot } from "@/components/DarshanChatbot";
 
 const COURSE_PILLS = [
-  { id: "ep705", label: "EP 705", name: "साङ्ख्य-योग", color: "bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30" },
-  { id: "ep706", label: "EP 706", name: "न्याय-वैशेषिक", color: "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/30" },
-  { id: "ep707", label: "EP 707", name: "मीमांसा-वेदान्त", color: "bg-rose-500/15 text-rose-700 dark:text-rose-300 border-rose-500/30" },
-  { id: "ep708", label: "EP 708", name: "विशिष्ट दर्शन", color: "bg-violet-500/15 text-violet-700 dark:text-violet-300 border-violet-500/30" },
-  { id: "ep709", label: "EP 709", name: "Writing & Pub.", color: "bg-sky-500/15 text-sky-700 dark:text-sky-300 border-sky-500/30" },
+  { id: "ep705", label: "EP 705", nameNe: "साङ्ख्य-योग", nameEn: "Sankhya-Yoga", color: "bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30" },
+  { id: "ep706", label: "EP 706", nameNe: "न्याय-वैशेषिक", nameEn: "Nyaya-Vaisheshika", color: "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/30" },
+  { id: "ep707", label: "EP 707", nameNe: "मीमांसा-वेदान्त", nameEn: "Mimamsa-Vedanta", color: "bg-rose-500/15 text-rose-700 dark:text-rose-300 border-rose-500/30" },
+  { id: "ep708", label: "EP 708", nameNe: "विशिष्ट दर्शन", nameEn: "Heterodox & Shaiva", color: "bg-violet-500/15 text-violet-700 dark:text-violet-300 border-violet-500/30" },
+  { id: "ep709", label: "EP 709", nameNe: "Writing & Pub.", nameEn: "Writing & Pub.", color: "bg-sky-500/15 text-sky-700 dark:text-sky-300 border-sky-500/30" },
 ];
 
 export function AppShell({
@@ -39,6 +39,7 @@ export function AppShell({
   const pathname = usePathname();
   const { dark, toggleTheme } = useThemeMode();
   const { progress } = useStudyProgress();
+  const { lang, isEn, setLang } = useSiteLanguage();
 
   const [searchOpen, setSearchOpen] = useState(false);
   const [query, setQuery] = useState("");
@@ -64,7 +65,7 @@ export function AppShell({
     const terms = q.split(/\s+/).filter(Boolean);
     const results: SearchHit[] = [];
     for (const item of searchHits) {
-      const hay = `${item.courseCode} ${item.title} ${item.neTitle || ""} ${item.snippet}`.toLowerCase();
+      const hay = `${item.courseCode} ${item.title} ${item.neTitle || ""} ${item.enTitle || ""} ${item.snippet} ${item.enSnippet || ""}`.toLowerCase();
       if (terms.every((t) => hay.includes(t))) {
         results.push(item);
         if (results.length >= 40) break;
@@ -92,13 +93,13 @@ export function AppShell({
               </span>
               <div className="leading-tight">
                 <div className="font-bold text-sm sm:text-base tracking-tight text-slate-900 dark:text-white flex items-center gap-1.5">
-                  प्रज्ञा-कोश
+                  {isEn ? "Prajna-Kosha" : "प्रज्ञा-कोश"}
                   <span className="hidden sm:inline-block text-[10px] font-semibold px-1.5 py-0.5 rounded-full bg-amber-100 text-amber-800 dark:bg-amber-500/20 dark:text-amber-300">
                     RJU M.Phil. II
                   </span>
                 </div>
-                <div className="text-[10px] text-slate-500 dark:text-slate-400 truncate max-w-[140px] sm:max-w-none">
-                  EP 705–709 Last-Hour Visual Hub
+                <div className="text-[10px] text-slate-500 dark:text-slate-400 truncate max-w-[120px] sm:max-w-none">
+                  {isEn ? "EP 705–709 Simple English Edition" : "EP 705–709 Last-Hour Visual Hub"}
                 </div>
               </div>
             </Link>
@@ -108,30 +109,30 @@ export function AppShell({
           <nav className="hidden lg:flex items-center gap-1 text-sm font-medium">
             <Link
               href="/"
-              className={`px-3 py-1.5 rounded-lg transition-colors ${
+              className={`px-2.5 py-1.5 rounded-lg transition-colors ${
                 pathname === "/"
                   ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950 font-semibold"
                   : "text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
               }`}
             >
-              गृहपृष्ठ
+              {isEn ? "Home" : "गृहपृष्ठ"}
             </Link>
             <Link
               href="/visuals"
-              className={`px-3 py-1.5 rounded-lg transition-colors flex items-center gap-1 ${
+              className={`px-2.5 py-1.5 rounded-lg transition-colors flex items-center gap-1 ${
                 isActive("/visuals")
                   ? "bg-indigo-600 text-white font-semibold"
                   : "text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
               }`}
             >
               <Sparkles className="w-3.5 h-3.5" />
-              सचित्र स्मार्ट-आर्ट
+              {isEn ? "Diagram Studio" : "सचित्र स्मार्ट-आर्ट"}
             </Link>
             {COURSE_PILLS.map((c) => (
               <Link
                 key={c.id}
                 href={`/courses/${c.id}`}
-                className={`px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all border ${
+                className={`px-2 py-1.5 rounded-lg text-xs font-semibold transition-all border ${
                   pathname === `/courses/${c.id}`
                     ? `${c.color} ring-2 ring-offset-1 ring-slate-400/50`
                     : "border-transparent text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
@@ -142,49 +143,82 @@ export function AppShell({
             ))}
             <Link
               href="/shlokas"
-              className={`px-3 py-1.5 rounded-lg transition-colors flex items-center gap-1 ${
+              className={`px-2.5 py-1.5 rounded-lg transition-colors flex items-center gap-1 ${
                 isActive("/shlokas")
                   ? "bg-amber-600 text-white font-semibold"
                   : "text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
               }`}
             >
               <Flame className="w-3.5 h-3.5" />
-              श्लोक (१२३)
+              {isEn ? "Shlokas (123)" : "श्लोक (१२३)"}
             </Link>
             <Link
               href="/cheating-codes"
-              className={`px-3 py-1.5 rounded-lg transition-colors flex items-center gap-1 ${
+              className={`px-2.5 py-1.5 rounded-lg transition-colors flex items-center gap-1 ${
                 isActive("/cheating-codes")
                   ? "bg-gradient-to-r from-orange-600 to-rose-600 text-white font-semibold shadow-xs"
                   : "text-orange-700 dark:text-orange-300 hover:bg-orange-50 dark:hover:bg-orange-950/40 font-bold"
               }`}
             >
               <Zap className="w-3.5 h-3.5" />
-              Cheating Code
+              {isEn ? "Cheat Codes" : "Cheating Code"}
             </Link>
             <Link
               href="/practice"
-              className={`px-3 py-1.5 rounded-lg transition-colors flex items-center gap-1 ${
+              className={`px-2.5 py-1.5 rounded-lg transition-colors flex items-center gap-1 ${
                 isActive("/practice")
                   ? "bg-emerald-600 text-white font-semibold"
                   : "text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
               }`}
             >
               <GraduationCap className="w-3.5 h-3.5" />
-              अभ्यास र २०८२
+              {isEn ? "Practice & 2082" : "अभ्यास र २०८२"}
             </Link>
           </nav>
 
           {/* Right Controls */}
           <div className="flex items-center gap-1.5 shrink-0">
+            {/* Global Nepali <-> Simple English Language Switcher */}
+            <div
+              className="flex items-center rounded-xl border border-indigo-200 dark:border-indigo-700/70 bg-indigo-50/90 dark:bg-indigo-950/50 p-0.5 text-[11px] font-extrabold shrink-0"
+              role="group"
+              aria-label="Language choice: Nepali or Simple English"
+            >
+              <button
+                type="button"
+                onClick={() => setLang("ne")}
+                className={`px-2 py-1 rounded-lg transition-colors ${
+                  lang === "ne"
+                    ? "bg-indigo-600 text-white shadow-2xs"
+                    : "text-slate-700 dark:text-slate-300 hover:bg-white/70 dark:hover:bg-slate-800/60"
+                }`}
+                title="नेपाली संस्करण (Nepali)"
+              >
+                <span className="sm:hidden">ने</span>
+                <span className="hidden sm:inline">नेपाली</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setLang("en")}
+                className={`px-2 py-1 rounded-lg transition-colors ${
+                  lang === "en"
+                    ? "bg-indigo-600 text-white shadow-2xs"
+                    : "text-slate-700 dark:text-slate-300 hover:bg-white/70 dark:hover:bg-slate-800/60"
+                }`}
+                title="Simple English Version"
+              >
+                EN
+              </button>
+            </div>
+
             <button
               type="button"
               onClick={() => setSearchOpen(true)}
-              className="flex items-center gap-2 px-2.5 sm:px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-xs sm:text-sm text-slate-600 dark:text-slate-300 transition-colors"
-              aria-label="खोज्नुहोस् (Search all topics & shlokas)"
+              className="flex items-center gap-1.5 px-2 sm:px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-xs text-slate-600 dark:text-slate-300 transition-colors"
+              aria-label={isEn ? "Search all topics & shlokas" : "खोज्नुहोस् (Search all topics & shlokas)"}
             >
               <Search className="w-4 h-4 text-slate-500" />
-              <span className="hidden sm:inline">खोज्नुहोस्...</span>
+              <span className="hidden xl:inline">{isEn ? "Search..." : "खोज्नुहोस्..."}</span>
               <kbd className="hidden md:inline-block px-1.5 py-0.5 text-[10px] font-mono rounded bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
                 ⌘K
               </kbd>
@@ -218,8 +252,13 @@ export function AppShell({
         {/* Tablet/Mobile Course Strip */}
         {mobileMenuOpen && (
           <div className="lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-3 py-3 space-y-2 shadow-lg">
-            <div className="text-[11px] font-bold uppercase tracking-wider text-slate-500 px-1">
-              सबै विषय (All 5 Papers)
+            <div className="flex items-center justify-between px-1">
+              <div className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
+                {isEn ? "All 5 Courses" : "सबै विषय (All 5 Papers)"}
+              </div>
+              <div className="text-[11px] font-bold text-indigo-600 dark:text-indigo-300">
+                {isEn ? "Language: Simple English" : "भाषा: नेपाली"}
+              </div>
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
               {COURSE_PILLS.map((c) => (
@@ -230,7 +269,7 @@ export function AppShell({
                   className={`p-2.5 rounded-xl border text-left transition-all ${c.color}`}
                 >
                   <div className="text-xs font-extrabold">{c.label}</div>
-                  <div className="text-xs font-medium opacity-90">{c.name}</div>
+                  <div className="text-xs font-medium opacity-90">{isEn ? c.nameEn : c.nameNe}</div>
                 </Link>
               ))}
               <Link
@@ -239,15 +278,15 @@ export function AppShell({
                 className="p-2.5 rounded-xl border border-indigo-500/30 bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 text-left"
               >
                 <div className="text-xs font-extrabold">SmartArts</div>
-                <div className="text-xs font-medium">सचित्र स्मार्ट-आर्ट</div>
+                <div className="text-xs font-medium">{isEn ? "Diagram Studio" : "सचित्र स्मार्ट-आर्ट"}</div>
               </Link>
               <Link
                 href="/cheating-codes"
                 onClick={() => setMobileMenuOpen(false)}
                 className="p-2.5 rounded-xl border border-orange-500/30 bg-orange-500/10 text-orange-700 dark:text-orange-300 text-left col-span-2 sm:col-span-1"
               >
-                <div className="text-xs font-extrabold">🔥 Cheating Code</div>
-                <div className="text-xs font-medium">परीक्षा ट्रिक र सूत्र</div>
+                <div className="text-xs font-extrabold">🔥 Cheat Codes</div>
+                <div className="text-xs font-medium">{isEn ? "Exam Memory Hacks" : "परीक्षा ट्रिक र सूत्र"}</div>
               </Link>
             </div>
           </div>
@@ -269,7 +308,7 @@ export function AppShell({
           }`}
         >
           <Home className="w-4 h-4 mb-0.5" />
-          गृह
+          {isEn ? "Home" : "गृह"}
         </Link>
         <Link
           href="/visuals"
@@ -278,7 +317,7 @@ export function AppShell({
           }`}
         >
           <Compass className="w-4 h-4 mb-0.5" />
-          कला
+          {isEn ? "Visuals" : "कला"}
         </Link>
         <button
           type="button"
@@ -288,7 +327,7 @@ export function AppShell({
           }`}
         >
           <BookOpen className="w-4 h-4 mb-0.5" />
-          ५ विषय
+          {isEn ? "5 Courses" : "५ विषय"}
         </button>
         <Link
           href="/cheating-codes"
@@ -297,7 +336,7 @@ export function AppShell({
           }`}
         >
           <Zap className="w-4 h-4 mb-0.5" />
-          कोड
+          {isEn ? "Cheats" : "कोड"}
         </Link>
         <Link
           href="/shlokas"
@@ -306,7 +345,7 @@ export function AppShell({
           }`}
         >
           <Flame className="w-4 h-4 mb-0.5" />
-          श्लोक
+          {isEn ? "Shlokas" : "श्लोक"}
         </Link>
         <Link
           href="/practice"
@@ -315,7 +354,7 @@ export function AppShell({
           }`}
         >
           <GraduationCap className="w-4 h-4 mb-0.5" />
-          अभ्यास
+          {isEn ? "Practice" : "अभ्यास"}
         </Link>
       </nav>
 
@@ -336,7 +375,11 @@ export function AppShell({
                 autoFocus
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="नेपाली, संस्कृत वा English शब्द खोज्नुहोस् (उदा. सत्कार्यवाद, Apurva, Syadvada, IMRaD, CRAAP)..."
+                placeholder={
+                  isEn
+                    ? "Search in English, Sanskrit or Nepali (e.g. Satkaryavada, Apurva, Syadvada, IMRaD)..."
+                    : "नेपाली, संस्कृत वा English शब्द खोज्नुहोस् (उदा. सत्कार्यवाद, Apurva, Syadvada, IMRaD, CRAAP)..."
+                }
                 className="w-full bg-transparent text-sm sm:text-base outline-none text-slate-900 dark:text-white placeholder:text-slate-400"
               />
               <button
@@ -352,48 +395,70 @@ export function AppShell({
             <div className="max-h-[65vh] overflow-y-auto divide-y divide-slate-100 dark:divide-slate-800 p-2">
               {filteredHits.length === 0 ? (
                 <div className="p-8 text-center text-sm text-slate-500">
-                  कुनै नतिजा भेटिएन। अरू शब्द वा English/Sanskrit मूल शब्द राखी प्रयास गर्नुहोस्।
+                  {isEn
+                    ? "No matching topics found. Try another keyword in English, Sanskrit, or Nepali."
+                    : "कुनै नतिजा भेटिएन। अरू शब्द वा English/Sanskrit मूल शब्द राखी प्रयास गर्नुहोस्।"}
                 </div>
               ) : (
-                filteredHits.map((hit) => (
-                  <Link
-                    key={`${hit.kind}-${hit.id}`}
-                    href={hit.href}
-                    onClick={() => setSearchOpen(false)}
-                    className="block p-3 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800/70 transition-colors"
-                  >
-                    <div className="flex items-center gap-2 mb-1">
-                      <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-100 text-indigo-800 dark:bg-indigo-500/20 dark:text-indigo-300">
-                        {hit.courseCode}
-                      </span>
-                      <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300">
-                        {hit.kind === "shloka"
-                          ? "श्लोक / सूत्र"
-                          : hit.kind === "syllabus"
-                            ? "मुख्य पाठ्यक्रम"
-                            : hit.kind === "cheat"
-                              ? "Cheating Code"
-                              : "अन्तिम घण्टा प्रश्नोत्तर"}
-                      </span>
-                      {hit.marks && (
-                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-500/20 dark:text-amber-300">
-                          {hit.marks} अङ्क
+                filteredHits.map((hit) => {
+                  const displayTitle = isEn ? hit.enTitle || hit.title : hit.neTitle || hit.title;
+                  const secondaryTitle = isEn
+                    ? hit.title !== displayTitle
+                      ? hit.title
+                      : undefined
+                    : hit.neTitle && hit.title !== hit.neTitle
+                      ? hit.neTitle
+                      : undefined;
+                  const displaySnippet = isEn ? hit.enSnippet || hit.snippet : hit.snippet;
+
+                  return (
+                    <Link
+                      key={`${hit.kind}-${hit.id}`}
+                      href={hit.href}
+                      onClick={() => setSearchOpen(false)}
+                      className="block p-3 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800/70 transition-colors"
+                    >
+                      <div className="flex items-center gap-2 mb-1">
+                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-100 text-indigo-800 dark:bg-indigo-500/20 dark:text-indigo-300">
+                          {hit.courseCode}
                         </span>
-                      )}
-                    </div>
-                    <div className="text-sm font-semibold text-slate-900 dark:text-white line-clamp-1">
-                      {hit.title}
-                    </div>
-                    {hit.neTitle && (
-                      <div className="text-xs font-medium text-sky-700 dark:text-sky-300 line-clamp-1">
-                        {hit.neTitle}
+                        <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                          {isEn
+                            ? hit.kind === "shloka"
+                              ? "Shloka / Sutra"
+                              : hit.kind === "syllabus"
+                                ? "Main Syllabus"
+                                : hit.kind === "cheat"
+                                  ? "Cheat Code"
+                                  : "Last-Hour Q&A"
+                            : hit.kind === "shloka"
+                              ? "श्लोक / सूत्र"
+                              : hit.kind === "syllabus"
+                                ? "मुख्य पाठ्यक्रम"
+                                : hit.kind === "cheat"
+                                  ? "Cheating Code"
+                                  : "अन्तिम घण्टा प्रश्नोत्तर"}
+                        </span>
+                        {hit.marks && (
+                          <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-500/20 dark:text-amber-300">
+                            {isEn ? `${hit.marks} Marks` : `${hit.marks} अङ्क`}
+                          </span>
+                        )}
                       </div>
-                    )}
-                    <div className="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 mt-0.5">
-                      {hit.snippet}
-                    </div>
-                  </Link>
-                ))
+                      <div className="text-sm font-semibold text-slate-900 dark:text-white line-clamp-1">
+                        {displayTitle}
+                      </div>
+                      {secondaryTitle && (
+                        <div className="text-xs font-medium text-sky-700 dark:text-sky-300 line-clamp-1">
+                          {secondaryTitle}
+                        </div>
+                      )}
+                      <div className="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 mt-0.5">
+                        {displaySnippet}
+                      </div>
+                    </Link>
+                  );
+                })
               )}
             </div>
           </div>

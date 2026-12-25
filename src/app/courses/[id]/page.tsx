@@ -3,8 +3,11 @@ import type { Metadata } from "next";
 import {
   ALL_COURSES,
   getCheatingCodeById,
+  getCheatingCodeEnById,
   getCourseById,
+  getCourseEnById,
   getSyllabusByCourseId,
+  getSyllabusEnByCourseId,
 } from "@/lib/data";
 import { CourseReader } from "@/components/CourseReader";
 
@@ -35,16 +38,22 @@ export default async function CoursePage({
 }) {
   const { id } = await params;
   const course = getCourseById(id);
+  const courseEn = getCourseEnById(id);
   const syllabus = getSyllabusByCourseId(id);
+  const syllabusEn = getSyllabusEnByCourseId(id);
   const cheatingCode = getCheatingCodeById(id);
-  if (!course || !syllabus || !cheatingCode) {
+  const cheatingCodeEn = getCheatingCodeEnById(id);
+  if (!course || !courseEn || !syllabus || !syllabusEn || !cheatingCode || !cheatingCodeEn) {
     notFound();
   }
   return (
     <CourseReader
       course={course}
+      courseEn={courseEn}
       syllabus={syllabus}
+      syllabusEn={syllabusEn}
       cheatingCode={cheatingCode}
+      cheatingCodeEn={cheatingCodeEn}
     />
   );
 }
