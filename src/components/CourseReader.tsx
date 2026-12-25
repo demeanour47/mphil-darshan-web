@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import {
   Bookmark,
@@ -17,7 +17,9 @@ import {
   HelpCircle,
   Lightbulb,
   Printer,
+  SlidersHorizontal,
   Sparkles,
+  X,
 } from "lucide-react";
 import type {
   CourseCheatingCode,
@@ -183,6 +185,21 @@ export function CourseReader({
   const [syncUnitFilter, setSyncUnitFilter] = useState(true);
   const [dualScrollLock, setDualScrollLock] = useState(true);
   const [showInfographics, setShowInfographics] = useState(true);
+  const [mobileScrolledPast, setMobileScrolledPast] = useState(false);
+  const [mobileRibbonOpen, setMobileRibbonOpen] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => {
+      const past = window.scrollY > 240;
+      setMobileScrolledPast(past);
+      if (!past) {
+        setMobileRibbonOpen(false);
+      }
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   const [sectionFilter, setSectionFilter] = useState<string>("all");
   const [kindFilter, setKindFilter] = useState<"all" | TopicKind>("all");
@@ -609,8 +626,42 @@ export function CourseReader({
         </div>
       </div>
 
-      {/* Primary 4-Mode Workspace Switcher + Toolbar */}
-      <div className="no-print sticky top-14 z-30 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md rounded-2xl border border-slate-200 dark:border-slate-800 p-3 sm:p-4 shadow-sm mb-5 space-y-3">
+      {/* Mobile Floating One-Click Reveal Pill (appears automatically after scrolling past top ribbon) */}
+      {mobileScrolledPast && (
+        <div className="no-print lg:hidden fixed top-[3.75rem] right-3 z-40 flex items-center gap-1.5">
+          <button
+            type="button"
+            onClick={() => setMobileRibbonOpen((v) => !v)}
+            className={`px-3 py-1.5 rounded-full text-xs font-extrabold shadow-lg border backdrop-blur-md inline-flex items-center gap-1.5 transition-all ${
+              mobileRibbonOpen
+                ? "bg-slate-900 text-white border-slate-700 dark:bg-white dark:text-slate-950"
+                : "bg-indigo-600/95 text-white border-indigo-400/50 hover:bg-indigo-700"
+            }`}
+            aria-label={showEnChrome ? "Toggle tabs and filters" : "ट्याब र फिल्टर खोल्नुहोस्"}
+          >
+            {mobileRibbonOpen ? (
+              <>
+                <X className="w-3.5 h-3.5" />
+                <span>{showEnChrome ? "Close" : "बन्द"}</span>
+              </>
+            ) : (
+              <>
+                <SlidersHorizontal className="w-3.5 h-3.5" />
+                <span>{showEnChrome ? "Tabs & Filters" : "मोड र फिल्टर"}</span>
+              </>
+            )}
+          </button>
+        </div>
+      )}
+
+      {/* Primary 4-Mode Workspace Switcher + Toolbar (Static on mobile so it auto-hides while reading; sticky on desktop; pops open at 1 tap on mobile) */}
+      <div
+        className={`no-print bg-white/95 dark:bg-slate-950/95 backdrop-blur-md rounded-2xl border border-slate-200 dark:border-slate-800 p-3 sm:p-4 shadow-sm mb-5 space-y-3 lg:sticky lg:top-14 lg:z-30 ${
+          mobileScrolledPast && mobileRibbonOpen
+            ? "fixed top-[6.25rem] inset-x-3 z-40 max-h-[74vh] overflow-y-auto shadow-2xl ring-2 ring-indigo-500/30 lg:inset-x-auto lg:max-h-none lg:overflow-visible lg:ring-0"
+            : ""
+        }`}
+      >
         {/* Top Mode Tabs */}
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-1.5">
@@ -653,7 +704,10 @@ export function CourseReader({
               <button
                 key={m.id}
                 type="button"
-                onClick={() => setViewMode(m.id)}
+                onClick={() => {
+                  setViewMode(m.id);
+                  setMobileRibbonOpen(false);
+                }}
                 className={`px-3 py-1.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1.5 transition ${
                   viewMode === m.id
                     ? m.activeCls
