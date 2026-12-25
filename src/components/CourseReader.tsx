@@ -33,6 +33,7 @@ import { useRibbonHidden, useSiteLanguage, useStudyProgress } from "@/lib/storag
 import { SyllabusPane } from "@/components/SyllabusPane";
 import { CheatingCodeView } from "@/components/CheatingCodeView";
 import { TopicInfographicPoster } from "@/components/visuals/TopicInfographicPoster";
+import { DualPaneWaterHourglass } from "@/components/WaterHourglass";
 
 const COURSE_BANNER: Record<string, string> = {
   ep705: "from-amber-600 via-orange-600 to-red-600",
@@ -933,10 +934,10 @@ export function CourseReader({
             </a>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+          <div className="flex flex-col lg:flex-row gap-4 items-start">
             {/* LEFT PANE: Official Syllabus Main Notes */}
             <div
-              className={`lg:col-span-6 min-w-0 transition-all ${
+              className={`w-full lg:flex-1 min-w-0 transition-all ${
                 dualScrollLock
                   ? readingFocusMode
                     ? "lg:max-h-[calc(100vh-2.25rem)] lg:overflow-y-auto lg:pr-1.5 thin-scroll"
@@ -954,10 +955,13 @@ export function CourseReader({
               />
             </div>
 
+            {/* STATIC CENTER SPINE: Live Water Hourglass (never scrolls with left/right reading panes) */}
+            <DualPaneWaterHourglass />
+
             {/* RIGHT PANE: Exam Last-Hour Reading */}
             <div
               id="exam-last-hour-pane"
-              className={`lg:col-span-6 min-w-0 scroll-mt-44 transition-all ${
+              className={`w-full lg:flex-1 min-w-0 scroll-mt-44 transition-all ${
                 dualScrollLock
                   ? readingFocusMode
                     ? "lg:max-h-[calc(100vh-2.25rem)] lg:overflow-y-auto lg:pr-1.5 thin-scroll"

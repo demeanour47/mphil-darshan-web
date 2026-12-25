@@ -27,6 +27,7 @@ import type { SearchHit } from "@/lib/data";
 import { useFontScale, useRibbonHidden, useSiteLanguage, useStudyProgress, useThemeMode } from "@/lib/storage";
 import { DarshanChatbot } from "@/components/DarshanChatbot";
 import { InstallAppControl } from "@/components/InstallAppControl";
+import { GlobalWaterHourglassWidget } from "@/components/WaterHourglass";
 
 const COURSE_PILLS = [
   { id: "ep705", label: "EP 705", nameNe: "साङ्ख्य-योग", nameEn: "Sankhya-Yoga", color: "bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30" },
@@ -504,6 +505,9 @@ export function AppShell({
 
       {/* Main Content */}
       <main className="flex-1 pb-[calc(5.5rem+env(safe-area-inset-bottom))] md:pb-0">{children}</main>
+
+      {/* Global Live Water-Hourglass Reading Tracker */}
+      <GlobalWaterHourglassWidget />
 
       {/* Global Grounded AI Assistant */}
       <DarshanChatbot />

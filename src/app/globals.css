@@ -48,6 +48,49 @@ body {
   padding-top: env(safe-area-inset-top);
 }
 
+/* Water Hourglass falling droplet & surface ripple animations */
+@keyframes waterDropFall {
+  0% {
+    transform: translateY(0px) scale(0.75);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(58px) scale(1.05);
+    opacity: 0;
+  }
+}
+
+@keyframes waterRipple {
+  0% {
+    transform: scaleX(0.4);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scaleX(1.35);
+    opacity: 0;
+  }
+}
+
+.water-drop-1 {
+  animation: waterDropFall 1.35s ease-in infinite;
+}
+.water-drop-2 {
+  animation: waterDropFall 1.35s ease-in 0.45s infinite;
+}
+.water-drop-3 {
+  animation: waterDropFall 1.35s ease-in 0.9s infinite;
+}
+.water-ripple {
+  animation: waterRipple 1.35s ease-out infinite;
+  transform-origin: center;
+}
+
 .shloka-text {
   font-family: var(--font-serif-shloka);
   line-height: 1.85;
