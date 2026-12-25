@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 import type { SearchHit } from "@/lib/data";
 import { useStudyProgress, useThemeMode } from "@/lib/storage";
+import { DarshanChatbot } from "@/components/DarshanChatbot";
 
 const COURSE_PILLS = [
   { id: "ep705", label: "EP 705", name: "साङ्ख्य-योग", color: "bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30" },
@@ -255,6 +256,9 @@ export function AppShell({
 
       {/* Main Content */}
       <main className="flex-1">{children}</main>
+
+      {/* Global Grounded AI Assistant */}
+      <DarshanChatbot />
 
       {/* Mobile Bottom Dock Navigation */}
       <nav className="no-print md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md px-0.5 py-1.5 grid grid-cols-6 gap-0.5 text-[9.5px] font-semibold">
