@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import {
   Bookmark,
@@ -160,27 +160,44 @@ type ViewMode = "side-by-side" | "syllabus" | "last-hour" | "cheat";
 
 export function CourseReader({
   course: neCourse,
-  courseEn,
   syllabus: neSyllabus,
-  syllabusEn,
   cheatingCode: neCheatingCode,
-  cheatingCodeEn,
 }: {
   course: CourseData;
-  courseEn: CourseData;
   syllabus: CourseSyllabusData;
-  syllabusEn: CourseSyllabusData;
   cheatingCode: CourseCheatingCode;
-  cheatingCodeEn: CourseCheatingCode;
 }) {
   const { isEn } = useSiteLanguage();
   const { progress, toggleMastered, toggleBookmark } = useStudyProgress();
   const { ribbonHidden } = useRibbonHidden();
 
   const isEp709 = neCourse.id === "ep709";
-  const course = isEn && !isEp709 ? courseEn : neCourse;
-  const syllabus = isEn && !isEp709 ? syllabusEn : neSyllabus;
-  const cheatingCode = isEn && !isEp709 ? cheatingCodeEn : neCheatingCode;
+  const [enBundle, setEnBundle] = useState<{
+    courseEn: CourseData;
+    syllabusEn: CourseSyllabusData;
+    cheatingCodeEn: CourseCheatingCode;
+  } | null>(null);
+
+  // Lazy-fetch English bundle only when EN mode is active (cuts course page payload in half!)
+  useEffect(() => {
+    if (!isEn || isEp709 || enBundle) return;
+    let cancelled = false;
+    fetch(`/api/course-en/${neCourse.id}`)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!cancelled && data?.courseEn && data?.syllabusEn && data?.cheatingCodeEn) {
+          setEnBundle(data);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [isEn, isEp709, neCourse.id, enBundle]);
+
+  const course = isEn && !isEp709 && enBundle ? enBundle.courseEn : neCourse;
+  const syllabus = isEn && !isEp709 && enBundle ? enBundle.syllabusEn : neSyllabus;
+  const cheatingCode = isEn && !isEp709 && enBundle ? enBundle.cheatingCodeEn : neCheatingCode;
 
   const [viewMode, setViewMode] = useState<ViewMode>("side-by-side");
   const [selectedUnit, setSelectedUnit] = useState<number | "all">("all");

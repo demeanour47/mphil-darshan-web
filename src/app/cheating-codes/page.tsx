@@ -9,9 +9,15 @@ export const metadata: Metadata = {
 };
 
 export default function CheatingCodesPage() {
+  const slimCourses = ALL_COURSES.map((c) => ({
+    ...c,
+    topics: [],
+    references: [],
+    sections: [],
+  }));
   return (
     <CheatingCodesHubClient
-      courses={ALL_COURSES}
+      courses={slimCourses}
       cheats={ALL_CHEATING_CODES}
     />
   );

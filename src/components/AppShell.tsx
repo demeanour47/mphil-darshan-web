@@ -131,7 +131,7 @@ export function AppShell({
         {/* ROW 1: Brand + Centered Search + Minimalist Utility Bar */}
         <div className="max-w-7xl mx-auto px-3 sm:px-6 h-14 flex items-center justify-between gap-3">
           {/* Brand */}
-          <Link
+          <Link prefetch={false}
             href="/"
             className="flex items-center gap-2.5 shrink-0 whitespace-nowrap"
             aria-label="Home"
@@ -377,7 +377,7 @@ export function AppShell({
           >
             {/* Left Group: Home + 5 Courses */}
             <div className="flex items-center gap-1 shrink-0">
-              <Link
+              <Link prefetch={false}
                 href="/"
                 className={`px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition-colors ${
                   pathname === "/"
@@ -389,7 +389,7 @@ export function AppShell({
               </Link>
               <span className="h-4 w-px bg-slate-300 dark:bg-slate-700 mx-1 shrink-0" />
               {COURSE_PILLS.map((c) => (
-                <Link
+                <Link prefetch={false}
                   key={c.id}
                   href={`/courses/${c.id}`}
                   className={`px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition-all border ${
@@ -405,7 +405,7 @@ export function AppShell({
 
             {/* Right Group: Study Tools */}
             <div className="flex items-center gap-1 shrink-0">
-              <Link
+              <Link prefetch={false}
                 href="/visuals"
                 className={`px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition-colors inline-flex items-center gap-1 ${
                   isActive("/visuals")
@@ -416,7 +416,7 @@ export function AppShell({
                 <Sparkles className="w-3.5 h-3.5 shrink-0" />
                 <span>{isEn ? "SmartArt" : "स्मार्ट-आर्ट"}</span>
               </Link>
-              <Link
+              <Link prefetch={false}
                 href="/glossary"
                 className={`px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition-colors inline-flex items-center gap-1 ${
                   isActive("/glossary")
@@ -427,7 +427,7 @@ export function AppShell({
                 <BookA className="w-3.5 h-3.5 shrink-0" />
                 <span>{isEn ? "Glossary" : "शब्दकोश"}</span>
               </Link>
-              <Link
+              <Link prefetch={false}
                 href="/shlokas"
                 className={`px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition-colors inline-flex items-center gap-1 ${
                   isActive("/shlokas")
@@ -438,7 +438,7 @@ export function AppShell({
                 <Flame className="w-3.5 h-3.5 shrink-0" />
                 <span>{isEn ? "Shlokas" : "श्लोक"}</span>
               </Link>
-              <Link
+              <Link prefetch={false}
                 href="/cheating-codes"
                 className={`px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition-colors inline-flex items-center gap-1 ${
                   isActive("/cheating-codes")
@@ -449,7 +449,7 @@ export function AppShell({
                 <Zap className="w-3.5 h-3.5 shrink-0" />
                 <span>{isEn ? "Cheat Codes" : "Cheating Code"}</span>
               </Link>
-              <Link
+              <Link prefetch={false}
                 href="/practice"
                 className={`px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition-colors inline-flex items-center gap-1 ${
                   isActive("/practice")
@@ -477,7 +477,7 @@ export function AppShell({
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
               {COURSE_PILLS.map((c) => (
-                <Link
+                <Link prefetch={false}
                   key={c.id}
                   href={`/courses/${c.id}`}
                   onClick={() => setMobileMenuOpen(false)}
@@ -487,7 +487,7 @@ export function AppShell({
                   <div className="text-xs font-medium opacity-90">{isEn ? c.nameEn : c.nameNe}</div>
                 </Link>
               ))}
-              <Link
+              <Link prefetch={false}
                 href="/visuals"
                 onClick={() => setMobileMenuOpen(false)}
                 className="p-2.5 rounded-xl border border-indigo-500/30 bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 text-left"
@@ -495,7 +495,7 @@ export function AppShell({
                 <div className="text-xs font-extrabold">SmartArts</div>
                 <div className="text-xs font-medium">{isEn ? "Diagram Studio" : "सचित्र स्मार्ट-आर्ट"}</div>
               </Link>
-              <Link
+              <Link prefetch={false}
                 href="/glossary"
                 onClick={() => setMobileMenuOpen(false)}
                 className="p-2.5 rounded-xl border border-teal-500/30 bg-teal-500/10 text-teal-700 dark:text-teal-300 text-left"
@@ -503,7 +503,7 @@ export function AppShell({
                 <div className="text-xs font-extrabold">📖 {isEn ? "Glossary (100)" : "शब्दकोश (१००)"}</div>
                 <div className="text-xs font-medium">{isEn ? "Terms & Infographics" : "पारिभाषिक शब्द र उदाहरण"}</div>
               </Link>
-              <Link
+              <Link prefetch={false}
                 href="/cheating-codes"
                 onClick={() => setMobileMenuOpen(false)}
                 className="p-2.5 rounded-xl border border-orange-500/30 bg-orange-500/10 text-orange-700 dark:text-orange-300 text-left col-span-2 sm:col-span-1"
@@ -530,7 +530,7 @@ export function AppShell({
         aria-label="Mobile Navigation"
         className="no-print md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md px-1 pt-1 safe-pb-dock grid grid-cols-6 gap-0.5 text-[10px] font-bold shadow-[0_-4px_16px_rgba(0,0,0,0.06)]"
       >
-        <Link
+        <Link prefetch={false}
           href="/"
           onClick={() => setMobileMenuOpen(false)}
           className={`flex flex-col items-center justify-center min-h-[46px] py-1.5 rounded-xl touch-manipulation select-none active:scale-95 active:bg-slate-100 dark:active:bg-slate-800 transition ${
@@ -540,7 +540,7 @@ export function AppShell({
           <Home className="w-4 h-4 mb-0.5" />
           <span>{isEn ? "Home" : "गृह"}</span>
         </Link>
-        <Link
+        <Link prefetch={false}
           href="/visuals"
           onClick={() => setMobileMenuOpen(false)}
           className={`flex flex-col items-center justify-center min-h-[46px] py-1.5 rounded-xl touch-manipulation select-none active:scale-95 active:bg-slate-100 dark:active:bg-slate-800 transition ${
@@ -562,7 +562,7 @@ export function AppShell({
           <BookOpen className="w-4 h-4 mb-0.5" />
           <span>{isEn ? "Courses" : "५ विषय"}</span>
         </button>
-        <Link
+        <Link prefetch={false}
           href="/cheating-codes"
           onClick={() => setMobileMenuOpen(false)}
           className={`flex flex-col items-center justify-center min-h-[46px] py-1.5 rounded-xl touch-manipulation select-none active:scale-95 active:bg-slate-100 dark:active:bg-slate-800 transition ${
@@ -572,7 +572,7 @@ export function AppShell({
           <Zap className="w-4 h-4 mb-0.5" />
           <span>{isEn ? "Cheats" : "कोड"}</span>
         </Link>
-        <Link
+        <Link prefetch={false}
           href="/shlokas"
           onClick={() => setMobileMenuOpen(false)}
           className={`flex flex-col items-center justify-center min-h-[46px] py-1.5 rounded-xl touch-manipulation select-none active:scale-95 active:bg-slate-100 dark:active:bg-slate-800 transition ${
@@ -582,7 +582,7 @@ export function AppShell({
           <Flame className="w-4 h-4 mb-0.5" />
           <span>{isEn ? "Shlokas" : "श्लोक"}</span>
         </Link>
-        <Link
+        <Link prefetch={false}
           href="/practice"
           onClick={() => setMobileMenuOpen(false)}
           className={`flex flex-col items-center justify-center min-h-[46px] py-1.5 rounded-xl touch-manipulation select-none active:scale-95 active:bg-slate-100 dark:active:bg-slate-800 transition ${
@@ -652,7 +652,7 @@ export function AppShell({
                   const displaySnippet = isEn ? hit.enSnippet || hit.snippet : hit.snippet;
 
                   return (
-                    <Link
+                    <Link prefetch={false}
                       key={`${hit.kind}-${hit.id}`}
                       href={hit.href}
                       onClick={() => setSearchOpen(false)}

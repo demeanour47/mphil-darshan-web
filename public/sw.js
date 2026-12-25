@@ -1,16 +1,7 @@
-const CACHE_NAME = "pragya-kosh-pwa-v2";
-const PRECACHE_URLS = [
-  "/icons/icon-192.png",
-  "/icons/icon-512.png",
-];
+const CACHE_NAME = "pragya-kosh-static-v3";
 
-self.addEventListener("install", (event) => {
-  event.waitUntil(
-    caches
-      .open(CACHE_NAME)
-      .then((cache) => cache.addAll(PRECACHE_URLS).catch(() => {}))
-      .then(() => self.skipWaiting())
-  );
+self.addEventListener("install", () => {
+  self.skipWaiting();
 });
 
 self.addEventListener("activate", (event) => {
@@ -28,24 +19,31 @@ self.addEventListener("activate", (event) => {
   );
 });
 
+// Only cache immutable static assets (icons, infographic images, Next static JS/CSS).
+// Never intercept HTML or RSC route navigations so clicks are always direct and instant!
 self.addEventListener("fetch", (event) => {
   const req = event.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
-  // Never cache dynamic AI chat API
-  if (url.pathname.startsWith("/api/darshan-chat")) return;
 
-  // Network-first with cache fallback so updates always appear fresh
+  const isStaticAsset =
+    url.pathname.startsWith("/_next/static/") ||
+    url.pathname.startsWith("/icons/") ||
+    url.pathname.startsWith("/images/");
+
+  if (!isStaticAsset) return;
+
   event.respondWith(
-    fetch(req)
-      .then((res) => {
+    caches.match(req).then((cached) => {
+      if (cached) return cached;
+      return fetch(req).then((res) => {
         if (res && res.status === 200 && res.type === "basic") {
           const copy = res.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(req, copy)).catch(() => {});
         }
         return res;
-      })
-      .catch(() => caches.match(req).then((cached) => cached || caches.match("/")))
+      });
+    })
   );
 });

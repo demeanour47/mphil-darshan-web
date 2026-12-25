@@ -108,35 +108,35 @@ export function HomeDashboardClient({
           </p>
 
           <div className="flex flex-wrap gap-2.5 pt-2">
-            <Link
+            <Link prefetch={false}
               href="/cheating-codes"
               className="px-4 py-2.5 rounded-xl bg-gradient-to-r from-orange-500 to-rose-500 hover:from-orange-400 hover:to-rose-400 text-white font-extrabold text-xs sm:text-sm inline-flex items-center gap-1.5 shadow-sm transition-colors"
             >
               <Zap className="w-4 h-4" />{" "}
               {isEn ? "🔥 Cheating Codes (5 Papers)" : "🔥 Cheating Codes (५ विषय)"}
             </Link>
-            <Link
+            <Link prefetch={false}
               href="/visuals"
               className="px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-xs sm:text-sm inline-flex items-center gap-1.5 shadow-sm transition-colors"
             >
               <Sparkles className="w-4 h-4" />{" "}
               {isEn ? "Interactive Diagram Studio" : "सचित्र स्मार्ट-आर्ट स्टुडियो"}
             </Link>
-            <Link
+            <Link prefetch={false}
               href="/practice"
               className="px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs sm:text-sm inline-flex items-center gap-1.5 shadow-sm transition-colors"
             >
               <GraduationCap className="w-4 h-4" />{" "}
               {isEn ? "Flashcards & 180-Min Clock" : "फ्ल्याशकार्ड र १८०-मि. घडी"}
             </Link>
-            <Link
+            <Link prefetch={false}
               href="/glossary"
               className="px-4 py-2.5 rounded-xl bg-teal-400 hover:bg-teal-300 text-slate-950 font-extrabold text-xs sm:text-sm inline-flex items-center gap-1.5 shadow-sm transition-colors"
             >
               <BookA className="w-4 h-4" />{" "}
               {isEn ? "Glossary (100 Terms)" : "पारिभाषिक शब्दकोश (१०० शब्द)"}
             </Link>
-            <Link
+            <Link prefetch={false}
               href="/shlokas"
               className="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs sm:text-sm inline-flex items-center gap-1.5 border border-white/20 transition-colors"
             >
@@ -277,13 +277,13 @@ export function HomeDashboardClient({
                     />
                   </div>
                   <div className="flex items-center gap-2">
-                    <Link
+                    <Link prefetch={false}
                       href={`/courses/${c.id}`}
                       className={`flex-1 py-2.5 px-3 rounded-xl bg-gradient-to-r ${c.badgeGradient} text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-xs hover:opacity-95 transition-opacity`}
                     >
                       {isEn ? "Side-by-Side Study" : "Side-by-Side अध्ययन"} <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
-                    <Link
+                    <Link prefetch={false}
                       href={`/cheating-codes#${c.id}`}
                       className="py-2.5 px-3 rounded-xl bg-orange-50 dark:bg-orange-950/40 text-orange-700 dark:text-orange-300 border border-orange-200 dark:border-orange-800/70 font-extrabold text-xs inline-flex items-center gap-1 hover:bg-orange-100 transition"
                       title="Exam Cheating Code"
@@ -331,7 +331,7 @@ export function HomeDashboardClient({
                 </div>
               </div>
             </div>
-            <Link
+            <Link prefetch={false}
               href="/practice"
               className="mt-4 w-full py-2.5 px-4 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-950 font-bold text-xs sm:text-sm flex items-center justify-center gap-1.5 hover:opacity-90 transition-opacity"
             >
