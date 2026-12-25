@@ -880,7 +880,7 @@ export function CourseReader({
                 <Flame className="w-3.5 h-3.5" /> Cheating Code हेर्नुहोस्
               </button>
               <Link
-                href="/visuals"
+                href={`/visuals#${course.id}`}
                 className="w-full py-2 px-3 rounded-xl bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 text-xs font-bold flex items-center justify-center gap-1.5"
               >
                 <Sparkles className="w-3.5 h-3.5" /> सचित्र स्मार्ट-आर्ट
