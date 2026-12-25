@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import {
   Bookmark,
@@ -29,7 +29,7 @@ import type {
   TopicItem,
   TopicKind,
 } from "@/types/mphil";
-import { useSiteLanguage, useStudyProgress } from "@/lib/storage";
+import { useRibbonHidden, useSiteLanguage, useStudyProgress } from "@/lib/storage";
 import { SyllabusPane } from "@/components/SyllabusPane";
 import { CheatingCodeView } from "@/components/CheatingCodeView";
 import { TopicInfographicPoster } from "@/components/visuals/TopicInfographicPoster";
@@ -174,6 +174,7 @@ export function CourseReader({
 }) {
   const { isEn } = useSiteLanguage();
   const { progress, toggleMastered, toggleBookmark } = useStudyProgress();
+  const { ribbonHidden } = useRibbonHidden();
 
   const isEp709 = neCourse.id === "ep709";
   const course = isEn && !isEp709 ? courseEn : neCourse;
@@ -185,48 +186,9 @@ export function CourseReader({
   const [syncUnitFilter, setSyncUnitFilter] = useState(true);
   const [dualScrollLock, setDualScrollLock] = useState(true);
   const [showInfographics, setShowInfographics] = useState(true);
-  const [readingFocusMode, setReadingFocusMode] = useState(false);
   const [toolbarPopupOpen, setToolbarPopupOpen] = useState(false);
 
-  useEffect(() => {
-    let lastY = window.scrollY;
-    const onScroll = () => {
-      const y = window.scrollY;
-      if (y <= 50) {
-        setReadingFocusMode(false);
-        setToolbarPopupOpen(false);
-      } else if (y > 140 && y > lastY + 8) {
-        setReadingFocusMode(true);
-        setToolbarPopupOpen(false);
-      }
-      lastY = y;
-    };
-    const onHeaderToggle = (ev: Event) => {
-      const detail = (ev as CustomEvent<{ reading?: boolean }>).detail;
-      if (detail?.reading === false) {
-        setReadingFocusMode(false);
-        setToolbarPopupOpen(false);
-      }
-    };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("mphil-reading-scroll", onHeaderToggle);
-    return () => {
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("mphil-reading-scroll", onHeaderToggle);
-    };
-  }, []);
-
-  const handlePaneScroll = (e: React.UIEvent<HTMLDivElement>) => {
-    const top = e.currentTarget.scrollTop;
-    if (top > 60 && !readingFocusMode) {
-      setReadingFocusMode(true);
-      setToolbarPopupOpen(false);
-      window.dispatchEvent(new CustomEvent("mphil-reading-scroll", { detail: { reading: true } }));
-    } else if (top <= 10 && window.scrollY <= 40 && readingFocusMode) {
-      setReadingFocusMode(false);
-      window.dispatchEvent(new CustomEvent("mphil-reading-scroll", { detail: { reading: false } }));
-    }
-  };
+  const readingFocusMode = ribbonHidden;
 
   const [sectionFilter, setSectionFilter] = useState<string>("all");
   const [kindFilter, setKindFilter] = useState<"all" | TopicKind>("all");
@@ -655,13 +617,13 @@ export function CourseReader({
         </div>
       )}
 
-      {/* One-Click Floating Reveal Pill (works on BOTH Laptop & Mobile whenever reading focus auto-hides the top chrome) */}
+      {/* One-Click Floating Filter Pill when Ribbon is Collapsed */}
       {readingFocusMode && (
-        <div className="no-print fixed top-2.5 right-3 z-50 flex items-center gap-1.5">
+        <div className="no-print fixed top-0 left-4 z-50 flex items-center gap-1.5">
           <button
             type="button"
             onClick={() => setToolbarPopupOpen((v) => !v)}
-            className={`px-3 py-1.5 rounded-full text-xs font-extrabold shadow-lg border backdrop-blur-md inline-flex items-center gap-1.5 transition-all ${
+            className={`px-3 py-1 rounded-b-xl text-[11px] font-extrabold shadow-md border border-t-0 backdrop-blur-md inline-flex items-center gap-1.5 transition-colors ${
               toolbarPopupOpen
                 ? "bg-slate-900 text-white border-slate-700 dark:bg-white dark:text-slate-950"
                 : "bg-indigo-600/95 text-white border-indigo-400/50 hover:bg-indigo-700"
@@ -974,7 +936,6 @@ export function CourseReader({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
             {/* LEFT PANE: Official Syllabus Main Notes */}
             <div
-              onScroll={handlePaneScroll}
               className={`lg:col-span-6 min-w-0 transition-all ${
                 dualScrollLock
                   ? readingFocusMode
@@ -996,7 +957,6 @@ export function CourseReader({
             {/* RIGHT PANE: Exam Last-Hour Reading */}
             <div
               id="exam-last-hour-pane"
-              onScroll={handlePaneScroll}
               className={`lg:col-span-6 min-w-0 scroll-mt-44 transition-all ${
                 dualScrollLock
                   ? readingFocusMode

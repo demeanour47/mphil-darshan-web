@@ -8,6 +8,8 @@ import {
   AArrowUp,
   BookA,
   BookOpen,
+  ChevronDown,
+  ChevronUp,
   Compass,
   Flame,
   GraduationCap,
@@ -22,7 +24,7 @@ import {
   Zap,
 } from "lucide-react";
 import type { SearchHit } from "@/lib/data";
-import { useFontScale, useSiteLanguage, useStudyProgress, useThemeMode } from "@/lib/storage";
+import { useFontScale, useRibbonHidden, useSiteLanguage, useStudyProgress, useThemeMode } from "@/lib/storage";
 import { DarshanChatbot } from "@/components/DarshanChatbot";
 import { InstallAppControl } from "@/components/InstallAppControl";
 
@@ -46,41 +48,12 @@ export function AppShell({
   const { progress } = useStudyProgress();
   const { lang, isEn, setLang } = useSiteLanguage();
   const { fontScale, canIncrease, canDecrease, increaseFont, decreaseFont, resetFont } = useFontScale();
+  const { ribbonHidden, toggleRibbon } = useRibbonHidden();
 
   const [searchOpen, setSearchOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
-  const [headerHidden, setHeaderHidden] = useState(false);
-
-  useEffect(() => {
-    let lastY = window.scrollY;
-    const onScroll = () => {
-      const y = window.scrollY;
-      if (y <= 40) {
-        setHeaderHidden(false);
-      } else if (y > 90 && y > lastY + 8) {
-        setHeaderHidden(true);
-        setSettingsOpen(false);
-      }
-      lastY = y;
-    };
-    const onReadingScroll = (ev: Event) => {
-      const detail = (ev as CustomEvent<{ reading?: boolean }>).detail;
-      if (detail?.reading) {
-        setHeaderHidden(true);
-        setSettingsOpen(false);
-      } else {
-        setHeaderHidden(false);
-      }
-    };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("mphil-reading-scroll", onReadingScroll);
-    return () => {
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("mphil-reading-scroll", onReadingScroll);
-    };
-  }, []);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -117,32 +90,28 @@ export function AppShell({
 
   return (
     <div className="min-h-screen flex flex-col pb-20 md:pb-8">
-      {/* One-Click Floating Pill to Bring Back Hidden Header */}
-      {headerHidden && (
-        <div className="no-print fixed top-2.5 left-3 z-50">
+      {/* Microsoft Office-Style Floating Expand Ribbon Tab (when ribbon is manually collapsed) */}
+      {ribbonHidden && (
+        <div className="no-print fixed top-0 right-4 z-50">
           <button
             type="button"
-            onClick={() => {
-              setHeaderHidden(false);
-              window.dispatchEvent(new CustomEvent("mphil-reading-scroll", { detail: { reading: false } }));
-            }}
-            className="px-3 py-1.5 rounded-full bg-slate-900/90 dark:bg-white/95 text-white dark:text-slate-950 text-xs font-extrabold shadow-lg border border-white/20 dark:border-slate-300 backdrop-blur-md inline-flex items-center gap-1.5 hover:scale-[1.03] active:scale-95 transition-all"
-            aria-label={isEn ? "Show navigation header" : "माथिको मेनु देखाउनुहोस्"}
+            onClick={toggleRibbon}
+            className="px-3 py-1 rounded-b-xl bg-white/95 dark:bg-slate-900/95 text-slate-700 dark:text-slate-200 hover:bg-indigo-600 hover:text-white dark:hover:bg-indigo-600 text-[11px] font-extrabold shadow-md border border-t-0 border-slate-300 dark:border-slate-700 backdrop-blur-md inline-flex items-center gap-1 transition-colors"
+            aria-label={isEn ? "Show ribbon" : "रिबन देखाउनुहोस्"}
+            title={isEn ? "Show Ribbon (Expand Menu)" : "रिबन देखाउनुहोस् (मेनु खोल्नुहोस्)"}
           >
-            <span className="w-4 h-4 rounded-md bg-gradient-to-br from-amber-500 to-rose-600 text-white text-[10px] font-bold inline-flex items-center justify-center">
-              ॐ
-            </span>
-            <span>{isEn ? "Show Menu" : "मेनु देखाउनुहोस्"}</span>
+            <ChevronDown className="w-3.5 h-3.5" />
+            <span>{isEn ? "Show Ribbon" : "रिबन खोल्नुहोस्"}</span>
           </button>
         </div>
       )}
 
-      {/* Top Sticky Two-Tier Header (auto-hides smoothly while scrolling reading; 1 click to bring back) */}
+      {/* Top Sticky Two-Tier Header with Microsoft-Style Collapse Ribbon Chevron */}
       <header
         className={`no-print sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/90 dark:bg-slate-950/90 backdrop-blur-md transition-all duration-200 ${
-          headerHidden
+          ribbonHidden
             ? "max-h-0 overflow-hidden opacity-0 pointer-events-none border-b-0"
-            : "max-h-40 opacity-100"
+            : "max-h-44 opacity-100"
         }`}
       >
         {/* ROW 1: Brand + Centered Search + Minimalist Utility Bar */}
@@ -359,6 +328,21 @@ export function AppShell({
                 </>
               )}
             </div>
+
+            {/* Microsoft-Style Collapse Ribbon Chevron Button (^) */}
+            <button
+              type="button"
+              onClick={() => {
+                setSettingsOpen(false);
+                setMobileMenuOpen(false);
+                toggleRibbon();
+              }}
+              className="p-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 transition-colors"
+              aria-label={isEn ? "Collapse ribbon" : "रिबन लुकाउनुहोस्"}
+              title={isEn ? "Collapse Ribbon (Hide top bars for full-screen reading)" : "रिबन लुकाउनुहोस् (पूर्ण स्क्रिन पठनका लागि)"}
+            >
+              <ChevronUp className="w-4 h-4" />
+            </button>
 
             <button
               type="button"

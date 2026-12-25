@@ -12,6 +12,7 @@ const PROGRESS_KEY = "mphil_darshan_progress_v1";
 const THEME_KEY = "mphil_darshan_theme_v1";
 const LANG_KEY = "mphil_darshan_lang_v1";
 const FONT_SCALE_KEY = "mphil_darshan_font_scale_v1";
+const RIBBON_KEY = "mphil_darshan_ribbon_hidden_v1";
 
 export const FONT_SCALE_STEPS = [87.5, 100, 112.5, 125, 137.5] as const;
 export type FontScalePct = (typeof FONT_SCALE_STEPS)[number];
@@ -295,4 +296,39 @@ export function useFontScale() {
     decreaseFont,
     resetFont,
   };
+}
+
+function getRibbonSnapshot(): boolean {
+  if (typeof window === "undefined") return false;
+  return window.localStorage.getItem(RIBBON_KEY) === "1";
+}
+
+function subscribeRibbon(onStoreChange: () => void): () => void {
+  if (typeof window === "undefined") return () => {};
+  window.addEventListener("mphil-ribbon-sync", onStoreChange);
+  window.addEventListener("storage", onStoreChange);
+  return () => {
+    window.removeEventListener("mphil-ribbon-sync", onStoreChange);
+    window.removeEventListener("storage", onStoreChange);
+  };
+}
+
+export function useRibbonHidden() {
+  const ribbonHidden = useSyncExternalStore(
+    subscribeRibbon,
+    getRibbonSnapshot,
+    () => false
+  );
+
+  const setRibbonHidden = useCallback((hidden: boolean) => {
+    if (typeof window === "undefined") return;
+    window.localStorage.setItem(RIBBON_KEY, hidden ? "1" : "0");
+    window.dispatchEvent(new Event("mphil-ribbon-sync"));
+  }, []);
+
+  const toggleRibbon = useCallback(() => {
+    setRibbonHidden(!getRibbonSnapshot());
+  }, [setRibbonHidden]);
+
+  return { ribbonHidden, setRibbonHidden, toggleRibbon };
 }
