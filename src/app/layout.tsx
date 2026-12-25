@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import { Mukta, Noto_Serif_Devanagari, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { AppShell } from "@/components/AppShell";
-import { buildSearchIndex } from "@/lib/data";
 
 const mukta = Mukta({
   subsets: ["devanagari", "latin"],
@@ -61,8 +60,6 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  const searchHits = buildSearchIndex();
-
   return (
     <html
       lang="ne"
@@ -70,7 +67,7 @@ export default function RootLayout({
       className={`${mukta.variable} ${jakarta.variable} ${notoSerifDeva.variable}`}
     >
       <body className="min-h-screen antialiased selection:bg-amber-200 selection:text-slate-900 dark:selection:bg-amber-500/40 dark:selection:text-white">
-        <AppShell searchHits={searchHits}>{children}</AppShell>
+        <AppShell>{children}</AppShell>
       </body>
     </html>
   );

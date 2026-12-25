@@ -39,10 +39,8 @@ const COURSE_PILLS = [
 
 export function AppShell({
   children,
-  searchHits,
 }: {
   children: React.ReactNode;
-  searchHits: SearchHit[];
 }) {
   const pathname = usePathname();
   const { dark, toggleTheme } = useThemeMode();
@@ -52,9 +50,24 @@ export function AppShell({
   const { ribbonHidden, toggleRibbon } = useRibbonHidden();
 
   const [searchOpen, setSearchOpen] = useState(false);
+  const [searchHits, setSearchHits] = useState<SearchHit[]>([]);
+  const [searchLoading, setSearchLoading] = useState(false);
   const [query, setQuery] = useState("");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
+
+  // Lazy-load the search index only when the user actually opens Search (keeps initial HTML tiny!)
+  useEffect(() => {
+    if (!searchOpen || searchHits.length > 0 || searchLoading) return;
+    setSearchLoading(true);
+    fetch("/api/search-index")
+      .then((res) => (res.ok ? res.json() : []))
+      .then((data: SearchHit[]) => {
+        if (Array.isArray(data)) setSearchHits(data);
+      })
+      .catch(() => {})
+      .finally(() => setSearchLoading(false));
+  }, [searchOpen, searchHits.length, searchLoading]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -616,7 +629,11 @@ export function AppShell({
             </div>
 
             <div className="max-h-[65vh] overflow-y-auto divide-y divide-slate-100 dark:divide-slate-800 p-2">
-              {filteredHits.length === 0 ? (
+              {searchLoading ? (
+                <div className="p-8 text-center text-sm text-slate-500">
+                  {isEn ? "Loading search index..." : "खोज सूचकाङ्क लोड हुँदैछ..."}
+                </div>
+              ) : filteredHits.length === 0 ? (
                 <div className="p-8 text-center text-sm text-slate-500">
                   {isEn
                     ? "No matching topics found. Try another keyword in English, Sanskrit, or Nepali."

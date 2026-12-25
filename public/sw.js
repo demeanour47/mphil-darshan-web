@@ -1,10 +1,5 @@
-const CACHE_NAME = "pragya-kosh-pwa-v1";
+const CACHE_NAME = "pragya-kosh-pwa-v2";
 const PRECACHE_URLS = [
-  "/",
-  "/visuals",
-  "/shlokas",
-  "/cheating-codes",
-  "/practice",
   "/icons/icon-192.png",
   "/icons/icon-512.png",
 ];
@@ -38,10 +33,10 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
-  // Never cache API endpoints (like AI chat)
-  if (url.pathname.startsWith("/api/")) return;
+  // Never cache dynamic AI chat API
+  if (url.pathname.startsWith("/api/darshan-chat")) return;
 
-  // Network-first with cache fallback so updates always appear fresh while supporting offline launch
+  // Network-first with cache fallback so updates always appear fresh
   event.respondWith(
     fetch(req)
       .then((res) => {

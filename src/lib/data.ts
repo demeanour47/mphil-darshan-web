@@ -85,6 +85,30 @@ export const ALL_COURSES: CourseData[] = [
   COURSES_MAP.ep709,
 ];
 
+export interface CourseSummary {
+  id: CourseId;
+  code: string;
+  codeNp: string;
+  titleEn: string;
+  titleNp: string;
+  subtitle: string;
+  badgeGradient: string;
+  keyHighlights: string[];
+  topicIds: string[];
+}
+
+export const ALL_COURSE_SUMMARIES: CourseSummary[] = ALL_COURSES.map((c) => ({
+  id: c.id,
+  code: c.code,
+  codeNp: c.codeNp,
+  titleEn: c.titleEn,
+  titleNp: c.titleNp,
+  subtitle: c.subtitle,
+  badgeGradient: c.badgeGradient,
+  keyHighlights: c.keyHighlights,
+  topicIds: c.topics.map((t) => t.id),
+}));
+
 export const ALL_COURSES_EN: CourseData[] = [
   COURSES_MAP_EN.ep705,
   COURSES_MAP_EN.ep706,

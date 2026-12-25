@@ -14,7 +14,8 @@ import {
   Sparkles,
   Zap,
 } from "lucide-react";
-import type { CourseData, DatasetManifest } from "@/types/mphil";
+import type { DatasetManifest } from "@/types/mphil";
+import type { CourseSummary } from "@/lib/data";
 import { useSiteLanguage, useStudyProgress } from "@/lib/storage";
 import { MasterComparisonCharts } from "@/components/visuals/MasterComparisonCharts";
 import metaCoursesEnRaw from "@/data/en/meta_courses.json";
@@ -50,7 +51,7 @@ export function HomeDashboardClient({
   courses,
   manifest,
 }: {
-  courses: CourseData[];
+  courses: CourseSummary[];
   manifest: DatasetManifest;
 }) {
   const { progress, resetAll } = useStudyProgress();
@@ -215,8 +216,8 @@ export function HomeDashboardClient({
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {courses.map((c) => {
-            const doneCount = c.topics.filter((t) => progress.masteredIds.includes(t.id)).length;
-            const cPct = Math.round((doneCount / Math.max(1, c.topics.length)) * 100);
+            const doneCount = c.topicIds.filter((tid) => progress.masteredIds.includes(tid)).length;
+            const cPct = Math.round((doneCount / Math.max(1, c.topicIds.length)) * 100);
             const qbCount = manifest.courses[c.id]?.qb2082Count ?? 0;
             const enMeta = META_EN[c.id];
             const subtitle = isEn && enMeta ? enMeta.subtitle : c.subtitle;
@@ -236,8 +237,8 @@ export function HomeDashboardClient({
                     </span>
                     <span className="text-[11px] font-bold text-slate-500 dark:text-slate-400">
                       {isEn
-                        ? `${c.topics.length} Topics • ${qbCount} Solved`
-                        : `${c.topics.length} शीर्षक • ${qbCount} २०८२ हल`}
+                        ? `${c.topicIds.length} Topics • ${qbCount} Solved`
+                        : `${c.topicIds.length} शीर्षक • ${qbCount} २०८२ हल`}
                     </span>
                   </div>
 
@@ -266,7 +267,7 @@ export function HomeDashboardClient({
 
                 <div className="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 space-y-2.5">
                   <div className="flex items-center justify-between text-[11px] font-semibold text-slate-500">
-                    <span>{isEn ? `Progress: ${doneCount}/${c.topics.length}` : `प्रगति : ${doneCount}/${c.topics.length}`}</span>
+                    <span>{isEn ? `Progress: ${doneCount}/${c.topicIds.length}` : `प्रगति : ${doneCount}/${c.topicIds.length}`}</span>
                     <span>{cPct}%</span>
                   </div>
                   <div className="h-1.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
