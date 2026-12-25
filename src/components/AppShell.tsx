@@ -15,6 +15,7 @@ import {
   Menu,
   Moon,
   Search,
+  Settings,
   Sparkles,
   Sun,
   X,
@@ -49,6 +50,7 @@ export function AppShell({
   const [searchOpen, setSearchOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -58,6 +60,7 @@ export function AppShell({
       } else if (e.key === "Escape") {
         setSearchOpen(false);
         setMobileMenuOpen(false);
+        setSettingsOpen(false);
       }
     };
     window.addEventListener("keydown", onKey);
@@ -84,126 +87,74 @@ export function AppShell({
 
   return (
     <div className="min-h-screen flex flex-col pb-20 md:pb-8">
-      {/* Top Sticky Navbar */}
-      <header className="no-print sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/85 dark:bg-slate-950/85 backdrop-blur-md">
-        <div className="max-w-7xl mx-auto px-3 sm:px-6 h-14 flex items-center justify-between gap-2">
-          <div className="flex items-center gap-2.5 min-w-0">
-            <Link
-              href="/"
-              className="flex items-center gap-2 group shrink-0"
-              aria-label="Home"
-            >
-              <span className="w-8 h-8 rounded-xl bg-gradient-to-br from-amber-500 via-rose-500 to-indigo-600 text-white font-bold flex items-center justify-center shadow-sm text-sm">
-                ॐ
-              </span>
-              <div className="leading-tight">
-                <div className="font-bold text-sm sm:text-base tracking-tight text-slate-900 dark:text-white flex items-center gap-1.5">
-                  {isEn ? "Prajna-Kosha" : "प्रज्ञा-कोश"}
-                  <span className="hidden sm:inline-block text-[10px] font-semibold px-1.5 py-0.5 rounded-full bg-amber-100 text-amber-800 dark:bg-amber-500/20 dark:text-amber-300">
-                    RJU M.Phil. II
-                  </span>
-                </div>
-                <div className="text-[10px] text-slate-500 dark:text-slate-400 truncate max-w-[120px] sm:max-w-none">
-                  {isEn ? "EP 705–709 Simple English Edition" : "EP 705–709 Last-Hour Visual Hub"}
-                </div>
+      {/* Top Sticky Two-Tier Header */}
+      <header className="no-print sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/90 dark:bg-slate-950/90 backdrop-blur-md">
+        {/* ROW 1: Brand + Centered Search + Minimalist Utility Bar */}
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 h-14 flex items-center justify-between gap-3">
+          {/* Brand */}
+          <Link
+            href="/"
+            className="flex items-center gap-2.5 shrink-0 whitespace-nowrap"
+            aria-label="Home"
+          >
+            <span className="w-8 h-8 rounded-xl bg-gradient-to-br from-amber-500 via-rose-500 to-indigo-600 text-white font-bold flex items-center justify-center shadow-sm text-sm shrink-0">
+              ॐ
+            </span>
+            <div className="leading-tight">
+              <div className="font-extrabold text-sm sm:text-base tracking-tight text-slate-900 dark:text-white flex items-center gap-1.5 whitespace-nowrap">
+                <span>{isEn ? "Prajna-Kosha" : "प्रज्ञा-कोश"}</span>
+                <span className="hidden sm:inline-block text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 dark:bg-amber-500/20 dark:text-amber-300">
+                  RJU M.Phil. II
+                </span>
               </div>
-            </Link>
-          </div>
+              <div className="hidden sm:block text-[10px] text-slate-500 dark:text-slate-400 whitespace-nowrap">
+                {isEn ? "EP 705–709 Simple English Edition" : "EP 705–709 Last-Hour Visual Hub"}
+              </div>
+            </div>
+          </Link>
 
-          {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-1 text-sm font-medium">
-            <Link
-              href="/"
-              className={`px-2.5 py-1.5 rounded-lg transition-colors ${
-                pathname === "/"
-                  ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950 font-semibold"
-                  : "text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
-              }`}
-            >
-              {isEn ? "Home" : "गृहपृष्ठ"}
-            </Link>
-            <Link
-              href="/visuals"
-              className={`px-2.5 py-1.5 rounded-lg transition-colors flex items-center gap-1 ${
-                isActive("/visuals")
-                  ? "bg-indigo-600 text-white font-semibold"
-                  : "text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
-              }`}
-            >
-              <Sparkles className="w-3.5 h-3.5" />
-              {isEn ? "Diagram Studio" : "सचित्र स्मार्ट-आर्ट"}
-            </Link>
-            {COURSE_PILLS.map((c) => (
-              <Link
-                key={c.id}
-                href={`/courses/${c.id}`}
-                className={`px-2 py-1.5 rounded-lg text-xs font-semibold transition-all border ${
-                  pathname === `/courses/${c.id}`
-                    ? `${c.color} ring-2 ring-offset-1 ring-slate-400/50`
-                    : "border-transparent text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
-                }`}
-              >
-                {c.label}
-              </Link>
-            ))}
-            <Link
-              href="/glossary"
-              className={`px-2.5 py-1.5 rounded-lg transition-colors flex items-center gap-1 ${
-                isActive("/glossary")
-                  ? "bg-teal-600 text-white font-semibold"
-                  : "text-teal-700 dark:text-teal-300 hover:bg-teal-50 dark:hover:bg-teal-950/40 font-semibold"
-              }`}
-            >
-              <BookA className="w-3.5 h-3.5" />
-              {isEn ? "Glossary" : "शब्दकोश"}
-            </Link>
-            <Link
-              href="/shlokas"
-              className={`px-2.5 py-1.5 rounded-lg transition-colors flex items-center gap-1 ${
-                isActive("/shlokas")
-                  ? "bg-amber-600 text-white font-semibold"
-                  : "text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
-              }`}
-            >
-              <Flame className="w-3.5 h-3.5" />
-              {isEn ? "Shlokas (123)" : "श्लोक (१२३)"}
-            </Link>
-            <Link
-              href="/cheating-codes"
-              className={`px-2.5 py-1.5 rounded-lg transition-colors flex items-center gap-1 ${
-                isActive("/cheating-codes")
-                  ? "bg-gradient-to-r from-orange-600 to-rose-600 text-white font-semibold shadow-xs"
-                  : "text-orange-700 dark:text-orange-300 hover:bg-orange-50 dark:hover:bg-orange-950/40 font-bold"
-              }`}
-            >
-              <Zap className="w-3.5 h-3.5" />
-              {isEn ? "Cheat Codes" : "Cheating Code"}
-            </Link>
-            <Link
-              href="/practice"
-              className={`px-2.5 py-1.5 rounded-lg transition-colors flex items-center gap-1 ${
-                isActive("/practice")
-                  ? "bg-emerald-600 text-white font-semibold"
-                  : "text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
-              }`}
-            >
-              <GraduationCap className="w-3.5 h-3.5" />
-              {isEn ? "Practice & 2082" : "अभ्यास र २०८२"}
-            </Link>
-          </nav>
+          {/* Center Wide Global Search Trigger (Desktop/Tablet) */}
+          <button
+            type="button"
+            onClick={() => setSearchOpen(true)}
+            className="hidden md:flex flex-1 max-w-md items-center justify-between gap-2 px-3.5 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/90 dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-xs text-slate-500 dark:text-slate-400 transition-colors"
+            aria-label={isEn ? "Search all topics, glossary & shlokas" : "सबै विषय, शब्दकोश र श्लोक खोज्नुहोस्"}
+          >
+            <span className="flex items-center gap-2 truncate">
+              <Search className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+              <span className="truncate">
+                {isEn
+                  ? "Search topics, glossary, shlokas..."
+                  : "विषय, पारिभाषिक शब्द, श्लोक खोज्नुहोस्..."}
+              </span>
+            </span>
+            <kbd className="px-1.5 py-0.5 text-[10px] font-mono rounded bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 shrink-0">
+              ⌘K
+            </kbd>
+          </button>
 
-          {/* Right Controls */}
+          {/* Right Minimalist Controls: Mobile Search + Language + Settings Popover + Mobile Menu */}
           <div className="flex items-center gap-1.5 shrink-0">
+            {/* Compact Search Icon on Mobile */}
+            <button
+              type="button"
+              onClick={() => setSearchOpen(true)}
+              className="md:hidden p-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-300"
+              aria-label={isEn ? "Search" : "खोज्नुहोस्"}
+            >
+              <Search className="w-4 h-4" />
+            </button>
+
             {/* Global Nepali <-> Simple English Language Switcher */}
             <div
-              className="flex items-center rounded-xl border border-indigo-200 dark:border-indigo-700/70 bg-indigo-50/90 dark:bg-indigo-950/50 p-0.5 text-[11px] font-extrabold shrink-0"
+              className="flex items-center rounded-xl border border-indigo-200 dark:border-indigo-700/70 bg-indigo-50/90 dark:bg-indigo-950/50 p-0.5 text-[11px] font-extrabold shrink-0 whitespace-nowrap"
               role="group"
               aria-label="Language choice: Nepali or Simple English"
             >
               <button
                 type="button"
                 onClick={() => setLang("ne")}
-                className={`px-2 py-1 rounded-lg transition-colors ${
+                className={`px-2.5 py-1 rounded-lg transition-colors ${
                   lang === "ne"
                     ? "bg-indigo-600 text-white shadow-2xs"
                     : "text-slate-700 dark:text-slate-300 hover:bg-white/70 dark:hover:bg-slate-800/60"
@@ -216,7 +167,7 @@ export function AppShell({
               <button
                 type="button"
                 onClick={() => setLang("en")}
-                className={`px-2 py-1 rounded-lg transition-colors ${
+                className={`px-2.5 py-1 rounded-lg transition-colors ${
                   lang === "en"
                     ? "bg-indigo-600 text-white shadow-2xs"
                     : "text-slate-700 dark:text-slate-300 hover:bg-white/70 dark:hover:bg-slate-800/60"
@@ -227,72 +178,131 @@ export function AppShell({
               </button>
             </div>
 
-            {/* Global Font Size Control (A- / A+) */}
-            <div
-              className="flex items-center rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 p-0.5 shrink-0"
-              role="group"
-              aria-label={isEn ? "Adjust font size" : "फन्ट साइज बढाउनुहोस् वा घटाउनुहोस्"}
-            >
+            {/* Settings Popover Trigger (Font Size, Progress, Theme, Install App) */}
+            <div className="relative">
               <button
                 type="button"
-                onClick={decreaseFont}
-                disabled={!canDecrease}
-                className="p-1.5 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-800 disabled:opacity-35 disabled:cursor-not-allowed transition-colors"
-                aria-label={isEn ? "Decrease font size" : "फन्ट सानो बनाउनुहोस्"}
-                title={isEn ? `Decrease font size (${fontScale}%)` : `फन्ट सानो बनाउनुहोस् (${fontScale}%)`}
+                onClick={() => setSettingsOpen((v) => !v)}
+                className={`p-2 rounded-xl border transition-colors flex items-center gap-1 ${
+                  settingsOpen
+                    ? "border-indigo-500 bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300"
+                    : "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200"
+                }`}
+                aria-label={isEn ? "Display & App Settings" : "फन्ट, थिम र सेटिङ"}
+                title={isEn ? "Font size, theme & progress" : "फन्ट साइज, थिम र प्रगति"}
               >
-                <AArrowDown className="w-4 h-4" />
+                <Settings className="w-4 h-4" />
+                {fontScale !== 100 && (
+                  <span className="hidden sm:inline text-[10px] font-extrabold text-amber-600 dark:text-amber-300">
+                    {Math.round(fontScale)}%
+                  </span>
+                )}
               </button>
-              {fontScale !== 100 && (
-                <button
-                  type="button"
-                  onClick={resetFont}
-                  className="hidden sm:inline-block px-1 text-[10px] font-extrabold text-amber-700 dark:text-amber-300 hover:underline"
-                  title={isEn ? "Reset font size to 100%" : "फन्ट सामान्य (100%) बनाउनुहोस्"}
-                >
-                  {Math.round(fontScale)}%
-                </button>
+
+              {settingsOpen && (
+                <>
+                  <div
+                    className="fixed inset-0 z-40"
+                    onClick={() => setSettingsOpen(false)}
+                  />
+                  <div className="absolute right-0 mt-2 w-72 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-2xl p-4 z-50 space-y-4">
+                    <div className="flex items-center justify-between">
+                      <span className="text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                        {isEn ? "Reading Settings" : "पठन सेटिङ (Settings)"}
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => setSettingsOpen(false)}
+                        className="p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-400"
+                        aria-label="Close settings"
+                      >
+                        <X className="w-3.5 h-3.5" />
+                      </button>
+                    </div>
+
+                    {/* Font Size Controls */}
+                    <div className="space-y-1.5">
+                      <div className="flex items-center justify-between text-xs font-bold text-slate-700 dark:text-slate-200">
+                        <span>{isEn ? "Font Size" : "फन्ट साइज"}</span>
+                        <span className="text-amber-700 dark:text-amber-300 font-extrabold">
+                          {Math.round(fontScale)}%
+                        </span>
+                      </div>
+                      <div className="flex items-center gap-1.5">
+                        <button
+                          type="button"
+                          onClick={decreaseFont}
+                          disabled={!canDecrease}
+                          className="flex-1 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 disabled:opacity-35 text-xs font-bold flex items-center justify-center gap-1 text-slate-800 dark:text-slate-100"
+                        >
+                          <AArrowDown className="w-4 h-4" />
+                          <span>{isEn ? "Smaller" : "सानो"}</span>
+                        </button>
+                        <button
+                          type="button"
+                          onClick={resetFont}
+                          className="px-2.5 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-[11px] font-bold text-slate-600 dark:text-slate-300"
+                        >
+                          100%
+                        </button>
+                        <button
+                          type="button"
+                          onClick={increaseFont}
+                          disabled={!canIncrease}
+                          className="flex-1 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 disabled:opacity-35 text-xs font-bold flex items-center justify-center gap-1 text-slate-800 dark:text-slate-100"
+                        >
+                          <AArrowUp className="w-4 h-4" />
+                          <span>{isEn ? "Larger" : "ठूलो"}</span>
+                        </button>
+                      </div>
+                    </div>
+
+                    {/* Theme Mode */}
+                    <div className="flex items-center justify-between pt-2 border-t border-slate-100 dark:border-slate-800">
+                      <span className="text-xs font-bold text-slate-700 dark:text-slate-200">
+                        {isEn ? "Appearance" : "थिम (Appearance)"}
+                      </span>
+                      <button
+                        type="button"
+                        onClick={toggleTheme}
+                        className="px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-xs font-bold flex items-center gap-1.5 text-slate-800 dark:text-amber-300"
+                      >
+                        {dark ? <Sun className="w-3.5 h-3.5" /> : <Moon className="w-3.5 h-3.5" />}
+                        <span>{dark ? (isEn ? "Light Mode" : "उज्यालो मोड") : (isEn ? "Dark Mode" : "डार्क मोड")}</span>
+                      </button>
+                    </div>
+
+                    {/* Mastery Progress */}
+                    <div className="pt-2 border-t border-slate-100 dark:border-slate-800 space-y-1.5">
+                      <div className="flex items-center justify-between text-xs font-bold">
+                        <span className="text-slate-700 dark:text-slate-200">
+                          {isEn ? "Study Mastery" : "अध्ययन प्रगति"}
+                        </span>
+                        <span className="text-emerald-700 dark:text-emerald-300 font-extrabold">
+                          ✓ {progress.masteredIds.length} / 221
+                        </span>
+                      </div>
+                      <div className="w-full h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                        <div
+                          className="h-full bg-emerald-500 rounded-full transition-all"
+                          style={{
+                            width: `${Math.min(100, Math.round((progress.masteredIds.length / 221) * 100))}%`,
+                          }}
+                        />
+                      </div>
+                    </div>
+
+                    {/* Install App Control */}
+                    <div className="pt-2 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+                      <span className="text-xs font-bold text-slate-700 dark:text-slate-200">
+                        {isEn ? "Device App" : "मोबाइल / Mac App"}
+                      </span>
+                      <InstallAppControl />
+                    </div>
+                  </div>
+                </>
               )}
-              <button
-                type="button"
-                onClick={increaseFont}
-                disabled={!canIncrease}
-                className="p-1.5 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-800 disabled:opacity-35 disabled:cursor-not-allowed transition-colors"
-                aria-label={isEn ? "Increase font size" : "फन्ट ठूलो बनाउनुहोस्"}
-                title={isEn ? `Increase font size (${fontScale}%)` : `फन्ट ठूलो बनाउनुहोस् (${fontScale}%)`}
-              >
-                <AArrowUp className="w-4 h-4" />
-              </button>
             </div>
-
-            <button
-              type="button"
-              onClick={() => setSearchOpen(true)}
-              className="flex items-center gap-1.5 px-2 sm:px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-xs text-slate-600 dark:text-slate-300 transition-colors"
-              aria-label={isEn ? "Search all topics & shlokas" : "खोज्नुहोस् (Search all topics & shlokas)"}
-            >
-              <Search className="w-4 h-4 text-slate-500" />
-              <span className="hidden xl:inline">{isEn ? "Search..." : "खोज्नुहोस्..."}</span>
-              <kbd className="hidden md:inline-block px-1.5 py-0.5 text-[10px] font-mono rounded bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
-                ⌘K
-              </kbd>
-            </button>
-
-            <span className="hidden sm:inline-flex items-center px-2 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 text-xs font-semibold border border-emerald-200 dark:border-emerald-800">
-              ✓ {progress.masteredIds.length}/221
-            </span>
-
-            <InstallAppControl />
-
-            <button
-              type="button"
-              onClick={toggleTheme}
-              className="p-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-amber-300 transition-colors"
-              aria-label="Toggle theme"
-              title={dark ? "Light Mode" : "Dark Mode"}
-            >
-              {dark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
-            </button>
 
             <button
               type="button"
@@ -303,6 +313,101 @@ export function AppShell({
               {mobileMenuOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
             </button>
           </div>
+        </div>
+
+        {/* ROW 2: Crisp Single-Line Desktop Navigation Strip (zero wrapping at any font zoom) */}
+        <div className="hidden lg:block border-t border-slate-100 dark:border-slate-800/80 bg-slate-50/70 dark:bg-slate-900/50">
+          <nav
+            aria-label="Primary Navigation"
+            className="max-w-7xl mx-auto px-6 h-11 flex items-center justify-between gap-4 overflow-x-auto thin-scroll whitespace-nowrap"
+          >
+            {/* Left Group: Home + 5 Courses */}
+            <div className="flex items-center gap-1 shrink-0">
+              <Link
+                href="/"
+                className={`px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition-colors ${
+                  pathname === "/"
+                    ? "bg-slate-900 text-white dark:bg-white dark:text-slate-950"
+                    : "text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800"
+                }`}
+              >
+                {isEn ? "Home" : "गृहपृष्ठ"}
+              </Link>
+              <span className="h-4 w-px bg-slate-300 dark:bg-slate-700 mx-1 shrink-0" />
+              {COURSE_PILLS.map((c) => (
+                <Link
+                  key={c.id}
+                  href={`/courses/${c.id}`}
+                  className={`px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition-all border ${
+                    pathname === `/courses/${c.id}`
+                      ? `${c.color} ring-1 ring-slate-400/50`
+                      : "border-transparent text-slate-700 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800"
+                  }`}
+                >
+                  {c.label}
+                </Link>
+              ))}
+            </div>
+
+            {/* Right Group: Study Tools */}
+            <div className="flex items-center gap-1 shrink-0">
+              <Link
+                href="/visuals"
+                className={`px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition-colors inline-flex items-center gap-1 ${
+                  isActive("/visuals")
+                    ? "bg-indigo-600 text-white shadow-2xs"
+                    : "text-slate-700 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800"
+                }`}
+              >
+                <Sparkles className="w-3.5 h-3.5 shrink-0" />
+                <span>{isEn ? "SmartArt" : "स्मार्ट-आर्ट"}</span>
+              </Link>
+              <Link
+                href="/glossary"
+                className={`px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition-colors inline-flex items-center gap-1 ${
+                  isActive("/glossary")
+                    ? "bg-teal-600 text-white shadow-2xs"
+                    : "text-teal-700 dark:text-teal-300 hover:bg-teal-100/70 dark:hover:bg-teal-950/50"
+                }`}
+              >
+                <BookA className="w-3.5 h-3.5 shrink-0" />
+                <span>{isEn ? "Glossary" : "शब्दकोश"}</span>
+              </Link>
+              <Link
+                href="/shlokas"
+                className={`px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition-colors inline-flex items-center gap-1 ${
+                  isActive("/shlokas")
+                    ? "bg-amber-600 text-white shadow-2xs"
+                    : "text-slate-700 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800"
+                }`}
+              >
+                <Flame className="w-3.5 h-3.5 shrink-0" />
+                <span>{isEn ? "Shlokas" : "श्लोक"}</span>
+              </Link>
+              <Link
+                href="/cheating-codes"
+                className={`px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition-colors inline-flex items-center gap-1 ${
+                  isActive("/cheating-codes")
+                    ? "bg-gradient-to-r from-orange-600 to-rose-600 text-white shadow-2xs"
+                    : "text-orange-700 dark:text-orange-300 hover:bg-orange-100/70 dark:hover:bg-orange-950/50"
+                }`}
+              >
+                <Zap className="w-3.5 h-3.5 shrink-0" />
+                <span>{isEn ? "Cheat Codes" : "Cheating Code"}</span>
+              </Link>
+              <Link
+                href="/practice"
+                className={`px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition-colors inline-flex items-center gap-1 ${
+                  isActive("/practice")
+                    ? "bg-emerald-600 text-white shadow-2xs"
+                    : "text-slate-700 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800"
+                }`}
+              >
+                <GraduationCap className="w-3.5 h-3.5 shrink-0" />
+                <span>{isEn ? "Practice" : "अभ्यास"}</span>
+              </Link>
+            </div>
+          </nav>
         </div>
 
         {/* Tablet/Mobile Course Strip */}

@@ -656,7 +656,7 @@ export function CourseReader({
 
       {/* Primary 4-Mode Workspace Switcher + Toolbar (Static on mobile so it auto-hides while reading; sticky on desktop; pops open at 1 tap on mobile) */}
       <div
-        className={`no-print bg-white/95 dark:bg-slate-950/95 backdrop-blur-md rounded-2xl border border-slate-200 dark:border-slate-800 p-3 sm:p-4 shadow-sm mb-5 space-y-3 lg:sticky lg:top-14 lg:z-30 ${
+        className={`no-print bg-white/95 dark:bg-slate-950/95 backdrop-blur-md rounded-2xl border border-slate-200 dark:border-slate-800 p-3 sm:p-4 shadow-sm mb-5 space-y-3 lg:sticky lg:top-[6.35rem] lg:z-30 ${
           mobileScrolledPast && mobileRibbonOpen
             ? "fixed top-[6.25rem] inset-x-3 z-40 max-h-[74vh] overflow-y-auto shadow-2xl ring-2 ring-indigo-500/30 lg:inset-x-auto lg:max-h-none lg:overflow-visible lg:ring-0"
             : ""
