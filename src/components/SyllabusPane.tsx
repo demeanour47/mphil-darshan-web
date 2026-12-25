@@ -16,6 +16,7 @@ import { RichTextInline } from "@/components/RichTextInline";
 import { useSiteLanguage } from "@/lib/storage";
 import { getUnitInfographic } from "@/data/syllabus_infographics";
 import { UnitInfographicCard } from "@/components/visuals/SyllabusInfographicStudio";
+import { TopicInfographicPoster } from "@/components/visuals/TopicInfographicPoster";
 
 type Ep709Lang = "en" | "dual" | "ne";
 
@@ -65,12 +66,14 @@ export function SyllabusPane({
   onSelectUnitNumber,
   searchQuery,
   ep709Lang = "en",
+  showTopicInfographics = true,
 }: {
   syllabus: CourseSyllabusData;
   selectedUnitNumber: number | "all";
   onSelectUnitNumber: (u: number | "all") => void;
   searchQuery: string;
   ep709Lang?: Ep709Lang;
+  showTopicInfographics?: boolean;
 }) {
   const isEp709 = syllabus.courseId === "ep709";
   const { isEn: globalEn } = useSiteLanguage();
@@ -443,6 +446,34 @@ export function SyllabusPane({
                                 </table>
                               </div>
                             ))}
+
+                            {/* NotebookLM-Style Mixed Image + Text Concept Infographic */}
+                            {showTopicInfographics && (
+                              <TopicInfographicPoster
+                                id={topic.id}
+                                courseId={syllabus.courseId}
+                                unitNumber={unit.unitNumber}
+                                title={
+                                  isEp709 && ep709Lang === "ne" && topic.neTitle
+                                    ? topic.neTitle
+                                    : topic.title
+                                }
+                                paragraphs={
+                                  isEp709 && ep709Lang === "ne" && topic.neParagraphs?.length
+                                    ? topic.neParagraphs
+                                    : topic.paragraphs
+                                }
+                                bullets={
+                                  isEp709 && ep709Lang === "ne" && topic.neBullets?.length
+                                    ? topic.neBullets
+                                    : topic.bullets
+                                }
+                                sutra={topic.sutras[0]?.verse}
+                                calloutText={topic.callouts[0]?.body}
+                                variant="syllabus"
+                                isEn={showEnChrome}
+                              />
+                            )}
                           </div>
                         ))}
                       </div>

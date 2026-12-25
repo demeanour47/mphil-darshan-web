@@ -30,6 +30,7 @@ import type {
 import { useSiteLanguage, useStudyProgress } from "@/lib/storage";
 import { SyllabusPane } from "@/components/SyllabusPane";
 import { CheatingCodeView } from "@/components/CheatingCodeView";
+import { TopicInfographicPoster } from "@/components/visuals/TopicInfographicPoster";
 
 const COURSE_BANNER: Record<string, string> = {
   ep705: "from-amber-600 via-orange-600 to-red-600",
@@ -181,6 +182,7 @@ export function CourseReader({
   const [selectedUnit, setSelectedUnit] = useState<number | "all">("all");
   const [syncUnitFilter, setSyncUnitFilter] = useState(true);
   const [dualScrollLock, setDualScrollLock] = useState(true);
+  const [showInfographics, setShowInfographics] = useState(true);
 
   const [sectionFilter, setSectionFilter] = useState<string>("all");
   const [kindFilter, setKindFilter] = useState<"all" | TopicKind>("all");
@@ -496,6 +498,34 @@ export function CourseReader({
                     : "+ पूर्ण व्याख्या पनि यहीँ खोल्नुहोस् (बायाँपट्टि पाठ्यक्रम नोट्स छ)"}
                 </button>
               )}
+
+              {/* NotebookLM-Style Mixed Image + Text Q&A Infographic */}
+              {showInfographics && !isCollapsed && (
+                <TopicInfographicPoster
+                  id={topic.id}
+                  courseId={course.id}
+                  sectionId={topic.sectionId}
+                  title={
+                    isEp709 && ep709Lang === "ne" && topic.neTitle
+                      ? topic.neTitle
+                      : topic.title
+                  }
+                  paragraphs={
+                    isEp709 && ep709Lang === "ne" && topic.neParagraphs?.length
+                      ? topic.neParagraphs
+                      : topic.paragraphs.map((p) => p.text)
+                  }
+                  sutra={topic.paragraphs.find((p) => p.isShloka)?.text}
+                  studyBox={
+                    isEp709 && ep709Lang === "ne" && topic.neStudyBox
+                      ? topic.neStudyBox
+                      : topic.studyBox
+                  }
+                  marks={topic.marks}
+                  variant="qa"
+                  isEn={showEnChrome}
+                />
+              )}
             </article>
           );
         })
@@ -668,6 +698,24 @@ export function CourseReader({
         {viewMode !== "cheat" && (
           <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100 dark:border-slate-800">
             <div className="flex flex-wrap items-center gap-1.5">
+              <button
+                type="button"
+                onClick={() => setShowInfographics((v) => !v)}
+                className={`px-2.5 py-1 rounded-xl text-[11px] font-bold border ${
+                  showInfographics
+                    ? "bg-purple-600 text-white border-purple-600 shadow-2xs"
+                    : "bg-slate-50 dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700"
+                }`}
+              >
+                {showInfographics
+                  ? showEnChrome
+                    ? "🖼️ Infographics ON"
+                    : "🖼️ इन्फोग्राफिक ON"
+                  : showEnChrome
+                    ? "🖼️ Infographics OFF"
+                    : "🖼️ इन्फोग्राफिक OFF"}
+              </button>
+
               {(viewMode === "side-by-side" || viewMode === "last-hour") && (
                 <>
                   <button
@@ -853,6 +901,7 @@ export function CourseReader({
                 onSelectUnitNumber={setSelectedUnit}
                 searchQuery={localSearch}
                 ep709Lang={ep709Lang}
+                showTopicInfographics={showInfographics}
               />
             </div>
 
@@ -879,6 +928,7 @@ export function CourseReader({
             onSelectUnitNumber={setSelectedUnit}
             searchQuery={localSearch}
             ep709Lang={ep709Lang}
+            showTopicInfographics={showInfographics}
           />
         </div>
       )}
