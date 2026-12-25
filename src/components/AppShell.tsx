@@ -22,6 +22,7 @@ import {
 import type { SearchHit } from "@/lib/data";
 import { useFontScale, useSiteLanguage, useStudyProgress, useThemeMode } from "@/lib/storage";
 import { DarshanChatbot } from "@/components/DarshanChatbot";
+import { InstallAppControl } from "@/components/InstallAppControl";
 
 const COURSE_PILLS = [
   { id: "ep705", label: "EP 705", nameNe: "साङ्ख्य-योग", nameEn: "Sankhya-Yoga", color: "bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30" },
@@ -269,6 +270,8 @@ export function AppShell({
               ✓ {progress.masteredIds.length}/221
             </span>
 
+            <InstallAppControl />
+
             <button
               type="button"
               onClick={toggleTheme}
@@ -341,7 +344,7 @@ export function AppShell({
       <DarshanChatbot />
 
       {/* Mobile Bottom Dock Navigation */}
-      <nav className="no-print md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md px-0.5 py-1.5 grid grid-cols-6 gap-0.5 text-[9.5px] font-semibold">
+      <nav className="no-print md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md px-0.5 pt-1.5 safe-pb-dock grid grid-cols-6 gap-0.5 text-[9.5px] font-semibold">
         <Link
           href="/"
           className={`flex flex-col items-center justify-center py-1 rounded-lg ${

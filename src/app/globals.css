@@ -36,6 +36,16 @@ body {
   font-family: var(--font-sans);
   line-height: 1.65;
   overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* iPhone 11 / iOS standalone home-indicator safe area support */
+.safe-pb-dock {
+  padding-bottom: max(0.375rem, env(safe-area-inset-bottom));
+}
+
+.safe-pt-header {
+  padding-top: env(safe-area-inset-top);
 }
 
 .shloka-text {
