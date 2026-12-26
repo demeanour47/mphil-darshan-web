@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import type { CourseId, StudyBox } from "@/types/mphil";
 import { getUnitInfographic } from "@/data/syllabus_infographics";
+import { NotebookMindMap, type MindMapNode } from "@/components/visuals/NotebookMindMap";
 
 export interface TopicPosterProps {
   id: string;
@@ -295,6 +296,56 @@ export function TopicInfographicPoster(props: TopicPosterProps) {
     [props.id, props.title, props.isEn, props.paragraphs.length, props.bullets?.length]
   );
 
+  const mindMapRoot: MindMapNode = useMemo(() => {
+    const children: MindMapNode[] = pillars.map((p, idx) => ({
+      id: `${props.id}-mm-p${idx}`,
+      label: p.label,
+      detail: p.body,
+      children: [
+        {
+          id: `${props.id}-mm-p${idx}-leaf`,
+          label: truncateText(p.body, 72),
+          detail: p.body,
+        },
+      ],
+    }));
+
+    if (sutra) {
+      children.push({
+        id: `${props.id}-mm-sutra`,
+        label: isEn ? "Primary Sutra / Verse" : "मूल सूत्र / श्लोक",
+        detail: sutra,
+        children: [
+          {
+            id: `${props.id}-mm-sutra-leaf`,
+            label: truncateText(sutra, 68),
+            detail: sutra,
+          },
+        ],
+      });
+    }
+
+    if (keyTerms.length > 0) {
+      children.push({
+        id: `${props.id}-mm-terms`,
+        label: isEn ? "Key Exam Terms" : "प्रमुख पारिभाषिक पद",
+        detail: keyTerms.join(" • "),
+        children: keyTerms.slice(0, 4).map((kt, ki) => ({
+          id: `${props.id}-mm-term-${ki}`,
+          label: kt,
+          detail: takeaway,
+        })),
+      });
+    }
+
+    return {
+      id: `${props.id}-mm-root`,
+      label: truncateText(title, 56),
+      detail: takeaway,
+      children,
+    };
+  }, [props.id, title, pillars, sutra, keyTerms, takeaway, isEn]);
+
   if (pillars.length === 0) return null;
 
   const renderPosterBody = (inModal: boolean) => (
@@ -481,7 +532,24 @@ export function TopicInfographicPoster(props: TopicPosterProps) {
   );
 
   return (
-    <div className="mt-3.5">
+    <div className="mt-3.5 space-y-3">
+      {/* Clickable NotebookLM-Style Mind Map placed directly ABOVE the Infographic */}
+      <NotebookMindMap
+        root={mindMapRoot}
+        isEn={isEn}
+        defaultExpandDepth={0}
+        compact
+        headerLabel={
+          variant === "qa"
+            ? isEn
+              ? "Clickable Mind Map (Q&A Structure)"
+              : "अन्तर्क्रियात्मक माइन्ड म्याप (प्रश्नोत्तर संरचना)"
+            : isEn
+            ? "Clickable Mind Map (Concept Tree)"
+            : "अन्तर्क्रियात्मक माइन्ड म्याप (अवधारणा वृक्ष)"
+        }
+      />
+
       {renderPosterBody(false)}
 
       {lightboxOpen && (

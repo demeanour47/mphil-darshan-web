@@ -18,6 +18,7 @@ import {
   type UnitInfographic,
 } from "@/data/syllabus_infographics";
 import { useSiteLanguage } from "@/lib/storage";
+import { NotebookMindMap, type MindMapNode } from "@/components/visuals/NotebookMindMap";
 
 export function UnitInfographicCard({
   item,
@@ -42,6 +43,41 @@ export function UnitInfographicCard({
 
   const keyNumbers = isEn ? item.keyNumbersEn : item.keyNumbersNe;
   const flowSteps = isEn ? item.flowStepsEn : item.flowStepsNe;
+
+  const unitMindMap: MindMapNode = {
+    id: `${item.id}-umm-root`,
+    label: isEn ? item.titleEn : item.titleNe,
+    detail: isEn ? item.memoryHookEn : item.memoryHookNe,
+    children: [
+      ...item.nodes.map((n) => ({
+        id: `${item.id}-umm-${n.id}`,
+        label: isEn ? n.titleEn : n.titleNe,
+        detail: isEn ? n.summaryEn : n.summaryNe,
+        children: [
+          {
+            id: `${item.id}-umm-${n.id}-sum`,
+            label: (isEn ? n.summaryEn : n.summaryNe).slice(0, 68) + "…",
+            detail: isEn ? n.summaryEn : n.summaryNe,
+          },
+          {
+            id: `${item.id}-umm-${n.id}-hook`,
+            label: `⚡ ${isEn ? n.examHookEn : n.examHookNe}`,
+            detail: isEn ? n.examHookEn : n.examHookNe,
+          },
+        ],
+      })),
+      {
+        id: `${item.id}-umm-nums`,
+        label: isEn ? "Key Exam Numbers" : "प्रमुख अङ्कसूत्र",
+        detail: keyNumbers.join(" • "),
+        children: keyNumbers.map((kn, i) => ({
+          id: `${item.id}-umm-num-${i}`,
+          label: kn,
+          detail: isEn ? item.memoryHookEn : item.memoryHookNe,
+        })),
+      },
+    ],
+  };
 
   const handleNodeClick = (id: string) => {
     setActiveNodeId(id);
@@ -108,6 +144,18 @@ export function UnitInfographicCard({
 
       {expanded && (
         <div className="p-4 space-y-4">
+          {/* Live Clickable NotebookLM-Style Unit Mind Map directly ABOVE the Infographic */}
+          <NotebookMindMap
+            root={unitMindMap}
+            isEn={isEn}
+            defaultExpandDepth={0}
+            headerLabel={
+              isEn
+                ? `Live Mind Map — ${item.courseId.toUpperCase()} Unit ${item.unitNumber}`
+                : `प्रत्यक्ष माइन्ड म्याप — ${item.courseId.toUpperCase()} एकाइ ${item.unitNumber}`
+            }
+          />
+
           {/* AI Visual Plate + Key Numbers */}
           <div className="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
             <div className="md:col-span-6 relative group rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-slate-950 aspect-video">
@@ -310,6 +358,41 @@ export function SyllabusInfographicGallery() {
       ? SYLLABUS_INFOGRAPHICS
       : SYLLABUS_INFOGRAPHICS.filter((item) => item.courseId === courseFilter);
 
+  const courseOrder: CourseId[] = ["ep705", "ep706", "ep707", "ep708", "ep709"];
+  const courseNames: Record<CourseId, { ne: string; en: string }> = {
+    ep705: { ne: "EP 705 : साङ्ख्य र योग दर्शन", en: "EP 705: Sankhya & Yoga" },
+    ep706: { ne: "EP 706 : न्याय र वैशेषिक दर्शन", en: "EP 706: Nyaya & Vaisheshika" },
+    ep707: { ne: "EP 707 : पूर्वमीमांसा र वेदान्त", en: "EP 707: Mimamsa & Vedanta" },
+    ep708: { ne: "EP 708 : चार्वाक, जैन, बौद्ध, शैव, बोन", en: "EP 708: Heterodox, Shaiva & Bon" },
+    ep709: { ne: "EP 709 : सेमिनार, लेखन र प्रकाशन", en: "EP 709: Seminar, Writing & Pub." },
+  };
+
+  const masterMindMap: MindMapNode = {
+    id: "master-mm-root",
+    label: isEn ? "M.Phil. Eastern Philosophy (EP 705–709)" : "पूर्वीय दर्शन M.Phil. (EP 705–709)",
+    detail: isEn
+      ? "Click any circular > button to expand courses, units, and core doctrines."
+      : "कुनै पनि विषय, एकाइ वा सिद्धान्त खोल्न छेउको > बटनमा क्लिक गर्नुहोस्।",
+    children: (courseFilter === "all" ? courseOrder : [courseFilter]).map((cid) => {
+      const units = SYLLABUS_INFOGRAPHICS.filter((u) => u.courseId === cid);
+      return {
+        id: `master-mm-${cid}`,
+        label: isEn ? courseNames[cid].en : courseNames[cid].ne,
+        detail: units.map((u) => (isEn ? u.titleEn : u.titleNe)).join(" | "),
+        children: units.map((u) => ({
+          id: `master-mm-${u.id}`,
+          label: isEn ? u.titleEn : u.titleNe,
+          detail: isEn ? u.memoryHookEn : u.memoryHookNe,
+          children: u.nodes.map((n) => ({
+            id: `master-mm-${n.id}`,
+            label: isEn ? n.titleEn : n.titleNe,
+            detail: `${isEn ? n.summaryEn : n.summaryNe} ⚡ ${isEn ? n.examHookEn : n.examHookNe}`,
+          })),
+        })),
+      };
+    }),
+  };
+
   return (
     <section className="space-y-4">
       <div className="rounded-2xl border border-indigo-200 dark:border-indigo-800/70 bg-gradient-to-br from-indigo-50/90 via-white to-amber-50/60 dark:from-indigo-950/40 dark:via-slate-900 dark:to-slate-900 p-4 sm:p-5">
@@ -360,6 +443,18 @@ export function SyllabusInfographicGallery() {
           </div>
         </div>
       </div>
+
+      {/* Master NotebookLM-Style Interactive Mind Map ABOVE all Infographics */}
+      <NotebookMindMap
+        root={masterMindMap}
+        isEn={isEn}
+        defaultExpandDepth={1}
+        headerLabel={
+          isEn
+            ? "Master Clickable Mind Map (All Subjects & Syllabus Units)"
+            : "महा-माइन्ड म्याप — सबै विषय र १६ एकाइको जीवन्त वृक्ष"
+        }
+      />
 
       <div className="space-y-5">
         {visibleItems.map((item) => (
