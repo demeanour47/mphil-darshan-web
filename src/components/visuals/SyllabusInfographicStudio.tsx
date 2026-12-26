@@ -19,6 +19,7 @@ import {
 } from "@/data/syllabus_infographics";
 import { useSiteLanguage } from "@/lib/storage";
 import { NotebookMindMap, type MindMapNode } from "@/components/visuals/NotebookMindMap";
+import { TopicImageNotesBar } from "@/components/TopicImageNotesBar";
 
 export function UnitInfographicCard({
   item,
@@ -144,6 +145,9 @@ export function UnitInfographicCard({
 
       {expanded && (
         <div className="p-4 space-y-4">
+          {/* Personal Photo / Screenshot / SVG Notes Uploader directly ABOVE Mind Map & Infographic */}
+          <TopicImageNotesBar targetId={item.id} courseId={item.courseId} isEn={isEn} />
+
           {/* Live Clickable NotebookLM-Style Unit Mind Map directly ABOVE the Infographic */}
           <NotebookMindMap
             root={unitMindMap}

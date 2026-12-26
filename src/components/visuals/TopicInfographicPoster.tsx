@@ -14,6 +14,7 @@ import {
 import type { CourseId, StudyBox } from "@/types/mphil";
 import { getUnitInfographic } from "@/data/syllabus_infographics";
 import { NotebookMindMap, type MindMapNode } from "@/components/visuals/NotebookMindMap";
+import { TopicImageNotesBar } from "@/components/TopicImageNotesBar";
 
 export interface TopicPosterProps {
   id: string;
@@ -533,6 +534,9 @@ export function TopicInfographicPoster(props: TopicPosterProps) {
 
   return (
     <div className="mt-3.5 space-y-3">
+      {/* Personal Photo / Screenshot / SVG Notes Uploader directly ABOVE Mind Map & Infographic */}
+      <TopicImageNotesBar targetId={props.id} courseId={courseId} isEn={isEn} />
+
       {/* Clickable NotebookLM-Style Mind Map placed directly ABOVE the Infographic */}
       <NotebookMindMap
         root={mindMapRoot}
