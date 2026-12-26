@@ -109,7 +109,12 @@ export function MyNotesOverlay() {
         return;
       }
 
-      const text = sel.toString().replace(/\s+/g, " ").trim();
+      const text = sel
+        .toString()
+        .replace(/[ \t]+/g, " ")
+        .replace(/\r\n?/g, "\n")
+        .replace(/\n{2,}/g, "\n")
+        .trim();
       if (text.length < 2) {
         setPending(null);
         setExpandEditor(false);

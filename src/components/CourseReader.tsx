@@ -105,10 +105,14 @@ function StudyBoxCard({
   box,
   titleLabel,
   isEnglishDefault,
+  highlights,
+  courseId,
 }: {
   box: NonNullable<TopicItem["studyBox"]>;
   titleLabel?: string;
   isEnglishDefault: boolean;
+  highlights?: string[];
+  courseId?: CourseData["id"];
 }) {
   return (
     <div className="my-3 rounded-2xl border border-amber-300/80 dark:border-amber-700/60 bg-gradient-to-br from-amber-50/90 via-yellow-50/70 to-orange-50/70 dark:from-amber-950/40 dark:via-slate-900 dark:to-orange-950/30 p-3.5 sm:p-4 space-y-2">
@@ -125,7 +129,7 @@ function StudyBoxCard({
           <span className="font-bold text-orange-800 dark:text-amber-300">
             {isEnglishDefault && !titleLabel ? "⚡ Remembering Cues: " : "⚡ स्मरणीय सङ्केत : "}
           </span>
-          {box.rememberingCues}
+          <HighlightText text={box.rememberingCues} phrases={highlights} courseId={courseId} />
         </div>
       )}
 
@@ -136,7 +140,7 @@ function StudyBoxCard({
               ? "📌 Things to Remember: "
               : "📌 सम्झनैपर्ने मुख्य बुँदा : "}
           </span>
-          {box.thingsToRemember}
+          <HighlightText text={box.thingsToRemember} phrases={highlights} courseId={courseId} />
         </div>
       )}
 
@@ -147,7 +151,7 @@ function StudyBoxCard({
               ? "📚 Background & Additional Info: "
               : "📚 पृष्ठभूमि तथा थप जानकारी : "}
           </span>
-          {box.backgroundInfo}
+          <HighlightText text={box.backgroundInfo} phrases={highlights} courseId={courseId} />
         </div>
       )}
 
@@ -156,7 +160,7 @@ function StudyBoxCard({
           <span className="not-italic font-bold text-sky-800 dark:text-sky-300">
             🇬🇧 English Concept Note:{" "}
           </span>
-          {box.englishExplanation}
+          <HighlightText text={box.englishExplanation} phrases={highlights} courseId={courseId} />
         </div>
       )}
     </div>
@@ -434,7 +438,12 @@ export function CourseReader({
 
               {/* Study Box Always Visible */}
               {topic.studyBox && (!isEp709 || ep709Lang !== "ne") && (
-                <StudyBoxCard box={topic.studyBox} isEnglishDefault={showEnChrome} />
+                <StudyBoxCard
+                  box={topic.studyBox}
+                  isEnglishDefault={showEnChrome}
+                  highlights={courseHighlights}
+                  courseId={course.id}
+                />
               )}
 
               {isEp709 &&
@@ -444,6 +453,8 @@ export function CourseReader({
                     box={topic.neStudyBox}
                     titleLabel="अध्ययन पेटिका (नेपाली स्मरणीय सङ्केत)"
                     isEnglishDefault={false}
+                    highlights={courseHighlights}
+                    courseId={course.id}
                   />
                 )}
 
@@ -527,7 +538,11 @@ export function CourseReader({
                                   key={cIdx}
                                   className="p-2.5 text-slate-700 dark:text-slate-200 whitespace-pre-line align-top"
                                 >
-                                  {cell}
+                                  <HighlightText
+                                    text={cell}
+                                    phrases={courseHighlights}
+                                    courseId={course.id}
+                                  />
                                 </td>
                               ))}
                             </tr>

@@ -21,7 +21,15 @@ import { TopicInfographicPoster } from "@/components/visuals/TopicInfographicPos
 
 type Ep709Lang = "en" | "dual" | "ne";
 
-function CalloutCard({ c }: { c: SyllabusCalloutBlock }) {
+function CalloutCard({
+  c,
+  highlights,
+  courseId,
+}: {
+  c: SyllabusCalloutBlock;
+  highlights?: string[];
+  courseId?: CourseSyllabusData["courseId"];
+}) {
   const styles: Record<
     SyllabusCalloutBlock["kind"],
     { wrap: string; title: string; icon: React.ReactNode }
@@ -55,7 +63,7 @@ function CalloutCard({ c }: { c: SyllabusCalloutBlock }) {
         <span>{c.title}</span>
       </div>
       <div className="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed whitespace-pre-line">
-        <RichTextInline text={c.body} />
+        <RichTextInline text={c.body} highlights={highlights} courseId={courseId} />
       </div>
     </div>
   );
@@ -308,9 +316,15 @@ export function SyllabusPane({
                             className="scroll-mt-44 p-4 sm:p-5 space-y-2.5"
                           >
                             <h4 className="text-sm sm:text-[15px] font-extrabold text-slate-900 dark:text-white leading-snug">
-                              {isEp709 && ep709Lang === "ne" && topic.neTitle
-                                ? topic.neTitle
-                                : topic.title}
+                              <RichTextInline
+                                text={
+                                  isEp709 && ep709Lang === "ne" && topic.neTitle
+                                    ? topic.neTitle
+                                    : topic.title
+                                }
+                                highlights={courseHighlights}
+                                courseId={syllabus.courseId}
+                              />
                             </h4>
                             {isEp709 && ep709Lang === "dual" && topic.neTitle && (
                               <div className="text-xs font-bold text-sky-700 dark:text-sky-300">
@@ -325,7 +339,13 @@ export function SyllabusPane({
                                 className="shloka-text rounded-xl bg-amber-50/90 dark:bg-amber-950/35 border-l-4 border-amber-500 px-3.5 py-2.5 text-sm font-bold text-amber-950 dark:text-amber-100 space-y-1"
                               >
                                 <div className="flex flex-wrap items-center justify-between gap-2">
-                                  <span>{su.verse}</span>
+                                  <span>
+                                    <RichTextInline
+                                      text={su.verse}
+                                      highlights={courseHighlights}
+                                      courseId={syllabus.courseId}
+                                    />
+                                  </span>
                                   {su.ref && (
                                     <span className="text-[11px] px-2 py-0.5 rounded bg-amber-200/80 dark:bg-amber-800/60 text-amber-900 dark:text-amber-200">
                                       {su.ref}
@@ -335,7 +355,11 @@ export function SyllabusPane({
                                 {su.meaning && (
                                   <div className="font-normal text-xs sm:text-[13px] text-slate-700 dark:text-slate-200 leading-relaxed">
                                     <strong>{showEnChrome ? "Meaning: " : "भावार्थ : "}</strong>
-                                    <RichTextInline text={su.meaning} />
+                                    <RichTextInline
+                                      text={su.meaning}
+                                      highlights={courseHighlights}
+                                      courseId={syllabus.courseId}
+                                    />
                                   </div>
                                 )}
                               </div>
@@ -438,7 +462,12 @@ export function SyllabusPane({
 
                             {/* Callouts */}
                             {topic.callouts.map((c, ci) => (
-                              <CalloutCard key={ci} c={c} />
+                              <CalloutCard
+                                key={ci}
+                                c={c}
+                                highlights={courseHighlights}
+                                courseId={syllabus.courseId}
+                              />
                             ))}
 
                             {/* Structured Tables */}
@@ -468,7 +497,11 @@ export function SyllabusPane({
                                             key={ci}
                                             className="p-2 text-slate-700 dark:text-slate-200 whitespace-pre-line align-top"
                                           >
-                                            <RichTextInline text={cell} />
+                                            <RichTextInline
+                                              text={cell}
+                                              highlights={courseHighlights}
+                                              courseId={syllabus.courseId}
+                                            />
                                           </td>
                                         ))}
                                       </tr>
