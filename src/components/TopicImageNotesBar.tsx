@@ -5,6 +5,7 @@ import Link from "next/link";
 import {
   Camera,
   CheckCircle2,
+  ClipboardPaste,
   Cloud,
   ImagePlus,
   Loader2,
@@ -29,19 +30,21 @@ export function TopicImageNotesBar({
   const { isSignedIn } = useCloudAuth();
 
   const fileInputRef = useRef<HTMLInputElement | null>(null);
+  const captionInputRef = useRef<HTMLInputElement | null>(null);
   const [caption, setCaption] = useState("");
   const [uploading, setUploading] = useState(false);
+  const [isDragging, setIsDragging] = useState(false);
   const [errMsg, setErrMsg] = useState<string | null>(null);
   const [zoomItem, setZoomItem] = useState<UserImageNote | null>(null);
 
   const topicImages = images.filter((img) => img.targetId === targetId);
 
-  const handleFiles = async (fileList: FileList | null) => {
-    if (!fileList || fileList.length === 0) return;
+  const uploadFileArray = async (files: File[]) => {
+    if (files.length === 0) return;
     setErrMsg(null);
     setUploading(true);
     try {
-      for (const file of Array.from(fileList)) {
+      for (const file of files) {
         await addImageNote({
           targetId,
           courseId,
@@ -58,26 +61,174 @@ export function TopicImageNotesBar({
     }
   };
 
+  const handleFiles = async (fileList: FileList | null) => {
+    if (!fileList || fileList.length === 0) return;
+    await uploadFileArray(Array.from(fileList));
+  };
+
+  const handlePasteEvent = async (e: React.ClipboardEvent) => {
+    const dt = e.clipboardData;
+    if (!dt) return;
+
+    const pastedFiles: File[] = [];
+
+    if (dt.items && dt.items.length > 0) {
+      for (const item of Array.from(dt.items)) {
+        if (item.kind === "file" && item.type.startsWith("image/")) {
+          const f = item.getAsFile();
+          if (f) {
+            const ext = f.type.split("/")[1]?.split("+")[0] || "png";
+            const named =
+              f.name && f.name !== "image.png"
+                ? f
+                : new File([f], `pasted-note-${Date.now()}.${ext}`, { type: f.type });
+            pastedFiles.push(named);
+          }
+        }
+      }
+    } else if (dt.files && dt.files.length > 0) {
+      for (const f of Array.from(dt.files)) {
+        if (f.type.startsWith("image/") || f.name.toLowerCase().endsWith(".svg")) {
+          pastedFiles.push(f);
+        }
+      }
+    }
+
+    // Also allow pasting raw <svg ...>...</svg> markup directly
+    if (pastedFiles.length === 0) {
+      const text = dt.getData("text/plain")?.trim();
+      if (text && text.startsWith("<svg") && text.includes("</svg>")) {
+        pastedFiles.push(
+          new File([text], `pasted-diagram-${Date.now()}.svg`, {
+            type: "image/svg+xml",
+          })
+        );
+      }
+    }
+
+    if (pastedFiles.length > 0) {
+      e.preventDefault();
+      await uploadFileArray(pastedFiles);
+    }
+  };
+
+  const handlePasteButtonClick = async () => {
+    setErrMsg(null);
+    if (typeof navigator === "undefined" || !navigator.clipboard?.read) {
+      captionInputRef.current?.focus();
+      setErrMsg(
+        isEn
+          ? "Press ⌘V / Ctrl+V in the box to paste your screenshot or image."
+          : "स्क्रिनसट वा फोटो पेस्ट गर्न बक्समा क्लिक गरी ⌘V / Ctrl+V थिच्नुहोस्।"
+      );
+      return;
+    }
+
+    try {
+      const items = await navigator.clipboard.read();
+      const extracted: File[] = [];
+
+      for (const item of items) {
+        const imgType = item.types.find((t) => t.startsWith("image/"));
+        if (imgType) {
+          const blob = await item.getType(imgType);
+          const ext = imgType.split("/")[1]?.split("+")[0] || "png";
+          extracted.push(
+            new File([blob], `pasted-note-${Date.now()}.${ext}`, { type: imgType })
+          );
+        } else if (item.types.includes("text/plain")) {
+          const txtBlob = await item.getType("text/plain");
+          const txt = (await txtBlob.text()).trim();
+          if (txt.startsWith("<svg") && txt.includes("</svg>")) {
+            extracted.push(
+              new File([txt], `pasted-diagram-${Date.now()}.svg`, {
+                type: "image/svg+xml",
+              })
+            );
+          }
+        }
+      }
+
+      if (extracted.length === 0) {
+        setErrMsg(
+          isEn
+            ? "No image found in clipboard. Copy a screenshot or image first, then click Paste (or press ⌘V)."
+            : "क्लिपबोर्डमा कुनै फोटो वा स्क्रिनसट भेटिएन। पहिले फोटो/स्क्रिनसट कपी गर्नुहोस्, अनि पेस्ट गर्नुहोस्।"
+        );
+        return;
+      }
+
+      await uploadFileArray(extracted);
+    } catch {
+      captionInputRef.current?.focus();
+      setErrMsg(
+        isEn
+          ? "Clipboard permission blocked — press ⌘V / Ctrl+V inside the caption box to paste your image."
+          : "ब्राउजरले क्लिपबोर्ड रोक्यो — शीर्षक बक्समा क्लिक गरी ⌘V / Ctrl+V थिचेर फोटो पेस्ट गर्नुहोस्।"
+      );
+    }
+  };
+
+  const handleDrop = async (e: React.DragEvent) => {
+    e.preventDefault();
+    setIsDragging(false);
+    const dropped = Array.from(e.dataTransfer.files || []).filter(
+      (f) => f.type.startsWith("image/") || f.name.toLowerCase().endsWith(".svg")
+    );
+    if (dropped.length > 0) {
+      await uploadFileArray(dropped);
+    }
+  };
+
   return (
     <div className="no-print space-y-2" data-mynotes-ignore="true">
-      {/* Sleek 1-Line Upload Bar right ABOVE Mind Map & Infographic */}
-      <div className="rounded-xl border border-dashed border-sky-300/90 dark:border-sky-700/80 bg-sky-50/50 dark:bg-sky-950/25 px-3 py-2 flex flex-wrap items-center justify-between gap-2">
+      {/* Sleek 1-Line Upload & Paste Bar right ABOVE Mind Map & Infographic */}
+      <div
+        onPaste={handlePasteEvent}
+        onDragOver={(e) => {
+          e.preventDefault();
+          if (!isDragging) setIsDragging(true);
+        }}
+        onDragLeave={() => setIsDragging(false)}
+        onDrop={handleDrop}
+        className={`rounded-xl border border-dashed px-3 py-2 flex flex-wrap items-center justify-between gap-2 transition ${
+          isDragging
+            ? "border-sky-500 bg-sky-100/80 dark:bg-sky-900/40 ring-2 ring-sky-400/40"
+            : "border-sky-300/90 dark:border-sky-700/80 bg-sky-50/50 dark:bg-sky-950/25"
+        }`}
+      >
         <div className="flex items-center gap-2 min-w-0 flex-1">
           <Camera className="w-3.5 h-3.5 text-sky-600 dark:text-sky-400 shrink-0" />
           <input
+            ref={captionInputRef}
             type="text"
             value={caption}
             onChange={(e) => setCaption(e.target.value)}
             placeholder={
               isEn
-                ? "Optional caption for your photo / screenshot / SVG..."
-                : "आफ्नो फोटो / स्क्रिनसट / SVG को शीर्षक (ऐच्छिक)..."
+                ? "Caption (optional) — or press ⌘V / Ctrl+V here to paste a screenshot..."
+                : "शीर्षक (ऐच्छिक) — वा यहीँ ⌘V / Ctrl+V थिचेर स्क्रिनसट पेस्ट गर्नुहोस्..."
             }
             className="flex-1 min-w-[120px] bg-transparent text-[11px] text-slate-800 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none"
           />
         </div>
 
         <div className="flex items-center gap-1.5 shrink-0">
+          <button
+            type="button"
+            disabled={uploading}
+            onClick={handlePasteButtonClick}
+            className="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-800 hover:bg-sky-100 dark:hover:bg-slate-700 border border-sky-300 dark:border-sky-700 disabled:opacity-50 text-sky-800 dark:text-sky-200 text-[11px] font-extrabold inline-flex items-center gap-1 shadow-2xs transition"
+            title={
+              isEn
+                ? "Paste copied screenshot or image from clipboard (⌘V / Ctrl+V)"
+                : "क्लिपबोर्डबाट कपी गरेको स्क्रिनसट वा फोटो पेस्ट गर्नुहोस् (⌘V)"
+            }
+          >
+            <ClipboardPaste className="w-3.5 h-3.5" />
+            <span>{isEn ? "Paste" : "पेस्ट"}</span>
+          </button>
+
           <button
             type="button"
             disabled={uploading}
@@ -100,8 +251,8 @@ export function TopicImageNotesBar({
                   ? "Saving..."
                   : "सेभ हुँदै..."
                 : isEn
-                ? "Upload Note Image"
-                : "फोटो / नोट अपलोड"}
+                ? "Upload Image"
+                : "फोटो अपलोड"}
             </span>
           </button>
 
