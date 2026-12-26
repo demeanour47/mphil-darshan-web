@@ -304,15 +304,26 @@ export function useImageNotes() {
     async (input: {
       targetId: string;
       courseId: NoteCategory;
-      file: File;
+      file: File | Blob;
       caption?: string;
     }): Promise<UserImageNote> => {
-      const dataUrl = await processImageFile(input.file);
+      const fileObj =
+        input.file instanceof File
+          ? input.file
+          : new File([input.file], `screenshot-${Date.now()}.png`, {
+              type: input.file.type || "image/png",
+            });
+      const dataUrl = await processImageFile(fileObj);
+      const timeLabel = new Date().toLocaleTimeString([], {
+        hour: "2-digit",
+        minute: "2-digit",
+      });
+      const defaultCaption = `Screenshot Note (${timeLabel})`;
       const item: UserImageNote = {
         id: `img-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
         targetId: input.targetId,
         courseId: input.courseId,
-        caption: (input.caption || input.file.name.replace(/\.[^.]+$/, "")).trim().slice(0, 140),
+        caption: (input.caption || defaultCaption).trim().slice(0, 140),
         dataUrl,
         createdAtISO: new Date().toISOString(),
         synced: false,

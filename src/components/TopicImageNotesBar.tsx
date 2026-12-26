@@ -3,11 +3,9 @@
 import React, { useRef, useState } from "react";
 import Link from "next/link";
 import {
-  Camera,
   CheckCircle2,
   ClipboardPaste,
   Cloud,
-  ImagePlus,
   Loader2,
   Maximize2,
   Trash2,
@@ -16,6 +14,20 @@ import {
 import type { NoteCategory } from "@/lib/myNotes";
 import { useImageNotes, type UserImageNote } from "@/lib/imageNotes";
 import { useCloudAuth } from "@/lib/cloudSync";
+
+async function dataUrlOrBlobUrlToFile(src: string): Promise<File | null> {
+  try {
+    const res = await fetch(src);
+    const blob = await res.blob();
+    if (!blob.type.startsWith("image/")) return null;
+    const ext = blob.type.split("/")[1]?.split("+")[0] || "png";
+    return new File([blob], `pasted-screenshot-${Date.now()}.${ext}`, {
+      type: blob.type,
+    });
+  } catch {
+    return null;
+  }
+}
 
 export function TopicImageNotesBar({
   targetId,
@@ -29,271 +41,345 @@ export function TopicImageNotesBar({
   const { images, addImageNote, removeImageNote } = useImageNotes();
   const { isSignedIn } = useCloudAuth();
 
-  const fileInputRef = useRef<HTMLInputElement | null>(null);
-  const captionInputRef = useRef<HTMLInputElement | null>(null);
-  const [caption, setCaption] = useState("");
-  const [uploading, setUploading] = useState(false);
-  const [isDragging, setIsDragging] = useState(false);
-  const [errMsg, setErrMsg] = useState<string | null>(null);
+  const pasteZoneRef = useRef<HTMLDivElement | null>(null);
+  const [focused, setFocused] = useState(false);
+  const [saving, setSaving] = useState(false);
+  const [feedback, setFeedback] = useState<{ type: "ok" | "info" | "err"; text: string } | null>(
+    null
+  );
   const [zoomItem, setZoomItem] = useState<UserImageNote | null>(null);
 
   const topicImages = images.filter((img) => img.targetId === targetId);
 
-  const uploadFileArray = async (files: File[]) => {
+  const clearPasteZone = () => {
+    if (pasteZoneRef.current) {
+      pasteZoneRef.current.innerHTML = "";
+    }
+  };
+
+  const saveFiles = async (files: File[]) => {
     if (files.length === 0) return;
-    setErrMsg(null);
-    setUploading(true);
+    setFeedback(null);
+    setSaving(true);
     try {
       for (const file of files) {
         await addImageNote({
           targetId,
           courseId,
           file,
-          caption: caption.trim() || undefined,
         });
       }
-      setCaption("");
+      setFeedback({
+        type: "ok",
+        text: isEn
+          ? "Screenshot pasted & saved!"
+          : "स्क्रिनसट सफलतापूर्वक पेस्ट र सेभ भयो!",
+      });
+      setTimeout(() => setFeedback(null), 2600);
     } catch (e) {
-      setErrMsg(e instanceof Error ? e.message : "Could not upload image.");
+      setFeedback({
+        type: "err",
+        text: e instanceof Error ? e.message : "Could not save pasted image.",
+      });
     } finally {
-      setUploading(false);
-      if (fileInputRef.current) fileInputRef.current.value = "";
+      setSaving(false);
+      clearPasteZone();
     }
   };
 
-  const handleFiles = async (fileList: FileList | null) => {
-    if (!fileList || fileList.length === 0) return;
-    await uploadFileArray(Array.from(fileList));
-  };
-
-  const handlePasteEvent = async (e: React.ClipboardEvent) => {
+  const handlePasteEvent = async (e: React.ClipboardEvent<HTMLDivElement>) => {
     const dt = e.clipboardData;
     if (!dt) return;
 
-    const pastedFiles: File[] = [];
+    const extracted: File[] = [];
 
-    if (dt.items && dt.items.length > 0) {
-      for (const item of Array.from(dt.items)) {
-        if (item.kind === "file" && item.type.startsWith("image/")) {
-          const f = item.getAsFile();
-          if (f) {
-            const ext = f.type.split("/")[1]?.split("+")[0] || "png";
-            const named =
-              f.name && f.name !== "image.png"
-                ? f
-                : new File([f], `pasted-note-${Date.now()}.${ext}`, { type: f.type });
-            pastedFiles.push(named);
-          }
-        }
-      }
-    } else if (dt.files && dt.files.length > 0) {
+    // 1. Direct clipboard files (macOS Cmd+Ctrl+Shift+4 screenshots, Preview, Snipping Tool)
+    if (dt.files && dt.files.length > 0) {
       for (const f of Array.from(dt.files)) {
-        if (f.type.startsWith("image/") || f.name.toLowerCase().endsWith(".svg")) {
-          pastedFiles.push(f);
+        if (
+          f.type.startsWith("image/") ||
+          f.name.toLowerCase().endsWith(".svg") ||
+          f.type === ""
+        ) {
+          extracted.push(f);
         }
       }
     }
 
-    // Also allow pasting raw <svg ...>...</svg> markup directly
-    if (pastedFiles.length === 0) {
-      const text = dt.getData("text/plain")?.trim();
-      if (text && text.startsWith("<svg") && text.includes("</svg>")) {
-        pastedFiles.push(
-          new File([text], `pasted-diagram-${Date.now()}.svg`, {
-            type: "image/svg+xml",
-          })
-        );
+    // 2. ClipboardData items (Chrome / Safari / Edge image blobs)
+    if (extracted.length === 0 && dt.items && dt.items.length > 0) {
+      for (const item of Array.from(dt.items)) {
+        if (item.kind === "file" && (item.type.startsWith("image/") || item.type === "")) {
+          const f = item.getAsFile();
+          if (f) extracted.push(f);
+        }
       }
     }
 
-    if (pastedFiles.length > 0) {
+    // 3. HTML clipboard with <img src="data:image/..."> or <img src="blob:...">
+    if (extracted.length === 0) {
+      const html = dt.getData("text/html");
+      if (html) {
+        const match = html.match(/<img[^>]+src=["']((?:data:image\/|blob:)[^"']+)["']/i);
+        if (match?.[1]) {
+          const f = await dataUrlOrBlobUrlToFile(match[1]);
+          if (f) extracted.push(f);
+        }
+      }
+    }
+
+    // 4. Plain text raw <svg>...</svg> or data:image/...
+    if (extracted.length === 0) {
+      const txt = dt.getData("text/plain")?.trim();
+      if (txt) {
+        if (txt.startsWith("<svg") && txt.includes("</svg>")) {
+          extracted.push(
+            new File([txt], `pasted-diagram-${Date.now()}.svg`, {
+              type: "image/svg+xml",
+            })
+          );
+        } else if (txt.startsWith("data:image/")) {
+          const f = await dataUrlOrBlobUrlToFile(txt);
+          if (f) extracted.push(f);
+        }
+      }
+    }
+
+    if (extracted.length > 0) {
       e.preventDefault();
-      await uploadFileArray(pastedFiles);
+      clearPasteZone();
+      await saveFiles(extracted);
+      return;
+    }
+
+    // Fallback: let Safari / macOS WKWebView insert <img> into contentEditable, then harvest it in onInput
+    setTimeout(async () => {
+      await harvestEditableImages();
+    }, 60);
+  };
+
+  const harvestEditableImages = async () => {
+    const el = pasteZoneRef.current;
+    if (!el) return;
+    const imgs = Array.from(el.querySelectorAll("img"));
+    if (imgs.length > 0) {
+      const files: File[] = [];
+      for (const img of imgs) {
+        const src = img.getAttribute("src");
+        if (src && (src.startsWith("data:image/") || src.startsWith("blob:"))) {
+          const f = await dataUrlOrBlobUrlToFile(src);
+          if (f) files.push(f);
+        }
+      }
+      clearPasteZone();
+      if (files.length > 0) {
+        await saveFiles(files);
+        return;
+      }
+    }
+
+    // If user accidentally pasted plain non-image text, clear it and guide them
+    if (el.textContent && el.textContent.trim().length > 0) {
+      clearPasteZone();
+      setFeedback({
+        type: "info",
+        text: isEn
+          ? "Please copy a screenshot or image first, then press ⌘V / Ctrl+V here."
+          : "कृपया पहिले स्क्रिनसट वा फोटो कपी गर्नुहोस्, अनि यहाँ ⌘V / Ctrl+V थिच्नुहोस्।",
+      });
     }
   };
 
   const handlePasteButtonClick = async () => {
-    setErrMsg(null);
-    if (typeof navigator === "undefined" || !navigator.clipboard?.read) {
-      captionInputRef.current?.focus();
-      setErrMsg(
-        isEn
-          ? "Press ⌘V / Ctrl+V in the box to paste your screenshot or image."
-          : "स्क्रिनसट वा फोटो पेस्ट गर्न बक्समा क्लिक गरी ⌘V / Ctrl+V थिच्नुहोस्।"
-      );
-      return;
-    }
+    setFeedback(null);
 
-    try {
-      const items = await navigator.clipboard.read();
-      const extracted: File[] = [];
+    // Focus the paste box immediately so Cmd+V works as instant fallback
+    pasteZoneRef.current?.focus();
 
-      for (const item of items) {
-        const imgType = item.types.find((t) => t.startsWith("image/"));
-        if (imgType) {
-          const blob = await item.getType(imgType);
-          const ext = imgType.split("/")[1]?.split("+")[0] || "png";
-          extracted.push(
-            new File([blob], `pasted-note-${Date.now()}.${ext}`, { type: imgType })
-          );
-        } else if (item.types.includes("text/plain")) {
-          const txtBlob = await item.getType("text/plain");
-          const txt = (await txtBlob.text()).trim();
-          if (txt.startsWith("<svg") && txt.includes("</svg>")) {
+    if (typeof navigator !== "undefined" && navigator.clipboard?.read) {
+      try {
+        const items = await navigator.clipboard.read();
+        const extracted: File[] = [];
+
+        for (const item of items) {
+          const imgType = item.types.find((t) => t.startsWith("image/"));
+          if (imgType) {
+            const blob = await item.getType(imgType);
+            const ext = imgType.split("/")[1]?.split("+")[0] || "png";
             extracted.push(
-              new File([txt], `pasted-diagram-${Date.now()}.svg`, {
-                type: "image/svg+xml",
+              new File([blob], `pasted-screenshot-${Date.now()}.${ext}`, {
+                type: imgType,
               })
             );
+          } else if (item.types.includes("text/plain")) {
+            const txtBlob = await item.getType("text/plain");
+            const txt = (await txtBlob.text()).trim();
+            if (txt.startsWith("<svg") && txt.includes("</svg>")) {
+              extracted.push(
+                new File([txt], `pasted-diagram-${Date.now()}.svg`, {
+                  type: "image/svg+xml",
+                })
+              );
+            }
           }
         }
-      }
 
-      if (extracted.length === 0) {
-        setErrMsg(
-          isEn
-            ? "No image found in clipboard. Copy a screenshot or image first, then click Paste (or press ⌘V)."
-            : "क्लिपबोर्डमा कुनै फोटो वा स्क्रिनसट भेटिएन। पहिले फोटो/स्क्रिनसट कपी गर्नुहोस्, अनि पेस्ट गर्नुहोस्।"
-        );
+        if (extracted.length > 0) {
+          await saveFiles(extracted);
+          return;
+        }
+
+        setFeedback({
+          type: "info",
+          text: isEn
+            ? "No screenshot found in clipboard. Take/copy a screenshot first, then tap Paste or press ⌘V."
+            : "क्लिपबोर्डमा स्क्रिनसट भेटिएन। पहिले स्क्रिनसट कपी गर्नुहोस्, अनि पेस्ट गर्नुहोस्।",
+        });
         return;
+      } catch {
+        // Browser blocked clipboard.read() — fall through to instant Cmd+V guidance with focused box
       }
-
-      await uploadFileArray(extracted);
-    } catch {
-      captionInputRef.current?.focus();
-      setErrMsg(
-        isEn
-          ? "Clipboard permission blocked — press ⌘V / Ctrl+V inside the caption box to paste your image."
-          : "ब्राउजरले क्लिपबोर्ड रोक्यो — शीर्षक बक्समा क्लिक गरी ⌘V / Ctrl+V थिचेर फोटो पेस्ट गर्नुहोस्।"
-      );
     }
-  };
 
-  const handleDrop = async (e: React.DragEvent) => {
-    e.preventDefault();
-    setIsDragging(false);
-    const dropped = Array.from(e.dataTransfer.files || []).filter(
-      (f) => f.type.startsWith("image/") || f.name.toLowerCase().endsWith(".svg")
-    );
-    if (dropped.length > 0) {
-      await uploadFileArray(dropped);
-    }
+    setFeedback({
+      type: "info",
+      text: isEn
+        ? "Box is ready — press ⌘V (Mac) or Ctrl+V (Windows) / Right-Click → Paste now!"
+        : "बक्स तयार छ — अब ⌘V / Ctrl+V थिच्नुहोस् वा Right-Click → Paste गर्नुहोस्!",
+    });
   };
 
   return (
     <div className="no-print space-y-2" data-mynotes-ignore="true">
-      {/* Sleek 1-Line Upload & Paste Bar right ABOVE Mind Map & Infographic */}
+      {/* Paste-Only Screenshot Bar right ABOVE Mind Map & Infographic */}
       <div
-        onPaste={handlePasteEvent}
-        onDragOver={(e) => {
-          e.preventDefault();
-          if (!isDragging) setIsDragging(true);
-        }}
-        onDragLeave={() => setIsDragging(false)}
-        onDrop={handleDrop}
-        className={`rounded-xl border border-dashed px-3 py-2 flex flex-wrap items-center justify-between gap-2 transition ${
-          isDragging
-            ? "border-sky-500 bg-sky-100/80 dark:bg-sky-900/40 ring-2 ring-sky-400/40"
-            : "border-sky-300/90 dark:border-sky-700/80 bg-sky-50/50 dark:bg-sky-950/25"
+        className={`rounded-xl border-2 border-dashed px-3 py-2 flex flex-wrap items-center justify-between gap-2 transition ${
+          focused
+            ? "border-sky-500 bg-sky-50 dark:bg-sky-950/50 ring-2 ring-sky-400/35"
+            : "border-sky-300/90 dark:border-sky-700/80 bg-sky-50/45 dark:bg-sky-950/20 hover:border-sky-400"
         }`}
       >
-        <div className="flex items-center gap-2 min-w-0 flex-1">
-          <Camera className="w-3.5 h-3.5 text-sky-600 dark:text-sky-400 shrink-0" />
-          <input
-            ref={captionInputRef}
-            type="text"
-            value={caption}
-            onChange={(e) => setCaption(e.target.value)}
-            placeholder={
+        {/* ContentEditable Paste Zone (works natively in Safari, Chrome, iOS & macOS WKWebView) */}
+        <div
+          onClick={() => pasteZoneRef.current?.focus()}
+          className="relative flex-1 min-w-[180px] cursor-text py-0.5"
+        >
+          <div
+            ref={pasteZoneRef}
+            contentEditable
+            suppressContentEditableWarning
+            role="textbox"
+            aria-label={
               isEn
-                ? "Caption (optional) — or press ⌘V / Ctrl+V here to paste a screenshot..."
-                : "शीर्षक (ऐच्छिक) — वा यहीँ ⌘V / Ctrl+V थिचेर स्क्रिनसट पेस्ट गर्नुहोस्..."
+                ? "Paste screenshot or image note here"
+                : "यहाँ स्क्रिनसट वा फोटो नोट पेस्ट गर्नुहोस्"
             }
-            className="flex-1 min-w-[120px] bg-transparent text-[11px] text-slate-800 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none"
+            onFocus={() => setFocused(true)}
+            onBlur={() => setFocused(false)}
+            onPaste={handlePasteEvent}
+            onInput={harvestEditableImages}
+            onKeyDown={(e) => {
+              // Allow Cmd+V / Ctrl+V, block typing random text
+              if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "v") return;
+              if (e.key === "Tab" || e.key === "Escape") return;
+              e.preventDefault();
+            }}
+            className="min-h-[22px] w-full text-xs text-slate-800 dark:text-slate-100 focus:outline-none"
           />
+          <div className="pointer-events-none absolute inset-0 flex items-center gap-2 text-[11px] font-semibold select-none">
+            <ClipboardPaste
+              className={`w-3.5 h-3.5 shrink-0 ${
+                focused ? "text-sky-600 dark:text-sky-400" : "text-sky-500"
+              }`}
+            />
+            <span
+              className={`truncate ${
+                focused
+                  ? "text-sky-800 dark:text-sky-200 font-bold"
+                  : "text-slate-500 dark:text-slate-400"
+              }`}
+            >
+              {saving
+                ? isEn
+                  ? "Saving pasted screenshot..."
+                  : "स्क्रिनसट सेभ हुँदैछ..."
+                : focused
+                ? isEn
+                  ? "Ready! Press ⌘V / Ctrl+V (or Right-Click → Paste) now"
+                  : "तयार छ! अब ⌘V / Ctrl+V (वा Right-Click → Paste) गर्नुहोस्"
+                : isEn
+                ? "Click here & paste screenshot / image note (⌘V)"
+                : "यहाँ क्लिक गरी स्क्रिनसट वा फोटो नोट पेस्ट गर्नुहोस् (⌘V)"}
+            </span>
+          </div>
         </div>
 
         <div className="flex items-center gap-1.5 shrink-0">
           <button
             type="button"
-            disabled={uploading}
+            disabled={saving}
             onClick={handlePasteButtonClick}
-            className="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-800 hover:bg-sky-100 dark:hover:bg-slate-700 border border-sky-300 dark:border-sky-700 disabled:opacity-50 text-sky-800 dark:text-sky-200 text-[11px] font-extrabold inline-flex items-center gap-1 shadow-2xs transition"
+            className="px-3 py-1 rounded-lg bg-sky-600 hover:bg-sky-700 disabled:opacity-50 text-white text-[11px] font-extrabold inline-flex items-center gap-1.5 shadow-2xs transition"
             title={
               isEn
-                ? "Paste copied screenshot or image from clipboard (⌘V / Ctrl+V)"
-                : "क्लिपबोर्डबाट कपी गरेको स्क्रिनसट वा फोटो पेस्ट गर्नुहोस् (⌘V)"
+                ? "Paste copied screenshot or image from clipboard"
+                : "कपी गरेको स्क्रिनसट वा फोटो पेस्ट गर्नुहोस्"
             }
           >
-            <ClipboardPaste className="w-3.5 h-3.5" />
-            <span>{isEn ? "Paste" : "पेस्ट"}</span>
-          </button>
-
-          <button
-            type="button"
-            disabled={uploading}
-            onClick={() => fileInputRef.current?.click()}
-            className="px-2.5 py-1 rounded-lg bg-sky-600 hover:bg-sky-700 disabled:opacity-50 text-white text-[11px] font-extrabold inline-flex items-center gap-1 shadow-2xs transition"
-            title={
-              isEn
-                ? "Upload photo, screenshot, PNG, JPG, WebP, or SVG note"
-                : "फोटो, स्क्रिनसट, PNG, JPG वा SVG नोट अपलोड गर्नुहोस्"
-            }
-          >
-            {uploading ? (
+            {saving ? (
               <Loader2 className="w-3.5 h-3.5 animate-spin" />
             ) : (
-              <ImagePlus className="w-3.5 h-3.5" />
+              <ClipboardPaste className="w-3.5 h-3.5" />
             )}
-            <span>
-              {uploading
-                ? isEn
-                  ? "Saving..."
-                  : "सेभ हुँदै..."
-                : isEn
-                ? "Upload Image"
-                : "फोटो अपलोड"}
-            </span>
+            <span>{isEn ? "Paste Image" : "फोटो पेस्ट"}</span>
           </button>
 
           {isSignedIn ? (
             <span
               className="hidden sm:inline-flex items-center gap-0.5 text-[10px] font-bold text-emerald-700 dark:text-emerald-300"
-              title={isEn ? "Auto-syncs to your cloud account" : "तपाईँको क्लाउड खातामा स्वतः सिङ्क हुन्छ"}
+              title={
+                isEn
+                  ? "Auto-syncs to your cloud account"
+                  : "तपाईँको क्लाउड खातामा स्वतः सिङ्क हुन्छ"
+              }
             >
               <Cloud className="w-3 h-3" />
-              {isEn ? "Cloud" : "क्लाउड"}
+              {isEn ? "Synced" : "सिङ्क"}
             </span>
           ) : (
             <Link
               prefetch={false}
               href="/notes"
               className="hidden sm:inline-flex items-center gap-0.5 text-[10px] font-bold text-indigo-600 dark:text-indigo-400 hover:underline"
-              title={isEn ? "Sign in inside My Notes to sync photos across devices" : "सबै डिभाइसमा फोटो सिङ्क गर्न मेरा नोट्समा लगइन गर्नुहोस्"}
+              title={
+                isEn
+                  ? "Sign in inside My Notes to sync pasted screenshots across devices"
+                  : "सबै डिभाइसमा स्क्रिनसट सिङ्क गर्न मेरा नोट्समा लगइन गर्नुहोस्"
+              }
             >
               <Cloud className="w-3 h-3" />
-              {isEn ? "Sign in to sync" : "सिङ्क लगइन"}
+              {isEn ? "Sign in" : "लगइन"}
             </Link>
           )}
         </div>
-
-        <input
-          ref={fileInputRef}
-          type="file"
-          accept="image/*,.svg"
-          multiple
-          onChange={(e) => handleFiles(e.target.files)}
-          className="hidden"
-        />
       </div>
 
-      {errMsg && (
-        <div className="text-[11px] font-bold text-rose-600 dark:text-rose-400 px-1">
-          ⚠️ {errMsg}
+      {feedback && (
+        <div
+          className={`text-[11px] font-bold px-1 ${
+            feedback.type === "ok"
+              ? "text-emerald-700 dark:text-emerald-400"
+              : feedback.type === "err"
+              ? "text-rose-600 dark:text-rose-400"
+              : "text-sky-700 dark:text-sky-300"
+          }`}
+        >
+          {feedback.type === "ok" ? "✅ " : feedback.type === "err" ? "⚠️ " : "💡 "}
+          {feedback.text}
         </div>
       )}
 
-      {/* Uploaded Personal Photo / Screenshot / SVG Notes Grid */}
+      {/* Pasted Personal Screenshot / Image Notes Grid */}
       {topicImages.length > 0 && (
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
           {topicImages.map((img) => (
@@ -308,7 +394,7 @@ export function TopicImageNotesBar({
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={img.dataUrl}
-                  alt={img.caption || "Uploaded study note"}
+                  alt={img.caption || "Pasted study note"}
                   className="w-full h-full object-contain transition-transform duration-300 group-hover:scale-[1.02]"
                   loading="lazy"
                 />
@@ -327,14 +413,14 @@ export function TopicImageNotesBar({
                     />
                   )}
                   <span className="font-bold text-slate-700 dark:text-slate-200 truncate">
-                    {img.caption || (isEn ? "My Uploaded Note" : "मेरो अपलोड नोट")}
+                    {img.caption || (isEn ? "My Pasted Note" : "मेरो पेस्ट नोट")}
                   </span>
                 </div>
                 <button
                   type="button"
                   onClick={() => removeImageNote(img.id)}
                   className="p-1 rounded-md text-slate-400 hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40 shrink-0"
-                  aria-label="Delete uploaded image"
+                  aria-label="Delete pasted image"
                   title={isEn ? "Delete image note" : "फोटो मेटाउनुहोस्"}
                 >
                   <Trash2 className="w-3.5 h-3.5" />
@@ -345,7 +431,7 @@ export function TopicImageNotesBar({
         </div>
       )}
 
-      {/* Fullscreen Lightbox for Uploaded Photo/Screenshot */}
+      {/* Fullscreen Lightbox for Pasted Screenshot */}
       {zoomItem && (
         <div
           className="fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-sm flex items-center justify-center p-4"
@@ -357,7 +443,7 @@ export function TopicImageNotesBar({
           >
             <div className="flex items-center justify-between px-4 py-3 border-b border-slate-800 text-white">
               <div className="text-xs sm:text-sm font-extrabold truncate pr-4">
-                📷 {zoomItem.caption || (isEn ? "My Uploaded Note" : "मेरो अपलोड नोट")}
+                📋 {zoomItem.caption || (isEn ? "My Pasted Note" : "मेरो पेस्ट नोट")}
               </div>
               <button
                 type="button"
@@ -371,7 +457,7 @@ export function TopicImageNotesBar({
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={zoomItem.dataUrl}
-              alt={zoomItem.caption || "Uploaded study note"}
+              alt={zoomItem.caption || "Pasted study note"}
               className="w-full max-h-[80vh] object-contain bg-slate-950"
             />
           </div>
