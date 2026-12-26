@@ -30,6 +30,8 @@ import type {
   TopicKind,
 } from "@/types/mphil";
 import { useRibbonHidden, useSiteLanguage, useStudyProgress } from "@/lib/storage";
+import { useMyNotes } from "@/lib/myNotes";
+import { HighlightText } from "@/components/HighlightText";
 import { SyllabusPane } from "@/components/SyllabusPane";
 import { CheatingCodeView } from "@/components/CheatingCodeView";
 import { TopicInfographicPoster } from "@/components/visuals/TopicInfographicPoster";
@@ -73,14 +75,19 @@ const UNIT_TO_SECTION_IDS: Record<string, Record<number, string[]>> = {
   },
 };
 
-function renderFormattedParagraph(block: ParagraphBlock, idx: number) {
+function renderFormattedParagraph(
+  block: ParagraphBlock,
+  idx: number,
+  courseId: CourseData["id"],
+  highlights: string[]
+) {
   if (block.isShloka) {
     return (
       <div
         key={idx}
         className="shloka-text my-2.5 px-4 py-3 rounded-xl bg-amber-50/90 dark:bg-amber-950/35 border-l-4 border-amber-500 text-amber-950 dark:text-amber-100 font-semibold text-sm sm:text-base shadow-2xs"
       >
-        {block.text}
+        <HighlightText text={block.text} phrases={highlights} courseId={courseId} />
       </div>
     );
   }
@@ -89,7 +96,7 @@ function renderFormattedParagraph(block: ParagraphBlock, idx: number) {
       key={idx}
       className="text-sm sm:text-[15px] text-slate-700 dark:text-slate-200 leading-relaxed my-2"
     >
-      {block.text}
+      <HighlightText text={block.text} phrases={highlights} courseId={courseId} />
     </p>
   );
 }
@@ -170,6 +177,15 @@ export function CourseReader({
   const { isEn } = useSiteLanguage();
   const { progress, toggleMastered, toggleBookmark } = useStudyProgress();
   const { ribbonHidden } = useRibbonHidden();
+  const { notes } = useMyNotes();
+
+  const courseHighlights = useMemo(
+    () =>
+      notes
+        .filter((n) => n.courseId === neCourse.id || n.courseId === "general")
+        .map((n) => n.text),
+    [notes, neCourse.id]
+  );
 
   const isEp709 = neCourse.id === "ep709";
   const [enBundle, setEnBundle] = useState<{
@@ -440,7 +456,9 @@ export function CourseReader({
                         <div className="text-[11px] font-bold uppercase tracking-wider text-sky-700 dark:text-sky-400 mb-1">
                           Original Academic English
                         </div>
-                        {topic.paragraphs.map((p, idx) => renderFormattedParagraph(p, idx))}
+                        {topic.paragraphs.map((p, idx) =>
+                          renderFormattedParagraph(p, idx, course.id, courseHighlights)
+                        )}
                       </div>
                       <div className="rounded-xl bg-sky-50/50 dark:bg-sky-950/20 border border-sky-200/70 dark:border-sky-800/40 p-3">
                         <div className="text-[11px] font-bold uppercase tracking-wider text-sky-800 dark:text-sky-300 mb-1">
@@ -451,7 +469,11 @@ export function CourseReader({
                             key={i}
                             className="text-sm text-slate-800 dark:text-slate-200 leading-relaxed my-2"
                           >
-                            {npText}
+                            <HighlightText
+                              text={npText}
+                              phrases={courseHighlights}
+                              courseId={course.id}
+                            />
                           </p>
                         ))}
                       </div>
@@ -463,13 +485,19 @@ export function CourseReader({
                           key={i}
                           className="text-sm sm:text-[15px] text-slate-700 dark:text-slate-200 leading-relaxed my-2"
                         >
-                          {npText}
+                          <HighlightText
+                            text={npText}
+                            phrases={courseHighlights}
+                            courseId={course.id}
+                          />
                         </p>
                       ))}
                     </div>
                   ) : (
                     <div>
-                      {topic.paragraphs.map((p, idx) => renderFormattedParagraph(p, idx))}
+                      {topic.paragraphs.map((p, idx) =>
+                        renderFormattedParagraph(p, idx, course.id, courseHighlights)
+                      )}
                     </div>
                   )}
 

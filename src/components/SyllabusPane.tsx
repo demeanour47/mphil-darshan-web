@@ -14,6 +14,7 @@ import {
 import type { CourseSyllabusData, SyllabusCalloutBlock } from "@/types/mphil";
 import { RichTextInline } from "@/components/RichTextInline";
 import { useSiteLanguage } from "@/lib/storage";
+import { useMyNotes } from "@/lib/myNotes";
 import { getUnitInfographic } from "@/data/syllabus_infographics";
 import { UnitInfographicCard } from "@/components/visuals/SyllabusInfographicStudio";
 import { TopicInfographicPoster } from "@/components/visuals/TopicInfographicPoster";
@@ -77,8 +78,17 @@ export function SyllabusPane({
 }) {
   const isEp709 = syllabus.courseId === "ep709";
   const { isEn: globalEn } = useSiteLanguage();
+  const { notes } = useMyNotes();
   const showEnChrome = isEp709 ? ep709Lang === "en" : globalEn;
   const [collapsedChaps, setCollapsedChaps] = useState<Record<string, boolean>>({});
+
+  const courseHighlights = useMemo(
+    () =>
+      notes
+        .filter((n) => n.courseId === syllabus.courseId || n.courseId === "general")
+        .map((n) => n.text),
+    [notes, syllabus.courseId]
+  );
 
   const visibleUnits = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -343,7 +353,11 @@ export function SyllabusPane({
                                       key={pi}
                                       className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed"
                                     >
-                                      <RichTextInline text={p} />
+                                      <RichTextInline
+                                        text={p}
+                                        highlights={courseHighlights}
+                                        courseId={syllabus.courseId}
+                                      />
                                     </p>
                                   ))}
                                 </div>
@@ -353,7 +367,11 @@ export function SyllabusPane({
                                       key={npi}
                                       className="text-xs sm:text-sm text-slate-800 dark:text-slate-200 leading-relaxed"
                                     >
-                                      {np}
+                                      <RichTextInline
+                                        text={np}
+                                        highlights={courseHighlights}
+                                        courseId={syllabus.courseId}
+                                      />
                                     </p>
                                   ))}
                                 </div>
@@ -368,7 +386,11 @@ export function SyllabusPane({
                                     key={npi}
                                     className="text-xs sm:text-[14px] text-slate-700 dark:text-slate-200 leading-relaxed"
                                   >
-                                    {np}
+                                    <RichTextInline
+                                      text={np}
+                                      highlights={courseHighlights}
+                                      courseId={syllabus.courseId}
+                                    />
                                   </p>
                                 ))}
                               </div>
@@ -379,7 +401,11 @@ export function SyllabusPane({
                                     key={pi}
                                     className="text-xs sm:text-[14px] text-slate-700 dark:text-slate-200 leading-relaxed"
                                   >
-                                    <RichTextInline text={p} />
+                                    <RichTextInline
+                                      text={p}
+                                      highlights={courseHighlights}
+                                      courseId={syllabus.courseId}
+                                    />
                                   </p>
                                 ))}
                               </div>
@@ -398,7 +424,12 @@ export function SyllabusPane({
                                       key={bi}
                                       className="text-xs sm:text-[13.5px] text-slate-700 dark:text-slate-200 leading-relaxed"
                                     >
-                                      • <RichTextInline text={b} />
+                                      •{" "}
+                                      <RichTextInline
+                                        text={b}
+                                        highlights={courseHighlights}
+                                        courseId={syllabus.courseId}
+                                      />
                                     </li>
                                   ))}
                                 </ul>

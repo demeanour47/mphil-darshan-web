@@ -28,6 +28,7 @@ export const NOTE_CATEGORIES: Record<
     badge: string;
     accent: string;
     border: string;
+    highlightMark: string;
   }
 > = {
   ep705: {
@@ -37,6 +38,8 @@ export const NOTE_CATEGORIES: Record<
     badge: "bg-amber-100 text-amber-900 dark:bg-amber-500/20 dark:text-amber-300",
     accent: "from-amber-600 to-orange-600",
     border: "border-amber-200 dark:border-amber-800/70",
+    highlightMark:
+      "bg-amber-200/90 dark:bg-amber-500/35 text-slate-950 dark:text-amber-50 border-b-2 border-amber-500",
   },
   ep706: {
     code: "EP 706",
@@ -45,6 +48,8 @@ export const NOTE_CATEGORIES: Record<
     badge: "bg-emerald-100 text-emerald-900 dark:bg-emerald-500/20 dark:text-emerald-300",
     accent: "from-emerald-600 to-teal-600",
     border: "border-emerald-200 dark:border-emerald-800/70",
+    highlightMark:
+      "bg-emerald-200/90 dark:bg-emerald-500/35 text-slate-950 dark:text-emerald-50 border-b-2 border-emerald-500",
   },
   ep707: {
     code: "EP 707",
@@ -53,6 +58,8 @@ export const NOTE_CATEGORIES: Record<
     badge: "bg-rose-100 text-rose-900 dark:bg-rose-500/20 dark:text-rose-300",
     accent: "from-rose-600 to-purple-600",
     border: "border-rose-200 dark:border-rose-800/70",
+    highlightMark:
+      "bg-rose-200/90 dark:bg-rose-500/35 text-slate-950 dark:text-rose-50 border-b-2 border-rose-500",
   },
   ep708: {
     code: "EP 708",
@@ -61,6 +68,8 @@ export const NOTE_CATEGORIES: Record<
     badge: "bg-violet-100 text-violet-900 dark:bg-violet-500/20 dark:text-violet-300",
     accent: "from-violet-600 to-indigo-600",
     border: "border-violet-200 dark:border-violet-800/70",
+    highlightMark:
+      "bg-violet-200/90 dark:bg-violet-500/35 text-slate-950 dark:text-violet-50 border-b-2 border-violet-500",
   },
   ep709: {
     code: "EP 709",
@@ -69,6 +78,8 @@ export const NOTE_CATEGORIES: Record<
     badge: "bg-sky-100 text-sky-900 dark:bg-sky-500/20 dark:text-sky-300",
     accent: "from-sky-600 to-blue-600",
     border: "border-sky-200 dark:border-sky-800/70",
+    highlightMark:
+      "bg-sky-200/90 dark:bg-sky-500/35 text-slate-950 dark:text-sky-50 border-b-2 border-sky-500",
   },
   general: {
     code: "General",
@@ -77,6 +88,8 @@ export const NOTE_CATEGORIES: Record<
     badge: "bg-slate-100 text-slate-800 dark:bg-slate-800 dark:text-slate-200",
     accent: "from-slate-700 to-indigo-700",
     border: "border-slate-200 dark:border-slate-700",
+    highlightMark:
+      "bg-indigo-200/90 dark:bg-indigo-500/35 text-slate-950 dark:text-indigo-50 border-b-2 border-indigo-500",
   },
 };
 
