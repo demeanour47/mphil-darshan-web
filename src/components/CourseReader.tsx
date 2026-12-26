@@ -36,6 +36,10 @@ import { SyllabusPane } from "@/components/SyllabusPane";
 import { CheatingCodeView } from "@/components/CheatingCodeView";
 import { TopicInfographicPoster } from "@/components/visuals/TopicInfographicPoster";
 import { DualPaneWaterHourglass } from "@/components/WaterHourglass";
+import {
+  ReadingTimeCountdown,
+  type ReadingPaneKey,
+} from "@/components/ReadingTimeCountdown";
 
 const COURSE_BANNER: Record<string, string> = {
   ep705: "from-amber-600 via-orange-600 to-red-600",
@@ -220,6 +224,7 @@ export function CourseReader({
   const cheatingCode = isEn && !isEp709 && enBundle ? enBundle.cheatingCodeEn : neCheatingCode;
 
   const [viewMode, setViewMode] = useState<ViewMode>("side-by-side");
+  const [activeReadingPane, setActiveReadingPane] = useState<ReadingPaneKey>("main");
   const [selectedUnit, setSelectedUnit] = useState<number | "all">("all");
   const [syncUnitFilter, setSyncUnitFilter] = useState(true);
   const [dualScrollLock, setDualScrollLock] = useState(true);
@@ -241,6 +246,12 @@ export function CourseReader({
   const setEp709Lang = (mode: "en" | "ne" | "dual") => setEp709Override(mode);
 
   const showEnChrome = isEn || (isEp709 && ep709Lang === "en");
+
+  // Keep active countdown pane synced when user switches to a single-pane view
+  useEffect(() => {
+    if (viewMode === "syllabus") setActiveReadingPane("main");
+    else if (viewMode === "last-hour") setActiveReadingPane("last-hour");
+  }, [viewMode]);
 
   const syncedSectionIds = useMemo(() => {
     if (!syncUnitFilter || selectedUnit === "all") return null;
@@ -997,6 +1008,10 @@ export function CourseReader({
           <div className="flex flex-col lg:flex-row gap-2.5 items-start">
             {/* LEFT PANE: Official Syllabus Main Notes */}
             <div
+              onMouseEnter={() => setActiveReadingPane("main")}
+              onScroll={() => setActiveReadingPane("main")}
+              onClick={() => setActiveReadingPane("main")}
+              onTouchStart={() => setActiveReadingPane("main")}
               className={`w-full lg:flex-1 min-w-0 transition-all ${
                 dualScrollLock
                   ? readingFocusMode
@@ -1021,6 +1036,10 @@ export function CourseReader({
             {/* RIGHT PANE: Exam Last-Hour Reading */}
             <div
               id="exam-last-hour-pane"
+              onMouseEnter={() => setActiveReadingPane("last-hour")}
+              onScroll={() => setActiveReadingPane("last-hour")}
+              onClick={() => setActiveReadingPane("last-hour")}
+              onTouchStart={() => setActiveReadingPane("last-hour")}
               className={`w-full lg:flex-1 min-w-0 scroll-mt-44 transition-all ${
                 dualScrollLock
                   ? readingFocusMode
@@ -1122,6 +1141,15 @@ export function CourseReader({
           <div className="lg:col-span-9">{renderLastHourStream(false)}</div>
         </div>
       )}
+
+      {/* Always-Visible Floating Estimated Reading Time Countdown (HH:MM:SS for Both Panes) */}
+      <ReadingTimeCountdown
+        course={course}
+        syllabus={syllabus}
+        activePane={activeReadingPane}
+        onSelectPane={setActiveReadingPane}
+        isEn={showEnChrome}
+      />
     </div>
   );
 }
