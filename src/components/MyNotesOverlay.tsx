@@ -23,6 +23,8 @@ import {
   type NoteTag,
 } from "@/lib/myNotes";
 import { useSiteLanguage } from "@/lib/storage";
+import { useCloudAutoSyncRunner } from "@/lib/cloudSync";
+import { CloudNotesAuthBar } from "@/components/CloudNotesAuthBar";
 
 interface PendingSelection {
   text: string;
@@ -34,6 +36,7 @@ interface PendingSelection {
 }
 
 export function MyNotesOverlay() {
+  useCloudAutoSyncRunner();
   const pathname = usePathname() || "/";
   const { isEn } = useSiteLanguage();
   const { notes, addNote, deleteNote } = useMyNotes();
@@ -397,6 +400,7 @@ export function MyNotesOverlay() {
 
             {/* Filter & Search Bar */}
             <div className="p-3 border-b border-slate-200 dark:border-slate-800 space-y-2 shrink-0">
+              <CloudNotesAuthBar compact />
               <div className="flex flex-wrap gap-1">
                 <button
                   type="button"

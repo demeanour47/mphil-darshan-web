@@ -24,6 +24,7 @@ import {
   type UserNote,
 } from "@/lib/myNotes";
 import { useSiteLanguage } from "@/lib/storage";
+import { CloudNotesAuthBar } from "@/components/CloudNotesAuthBar";
 
 const CATEGORY_ORDER: NoteCategory[] = [
   "ep705",
@@ -239,6 +240,11 @@ export function MyNotesPageClient() {
           <span>{statusBanner}</span>
         </div>
       )}
+
+      {/* Optional Cloud Sign In / Sign Up Bar (applies ONLY to My Notes & study sync) */}
+      <div className="no-print">
+        <CloudNotesAuthBar />
+      </div>
 
       {/* Manual New Note Composer */}
       {showNewForm && (
