@@ -4,7 +4,7 @@ import WebKit
 final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate, WKUIDelegate {
     private var window: NSWindow!
     private var webView: WKWebView!
-    private let appURL = URL(string: "https://mphil-darshan-web.vercel.app")!
+    private let appURL = URL(string: "https://pragya-kosh.anupam-darshan.workers.dev")!
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         setupMainMenu()
@@ -74,7 +74,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate, 
             return
         }
         if let host = url.host,
-           host.hasSuffix("mphil-darshan-web.vercel.app") || host == "localhost" {
+           host.hasSuffix("anupam-darshan.workers.dev") ||
+           host.hasSuffix("mphil-darshan-web.vercel.app") ||
+           host == "localhost" {
             decisionHandler(.allow)
         } else if navigationAction.navigationType == .linkActivated {
             NSWorkspace.shared.open(url)
@@ -92,7 +94,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate, 
         windowFeatures: WKWindowFeatures
     ) -> WKWebView? {
         if let url = navigationAction.request.url {
-            if let host = url.host, host.hasSuffix("mphil-darshan-web.vercel.app") {
+            if let host = url.host,
+               host.hasSuffix("anupam-darshan.workers.dev") ||
+               host.hasSuffix("mphil-darshan-web.vercel.app") {
                 webView.load(URLRequest(url: url))
             } else {
                 NSWorkspace.shared.open(url)

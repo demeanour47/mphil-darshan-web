@@ -16,6 +16,7 @@ import {
   Home,
   Menu,
   Moon,
+  NotebookPen,
   Search,
   Settings,
   Sparkles,
@@ -28,6 +29,8 @@ import { useFontScale, useRibbonHidden, useSiteLanguage, useStudyProgress, useTh
 import { DarshanChatbot } from "@/components/DarshanChatbot";
 import { InstallAppControl } from "@/components/InstallAppControl";
 import { GlobalWaterHourglassWidget } from "@/components/WaterHourglass";
+import { MyNotesOverlay } from "@/components/MyNotesOverlay";
+import { openMyNotesDrawer, useMyNotes } from "@/lib/myNotes";
 
 const COURSE_PILLS = [
   { id: "ep705", label: "EP 705", nameNe: "साङ्ख्य-योग", nameEn: "Sankhya-Yoga", color: "bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30" },
@@ -48,6 +51,7 @@ export function AppShell({
   const { lang, isEn, setLang } = useSiteLanguage();
   const { fontScale, canIncrease, canDecrease, increaseFont, decreaseFont, resetFont } = useFontScale();
   const { ribbonHidden, toggleRibbon } = useRibbonHidden();
+  const { notes } = useMyNotes();
 
   const [searchOpen, setSearchOpen] = useState(false);
   const [searchHits, setSearchHits] = useState<SearchHit[]>([]);
@@ -439,6 +443,18 @@ export function AppShell({
                 <span>{isEn ? "Shlokas" : "श्लोक"}</span>
               </Link>
               <Link prefetch={false}
+                href="/notes"
+                onClick={() => setMobileMenuOpen(false)}
+                className="p-2.5 rounded-xl border border-amber-500/30 bg-amber-500/10 text-amber-800 dark:text-amber-300 text-left"
+              >
+                <div className="text-xs font-extrabold">
+                  📝 {isEn ? `My Notes (${notes.length})` : `मेरा नोट्स (${notes.length})`}
+                </div>
+                <div className="text-xs font-medium">
+                  {isEn ? "Saved Highlights" : "सुरक्षित गरिएका नोट्स"}
+                </div>
+              </Link>
+              <Link prefetch={false}
                 href="/cheating-codes"
                 className={`px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition-colors inline-flex items-center gap-1 ${
                   isActive("/cheating-codes")
@@ -449,6 +465,30 @@ export function AppShell({
                 <Zap className="w-3.5 h-3.5 shrink-0" />
                 <span>{isEn ? "Cheat Codes" : "Cheating Code"}</span>
               </Link>
+              <Link prefetch={false}
+                href="/notes"
+                className={`px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition-colors inline-flex items-center gap-1 ${
+                  isActive("/notes")
+                    ? "bg-amber-600 text-white shadow-2xs"
+                    : "text-amber-700 dark:text-amber-300 hover:bg-amber-100/70 dark:hover:bg-amber-950/50"
+                }`}
+              >
+                <NotebookPen className="w-3.5 h-3.5 shrink-0" />
+                <span>{isEn ? "My Notes" : "मेरा नोट्स"}</span>
+                {notes.length > 0 && (
+                  <span className="px-1.5 py-0.2 rounded-full bg-amber-500/20 text-[10px] font-black">
+                    {notes.length}
+                  </span>
+                )}
+              </Link>
+              <button
+                type="button"
+                onClick={openMyNotesDrawer}
+                className="px-2 py-1 rounded-lg text-[11px] font-bold whitespace-nowrap text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800 border border-slate-200/80 dark:border-slate-700/80"
+                title={isEn ? "Open Quick My Notes Side Panel" : "साइडमा मेरा नोट्स खोल्नुहोस्"}
+              >
+                {isEn ? "Panel" : "प्यानल"}
+              </button>
               <Link prefetch={false}
                 href="/practice"
                 className={`px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition-colors inline-flex items-center gap-1 ${
@@ -504,6 +544,18 @@ export function AppShell({
                 <div className="text-xs font-medium">{isEn ? "Terms & Infographics" : "पारिभाषिक शब्द र उदाहरण"}</div>
               </Link>
               <Link prefetch={false}
+                href="/notes"
+                onClick={() => setMobileMenuOpen(false)}
+                className="p-2.5 rounded-xl border border-amber-500/30 bg-amber-500/10 text-amber-800 dark:text-amber-300 text-left"
+              >
+                <div className="text-xs font-extrabold">
+                  📝 {isEn ? `My Notes (${notes.length})` : `मेरा नोट्स (${notes.length})`}
+                </div>
+                <div className="text-xs font-medium">
+                  {isEn ? "Saved Highlights" : "सुरक्षित गरिएका नोट्स"}
+                </div>
+              </Link>
+              <Link prefetch={false}
                 href="/cheating-codes"
                 onClick={() => setMobileMenuOpen(false)}
                 className="p-2.5 rounded-xl border border-orange-500/30 bg-orange-500/10 text-orange-700 dark:text-orange-300 text-left col-span-2 sm:col-span-1"
@@ -518,6 +570,9 @@ export function AppShell({
 
       {/* Main Content */}
       <main className="flex-1 pb-[calc(5.5rem+env(safe-area-inset-bottom))] md:pb-0">{children}</main>
+
+      {/* Global Highlight-to-Save & Slide-Out My Notes Overlay */}
+      <MyNotesOverlay />
 
       {/* Global Live Water-Hourglass Reading Tracker */}
       <GlobalWaterHourglassWidget />

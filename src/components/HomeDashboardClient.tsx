@@ -11,12 +11,14 @@ import {
   Flame,
   GraduationCap,
   Layers,
+  NotebookPen,
   Sparkles,
   Zap,
 } from "lucide-react";
 import type { DatasetManifest } from "@/types/mphil";
 import type { CourseSummary } from "@/lib/data";
 import { useSiteLanguage, useStudyProgress } from "@/lib/storage";
+import { NOTE_CATEGORIES, NOTE_TAGS, openMyNotesDrawer, useMyNotes } from "@/lib/myNotes";
 import { MasterComparisonCharts } from "@/components/visuals/MasterComparisonCharts";
 import metaCoursesEnRaw from "@/data/en/meta_courses.json";
 
@@ -56,6 +58,7 @@ export function HomeDashboardClient({
 }) {
   const { progress, resetAll } = useStudyProgress();
   const { isEn, toggleLang } = useSiteLanguage();
+  const { notes } = useMyNotes();
 
   const totalMastered = progress.masteredIds.length;
   const totalPct = Math.round((totalMastered / Math.max(1, manifest.totalTopics)) * 100);
@@ -137,6 +140,15 @@ export function HomeDashboardClient({
               {isEn ? "Glossary (100 Terms)" : "पारिभाषिक शब्दकोश (१०० शब्द)"}
             </Link>
             <Link prefetch={false}
+              href="/notes"
+              className="px-4 py-2.5 rounded-xl bg-amber-300 hover:bg-amber-200 text-slate-950 font-extrabold text-xs sm:text-sm inline-flex items-center gap-1.5 shadow-sm transition-colors"
+            >
+              <NotebookPen className="w-4 h-4" />{" "}
+              {isEn
+                ? `My Notes (${notes.length})`
+                : `मेरा नोट्स (${notes.length})`}
+            </Link>
+            <Link prefetch={false}
               href="/shlokas"
               className="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs sm:text-sm inline-flex items-center gap-1.5 border border-white/20 transition-colors"
             >
@@ -195,6 +207,79 @@ export function HomeDashboardClient({
           </div>
         </div>
       </section>
+
+      {/* Auto-Displayed Saved "My Notes" Section (appears automatically whenever user has saved local notes) */}
+      {notes.length > 0 && (
+        <section className="rounded-3xl border border-amber-300/80 dark:border-amber-800/70 bg-gradient-to-br from-amber-50/90 via-white to-orange-50/60 dark:from-amber-950/30 dark:via-slate-900 dark:to-slate-900 p-5 sm:p-6 shadow-xs space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <div className="text-[11px] font-extrabold uppercase tracking-wider text-amber-800 dark:text-amber-300 flex items-center gap-1.5">
+                <NotebookPen className="w-4 h-4" />
+                {isEn ? "Automatically Loaded from This Device" : "यस डिभाइसबाट स्वतः लोड भएका नोट्स"}
+              </div>
+              <h2 className="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">
+                {isEn
+                  ? `My Notes (${notes.length} Saved Highlights)`
+                  : `मेरा नोट्स — My Notes (${notes.length} सुरक्षित)`}
+              </h2>
+            </div>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={openMyNotesDrawer}
+                className="px-3 py-1.5 rounded-xl border border-amber-300 dark:border-amber-700 bg-white dark:bg-slate-800 text-xs font-extrabold text-amber-900 dark:text-amber-200 hover:bg-amber-50"
+              >
+                {isEn ? "Quick Panel" : "साइड प्यानल"}
+              </button>
+              <Link
+                prefetch={false}
+                href="/notes"
+                className="px-3.5 py-1.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-extrabold inline-flex items-center gap-1"
+              >
+                <span>{isEn ? "Open All My Notes" : "सबै नोट्स हेर्नुहोस्"}</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+            {notes.slice(0, 6).map((n) => {
+              const cat = NOTE_CATEGORIES[n.courseId] || NOTE_CATEGORIES.general;
+              const tagInfo = NOTE_TAGS[n.tag] || NOTE_TAGS.general;
+              return (
+                <Link
+                  key={n.id}
+                  prefetch={false}
+                  href={n.sourcePath}
+                  className={`rounded-2xl border ${cat.border} bg-white dark:bg-slate-900 p-3.5 shadow-2xs hover:shadow-md transition flex flex-col justify-between gap-2`}
+                >
+                  <div className="space-y-1.5">
+                    <div className="flex flex-wrap items-center gap-1">
+                      <span className={`px-2 py-0.5 rounded-full text-[10px] font-extrabold ${cat.badge}`}>
+                        {cat.code}
+                      </span>
+                      <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold border ${tagInfo.pill}`}>
+                        {isEn ? tagInfo.labelEn : tagInfo.labelNe}
+                      </span>
+                    </div>
+                    <p className="text-xs text-slate-800 dark:text-slate-100 leading-relaxed line-clamp-3 font-medium">
+                      “{n.text}”
+                    </p>
+                    {n.comment && (
+                      <p className="text-[11px] text-amber-800 dark:text-amber-300 line-clamp-1">
+                        💡 {n.comment}
+                      </p>
+                    )}
+                  </div>
+                  <div className="text-[10px] text-slate-400 truncate pt-1 border-t border-slate-100 dark:border-slate-800">
+                    {n.sourceTitle || cat.code}
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+        </section>
+      )}
 
       {/* 5 Courses Launch Grid */}
       <section className="space-y-3">
